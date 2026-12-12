@@ -12,13 +12,15 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 - **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.
 
 ## Boss relics
-![Boss relics](charts/README-boss-relics.svg)
-
 
 ### Tier S
 
+![Boss relics, Tier S](charts/README-boss-relics-tier-s.svg)
+
+Open a guide: [Runic Pyramid](runic-pyramid.md), [Pandora's Box](pandora-s-box.md)
+
 <details>
-<summary>Table (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -29,8 +31,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier A
 
+![Boss relics, Tier A](charts/README-boss-relics-tier-a.svg)
+
+Open a guide: [Snecko Eye](snecko-eye.md), [Coffee Dripper](coffee-dripper.md), [Runic Cube](runic-cube.md)
+
 <details>
-<summary>Table (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -42,8 +48,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier B
 
+![Boss relics, Tier B](charts/README-boss-relics-tier-b.svg)
+
+Open a guide: [Astrolabe](astrolabe.md), [Fusion Hammer](fusion-hammer.md)
+
 <details>
-<summary>Table (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -54,8 +64,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier C
 
+![Boss relics, Tier C](charts/README-boss-relics-tier-c.svg)
+
+Open a guide: [Cursed Key](cursed-key.md), [Mark of Pain](mark-of-pain.md), [Philosopher's Stone](philosopher-s-stone.md), [Slaver's Collar](slaver-s-collar.md)
+
 <details>
-<summary>Table (4 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -68,8 +82,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier D
 
+![Boss relics, Tier D](charts/README-boss-relics-tier-d.svg)
+
+Open a guide: [Velvet Choker](velvet-choker.md), [Calling Bell](calling-bell.md), [Empty Cage](empty-cage.md), [Sozu](sozu.md), [Busted Crown](busted-crown.md), [Tiny House](tiny-house.md), [Runic Dome](runic-dome.md), [Black Star](black-star.md), [Black Blood](black-blood.md), [Sacred Bark](sacred-bark.md), [Ectoplasm](ectoplasm.md)
+
 <details>
-<summary>Table (11 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -88,13 +106,15 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 </details>
 
 ## Elite and chest relics
-![Elite and chest relics](charts/README-elite-and-chest-relics.svg)
-
 
 ### Tier S
 
+![Elite and chest relics, Tier S](charts/README-elite-and-chest-relics-tier-s.svg)
+
+Open a guide: [Dead Branch](dead-branch.md), [Pocketwatch](pocketwatch.md), [Lizard Tail](lizard-tail.md), [Ice Cream](ice-cream.md), [Self-Forming Clay](self-forming-clay.md), [Centennial Puzzle](centennial-puzzle.md), [Toxic Egg](toxic-egg.md), [Nilry's Codex](nilry-s-codex.md), [Horn Cleat](horn-cleat.md)
+
 <details>
-<summary>Table (9 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -112,8 +132,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier A
 
+![Elite and chest relics, Tier A](charts/README-elite-and-chest-relics-tier-a.svg)
+
+Open a guide: [Bag of Preparation](bag-of-preparation.md), [Gambling Chip](gambling-chip.md), [Incense Burner](incense-burner.md), [Tungsten Rod](tungsten-rod.md), [Charon's Ashes](charon-s-ashes.md), [Captain's Wheel](captain-s-wheel.md), [Thread and Needle](thread-and-needle.md), [Mummified Hand](mummified-hand.md), [Prayer Wheel](prayer-wheel.md), [Red Skull](red-skull.md), [Old Coin](old-coin.md), [Mercury Hourglass](mercury-hourglass.md), [Ink Bottle](ink-bottle.md), [Fossilized Helix](fossilized-helix.md)
+
 <details>
-<summary>Table (14 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -136,8 +160,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier B
 
+![Elite and chest relics, Tier B](charts/README-elite-and-chest-relics-tier-b.svg)
+
+Open a guide: [Happy Flower](happy-flower.md), [Bronze Scales](bronze-scales.md), [Mango](mango.md), [Meat on the Bone](meat-on-the-bone.md), [Bird-Faced Urn](bird-faced-urn.md), [Magic Flower](magic-flower.md), [Bottled Tornado](bottled-tornado.md), [Torii](torii.md), [Pen Nib](pen-nib.md), [White Beast Statue](white-beast-statue.md), [Du-Vu Doll](du-vu-doll.md), [Calipers](calipers.md), [Vajra](vajra.md), [Oddly Smooth Stone](oddly-smooth-stone.md), [Orichalcum](orichalcum.md), [Anchor](anchor.md), [Question Card](question-card.md)
+
 <details>
-<summary>Table (17 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -163,8 +191,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier C
 
+![Elite and chest relics, Tier C](charts/README-elite-and-chest-relics-tier-c.svg)
+
+Open a guide: [Strike Dummy](strike-dummy.md), [Sundial](sundial.md), [Pear](pear.md), [Pantograph](pantograph.md), [Akabeko](akabeko.md), [Bag of Marbles](bag-of-marbles.md), [Enchiridion](enchiridion.md), [Preserved Insect](preserved-insect.md), [Molten Egg](molten-egg.md), [Shuriken](shuriken.md), [Potion Belt](potion-belt.md), [Gremlin Horn](gremlin-horn.md), [Lantern](lantern.md), [War Paint](war-paint.md), [Ornamental Fan](ornamental-fan.md), [Wing Boots](wing-boots.md), [Kunai](kunai.md), [Champion Belt](champion-belt.md), [Toy Ornithopter](toy-ornithopter.md), [Art of War](art-of-war.md), [Frozen Egg](frozen-egg.md), [Paper Phrog](paper-phrog.md), [Strawberry](strawberry.md), [Nunchaku](nunchaku.md), [Eternal Feather](eternal-feather.md), [Letter Opener](letter-opener.md)
+
 <details>
-<summary>Table (26 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -199,8 +231,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier D
 
+![Elite and chest relics, Tier D](charts/README-elite-and-chest-relics-tier-d.svg)
+
+Open a guide: [Singing Bowl](singing-bowl.md), [Odd Mushroom](odd-mushroom.md), [Stone Calendar](stone-calendar.md), [The Courier](the-courier.md), [Whetstone](whetstone.md), [Blood Vial](blood-vial.md), [Matryoshka](matryoshka.md), [Peace Pipe](peace-pipe.md), [Turnip](turnip.md), [Ceramic Fish](ceramic-fish.md), [Maw Bank](maw-bank.md), [Dream Catcher](dream-catcher.md), [Smiling Mask](smiling-mask.md), [Red Mask](red-mask.md), [Omamori](omamori.md), [Bottled Lightning](bottled-lightning.md), [Unceasing Top](unceasing-top.md), [Ancient Tea Set](ancient-tea-set.md), [Meal Ticket](meal-ticket.md), [Girya](girya.md)
+
 <details>
-<summary>Table (20 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -229,8 +265,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier F
 
+![Elite and chest relics, Tier F](charts/README-elite-and-chest-relics-tier-f.svg)
+
+Open a guide: [Ginger](ginger.md), [Regal Pillow](regal-pillow.md), [Blue Candle](blue-candle.md), [Shovel](shovel.md), [The Boot](the-boot.md), [Necronomicon](necronomicon.md), [Bottled Flame](bottled-flame.md), [Juzu Bracelet](juzu-bracelet.md), [Darkstone Periapt](darkstone-periapt.md), [Tiny Chest](tiny-chest.md)
+
 <details>
-<summary>Table (10 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -248,13 +288,15 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 </details>
 
 ## Shop-only relics
-![Shop-only relics](charts/README-shop-only-relics.svg)
-
 
 ### Tier S
 
+![Shop-only relics, Tier S](charts/README-shop-only-relics-tier-s.svg)
+
+Open a guide: [Orrery](orrery.md), [Toolbox](toolbox.md), [Membership Card](membership-card.md)
+
 <details>
-<summary>Table (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -266,8 +308,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier A
 
+![Shop-only relics, Tier A](charts/README-shop-only-relics-tier-a.svg)
+
+Open a guide: [The Abacus](the-abacus.md)
+
 <details>
-<summary>Table (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -277,8 +323,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier B
 
+![Shop-only relics, Tier B](charts/README-shop-only-relics-tier-b.svg)
+
+Open a guide: [Medical Kit](medical-kit.md)
+
 <details>
-<summary>Table (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -288,8 +338,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier C
 
+![Shop-only relics, Tier C](charts/README-shop-only-relics-tier-c.svg)
+
+Open a guide: [Dolly's Mirror](dolly-s-mirror.md), [Clockwork Souvenir](clockwork-souvenir.md)
+
 <details>
-<summary>Table (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -300,8 +354,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Situational
 
+![Shop-only relics, Situational](charts/README-shop-only-relics-situational.svg)
+
+Open a guide: [Brimstone](brimstone.md), [Lee's Waffle](lee-s-waffle.md), [Cauldron](cauldron.md)
+
 <details>
-<summary>Table (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -313,8 +371,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Skip
 
+![Shop-only relics, Skip](charts/README-shop-only-relics-skip.svg)
+
+Open a guide: [Orange Pellets](orange-pellets.md), [Frozen Eye](frozen-eye.md), [Prismatic Shard](prismatic-shard.md), [Hand Drill](hand-drill.md), [Strange Spoon](strange-spoon.md), [Chemical X](chemical-x.md), [Sling of Courage](sling-of-courage.md)
+
 <details>
-<summary>Table (7 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|

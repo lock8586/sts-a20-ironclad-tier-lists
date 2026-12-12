@@ -11,10 +11,10 @@
 
 ## Rating
 
-![Rating](charts/oddly-smooth-stone-rating-by-source-and-act.svg)
+![Rating](charts/oddly-smooth-stone-rating.svg)
 
 <details>
-<summary>Raw data (6 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/oddly-smooth-stone-by-floor.svg)
 
 <details>
-<summary>Raw data (6 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/oddly-smooth-stone-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary>Raw data (4 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -71,10 +71,10 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
-![Better with](charts/oddly-smooth-stone-better-with-what-you-already-hold.svg)
+![Better with](charts/oddly-smooth-stone-with-higher.svg)
 
 <details>
-<summary>Raw data (7 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -96,10 +96,10 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
-![Cards, once you have it](charts/oddly-smooth-stone-cards-value-once-this-relic-is-held.svg)
+![Cards, once you have it](charts/oddly-smooth-stone-cards-once-held.svg)
 
 <details>
-<summary>Raw data (13 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -125,12 +125,10 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
-![Against the bosses](charts/oddly-smooth-stone-hp-saved-in-the-boss-fight.svg)
-
-![Against the bosses](charts/oddly-smooth-stone-deaths-avoided-per-100-boss-fights.svg)
+![Against the bosses](charts/oddly-smooth-stone-bosses.svg)
 
 <details>
-<summary>Raw data (11 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -153,7 +151,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary>Raw data (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

@@ -7,7 +7,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 ## Events
 
 <details>
-<summary>Raw data (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

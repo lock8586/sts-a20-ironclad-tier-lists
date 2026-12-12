@@ -12,10 +12,10 @@
 
 ## Rating
 
-![Rating](charts/fusion-hammer-rating-by-source-and-act.svg)
+![Rating](charts/fusion-hammer-rating.svg)
 
 <details>
-<summary>Raw data (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
@@ -35,10 +35,10 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
-![Better with](charts/fusion-hammer-better-with-what-you-already-hold.svg)
+![Better with](charts/fusion-hammer-with-higher.svg)
 
 <details>
-<summary>Raw data (4 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -51,10 +51,10 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Worse with**
 
-![Worse with](charts/fusion-hammer-worse-with-what-you-already-hold.svg)
+![Worse with](charts/fusion-hammer-with-lower.svg)
 
 <details>
-<summary>Raw data (9 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -74,10 +74,10 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
-![Cards, once you have it](charts/fusion-hammer-cards-value-once-this-relic-is-held.svg)
+![Cards, once you have it](charts/fusion-hammer-cards-once-held.svg)
 
 <details>
-<summary>Raw data (16 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -106,12 +106,10 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
-![Against the bosses](charts/fusion-hammer-hp-saved-in-the-boss-fight.svg)
-
-![Against the bosses](charts/fusion-hammer-deaths-avoided-per-100-boss-fights.svg)
+![Against the bosses](charts/fusion-hammer-bosses.svg)
 
 <details>
-<summary>Raw data (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

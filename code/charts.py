@@ -17,20 +17,20 @@ import re
 import shutil
 from pathlib import Path
 
-W = 520
+W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
 TWIN = "**[Interactive version of this page]("
+OPEN = "Open a guide: "
 # blue / red diverging pair on a neutral surface
-CSS = """.viz{--bg:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#9a9a9a}
-@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#333333;--pos:#338ced;--neg:#eb6263;--ref:#777777}}
-.viz text{font:13px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
-.viz .dim{fill:var(--ink2)}.viz .small{font-size:11px}
-.viz .bg{fill:var(--bg)}.viz .grid{stroke:var(--grid);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
-.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{opacity:.32}
-.viz .lpos{stroke:var(--pos);stroke-width:2}.viz .lneg{stroke:var(--neg);stroke-width:2}
-.viz .without{fill:var(--bg);stroke:var(--ref);stroke-width:2}.viz .expect{stroke:var(--ink2);stroke-width:2}
-.viz .ring{stroke:var(--bg);stroke-width:2}
-.viz .hit{fill:transparent}.viz g.mark:hover .hit{fill:var(--grid);opacity:.45}"""
+# blue / red diverging pair plus grey for noise, on a neutral surface
+CSS = """.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz .hit{fill:transparent}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}"""
 
 
 # ---- reading the pages ----
@@ -76,149 +76,148 @@ def blocks(text: str):
 
 
 # ---- drawing ----
+# Every chart is a table you can see: a header row names the columns, one row per item, bars from a shared zero line.
+
+ROW = 30
+
 
 def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
-def scale(values: list[float], x0: float, x1: float):
-    lo, hi = min(0.0, *values), max(0.0, *values)
-    if hi == lo:
-        hi = 1.0
-    return lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+def text(x: float, y: float, s: str, cls: str = "", anchor: str = "start") -> str:
+    return f'<text x="{x:.1f}" y="{y:.1f}" class="{cls}" text-anchor="{anchor}">{esc(s)}</text>'
 
 
-def svg(height: int, body: list[str], title: str, width: int = W) -> str:
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 {width} {height}" width="{width}" '
-            f'role="img" aria-label="{esc(title)}"><style>{CSS}</style><rect class="bg" width="{width}" height="{height}" rx="8"/>'
+def svg(height: float, body: list[str], title: str) -> str:
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 {W} {height:.0f}" width="{W}" '
+            f'role="img" aria-label="{esc(title)}"><style>{CSS}</style><rect class="bg" width="{W}" height="{height:.0f}" rx="8"/>'
             + "".join(body) + "</svg>")
 
 
-def bars(title: str, rows: list[tuple], note_head: str = "") -> str:
-    """rows: (label, value, sure, note, tooltip). Horizontal bars from zero."""
-    top, step = 46, 28
-    x = scale([r[1] for r in rows], 205, W - 125)
-    z = x(0)
-    body = [f'<text x="14" y="22" font-weight="600">{esc(title)}</text>']
-    if note_head:
-        body.append(f'<text class="dim small" x="{W - 14}" y="38" text-anchor="end">{esc(note_head)}</text>')
-    body.append(f'<line class="zero" x1="{z:.1f}" x2="{z:.1f}" y1="{top - 4}" y2="{top + step * len(rows)}"/>')
-    for i, (label, v, sure, note, tip) in enumerate(rows):
-        y = top + i * step
-        end = x(v)
-        w, r = abs(end - z), min(4, abs(end - z))
-        d = 1 if end >= z else -1
-        cls = ("pos" if v >= 0 else "neg") + ("" if sure else " unsure")
-        bar = (f'M{z:.1f},{y + 6}h{d * (w - r):.1f}q{d * r:.1f},0 {d * r:.1f},{r:.1f}v{16 - 2 * r:.1f}'
-               f'q0,{r:.1f} {-d * r:.1f},{r:.1f}h{-d * (w - r):.1f}z')
-        text = v.text
-        tx = min(end, z) - 6 if d < 0 else end + 6
-        anchor = "end" if d < 0 else "start"
-        body.append(f'<g class="mark"><title>{esc(tip)}</title><rect class="hit" x="4" y="{y}" width="{W - 8}" height="{step}"/>'
-                    f'<text x="14" y="{y + 19}">{esc(label)}</text><path class="{cls}" d="{bar}"/>'
-                    f'<text class="{"" if sure else "dim"}" x="{tx:.1f}" y="{y + 19}" text-anchor="{anchor}">{text}</text>'
-                    f'<text class="dim" x="{W - 14}" y="{y + 19}" text-anchor="end">{esc(note)}</text></g>')
-    return svg(top + step * len(rows) + 12, body, title)
+def axis(values: list[float], left: float, right: float):
+    """value -> x, keeping room at both ends for the number written past the end of a bar."""
+    lo, hi = min(0.0, *values, 0.0), max(0.0, *values, 0.0)
+    if hi == lo:
+        hi = 1.0
+    x0, x1 = left + (52 if lo < 0 else 2), right - (52 if hi > 0 else 2)
+    return lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
 
 
-def dumbbell(title: str, rows: list[tuple]) -> str:
-    """rows: (label, without, expected, with, tooltip). One line per held card / relic."""
-    top, step = 66, 28
-    x = scale([v for r in rows for v in r[1:4]], 180, W - 70)
-    z = x(0)
-    body = [f'<text x="14" y="22" font-weight="600">{esc(title)}</text>',
-            '<circle class="without" cx="20" cy="40" r="5"/><text class="dim small" x="30" y="44">without it</text>',
-            '<line class="expect" x1="108" x2="108" y1="33" y2="47"/><text class="dim small" x="116" y="44">expected with it</text>',
-            '<circle class="pos" cx="232" cy="40" r="6"/><circle class="neg" cx="246" cy="40" r="6"/>'
-            '<text class="dim small" x="256" y="44">actual with it (blue: above expected, red: below)</text>',
-            f'<line class="zero" x1="{z:.1f}" x2="{z:.1f}" y1="{top - 4}" y2="{top + step * len(rows)}"/>',
-            f'<text class="dim small" x="{z:.1f}" y="{top + step * len(rows) + 14}" text-anchor="middle">0</text>']
-    for i, (label, without, expected, with_, tip) in enumerate(rows):
-        y = top + i * step
-        k = "pos" if with_ >= expected else "neg"
-        body.append(f'<g class="mark"><title>{esc(tip)}</title><rect class="hit" x="4" y="{y}" width="{W - 8}" height="{step}"/>'
-                    f'<text x="14" y="{y + 19}">{esc(label)}</text>'
-                    f'<line class="l{k}" x1="{x(expected):.1f}" x2="{x(with_):.1f}" y1="{y + 14}" y2="{y + 14}"/>'
-                    f'<circle class="without" cx="{x(without):.1f}" cy="{y + 14}" r="5"/>'
-                    f'<line class="expect" x1="{x(expected):.1f}" x2="{x(expected):.1f}" y1="{y + 7}" y2="{y + 21}"/>'
-                    f'<circle class="{k} ring" cx="{x(with_):.1f}" cy="{y + 14}" r="6"/>'
-                    f'<text x="{W - 14}" y="{y + 19}" text-anchor="end">{with_:+.2f}</text></g>')
-    return svg(top + step * len(rows) + 22, body, title)
+def bar(x, y: float, v: Num, sure: bool) -> str:
+    """One bar with its number, in a row whose top is y. Grey = cannot be told from zero."""
+    z, end = x(0), x(v)
+    w, d = abs(end - z), 1 if end >= z else -1
+    r = min(4, w)
+    cls = "unsure" if not sure else "pos" if v >= 0 else "neg"
+    path = (f'M{z:.1f},{y + 6}h{d * (w - r):.1f}q{d * r:.1f},0 {d * r:.1f},{r:.1f}v{18 - 2 * r:.1f}'
+            f'q0,{r:.1f} {-d * r:.1f},{r:.1f}h{-d * (w - r):.1f}z')
+    return (f'<path class="{cls}" d="{path}"/>'
+            + text(end + 7 * d, y + 20, v.text.strip("()"), "num" if sure else "dim", "start" if d > 0 else "end"))
 
 
-def scatter(title: str, points: list[tuple], verb: str, labelled: bool) -> str:
-    """points: (name, take %, value, sure, n, href)."""
-    height, x0, x1, y0, y1 = 420, 52, W - 20, 376, 48
-    lo = min(0.0, *(p[2] for p in points))
-    hi = max(0.0, *(p[2] for p in points))
-    pad = (hi - lo) * .06
-    lo, hi = lo - pad, hi + pad
-    X = lambda t: x0 + t / 100 * (x1 - x0)
-    Y = lambda v: y0 - (v - lo) / (hi - lo) * (y0 - y1)
-    body = [f'<text x="14" y="22" font-weight="600">{esc(title)}</text>',
-            f'<text class="dim small" x="14" y="40">up: extra wins per 100 · right: how often the AI {verb.lower()} it</text>']
-    for t in (0, 25, 50, 75, 100):
-        body.append(f'<line class="grid" x1="{X(t):.1f}" x2="{X(t):.1f}" y1="{y1}" y2="{y0}"/>'
-                    f'<text class="dim small" x="{X(t):.1f}" y="{y0 + 18}" text-anchor="middle">{t}%</text>')
-    span = hi - lo
-    step = next(s for s in (.1, .25, .5, 1, 2, 5, 10) if span / s <= 7)
-    for k in range(int(lo // step), int(hi // step) + 1):
-        v = k * step
-        if lo <= v <= hi:
-            body.append(f'<line class="{"zero" if not k else "grid"}" x1="{x0}" x2="{x1}" y1="{Y(v):.1f}" y2="{Y(v):.1f}"/>'
-                        f'<text class="dim small" x="{x0 - 8}" y="{Y(v) + 4:.1f}" text-anchor="end">{v:+g}</text>')
-    named = set()
-    if labelled:  # a static picture cannot be hovered: name the extremes
-        by = sorted(points, key=lambda p: p[2])
-        named = {p[0] for p in by[-5:] + by[:3]}
-    placed: list[float] = []
-    for name, take, v, sure, n, href in sorted(points, key=lambda p: -p[2]):
-        cls = ("pos" if v >= 0 else "neg") + ("" if sure else " unsure")
-        dot = (f'<g class="mark"><title>{esc(name)}: {v:+.2f} wins per 100, {verb.lower()} {take:.0f}%, n {esc(n)}</title>'
-               f'<circle class="hit" cx="{X(take):.1f}" cy="{Y(v):.1f}" r="11"/>'
-               f'<circle class="{cls} ring" cx="{X(take):.1f}" cy="{Y(v):.1f}" r="5.5"/></g>')
-        body.append(f'<a href="{esc(href)}">{dot}</a>' if href else dot)
-        if name in named:
-            ty = Y(v) + 4
-            while any(abs(ty - p) < 12 for p in placed):
-                ty += 12
-            placed.append(ty)
-            left = take > 70
-            body.append(f'<text class="small" x="{X(take) + (-9 if left else 9):.1f}" y="{ty:.1f}" '
-                        f'text-anchor="{"end" if left else "start"}">{esc(name)}</text>')
-    return svg(height, body, title)
+def zero(x, top: float, bottom: float) -> str:
+    return f'<line class="zero" x1="{x(0):.1f}" x2="{x(0):.1f}" y1="{top}" y2="{bottom}"/>'
+
+
+def row(y: float, tip: str, inner: str, href: str = "") -> str:
+    g = f'<g class="mark"><title>{esc(tip)}</title><rect class="hit" x="4" y="{y}" width="{W - 8}" height="{ROW}"/>{inner}</g>'
+    return f'<a href="{esc(href)}">{g}</a>' if href else g
+
+
+def header(columns: list[tuple]) -> list[str]:
+    """(x, text, anchor) column names and the rule under them."""
+    return [text(x, 24, s, "head", a) for x, s, a in columns] + [f'<line class="rule" x1="16" x2="{W - 16}" y1="36" y2="36"/>']
+
+
+def footnote(y: float, unsure: bool) -> list[str]:
+    return [f'<rect class="unsure" x="16" y="{y + 3}" width="12" height="12" rx="3"/>',
+            text(34, y + 14, "Grey: too close to zero to call", "dim small")] if unsure else []
+
+
+def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = None, what: str = "Extra wins per 100 runs") -> str:
+    """rows: (label, value, sure, extra column, tooltip, href, gap above)."""
+    x = axis(domain or [r[1] for r in rows], 190, 556)
+    top = 44
+    body = header([(16, name, "start"), (x(0), what, "start" if x(0) < 330 else "middle"), (W - 16, extra, "end")])
+    marks, y = [], top
+    for label, v, sure, col, tip, href, gap in rows:
+        if gap:
+            marks.append(f'<line class="rule" x1="16" x2="{W - 16}" y1="{y + 6}" y2="{y + 6}"/>')
+            y += 12
+        marks.append(row(y, tip, text(16, y + 20, label, "link" if href else "") + bar(x, y, v, sure)
+                         + text(W - 16, y + 20, col, "dim num", "end"), href))
+        y += ROW
+    unsure = not all(r[2] for r in rows)
+    body += [zero(x, top, y)] + marks + footnote(y + 6, unsure)
+    return svg(y + (30 if unsure else 10), body, f"{name}: {what.lower()}")
+
+
+def versus(name: str, rows: list[tuple]) -> str:
+    """rows: (label, note, difference from expected, value with, value without, tooltip)."""
+    x = axis([r[2] for r in rows], 196, 470)
+    top = 44
+    body = header([(16, name, "start"), (333, "Better or worse than expected", "middle"), (546, "With it", "end"),
+                   (W - 16, "Without", "end")])
+    marks, y = [], top
+    for label, note, diff, with_, without, tip in rows:
+        name_ = f'<text x="16" y="{y + 20}">{esc(label)}' + (f'<tspan class="dim small"> {note}</tspan>' if note else "") + "</text>"
+        marks.append(row(y, tip, name_ + bar(x, y, diff, True) + text(546, y + 20, with_.text, "num", "end")
+                         + text(W - 16, y + 20, without.text, "dim num", "end")))
+        y += ROW
+    return svg(y + 10, body + [zero(x, top, y)] + marks, f"{name}: better or worse than expected")
+
+
+def bosses(acts: list[tuple]) -> str:
+    """acts: (heading, [(boss, hp or None, deaths or None, tooltip)])."""
+    every = [b for _, rows in acts for b in rows]
+    xs = [axis([b[i][0] for b in every if b[i]] or [0], left, right) for i, left, right in ((1, 190, 400), (2, 420, 632))]
+    body = header([(16, "Boss", "start"), (295, "HP saved in the fight", "middle"), (526, "Deaths avoided per 100", "middle")])
+    y, marks, spans, unsure = 40, [], [], False
+    for heading, rows in acts:
+        marks.append(text(16, y + 22, heading, "head"))
+        y += 30
+        first = y
+        for boss, hp, deaths, tip in rows:
+            inner = text(16, y + 20, boss)
+            for x, value_ in zip(xs, (hp, deaths)):
+                inner += bar(x, y, *value_) if value_ else text(x(0) + 7, y + 20, "–", "dim")
+                unsure |= bool(value_) and not value_[1]
+            marks.append(row(y, tip, inner))
+            y += ROW
+        spans.append((first, y))
+    body += [zero(x, a, b) for x in xs for a, b in spans] + marks + footnote(y + 6, unsure)
+    return svg(y + (30 if unsure else 10), body, "Against the bosses")
 
 
 # ---- which chart a table gets ----
 
-def charts_for(head: list[str], rows: list[list[str]], context: str) -> list[tuple[str, str]]:
+def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
     """-> [(file suffix, svg)] for one table of an item page; [] leaves it as a table only."""
     head = [plain(h) for h in head]
     col = {h: i for i, h in enumerate(head)}
     if "Value with it" in col:
         out = []
         for r in rows:
-            v = [value(r[col[k]]) for k in ("Value without it", "Expected", "Value with it")]
-            if all(v):
-                label = plain(r[0])
-                tip = (f"{label}: {v[2][0]:+.2f} with it, {v[0][0]:+.2f} without, {v[1][0]:+.2f} expected "
-                       f"(n with it {plain(r[col['n with it']])})")
-                out.append((label, v[0][0], v[1][0], v[2][0], tip))
-        title = context if head[0] == "Already held" else "Cards: value once this relic is held"
-        return [(slugify(title), dumbbell(title, out))] if out else []
+            d, with_, without = (value(r[col[k]]) for k in ("Difference", "Value with it", "Value without it"))
+            if d and with_ and without:
+                label, n = plain(r[0]), plain(r[col["n with it"]])
+                tip = (f"{label}: {with_[0].text} wins per 100 with it, {without[0].text} without. "
+                       f"{d[0].text} against expected. n with it {n}")
+                out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip))
+        name = head[0]
+        suffix = "cards-once-held" if name == "Card" else "with-" + ("higher" if out and out[0][2] > 0 else "lower")
+        return [(suffix, versus(name, out))] if out else []
     if head[0] == "Boss":
-        out = []
-        for key, title in (("HP saved", "HP saved in the boss fight"), ("Deaths avoided per 100", "Deaths avoided per 100 boss fights")):
-            data = []
-            for r in rows:
-                v = value(r[col[key]])
-                if v:
-                    label = plain(r[0]).replace("Act ", "A")
-                    data.append((label, v[0], v[1], f"taken {plain(r[col['Taken']])}",
-                                 f"{plain(r[0])}: {r[col[key]]} {key.lower()}, n {plain(r[col['n offered']])}"))
-            if data:
-                out.append((slugify(title), bars(title, data)))
-        return out
+        acts: dict[str, list] = {}
+        for r in rows:
+            act, boss = plain(r[0]).split(": ", 1)
+            hp, deaths = value(r[col["HP saved"]]), value(r[col["Deaths avoided per 100"]])
+            taken = plain(r[col["Taken"]])
+            tip = (f"{boss}: HP saved {plain(r[col['HP saved']])}, deaths avoided per 100 "
+                   f"{plain(r[col['Deaths avoided per 100']])}, n {plain(r[col['n offered']])}")
+            acts.setdefault(f"{act}, taken {taken}", []).append((boss, hp, deaths, tip))
+        return [("bosses", bosses(list(acts.items())))] if acts else []
     if "Wins per 100" in col:
         take = "Bought" if "Bought" in col else "Taken"
         data = []
@@ -227,17 +226,17 @@ def charts_for(head: list[str], rows: list[list[str]], context: str) -> list[tup
             if not v:
                 continue
             label = plain(r[0]) if head[1] != "Act" else f"{plain(r[0])}, {plain(r[1])}"
-            share = plain(r[col[take]]).replace(" bought", "")
-            verb = "bought" if take == "Bought" or "bought" in r[col[take]] else "taken"
-            data.append((label, v[0], v[1], f"{verb} {share}",
-                         f"{label}: {plain(r[col['Wins per 100']])} wins per 100, {verb} {share}, n {plain(r[col['n offered']])}"))
-        names = {"Offered in": "By act", "Deck size": "By deck size", "HP": "By HP", "Copies": "By copies held",
-                 "Floor": "By floor", "Gold on entering the shop": "By gold on entering the shop"}
-        if head[0] == "Offered as":
-            title = "Rating by source and act" if head[1] == "Act" else "Plain or upgraded"
-        else:
-            title = names.get(head[0], head[0])
-        return [(slugify(title), bars(title + " (wins per 100)", data))] if data else []
+            share = plain(r[col[take]])
+            verb = "bought" if take == "Bought" or "bought" in share else "taken"
+            share = share.replace(" bought", "")
+            tip = f"{label}: {plain(r[col['Wins per 100']])} wins per 100, {verb} {share}, n {plain(r[col['n offered']])}"
+            shop = label.startswith("Shop (")  # its own baseline: keep it apart
+            data.append((label, v[0], v[1], f"{share} bought" if verb == "bought" and take != "Bought" else share, tip, "", shop))
+        names = {"Offered in": "Offered in", "Deck size": "Deck size", "HP": "HP", "Copies": "Copy", "Floor": "Floor",
+                 "Gold on entering the shop": "Shop gold"}
+        name = ("Offered as" if head[1] == "Act" else "Version") if head[0] == "Offered as" else names.get(head[0], head[0])
+        suffix = "rating" if head[:2] == ["Offered as", "Act"] else slugify("by " + head[0])
+        return [(suffix, bars(name, data, take))] if data else []
     return []
 
 
@@ -245,38 +244,51 @@ def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def index_points(text: str, href) -> tuple[list[tuple], str]:
-    """The first list of an index page (card rewards, or boss relics etc.) -> {section: points}."""
-    groups: dict[str, list] = {}
-    section = None
-    for kind, lines in blocks(text):
+def index_domains(page: str) -> dict[str, list[float]]:
+    """section -> every value in it, so the tier charts of one section share a scale."""
+    out: dict[str, list[float]] = {}
+    section = ""
+    for kind, lines in blocks(page):
         if kind == "line" and lines[0].startswith("## "):
             section = lines[0][3:]
         elif kind == "table":
             head = [plain(h) for h in cells(lines[0])]
-            take = next((h for h in ("Taken", "Bought") if h in head), None)
-            if not take or "Wins per 100" not in head:
-                continue
-            for line in lines[2:]:
-                r = cells(line)
-                v, t = value(r[head.index("Wins per 100")]), plain(r[head.index(take)]).rstrip("%")
-                m = re.search(r"\]\(([^)]+)\)", r[0])
-                if v:
-                    groups.setdefault(section, []).append(
-                        (plain(r[0]), float(t), v[0], v[1], plain(r[head.index("n offered")]), href(m[1]) if m else "", take))
-    return groups
+            if "Wins per 100" in head:
+                for line in lines[2:]:
+                    v = value(cells(line)[head.index("Wins per 100")])
+                    if v:
+                        out.setdefault(section, []).append(v[0])
+    return out
 
 
-def details(table: list[str], label: str) -> list[str]:
-    return ["<details>", f"<summary>{label} ({len(table) - 2} row{'s' if len(table) > 3 else ''})</summary>", "", *table, "", "</details>"]
+def tier_chart(table: list[str], domain: list[float], href) -> tuple[str, list[str]]:
+    """One tier of an index page -> (chart, [markdown links to its guides])."""
+    head = [plain(h) for h in cells(table[0])]
+    take = "Bought" if "Bought" in head else "Taken"
+    data, links = [], []
+    for line in table[2:]:
+        r = cells(line)
+        v = value(r[head.index("Wins per 100")])
+        m = re.search(r"\]\(([^)]+)\)", r[0])
+        if m:
+            links.append(f"[{plain(r[0])}]({m[1]})")
+        if v:
+            share = plain(r[head.index(take)])
+            tip = f"{plain(r[0])}: {v[0].text} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
+            data.append((plain(r[0]), v[0], v[1], share, tip, href(m[1]) if m else "", False))
+    return bars(head[0], data, take, domain), links
 
 
-def strip(text: str) -> str:
+def details(table: list[str]) -> list[str]:
+    return ["<details>", '<summary title="Show the table">▦</summary>', "", *table, "", "</details>"]
+
+
+def strip(page: str) -> str:
     """The page as the generator wrote it: undoes build() and the link to the HTML version."""
     out: list[str] = []
-    lines = iter(text.split("\n"))
+    lines = iter(page.split("\n"))
     for line in lines:
-        if line.startswith(TWIN) or (line.startswith("![") and "](charts/" in line):
+        if line.startswith(TWIN) or line.startswith(OPEN) or (line.startswith("![") and "](charts/" in line):
             next(lines)  # the blank line after it
         elif line == "<details>":
             next(lines), next(lines)  # summary, blank
@@ -287,30 +299,30 @@ def strip(text: str) -> str:
     return "\n".join(out)
 
 
-def build(text: str, static: bool, href, inline: bool, save) -> list[str]:
+def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     """The page with charts in front of each table and the table collapsed. save(name, svg) -> image path."""
     out: list[str] = []
-    heading = ""
-    is_index = text.startswith("# Card guides") or text.startswith("# Relic guides")
-    points = index_points(text, href) if is_index else {}
-    for kind, lines in blocks(text):
+    heading = section = ""
+    is_index = page.startswith("# Card guides") or page.startswith("# Relic guides")
+    domains = index_domains(page) if is_index else {}
+    for kind, lines in blocks(page):
         if kind == "line":
             line = lines[0]
+            if line.startswith("## "):
+                section = line[3:]
             if line.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", line):
                 heading = line.strip("#* ")
             out.append(line)
-            if is_index and line.startswith("## ") and line[3:] in points:
-                pts = points[line[3:]]
-                pic = scatter(line[3:], [p[:6] for p in pts], pts[0][6], static)
-                out += [pic if inline else f"![{line[3:]}]({save(slugify(line[3:]), pic)})", ""]
             continue
-        head, rows = cells(lines[0]), [cells(x) for x in lines[2:]]
         if is_index:
-            out += details(lines, "Table")
-            continue
-        for suffix, pic in charts_for(head, rows, f"{heading}: what you already hold"):
-            out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
-        out += details(lines, "Raw data")
+            pic, links = tier_chart(lines, domains[section], href)
+            out += [pic if inline else f"![{section}, {heading}]({save(slugify(section + ' ' + heading), pic)})", ""]
+            if static and links:  # a picture cannot be clicked
+                out += [OPEN + ", ".join(links), ""]
+        else:
+            for suffix, pic in charts_for(cells(lines[0]), [cells(x) for x in lines[2:]]):
+                out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
+        out += details(lines)
     return out
 
 
@@ -361,8 +373,8 @@ def to_html(lines: list[str], href, title: str) -> str:
 @media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--link:#6aabf1}}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
 a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
-svg,img{display:block;width:100%;max-width:600px;height:auto;margin:14px 0 6px}
-details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:14px;padding:6px 0}
+svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:20px;line-height:1;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 #tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
 th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}

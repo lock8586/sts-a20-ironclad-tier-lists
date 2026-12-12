@@ -15,13 +15,15 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - Upgraded and plain copies count together unless a table says otherwise.
 
 ## Card rewards
-![Card rewards](charts/README-card-rewards.svg)
-
 
 ### Tier S
 
+![Card rewards, Tier S](charts/README-card-rewards-tier-s.svg)
+
+Open a guide: [Offering](offering.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Feel No Pain](feel-no-pain.md), [Reaper](reaper.md), [Dark Embrace](dark-embrace.md), [Second Wind](second-wind.md), [Corruption](corruption.md)
+
 <details>
-<summary>Table (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -38,8 +40,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier A
 
+![Card rewards, Tier A](charts/README-card-rewards-tier-a.svg)
+
+Open a guide: [Feed](feed.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)
+
 <details>
-<summary>Table (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -51,8 +57,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier B
 
+![Card rewards, Tier B](charts/README-card-rewards-tier-b.svg)
+
+Open a guide: [Power Through](power-through.md), [Evolve](evolve.md), [Impervious](impervious.md), [Spot Weakness](spot-weakness.md), [Bloodletting](bloodletting.md), [Uppercut](uppercut.md), [Fire Breathing](fire-breathing.md), [Blood for Blood](blood-for-blood.md)
+
 <details>
-<summary>Table (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -69,8 +79,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier C
 
+![Card rewards, Tier C](charts/README-card-rewards-tier-c.svg)
+
+Open a guide: [Shrug It Off](shrug-it-off.md), [Reckless Charge](reckless-charge.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Perfected Strike](perfected-strike.md), [Sword Boomerang](sword-boomerang.md), [Clash](clash.md)
+
 <details>
-<summary>Table (23 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -102,8 +116,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier D
 
+![Card rewards, Tier D](charts/README-card-rewards-tier-d.svg)
+
+Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Entrench](entrench.md), [Thunderclap](thunderclap.md), [Infernal Blade](infernal-blade.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Pummel](pummel.md), [Warcry](warcry.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)
+
 <details>
-<summary>Table (29 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -141,8 +159,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier F
 
+![Card rewards, Tier F](charts/README-card-rewards-tier-f.svg)
+
+Open a guide: [Double Tap](double-tap.md)
+
 <details>
-<summary>Table (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -151,13 +173,15 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 </details>
 
 ## Shop cards
-![Shop cards](charts/README-shop-cards.svg)
-
 
 ### Tier S
 
+![Shop cards, Tier S](charts/README-shop-cards-tier-s.svg)
+
+Open a guide: [Feel No Pain](feel-no-pain.md), [Dark Embrace](dark-embrace.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Offering](offering.md), [Second Wind](second-wind.md)
+
 <details>
-<summary>Table (6 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -172,8 +196,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier A
 
+![Shop cards, Tier A](charts/README-shop-cards-tier-a.svg)
+
+Open a guide: [Reaper](reaper.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)
+
 <details>
-<summary>Table (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -185,8 +213,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier B
 
+![Shop cards, Tier B](charts/README-shop-cards-tier-b.svg)
+
+Open a guide: [Feed](feed.md), [Power Through](power-through.md), [Shrug It Off](shrug-it-off.md), [Evolve](evolve.md)
+
 <details>
-<summary>Table (4 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -199,8 +231,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier C
 
+![Shop cards, Tier C](charts/README-shop-cards-tier-c.svg)
+
+Open a guide: [Bloodletting](bloodletting.md), [Corruption](corruption.md), [Body Slam](body-slam.md), [Spot Weakness](spot-weakness.md), [Impervious](impervious.md), [Disarm](disarm.md), [Armaments](armaments.md), [Seeing Red](seeing-red.md), [Exhume](exhume.md)
+
 <details>
-<summary>Table (9 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -218,8 +254,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier D
 
+![Shop cards, Tier D](charts/README-shop-cards-tier-d.svg)
+
+Open a guide: [Barricade](barricade.md), [Inflame](inflame.md)
+
 <details>
-<summary>Table (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -230,8 +270,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Skip
 
+![Shop cards, Skip](charts/README-shop-cards-skip.svg)
+
+Open a guide: [Anger](anger.md), [Headbutt](headbutt.md), [Fiend Fire](fiend-fire.md), [Uppercut](uppercut.md), [Blood for Blood](blood-for-blood.md), [Carnage](carnage.md), [Sever Soul](sever-soul.md), [Reckless Charge](reckless-charge.md), [Searing Blow](searing-blow.md), [Hemokinesis](hemokinesis.md), [Whirlwind](whirlwind.md), [Bludgeon](bludgeon.md), [Iron Wave](iron-wave.md), [Heavy Blade](heavy-blade.md), [Dropkick](dropkick.md), [Clash](clash.md), [Rampage](rampage.md), [Pummel](pummel.md), [Cleave](cleave.md), [Sword Boomerang](sword-boomerang.md), [Immolate](immolate.md), [Wild Strike](wild-strike.md), [Perfected Strike](perfected-strike.md), [Sentinel](sentinel.md), [Infernal Blade](infernal-blade.md), [Clothesline](clothesline.md), [Thunderclap](thunderclap.md), [Twin Strike](twin-strike.md), [Flame Barrier](flame-barrier.md), [Entrench](entrench.md), [Dual Wield](dual-wield.md), [Rage](rage.md), [Havoc](havoc.md), [Intimidate](intimidate.md), [True Grit](true-grit.md), [Warcry](warcry.md), [Limit Break](limit-break.md), [Flex](flex.md), [Ghostly Armor](ghostly-armor.md), [Double Tap](double-tap.md), [Demon Form](demon-form.md), [Brutality](brutality.md), [Fire Breathing](fire-breathing.md), [Metallicize](metallicize.md), [Berserk](berserk.md), [Rupture](rupture.md), [Combust](combust.md), [Juggernaut](juggernaut.md)
+
 <details>
-<summary>Table (48 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|

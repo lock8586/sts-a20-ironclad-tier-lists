@@ -7,7 +7,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 ## Events
 
 <details>
-<summary>Raw data (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -25,10 +25,10 @@ Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
-![Cards, once you have it](charts/warped-tongs-cards-value-once-this-relic-is-held.svg)
+![Cards, once you have it](charts/warped-tongs-cards-once-held.svg)
 
 <details>
-<summary>Raw data (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|

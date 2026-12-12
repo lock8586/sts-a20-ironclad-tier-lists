@@ -7,10 +7,10 @@
 
 ## Rating
 
-![Rating](charts/black-star-rating-by-source-and-act.svg)
+![Rating](charts/black-star-rating.svg)
 
 <details>
-<summary>Raw data (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
@@ -48,8 +48,10 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/black-star-bosses.svg)
+
 <details>
-<summary>Raw data (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

@@ -11,10 +11,10 @@
 
 ## Rating
 
-![Rating](charts/slaver-s-collar-rating-by-source-and-act.svg)
+![Rating](charts/slaver-s-collar-rating.svg)
 
 <details>
-<summary>Raw data (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
@@ -34,10 +34,10 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
-![Better with](charts/slaver-s-collar-better-with-what-you-already-hold.svg)
+![Better with](charts/slaver-s-collar-with-higher.svg)
 
 <details>
-<summary>Raw data (11 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -63,10 +63,10 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
-![Cards, once you have it](charts/slaver-s-collar-cards-value-once-this-relic-is-held.svg)
+![Cards, once you have it](charts/slaver-s-collar-cards-once-held.svg)
 
 <details>
-<summary>Raw data (13 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -92,12 +92,10 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
-![Against the bosses](charts/slaver-s-collar-hp-saved-in-the-boss-fight.svg)
-
-![Against the bosses](charts/slaver-s-collar-deaths-avoided-per-100-boss-fights.svg)
+![Against the bosses](charts/slaver-s-collar-bosses.svg)
 
 <details>
-<summary>Raw data (8 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

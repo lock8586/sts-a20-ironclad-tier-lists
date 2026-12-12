@@ -11,10 +11,10 @@
 
 ## By act
 
-![By act](charts/shrug-it-off-by-act.svg)
+![By act](charts/shrug-it-off-by-offered-in.svg)
 
 <details>
-<summary>Raw data (6 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-deck-size.svg)
 
 <details>
-<summary>Raw data (5 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-hp.svg)
 
 <details>
-<summary>Raw data (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -59,10 +59,10 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/shrug-it-off-by-copies-held.svg)
+![When to take it](charts/shrug-it-off-by-copies.svg)
 
 <details>
-<summary>Raw data (3 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -72,10 +72,10 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/shrug-it-off-plain-or-upgraded.svg)
+![When to take it](charts/shrug-it-off-by-offered-as.svg)
 
 <details>
-<summary>Raw data (2 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -90,10 +90,10 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
-![Better with](charts/shrug-it-off-better-with-what-you-already-hold.svg)
+![Better with](charts/shrug-it-off-with-higher.svg)
 
 <details>
-<summary>Raw data (1 row)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,10 +103,10 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Worse with
 
-![Worse with](charts/shrug-it-off-worse-with-what-you-already-hold.svg)
+![Worse with](charts/shrug-it-off-with-lower.svg)
 
 <details>
-<summary>Raw data (12 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -131,12 +131,10 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
-![Against the bosses](charts/shrug-it-off-hp-saved-in-the-boss-fight.svg)
-
-![Against the bosses](charts/shrug-it-off-deaths-avoided-per-100-boss-fights.svg)
+![Against the bosses](charts/shrug-it-off-bosses.svg)
 
 <details>
-<summary>Raw data (11 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -161,7 +159,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary>Raw data (10 rows)</summary>
+<summary title="Show the table">▦</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
