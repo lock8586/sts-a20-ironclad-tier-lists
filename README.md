@@ -36,9 +36,9 @@ Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](cod
 ## Database
 
 **[Download or query it on Hugging Face](https://huggingface.co/datasets/locke8586/sts-a20-ironclad-5m-tables)** (free,
-about 5 GB): the tables behind these lists and guides, with every card reward, fight, shop and event choice from the same
+about 6 GB): the tables behind these lists and guides, with every card reward, fight, shop and event choice from the same
 5,000,000 games published by [StS-Apotheosis](https://sts-apotheosis.github.io/). [DuckDB](https://duckdb.org/) can query
-it without downloading it all; examples are on that page. Which potions each run was holding will be added later.
+it without downloading it all; examples are on that page.
 
 ## Credit
 
