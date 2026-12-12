@@ -1,0 +1,205 @@
+# Slay the Spire tier lists from 5 million AI games (A20 Ironclad)
+
+Card, relic and potion tier lists for **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 games
+published by [StS-Apotheosis](https://sts-apotheosis.github.io/).
+
+> **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
+> 93.7% of these runs. "Good" below means good for how that AI plays.
+
+## How the numbers are made
+
+The game's random numbers decide what you are offered, not the player. So for each item X, compare the Heart-kill rate
+of **runs that were offered X** with runs **offered something else in the same spot**. That is close to a randomised
+experiment, and it needs no model, only counting.
+
+- **+1.00** means one more Heart kill per 100 runs that were *offered* it. **0** is an average offer.
+- **taken / bought %** is how often the AI picked it when it was offered.
+- "The same spot" means: card rewards, same act, floor, room type, number of choices, HP band and deck-size band; boss,
+  elite and chest relics, same floor and room; shops, same floor and gold band.
+- Relics never repeat, so a relic is compared only among runs that could still be offered it.
+- Tiers (S to F) are relative within one image. Do not compare tier letters across images; compare the numbers.
+- Upgraded and plain cards are counted together.
+
+## Read this before arguing with a placement
+
+- **This is "should I care that I'm offered it?"**, not "how strong is it in hand". It mixes how often the item is worth
+  taking with how much it helps when taken.
+- **Rarely taken items sink toward the cost of a wasted offer slot.** Their order among themselves means little, and it
+  does not tell you how bad taking one would be.
+- **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
+  and per-act lists are noisier than all-acts lists.
+- **Shop relics bought less than 10% of the time are not rated** (the "?" row).
+- Each list only compares items within its own source. Event and Neow items are not covered.
+
+## Card rewards
+
+Cards offered after a fight.
+
+![Card rewards, all acts](images/cards-all.jpg)
+
+<details><summary>Card rewards: Act 1</summary>
+
+![Card rewards, act 1](images/cards-act1.jpg)
+
+</details>
+
+<details><summary>Card rewards: Act 2</summary>
+
+![Card rewards, act 2](images/cards-act2.jpg)
+
+</details>
+
+<details><summary>Card rewards: Act 3</summary>
+
+![Card rewards, act 3](images/cards-act3.jpg)
+
+</details>
+
+<details><summary>Card rewards: Act 4</summary>
+
+![Card rewards, act 4](images/cards-act4.jpg)
+
+</details>
+
+## Elite and chest relics
+
+![Elite and chest relics, all acts](images/relic-drops-all.jpg)
+
+<details><summary>Elite and chest relics: Act 1</summary>
+
+![Elite and chest relics, act 1](images/relic-drops-act1.jpg)
+
+</details>
+
+<details><summary>Elite and chest relics: Act 2</summary>
+
+![Elite and chest relics, act 2](images/relic-drops-act2.jpg)
+
+</details>
+
+<details><summary>Elite and chest relics: Act 3</summary>
+
+![Elite and chest relics, act 3](images/relic-drops-act3.jpg)
+
+</details>
+
+<details><summary>Elite and chest relics: Act 4</summary>
+
+![Elite and chest relics, act 4](images/relic-drops-act4.jpg)
+
+</details>
+
+## Boss relics
+
+![Boss relics, all acts](images/boss-relics-all.jpg)
+
+<details><summary>Boss relics: Act 1</summary>
+
+![Boss relics, act 1](images/boss-relics-act1.jpg)
+
+</details>
+
+<details><summary>Boss relics: Act 2</summary>
+
+![Boss relics, act 2](images/boss-relics-act2.jpg)
+
+</details>
+
+## Shop cards
+
+![Shop cards, all acts](images/shop-cards-all.jpg)
+
+<details><summary>Shop cards: Act 1</summary>
+
+![Shop cards, act 1](images/shop-cards-act1.jpg)
+
+</details>
+
+<details><summary>Shop cards: Act 2</summary>
+
+![Shop cards, act 2](images/shop-cards-act2.jpg)
+
+</details>
+
+<details><summary>Shop cards: Act 3</summary>
+
+![Shop cards, act 3](images/shop-cards-act3.jpg)
+
+</details>
+
+<details><summary>Shop cards: Act 4</summary>
+
+![Shop cards, act 4](images/shop-cards-act4.jpg)
+
+</details>
+
+## Shop potions
+
+![Shop potions, all acts](images/shop-potions-all.jpg)
+
+<details><summary>Shop potions: Act 1</summary>
+
+![Shop potions, act 1](images/shop-potions-act1.jpg)
+
+</details>
+
+<details><summary>Shop potions: Act 2</summary>
+
+![Shop potions, act 2](images/shop-potions-act2.jpg)
+
+</details>
+
+<details><summary>Shop potions: Act 3</summary>
+
+![Shop potions, act 3](images/shop-potions-act3.jpg)
+
+</details>
+
+<details><summary>Shop potions: Act 4</summary>
+
+![Shop potions, act 4](images/shop-potions-act4.jpg)
+
+</details>
+
+## Shop relics
+
+![Shop relics, all acts](images/shop-relics-all.jpg)
+
+<details><summary>Shop relics: Act 1</summary>
+
+![Shop relics, act 1](images/shop-relics-act1.jpg)
+
+</details>
+
+<details><summary>Shop relics: Act 2</summary>
+
+![Shop relics, act 2](images/shop-relics-act2.jpg)
+
+</details>
+
+<details><summary>Shop relics: Act 3</summary>
+
+![Shop relics, act 3](images/shop-relics-act3.jpg)
+
+</details>
+
+<details><summary>Shop relics: Act 4</summary>
+
+![Shop relics, act 4](images/shop-relics-act4.jpg)
+
+</details>
+
+## Card pairs
+
+A different question from the lists above: how much do two cards add **together**, beyond what each does alone? It is
+built from the same random offers (one card offered after the other), then scaled to "per run that takes both". Only
+cards taken at least 40% of the time, and only pairs that are clearly non-zero and agree between two halves of the
+games. The matching is coarser than above (act and room only), so treat these as leads.
+
+![Card pairs](images/pairs-card-card.jpg)
+
+## Credit
+
+Data: [StS-Apotheosis/Greedy5M-001](https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The tier lists are a derived analysis and are not endorsed by
+the dataset's authors. Slay the Spire is by Mega Crit; this is an unofficial fan project.
