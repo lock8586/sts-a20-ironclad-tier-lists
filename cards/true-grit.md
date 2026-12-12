@@ -18,12 +18,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 | 21% | 8.2M |
-| Act 1 | D | -0.21 | 8% | 3.0M |
-| Act 2 | C | -0.08 | 26% | 2.3M |
-| Act 3 | D | -0.09 | 31% | 2.7M |
-| Act 4 | C | -0.06 | 17% | 203k |
-| Shop (all acts) | Skip | -0.09 | 6% bought | 4.4M |
+| All | D | -0.13 ±0.01 | 21% | 8.2M |
+| Act 1 | D | -0.21 ±0.03 | 8% | 3.0M |
+| Act 2 | C | -0.08 ±0.03 | 26% | 2.3M |
+| Act 3 | D | -0.09 ±0.02 | 31% | 2.7M |
+| Act 4 | C | -0.06 ±0.06 | 17% | 203k |
+| Shop (all acts) | Skip | -0.09 ±0.02 | 6% bought | 4.4M |
 
 </details>
 
@@ -38,11 +38,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.28 | 6% | 1.7M |
-| 15-19 | -0.11 | 15% | 1.8M |
-| 20-24 | -0.07 | 26% | 1.9M |
-| 25-29 | -0.11 | 30% | 1.7M |
-| 30 or more | -0.07 | 30% | 1.1M |
+| 14 cards or fewer | -0.28 ±0.04 | 6% | 1.7M |
+| 15-19 | -0.11 ±0.03 | 15% | 1.8M |
+| 20-24 | -0.07 ±0.03 | 26% | 1.9M |
+| 25-29 | -0.11 ±0.02 | 30% | 1.7M |
+| 30 or more | -0.07 ±0.02 | 30% | 1.1M |
 
 </details>
 
@@ -53,9 +53,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.28 | 19% | 401k |
-| 50-74% | -0.18 | 18% | 1.3M |
-| 75% or more | -0.11 | 22% | 6.5M |
+| under 50% | -0.28 ±0.11 | 19% | 401k |
+| 50-74% | -0.18 ±0.04 | 18% | 1.3M |
+| 75% or more | -0.11 ±0.01 | 22% | 6.5M |
 
 </details>
 
@@ -66,9 +66,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.13 | 20% | 7.0M |
-| Second copy | -0.12 | 24% | 1.1M |
-| Third or later | -0.16 | 26% | 140k |
+| First copy | -0.13 ±0.02 | 20% | 7.0M |
+| Second copy | -0.12 ±0.03 | 24% | 1.1M |
+| Third or later | -0.16 ±0.08 | 26% | 140k |
 
 </details>
 
@@ -79,8 +79,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.25 | 11% | 6.5M |
-| Upgraded | +0.29 | 56% | 1.7M |
+| Plain | -0.25 ±0.02 | 11% | 6.5M |
+| Upgraded | +0.29 ±0.02 | 56% | 1.7M |
 
 </details>
 
@@ -101,9 +101,9 @@ No card or relic passes the bar.
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Dark Embrace](dark-embrace.md) | card | -0.12 | -0.07 | -0.05 | -0.17 | 32% / 14% | 3.0M |
-| [Feed](feed.md) | card | -0.10 | -0.06 | -0.04 | -0.14 | 25% / 19% | 2.2M |
-| Runic Pyramid | relic | -0.07 | -0.03 | -0.04 | -0.15 | 29% / 20% | 896k |
+| [Dark Embrace](dark-embrace.md) | card | -0.12 ±0.02 | -0.07 | -0.05 ±0.02 | -0.17 ±0.02 | 32% / 14% | 3.0M |
+| [Feed](feed.md) | card | -0.10 ±0.02 | -0.06 | -0.04 ±0.02 | -0.14 ±0.02 | 25% / 19% | 2.2M |
+| Runic Pyramid | relic | -0.07 ±0.02 | -0.03 | -0.04 ±0.02 | -0.15 ±0.02 | 29% / 20% | 896k |
 
 </details>
 
@@ -111,7 +111,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/true-grit-bosses.svg)
 
@@ -120,17 +120,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -3.7 | -0.68 | 6% | 995k |
-| Act 1: The Guardian | +0.4 | (+0.09) | 14% | 993k |
+| Act 1: Slime Boss | -3.7 ±0.5 | -0.68 ±0.32 | 6% | 995k |
+| Act 1: The Guardian | +0.4 ±0.2 | (+0.09 ±0.11) | 14% | 993k |
 | Act 1: Hexaghost | – | – | 5% | 974k |
-| Act 2: Bronze Automaton | +0.3 | (-0.01) | 26% | 777k |
-| Act 2: The Champ | +0.9 | +0.10 | 28% | 778k |
-| Act 2: The Collector | (-0.1) | (-0.06) | 24% | 766k |
-| Act 3: Awakened One | +0.2 | +0.04 | 31% | 1.8M |
-| Act 3: Time Eater | -0.1 | (-0.01) | 31% | 1.8M |
-| Act 3: Donu and Deca | -0.2 | (-0.01) | 31% | 1.8M |
-| Act 4: Shield and Spear | -0.4 | -0.02 | 21% | 7.8M |
-| Act 4: The Heart | -0.1 | -0.20 | 21% | 7.8M |
+| Act 2: Bronze Automaton | +0.3 ±0.1 | (-0.01 ±0.08) | 26% | 777k |
+| Act 2: The Champ | +0.9 ±0.1 | +0.10 ±0.06 | 28% | 778k |
+| Act 2: The Collector | (-0.1 ±0.2) | (-0.06 ±0.10) | 24% | 766k |
+| Act 3: Awakened One | +0.2 ±0.1 | +0.04 ±0.03 | 31% | 1.8M |
+| Act 3: Time Eater | -0.1 ±0.1 | (-0.01 ±0.03) | 31% | 1.8M |
+| Act 3: Donu and Deca | -0.2 ±0.0 | (-0.01 ±0.02) | 31% | 1.8M |
+| Act 4: Shield and Spear | -0.4 ±0.0 | -0.02 ±0.01 | 21% | 7.8M |
+| Act 4: The Heart | -0.1 ±0.1 | -0.20 ±0.04 | 21% | 7.8M |
 
 </details>
 

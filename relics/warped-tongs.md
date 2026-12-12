@@ -34,8 +34,8 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.68 | +0.46 | +0.22 | +0.62 | 96k |
-| [Cleave](../cards/cleave.md) | +0.08 | -0.09 | +0.16 | -0.13 | 179k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.68 ±0.11 | +0.46 | +0.22 ±0.11 | +0.62 ±0.02 | 96k |
+| [Cleave](../cards/cleave.md) | +0.08 ±0.08 | -0.09 | +0.16 ±0.08 | -0.13 ±0.02 | 179k |
 
 </details>
 

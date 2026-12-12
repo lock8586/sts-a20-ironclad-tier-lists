@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.12 | 0% | 2.7M |
-| Act 1 | D | -0.26 | 0% | 1.0M |
-| Act 2 | D | -0.12 | 0% | 730k |
-| Act 3 | B | +0.04 | 0% | 842k |
-| Act 4 | C | (-0.02) | 0% | 84k |
-| Shop (all acts) | Skip | (-0.02) | 0% bought | 1.7M |
+| All | D | -0.12 ±0.02 | 0% | 2.7M |
+| Act 1 | D | -0.26 ±0.05 | 0% | 1.0M |
+| Act 2 | D | -0.12 ±0.04 | 0% | 730k |
+| Act 3 | B | +0.04 ±0.03 | 0% | 842k |
+| Act 4 | C | (-0.02 ±0.09) | 0% | 84k |
+| Shop (all acts) | Skip | (-0.02 ±0.03) | 0% bought | 1.7M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.32 | 0% | 547k |
-| 15-19 | -0.17 | 0% | 618k |
-| 20-24 | -0.09 | 0% | 606k |
-| 25-29 | (+0.01) | 0% | 526k |
-| 30 or more | (+0.02) | 0% | 371k |
+| 14 cards or fewer | -0.32 ±0.07 | 0% | 547k |
+| 15-19 | -0.17 ±0.06 | 0% | 618k |
+| 20-24 | -0.09 ±0.05 | 0% | 606k |
+| 25-29 | (+0.01 ±0.04) | 0% | 526k |
+| 30 or more | (+0.02 ±0.04) | 0% | 371k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.65 | 0% | 140k |
-| 50-74% | -0.27 | 0% | 442k |
-| 75% or more | -0.05 | 0% | 2.1M |
+| under 50% | -0.65 ±0.17 | 0% | 140k |
+| 50-74% | -0.27 ±0.07 | 0% | 442k |
+| 75% or more | -0.05 ±0.02 | 0% | 2.1M |
 
 </details>
 
@@ -65,8 +65,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.12 | 0% | 2.6M |
-| Second copy | (-0.15) | 0% | 20k |
+| First copy | -0.12 ±0.02 | 0% | 2.6M |
+| Second copy | (-0.15 ±0.31) | 0% | 20k |
 
 </details>
 
@@ -77,8 +77,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.14 | 0% | 2.2M |
-| Upgraded | +0.09 | 0% | 461k |
+| Plain | -0.14 ±0.03 | 0% | 2.2M |
+| Upgraded | +0.09 ±0.05 | 0% | 461k |
 
 </details>
 
@@ -95,15 +95,15 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Armaments](armaments.md) | card | -0.02 | -0.12 | +0.10 | -0.16 | 0% / 0% | 1.1M |
-| [Burning Pact](burning-pact.md) | card | +0.01 | -0.08 | +0.09 | -0.15 | 0% / 0% | 733k |
-| [Reaper](reaper.md) | card | +0.02 | -0.06 | +0.09 | -0.15 | 0% / 0% | 641k |
-| [Shrug It Off](shrug-it-off.md) | card | -0.03 | -0.12 | +0.09 | -0.19 | 0% / 0% | 1.4M |
-| [Body Slam](body-slam.md) | card | +0.02 | -0.07 | +0.09 | -0.15 | 0% / 0% | 728k |
-| [Feed](feed.md) | card | +0.02 | -0.06 | +0.08 | -0.16 | 0% / 0% | 730k |
-| Meal Ticket | relic | +0.10 | -0.10 | +0.20 | -0.12 | 0% / 0% | 153k |
-| Coffee Dripper | relic | +0.06 | -0.06 | +0.11 | -0.12 | 0% / 0% | 263k |
-| Pandora's Box | relic | +0.07 | -0.05 | +0.11 | -0.12 | 0% / 0% | 230k |
+| [Armaments](armaments.md) | card | -0.02 ±0.03 | -0.12 | +0.10 ±0.04 | -0.16 ±0.03 | 0% / 0% | 1.1M |
+| [Burning Pact](burning-pact.md) | card | +0.01 ±0.03 | -0.08 | +0.09 ±0.04 | -0.15 ±0.03 | 0% / 0% | 733k |
+| [Reaper](reaper.md) | card | +0.02 ±0.04 | -0.06 | +0.09 ±0.04 | -0.15 ±0.03 | 0% / 0% | 641k |
+| [Shrug It Off](shrug-it-off.md) | card | -0.03 ±0.03 | -0.12 | +0.09 ±0.04 | -0.19 ±0.04 | 0% / 0% | 1.4M |
+| [Body Slam](body-slam.md) | card | +0.02 ±0.03 | -0.07 | +0.09 ±0.04 | -0.15 ±0.03 | 0% / 0% | 728k |
+| [Feed](feed.md) | card | +0.02 ±0.03 | -0.06 | +0.08 ±0.03 | -0.16 ±0.03 | 0% / 0% | 730k |
+| Meal Ticket | relic | +0.10 ±0.09 | -0.10 | +0.20 ±0.10 | -0.12 ±0.02 | 0% / 0% | 153k |
+| Coffee Dripper | relic | +0.06 ±0.05 | -0.06 | +0.11 ±0.06 | -0.12 ±0.03 | 0% / 0% | 263k |
+| Pandora's Box | relic | +0.07 ±0.05 | -0.05 | +0.11 ±0.05 | -0.12 ±0.03 | 0% / 0% | 230k |
 
 </details>
 
@@ -115,7 +115,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/searing-blow-bosses.svg)
 

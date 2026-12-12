@@ -139,7 +139,7 @@ def synergies(work: dict) -> dict:
     with np.errstate(all="ignore"):
         take_y = takes["txh"] / takes["nxh"]
         take_n = (takes["tx"][:, None] - takes["txh"]) / (takes["nx"][:, None] - takes["nxh"])
-    return dict(d=d, clear=clear, y=full["y"], n=full["n"], take_y=take_y, take_n=take_n)
+    return dict(d=d, dv=v, clear=clear, y=full["y"], n=full["n"], take_y=take_y, take_n=take_n)
 
 
 def upgraded_offers(work: dict, x: int) -> list:
@@ -240,9 +240,9 @@ def synergy_section(D: Data, card: str) -> list[str]:
         rows = []
         for relic, kind in ((False, "card"), (True, "relic")):
             for y in partners(D, card, relic, good, 6):
-                rows.append([link(names[y], D) if not relic else names[y], kind, f"{S['y']['extra'][x, y]:+.2f}",
-                             f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f}",
-                             f"{S['n']['extra'][x, y]:+.2f}",
+                rows.append([link(names[y], D) if not relic else names[y], kind, f"{S['y']['extra'][x, y]:+.2f} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
+                             f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f} ±{2 * S['dv'][x, y] ** .5:.2f}",
+                             f"{S['n']['extra'][x, y]:+.2f} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
                              f"{100 * S['take_y'][x, y]:.0f}% / {100 * S['take_n'][x, y]:.0f}%", num(S["y"]["n"][x, y])])
         out += [f"### {title}", ""]
         out += [table(["Already held", "", "Value with it", "Expected", "Difference", "Value without it", "Taken with / without", "n with it"], rows)
@@ -270,7 +270,7 @@ def boss_section(D: Data, card: str) -> list[str]:
         return out + ["Too rarely offered to measure.", ""]
     return out + [
         "What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against "
-        "runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told "
+        "runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told "
         "from zero. – = taken under 5% of the time.", "",
         table(["Boss", "HP saved", "Deaths avoided per 100", "Taken", "n offered"], rows), "",
         "This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.", ""]
@@ -407,7 +407,7 @@ def index_page(D: Data) -> str:
              "- **Card rewards and shop cards have different baselines.** Do not compare numbers across these lists.",
              "- It answers \"should I care that I am offered it?\". A card the AI rarely takes scores near the cost of a wasted "
              "offer, whether or not taking it would be bad.",
-             "- **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.",
+             "- **n** is the number of offers behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.",
              "- **Card it lifts most** = the card reward whose value rises the most once you hold this card. – = no card "
              "passes the bar used in the guides' synergy tables.",
              "- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).",

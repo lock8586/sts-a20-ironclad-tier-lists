@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 | 4% | 2.7M |
-| Act 1 | D | -0.30 | 8% | 1.0M |
-| Act 2 | C | -0.09 | 4% | 736k |
-| Act 3 | C | (+0.03) | 0% | 840k |
-| Act 4 | C | (-0.06) | 3% | 83k |
-| Shop (all acts) | Skip | -0.24 | 0% bought | 2.9M |
+| All | D | -0.13 ±0.02 | 4% | 2.7M |
+| Act 1 | D | -0.30 ±0.05 | 8% | 1.0M |
+| Act 2 | C | -0.09 ±0.04 | 4% | 736k |
+| Act 3 | C | (+0.03 ±0.03) | 0% | 840k |
+| Act 4 | C | (-0.06 ±0.09) | 3% | 83k |
+| Shop (all acts) | Skip | -0.24 ±0.02 | 0% bought | 2.9M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.41 | 10% | 560k |
-| 15-19 | -0.16 | 5% | 631k |
-| 20-24 | (-0.04) | 3% | 609k |
-| 25-29 | (-0.02) | 1% | 525k |
-| 30 or more | (+0.03) | 1% | 369k |
+| 14 cards or fewer | -0.41 ±0.07 | 10% | 560k |
+| 15-19 | -0.16 ±0.06 | 5% | 631k |
+| 20-24 | (-0.04 ±0.05) | 3% | 609k |
+| 25-29 | (-0.02 ±0.04) | 1% | 525k |
+| 30 or more | (+0.03 ±0.04) | 1% | 369k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.41 | 5% | 143k |
-| 50-74% | -0.26 | 5% | 447k |
-| 75% or more | -0.08 | 4% | 2.1M |
+| under 50% | -0.41 ±0.17 | 5% | 143k |
+| 50-74% | -0.26 ±0.07 | 5% | 447k |
+| 75% or more | -0.08 ±0.02 | 4% | 2.1M |
 
 </details>
 
@@ -65,8 +65,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.13 | 4% | 2.6M |
-| Second copy | (-0.12) | 2% | 84k |
+| First copy | -0.13 ±0.02 | 4% | 2.6M |
+| Second copy | (-0.12 ±0.13) | 2% | 84k |
 
 </details>
 
@@ -77,8 +77,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.15 | 4% | 2.2M |
-| Upgraded | +0.05 | 4% | 456k |
+| Plain | -0.15 ±0.03 | 4% | 2.2M |
+| Upgraded | +0.05 ±0.05 | 4% | 456k |
 
 </details>
 
@@ -95,13 +95,13 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Brutality](brutality.md) | card | +0.04 | -0.09 | +0.13 | -0.13 | 1% / 5% | 268k |
-| [Fiend Fire](fiend-fire.md) | card | +0.02 | -0.10 | +0.13 | -0.14 | 2% / 5% | 391k |
-| [Armaments](armaments.md) | card | -0.01 | -0.14 | +0.12 | -0.18 | 3% / 5% | 1.1M |
-| [Pommel Strike](pommel-strike.md) | card | -0.01 | -0.13 | +0.12 | -0.22 | 3% / 6% | 1.4M |
-| [Shrug It Off](shrug-it-off.md) | card | -0.03 | -0.13 | +0.10 | -0.21 | 3% / 6% | 1.4M |
-| [Spot Weakness](spot-weakness.md) | card | +0.00 | -0.09 | +0.09 | -0.14 | 1% / 5% | 545k |
-| Runic Pyramid | relic | +0.05 | -0.03 | +0.08 | -0.14 | 2% / 4% | 287k |
+| [Brutality](brutality.md) | card | +0.04 ±0.06 | -0.09 | +0.13 ±0.06 | -0.13 ±0.03 | 1% / 5% | 268k |
+| [Fiend Fire](fiend-fire.md) | card | +0.02 ±0.05 | -0.10 | +0.13 ±0.06 | -0.14 ±0.03 | 2% / 5% | 391k |
+| [Armaments](armaments.md) | card | -0.01 ±0.03 | -0.14 | +0.12 ±0.04 | -0.18 ±0.03 | 3% / 5% | 1.1M |
+| [Pommel Strike](pommel-strike.md) | card | -0.01 ±0.03 | -0.13 | +0.12 ±0.04 | -0.22 ±0.04 | 3% / 6% | 1.4M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.03 ±0.03 | -0.13 | +0.10 ±0.04 | -0.21 ±0.04 | 3% / 6% | 1.4M |
+| [Spot Weakness](spot-weakness.md) | card | +0.00 ±0.04 | -0.09 | +0.09 ±0.05 | -0.14 ±0.03 | 1% / 5% | 545k |
+| Runic Pyramid | relic | +0.05 ±0.04 | -0.03 | +0.08 ±0.04 | -0.14 ±0.03 | 2% / 4% | 287k |
 
 </details>
 
@@ -113,7 +113,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/combust-bosses.svg)
 
@@ -122,9 +122,9 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -2.7 | (+0.04) | 14% | 359k |
+| Act 1: Slime Boss | -2.7 ±0.4 | (+0.04 ±0.21) | 14% | 359k |
 | Act 1: The Guardian | – | – | 3% | 328k |
-| Act 1: Hexaghost | -5.4 | -1.58 | 6% | 343k |
+| Act 1: Hexaghost | -5.4 ±0.9 | -1.58 ±0.69 | 6% | 343k |
 | Act 2: Bronze Automaton | – | – | 4% | 246k |
 | Act 2: The Champ | – | – | 3% | 240k |
 | Act 2: The Collector | – | – | 4% | 245k |

@@ -16,13 +16,13 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | D | -0.71 | 0% | 1.4M |
-| Boss relic | Act 1 | D | -1.01 | 0% | 671k |
-| Boss relic | Act 2 | D | -0.40 | 0% | 687k |
+| Boss relic | All | D | -0.71 ±0.03 | 0% | 1.4M |
+| Boss relic | Act 1 | D | -1.01 ±0.06 | 0% | 671k |
+| Boss relic | Act 2 | D | -0.40 ±0.04 | 0% | 687k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## Synergies and anti-synergies
 
@@ -48,7 +48,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/runic-dome-bosses.svg)
 

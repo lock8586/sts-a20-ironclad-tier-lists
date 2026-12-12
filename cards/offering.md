@@ -18,12 +18,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +1.11 | 88% | 3.0M |
-| Act 1 | S | +1.91 | 92% | 1.3M |
-| Act 2 | S | +0.59 | 83% | 1.2M |
-| Act 3 | S | +0.24 | 91% | 340k |
-| Act 4 | S | +0.38 | 80% | 82k |
-| Shop (all acts) | S | +0.38 | 47% bought | 858k |
+| All | S | +1.11 ±0.02 | 88% | 3.0M |
+| Act 1 | S | +1.91 ±0.04 | 92% | 1.3M |
+| Act 2 | S | +0.59 ±0.03 | 83% | 1.2M |
+| Act 3 | S | +0.24 ±0.05 | 91% | 340k |
+| Act 4 | S | +0.38 ±0.09 | 80% | 82k |
+| Shop (all acts) | S | +0.38 ±0.04 | 47% bought | 858k |
 
 </details>
 
@@ -38,11 +38,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | +3.01 | 99% | 143k |
-| 15-19 | +1.84 | 92% | 1.0M |
-| 20-24 | +0.79 | 85% | 936k |
-| 25-29 | +0.33 | 82% | 645k |
-| 30 or more | +0.20 | 85% | 239k |
+| 14 cards or fewer | +3.01 ±0.13 | 99% | 143k |
+| 15-19 | +1.84 ±0.05 | 92% | 1.0M |
+| 20-24 | +0.79 ±0.04 | 85% | 936k |
+| 25-29 | +0.33 ±0.04 | 82% | 645k |
+| 30 or more | +0.20 ±0.05 | 85% | 239k |
 
 </details>
 
@@ -53,9 +53,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | +2.52 | 90% | 454k |
-| 50-74% | +1.57 | 89% | 726k |
-| 75% or more | +0.59 | 87% | 1.8M |
+| under 50% | +2.52 ±0.09 | 90% | 454k |
+| 50-74% | +1.57 ±0.05 | 89% | 726k |
+| 75% or more | +0.59 ±0.02 | 87% | 1.8M |
 
 </details>
 
@@ -66,9 +66,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | +1.43 | 91% | 2.2M |
-| Second copy | +0.26 | 80% | 615k |
-| Third or later | (-0.02) | 69% | 138k |
+| First copy | +1.43 ±0.03 | 91% | 2.2M |
+| Second copy | +0.26 ±0.04 | 80% | 615k |
+| Third or later | (-0.02 ±0.06) | 69% | 138k |
 
 </details>
 
@@ -79,8 +79,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | +1.03 | 87% | 2.8M |
-| Upgraded | +2.07 | 89% | 216k |
+| Plain | +1.03 ±0.02 | 87% | 2.8M |
+| Upgraded | +2.07 ±0.07 | 89% | 216k |
 
 </details>
 
@@ -101,18 +101,18 @@ No card or relic passes the bar.
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Heavy Blade](heavy-blade.md) | card | +0.59 | +1.14 | -0.55 | +1.11 | 78% / 88% | 59k |
-| [Immolate](immolate.md) | card | +0.79 | +1.11 | -0.33 | +1.13 | 86% / 88% | 257k |
-| [Clothesline](clothesline.md) | card | +1.10 | +1.42 | -0.32 | +1.10 | 85% / 88% | 455k |
-| [Brutality](brutality.md) | card | +0.53 | +0.84 | -0.31 | +1.16 | 86% / 88% | 282k |
-| [Flame Barrier](flame-barrier.md) | card | +0.78 | +1.07 | -0.29 | +1.15 | 84% / 88% | 396k |
-| [Corruption](corruption.md) | card | +0.42 | +0.70 | -0.28 | +1.28 | 83% / 89% | 587k |
-| Velvet Choker | relic | -0.36 | +1.68 | -2.03 | +1.13 | 66% / 88% | 44k |
-| Snecko Eye | relic | -0.18 | +0.70 | -0.88 | +1.17 | 64% / 89% | 142k |
-| Ectoplasm | relic | +1.42 | +2.28 | -0.86 | +1.10 | 89% / 88% | 24k |
-| Necronomicon | relic | +0.34 | +1.14 | -0.80 | +1.11 | 81% / 88% | 37k |
-| Cursed Key | relic | +0.51 | +1.00 | -0.49 | +1.13 | 87% / 88% | 141k |
-| Dolly's Mirror | relic | +0.15 | +0.53 | -0.38 | +1.12 | 78% / 88% | 47k |
+| [Heavy Blade](heavy-blade.md) | card | +0.59 ±0.16 | +1.14 | -0.55 ±0.17 | +1.11 ±0.02 | 78% / 88% | 59k |
+| [Immolate](immolate.md) | card | +0.79 ±0.08 | +1.11 | -0.33 ±0.08 | +1.13 ±0.02 | 86% / 88% | 257k |
+| [Clothesline](clothesline.md) | card | +1.10 ±0.06 | +1.42 | -0.32 ±0.07 | +1.10 ±0.02 | 85% / 88% | 455k |
+| [Brutality](brutality.md) | card | +0.53 ±0.06 | +0.84 | -0.31 ±0.07 | +1.16 ±0.02 | 86% / 88% | 282k |
+| [Flame Barrier](flame-barrier.md) | card | +0.78 ±0.06 | +1.07 | -0.29 ±0.07 | +1.15 ±0.02 | 84% / 88% | 396k |
+| [Corruption](corruption.md) | card | +0.42 ±0.04 | +0.70 | -0.28 ±0.04 | +1.28 ±0.03 | 83% / 89% | 587k |
+| Velvet Choker | relic | -0.36 ±0.23 | +1.68 | -2.03 ±0.23 | +1.13 ±0.02 | 66% / 88% | 44k |
+| Snecko Eye | relic | -0.18 ±0.08 | +0.70 | -0.88 ±0.08 | +1.17 ±0.02 | 64% / 89% | 142k |
+| Ectoplasm | relic | +1.42 ±0.36 | +2.28 | -0.86 ±0.36 | +1.10 ±0.02 | 89% / 88% | 24k |
+| Necronomicon | relic | +0.34 ±0.21 | +1.14 | -0.80 ±0.21 | +1.11 ±0.02 | 81% / 88% | 37k |
+| Cursed Key | relic | +0.51 ±0.10 | +1.00 | -0.49 ±0.10 | +1.13 ±0.02 | 87% / 88% | 141k |
+| Dolly's Mirror | relic | +0.15 ±0.13 | +0.53 | -0.38 ±0.13 | +1.12 ±0.02 | 78% / 88% | 47k |
 
 </details>
 
@@ -120,7 +120,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/offering-bosses.svg)
 
@@ -129,17 +129,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | +2.1 | +0.26 | 99% | 124k |
-| Act 1: The Guardian | (-0.0) | +0.11 | 99% | 120k |
-| Act 1: Hexaghost | +1.8 | +0.66 | 99% | 124k |
-| Act 2: Bronze Automaton | +0.3 | +0.23 | 95% | 108k |
-| Act 2: The Champ | -0.8 | +0.08 | 94% | 107k |
-| Act 2: The Collector | +1.0 | +0.42 | 95% | 107k |
-| Act 3: Awakened One | (+0.0) | +0.03 | 91% | 227k |
-| Act 3: Time Eater | -0.5 | (-0.02) | 91% | 226k |
-| Act 3: Donu and Deca | -0.3 | (+0.01) | 91% | 225k |
-| Act 4: Shield and Spear | +0.6 | +0.04 | 88% | 2.8M |
-| Act 4: The Heart | +0.7 | +0.41 | 88% | 2.8M |
+| Act 1: Slime Boss | +2.1 ±0.1 | +0.26 ±0.05 | 99% | 124k |
+| Act 1: The Guardian | (-0.0 ±0.1) | +0.11 ±0.04 | 99% | 120k |
+| Act 1: Hexaghost | +1.8 ±0.1 | +0.66 ±0.07 | 99% | 124k |
+| Act 2: Bronze Automaton | +0.3 ±0.1 | +0.23 ±0.06 | 95% | 108k |
+| Act 2: The Champ | -0.8 ±0.1 | +0.08 ±0.04 | 94% | 107k |
+| Act 2: The Collector | +1.0 ±0.1 | +0.42 ±0.06 | 95% | 107k |
+| Act 3: Awakened One | (+0.0 ±0.1) | +0.03 ±0.02 | 91% | 227k |
+| Act 3: Time Eater | -0.5 ±0.1 | (-0.02 ±0.02) | 91% | 226k |
+| Act 3: Donu and Deca | -0.3 ±0.0 | (+0.01 ±0.02) | 91% | 225k |
+| Act 4: Shield and Spear | +0.6 ±0.0 | +0.04 ±0.00 | 88% | 2.8M |
+| Act 4: The Heart | +0.7 ±0.0 | +0.41 ±0.02 | 88% | 2.8M |
 
 </details>
 

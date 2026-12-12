@@ -30,6 +30,7 @@ CSS = """.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#25
 .viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
 .viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
 .viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
 .viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
 .viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}"""
 
@@ -42,17 +43,19 @@ def plain(cell: str) -> str:
 
 class Num(float):
     """A number that remembers how the table wrote it."""
-    text = ""
+    text = ""  # the number
+    err = 0.0  # the ± after it: 2 standard errors
+    full = ""  # both
 
 
 def value(cell: str):
     """'+1.11' -> (1.11, sure); '(-0.02)' -> (-0.02, unsure); '–' -> None."""
     s = plain(cell)
-    m = re.fullmatch(r"\(?([+-]?\d+(?:\.\d+)?)\)?", s)
+    m = re.fullmatch(r"\(?([+-]?\d+(?:\.\d+)?)(?: ±(\d+(?:\.\d+)?))?\)?", s)
     if not m:
         return None
     v = Num(m[1])
-    v.text = s
+    v.text, v.err, v.full = m[1], float(m[2] or 0), s.strip("()")
     return v, not s.startswith("(")
 
 
@@ -105,6 +108,11 @@ def axis(values: list[float], left: float, right: float):
     return lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
 
 
+def reach(values) -> list[float]:
+    """Both ends of every range, so the axis holds the whiskers."""
+    return [e for v in values for e in (v - v.err, v + v.err)]
+
+
 def bar(x, y: float, v: Num, sure: bool) -> str:
     """One bar with its number, in a row whose top is y. Grey = cannot be told from zero."""
     z, end = x(0), x(v)
@@ -113,8 +121,11 @@ def bar(x, y: float, v: Num, sure: bool) -> str:
     cls = "unsure" if not sure else "pos" if v >= 0 else "neg"
     path = (f'M{z:.1f},{y + 6}h{d * (w - r):.1f}q{d * r:.1f},0 {d * r:.1f},{r:.1f}v{18 - 2 * r:.1f}'
             f'q0,{r:.1f} {-d * r:.1f},{r:.1f}h{-d * (w - r):.1f}z')
-    return (f'<path class="{cls}" d="{path}"/>'
-            + text(end + 7 * d, y + 20, v.text.strip("()"), "num" if sure else "dim", "start" if d > 0 else "end"))
+    a, b, mid = x(v - v.err), x(v + v.err), y + 15
+    whisker = f'<path class="ci" d="M{a:.1f},{mid}H{b:.1f}M{a:.1f},{mid - 5}v10M{b:.1f},{mid - 5}v10"/>' if v.err else ""
+    tip = max(end, b) if d > 0 else min(end, a)  # the number goes past whatever sticks out furthest
+    return (f'<path class="{cls}" d="{path}"/>' + whisker
+            + text(tip + 7 * d, y + 20, v.text, "num" if sure else "dim", "start" if d > 0 else "end"))
 
 
 def zero(x, top: float, bottom: float) -> str:
@@ -132,15 +143,19 @@ def header(columns: list[tuple]) -> list[str]:
 
 
 def footnote(y: float, unsure: bool) -> list[str]:
-    return [f'<rect class="unsure" x="16" y="{y + 3}" width="12" height="12" rx="3"/>',
-            text(34, y + 14, "Grey: too close to zero to call", "dim small")] if unsure else []
+    out = [f'<path class="ci" d="M17,{y + 9}H41M17,{y + 4}v10M41,{y + 4}v10"/>',
+           text(48, y + 14, "Likely range (95%)", "dim small")]
+    if unsure:
+        out += [f'<rect class="unsure" x="180" y="{y + 3}" width="12" height="12" rx="3"/>',
+                text(198, y + 14, "Grey: the range includes zero, so it may be no effect", "dim small")]
+    return out
 
 
 def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = None, what: str = "Extra wins per 100 runs") -> str:
     """rows: (label, value, sure, extra column, tooltip, href, gap above)."""
-    x = axis(domain or [r[1] for r in rows], 190, 556)
+    x = axis(domain or reach(r[1] for r in rows), 190, 556)
     top = 44
-    body = header([(16, name, "start"), (x(0), what, "start" if x(0) < 330 else "middle"), (W - 16, extra, "end")])
+    body = header([(16, name, "start"), (min(x(0), 470), what, "start" if x(0) < 330 else "middle"), (W - 16, extra, "end")])
     marks, y = [], top
     for label, v, sure, col, tip, href, gap in rows:
         if gap:
@@ -151,12 +166,12 @@ def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = 
         y += ROW
     unsure = not all(r[2] for r in rows)
     body += [zero(x, top, y)] + marks + footnote(y + 6, unsure)
-    return svg(y + (30 if unsure else 10), body, f"{name}: {what.lower()}")
+    return svg(y + 30, body, f"{name}: {what.lower()}")
 
 
 def versus(name: str, rows: list[tuple]) -> str:
     """rows: (label, note, difference from expected, value with, value without, tooltip)."""
-    x = axis([r[2] for r in rows], 196, 470)
+    x = axis(reach(r[2] for r in rows), 196, 470)
     top = 44
     body = header([(16, name, "start"), (333, "Better or worse than expected", "middle"), (546, "With it", "end"),
                    (W - 16, "Without", "end")])
@@ -166,13 +181,13 @@ def versus(name: str, rows: list[tuple]) -> str:
         marks.append(row(y, tip, name_ + bar(x, y, diff, True) + text(546, y + 20, with_.text, "num", "end")
                          + text(W - 16, y + 20, without.text, "dim num", "end")))
         y += ROW
-    return svg(y + 10, body + [zero(x, top, y)] + marks, f"{name}: better or worse than expected")
+    return svg(y + 30, body + [zero(x, top, y)] + marks + footnote(y + 6, False), f"{name}: better or worse than expected")
 
 
 def bosses(acts: list[tuple]) -> str:
     """acts: (heading, [(boss, hp or None, deaths or None, tooltip)])."""
     every = [b for _, rows in acts for b in rows]
-    xs = [axis([b[i][0] for b in every if b[i]] or [0], left, right) for i, left, right in ((1, 190, 400), (2, 420, 632))]
+    xs = [axis(reach(b[i][0] for b in every if b[i]) or [0], left, right) for i, left, right in ((1, 190, 400), (2, 420, 632))]
     body = header([(16, "Boss", "start"), (295, "HP saved in the fight", "middle"), (526, "Deaths avoided per 100", "middle")])
     y, marks, spans, unsure = 40, [], [], False
     for heading, rows in acts:
@@ -188,7 +203,7 @@ def bosses(acts: list[tuple]) -> str:
             y += ROW
         spans.append((first, y))
     body += [zero(x, a, b) for x in xs for a, b in spans] + marks + footnote(y + 6, unsure)
-    return svg(y + (30 if unsure else 10), body, "Against the bosses")
+    return svg(y + 30, body, "Against the bosses")
 
 
 def scatter(name: str, points: list[tuple], verb: str, named: bool) -> str:
@@ -250,7 +265,7 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
                 v, share = value(r[head.index("Wins per 100")]), plain(r[head.index(take)])
                 m = re.search(r"\]\(([^)]+)\)", r[0])
                 if v:
-                    tip = f"{plain(r[0])}: {v[0].text} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
+                    tip = f"{plain(r[0])}: {v[0].full} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
                     points = out.setdefault(section, ([], "buys" if take == "Bought" else "takes"))[0]
                     points.append((plain(r[0]), float(share.rstrip("%")), v[0], v[1], tip, href(m[1]) if m else ""))
     return out
@@ -268,8 +283,8 @@ def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
             d, with_, without = (value(r[col[k]]) for k in ("Difference", "Value with it", "Value without it"))
             if d and with_ and without:
                 label, n = plain(r[0]), plain(r[col["n with it"]])
-                tip = (f"{label}: {with_[0].text} wins per 100 with it, {without[0].text} without. "
-                       f"{d[0].text} against expected. n with it {n}")
+                tip = (f"{label}: {with_[0].full} wins per 100 with it, {without[0].full} without. "
+                       f"{d[0].full} against expected. n with it {n}")
                 out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip))
         name = head[0]
         suffix = "cards-once-held" if name == "Card" else "with-" + ("higher" if out and out[0][2] > 0 else "lower")
@@ -323,7 +338,7 @@ def index_domains(page: str) -> dict[str, list[float]]:
                 for line in lines[2:]:
                     v = value(cells(line)[head.index("Wins per 100")])
                     if v:
-                        out.setdefault(section, []).append(v[0])
+                        out.setdefault(section, []).extend(reach([v[0]]))
     return out
 
 
@@ -340,7 +355,7 @@ def tier_chart(table: list[str], domain: list[float], href, clickable: bool) -> 
             links.append(f"[{plain(r[0])}]({m[1]})")
         if v:
             share = plain(r[head.index(take)])
-            tip = f"{plain(r[0])}: {v[0].text} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
+            tip = f"{plain(r[0])}: {v[0].full} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
             data.append((plain(r[0]), v[0], v[1], share, tip, href(m[1]) if m and clickable else "", False))
     return bars(head[0], data, take, domain), links
 

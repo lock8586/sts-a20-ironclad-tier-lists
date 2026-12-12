@@ -156,7 +156,7 @@ def synergies(work: dict, source: str, pool: str) -> dict:
     with np.errstate(all="ignore"):
         take_y = takes["th"] / takes["oh"]
         take_n = (takes["t"][:, None] - takes["th"]) / (takes["o"][:, None] - takes["oh"])
-    return dict(d=d, clear=clear, y=full["y"], n=full["n"], take_y=take_y, take_n=take_n)
+    return dict(d=d, dv=v, clear=clear, y=full["y"], n=full["n"], take_y=take_y, take_n=take_n)
 
 
 def boss_effects(work: dict, source: str, pool: str) -> dict:
@@ -254,7 +254,8 @@ def cards_with(D: Data, relic: str, good: bool, most: int) -> list[tuple]:
     if relic not in W["relics"]:
         return []
     y = len(W["cards"]) + W["relics"].index(relic)
-    out = [(c, S["d"][x, y], S["y"]["extra"][x, y], S["n"]["extra"][x, y], S["y"]["n"][x, y])
+    out = [(c, S["d"][x, y], S["y"]["extra"][x, y], S["n"]["extra"][x, y], S["y"]["n"][x, y],
+            tuple(2 * v[x, y] ** .5 for v in (S["dv"], S["y"]["var"], S["n"]["var"])))
            for x, c in enumerate(W["cards"]) if S["clear"][x, y] and (S["d"][x, y] > 0) == good and c not in STARTERS]
     return sorted(out, key=lambda r: -abs(r[1]))[:most]
 
@@ -315,7 +316,7 @@ def rating_section(D: Data, relic: str) -> list[str]:
             table(["Offered as", "Act", "Tier", "Wins per 100", "Bought" if D.primary[relic] == "shop" else "Taken", "n offered"], rows), "",
             "Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare "
             "across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); "
-            "– = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.", ""]
+            "– = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.", ""]
 
 
 def timing_section(D: Data, relic: str) -> list[str]:
@@ -349,9 +350,9 @@ def synergy_section(D: Data, relic: str) -> list[str]:
             rows = []
             for held_relic, kind in ((False, "card"), (True, "relic")):
                 for y in partners(D, relic, held_relic, good, 6):
-                    rows.append([link(D, D.names[y], held_relic), kind, f"{S['y']['extra'][x, y]:+.2f}",
-                                 f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f}",
-                                 f"{S['n']['extra'][x, y]:+.2f}",
+                    rows.append([link(D, D.names[y], held_relic), kind, f"{S['y']['extra'][x, y]:+.2f} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
+                                 f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f} ±{2 * S['dv'][x, y] ** .5:.2f}",
+                                 f"{S['n']['extra'][x, y]:+.2f} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
                                  f"{100 * S['take_y'][x, y]:.0f}% / {100 * S['take_n'][x, y]:.0f}%", num(S["y"]["n"][x, y])])
             out += [f"**{title}**", "",
                     table(["Already held", "", "Value with it", "Expected", "Difference", "Value without it",
@@ -361,8 +362,9 @@ def synergy_section(D: Data, relic: str) -> list[str]:
             "(card rewards; same bar).", ""]
     rows = []
     for good in (True, False):
-        for c, d, with_, without, n in cards_with(D, relic, good, 8):
-            rows.append([link(D, c, False), f"{with_:+.2f}", f"{with_ - d:+.2f}", f"{d:+.2f}", f"{without:+.2f}", num(n)])
+        for c, d, with_, without, n, (ed, ew, eo) in cards_with(D, relic, good, 8):
+            rows.append([link(D, c, False), f"{with_:+.2f} ±{ew:.2f}", f"{with_ - d:+.2f}", f"{d:+.2f} ±{ed:.2f}",
+                         f"{without:+.2f} ±{eo:.2f}", num(n)])
     out += [table(["Card", "Value with it", "Expected", "Difference", "Value without it", "n with it"], rows)
             if rows else "No card passes the bar.", ""]
     notes = ["Runs holding something can also differ in other ways (a bigger deck, another plan)."]
@@ -390,7 +392,7 @@ def boss_section(D: Data, relic: str) -> list[str]:
         return out + ["Too rarely offered before these fights to measure.", ""]
     return out + [
         f"What one taken copy is worth in that fight: runs offered it ({SOURCE_NAME[s].lower()}) at any earlier point against "
-        "runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be "
+        "runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be "
         "told from zero. – = taken under 5% of the time.", "",
         table(["Boss", "HP saved", "Deaths avoided per 100", "Taken", "n offered"], rows), "",
         "This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. "
@@ -450,7 +452,7 @@ def index_page(D: Data) -> str:
              "- **Boss, elite/chest and shop relics have different baselines.** Do not compare numbers across these lists.",
              "- It answers \"should I care that I am offered it?\". A relic the AI rarely takes scores near the cost of a wasted "
              "offer, whether or not taking it would be bad.",
-             "- **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.", ""]
+             "- **n** is the number of offers behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.", ""]
     for s, title in (("boss", "Boss relics"), ("drop", "Elite and chest relics"), ("shop", "Shop-only relics")):
         lines += [f"## {title}", ""]
         for t in TIER_ORDER + ["Situational", "Skip"]:

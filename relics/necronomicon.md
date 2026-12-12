@@ -20,12 +20,12 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | F | -0.97 | 56% | 206k |
-| Elite or chest | Act 2 | F | -0.97 | 56% | 206k |
+| Elite or chest | All | F | -0.97 ±0.09 | 56% | 206k |
+| Elite or chest | Act 2 | F | -0.97 ±0.09 | 56% | 206k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
 
@@ -36,8 +36,8 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 17-25 | -0.65 | 64% | 144k |
-| 26-33 | -1.67 | 35% | 61k |
+| 17-25 | -0.65 ±0.11 | 64% | 144k |
+| 26-33 | -1.67 ±0.13 | 35% | 61k |
 
 </details>
 
@@ -56,11 +56,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Uppercut](../cards/uppercut.md) | card | +0.47 | -0.80 | +1.27 | -0.78 | 69% / 52% | 43k |
-| [Reaper](../cards/reaper.md) | card | +0.58 | -0.60 | +1.18 | -0.90 | 66% / 52% | 55k |
-| [Immolate](../cards/immolate.md) | card | +0.33 | -0.78 | +1.12 | -0.63 | 69% / 54% | 23k |
-| [Clothesline](../cards/clothesline.md) | card | +0.15 | -0.91 | +1.07 | -0.65 | 70% / 53% | 33k |
-| [Carnage](../cards/carnage.md) | card | +0.15 | -0.69 | +0.83 | -0.65 | 64% / 54% | 34k |
+| [Uppercut](../cards/uppercut.md) | card | +0.47 ±0.19 | -0.80 | +1.27 ±0.21 | -0.78 ±0.10 | 69% / 52% | 43k |
+| [Reaper](../cards/reaper.md) | card | +0.58 ±0.14 | -0.60 | +1.18 ±0.16 | -0.90 ±0.11 | 66% / 52% | 55k |
+| [Immolate](../cards/immolate.md) | card | +0.33 ±0.28 | -0.78 | +1.12 ±0.30 | -0.63 ±0.09 | 69% / 54% | 23k |
+| [Clothesline](../cards/clothesline.md) | card | +0.15 ±0.24 | -0.91 | +1.07 ±0.28 | -0.65 ±0.09 | 70% / 53% | 33k |
+| [Carnage](../cards/carnage.md) | card | +0.15 ±0.22 | -0.69 | +0.83 ±0.24 | -0.65 ±0.09 | 64% / 54% | 34k |
 
 </details>
 
@@ -73,12 +73,12 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Fiend Fire](../cards/fiend-fire.md) | card | -1.07 | -0.40 | -0.67 | -0.39 | 40% / 59% | 39k |
-| [Dark Embrace](../cards/dark-embrace.md) | card | -0.75 | -0.14 | -0.60 | -0.24 | 41% / 63% | 70k |
-| [Body Slam](../cards/body-slam.md) | card | -0.81 | -0.21 | -0.59 | -0.33 | 37% / 63% | 56k |
-| [Shockwave](../cards/shockwave.md) | card | -0.63 | -0.21 | -0.42 | -0.33 | 46% / 61% | 73k |
-| [Burning Pact](../cards/burning-pact.md) | card | -0.68 | -0.28 | -0.40 | -0.39 | 43% / 60% | 57k |
-| [Evolve](../cards/evolve.md) | card | -0.72 | -0.35 | -0.38 | -0.42 | 48% / 58% | 49k |
+| [Fiend Fire](../cards/fiend-fire.md) | card | -1.07 ±0.20 | -0.40 | -0.67 ±0.22 | -0.39 ±0.10 | 40% / 59% | 39k |
+| [Dark Embrace](../cards/dark-embrace.md) | card | -0.75 ±0.13 | -0.14 | -0.60 ±0.14 | -0.24 ±0.12 | 41% / 63% | 70k |
+| [Body Slam](../cards/body-slam.md) | card | -0.81 ±0.14 | -0.21 | -0.59 ±0.16 | -0.33 ±0.11 | 37% / 63% | 56k |
+| [Shockwave](../cards/shockwave.md) | card | -0.63 ±0.12 | -0.21 | -0.42 ±0.14 | -0.33 ±0.12 | 46% / 61% | 73k |
+| [Burning Pact](../cards/burning-pact.md) | card | -0.68 ±0.15 | -0.28 | -0.40 ±0.17 | -0.39 ±0.11 | 43% / 60% | 57k |
+| [Evolve](../cards/evolve.md) | card | -0.72 ±0.17 | -0.35 | -0.38 ±0.19 | -0.42 ±0.10 | 48% / 58% | 49k |
 
 </details>
 
@@ -93,12 +93,12 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | +1.13 | +0.70 | +0.43 | +0.66 | 37k |
-| [Offering](../cards/offering.md) | +0.34 | +1.14 | -0.80 | +1.11 | 37k |
-| [Shockwave](../cards/shockwave.md) | -0.00 | +0.79 | -0.79 | +0.84 | 46k |
-| [Battle Trance](../cards/battle-trance.md) | +0.12 | +0.76 | -0.64 | +0.83 | 43k |
-| [Fiend Fire](../cards/fiend-fire.md) | -0.55 | -0.06 | -0.49 | -0.06 | 29k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.28 | +0.00 | -0.29 | +0.00 | 117k |
+| [Reaper](../cards/reaper.md) | +1.13 ±0.21 | +0.70 | +0.43 ±0.21 | +0.66 ±0.02 | 37k |
+| [Offering](../cards/offering.md) | +0.34 ±0.21 | +1.14 | -0.80 ±0.21 | +1.11 ±0.02 | 37k |
+| [Shockwave](../cards/shockwave.md) | -0.00 ±0.18 | +0.79 | -0.79 ±0.18 | +0.84 ±0.02 | 46k |
+| [Battle Trance](../cards/battle-trance.md) | +0.12 ±0.18 | +0.76 | -0.64 ±0.18 | +0.83 ±0.02 | 43k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.55 ±0.24 | -0.06 | -0.49 ±0.24 | -0.06 ±0.02 | 29k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.28 ±0.11 | +0.00 | -0.29 ±0.12 | +0.00 ±0.01 | 117k |
 
 </details>
 
@@ -106,7 +106,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/necronomicon-bosses.svg)
 
@@ -115,14 +115,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | +1.5 | (+0.10) | 56% | 68k |
-| Act 2: The Champ | +0.3 | (-0.02) | 54% | 68k |
-| Act 2: The Collector | +1.3 | (+0.08) | 57% | 68k |
-| Act 3: Awakened One | -0.9 | -0.14 | 55% | 134k |
-| Act 3: Time Eater | -0.8 | -0.10 | 55% | 134k |
-| Act 3: Donu and Deca | -0.6 | -0.04 | 55% | 134k |
-| Act 4: Shield and Spear | -0.5 | (-0.01) | 55% | 200k |
-| Act 4: The Heart | -0.3 | -0.55 | 55% | 200k |
+| Act 2: Bronze Automaton | +1.5 ±0.2 | (+0.10 ±0.12) | 56% | 68k |
+| Act 2: The Champ | +0.3 ±0.2 | (-0.02 ±0.10) | 54% | 68k |
+| Act 2: The Collector | +1.3 ±0.2 | (+0.08 ±0.14) | 57% | 68k |
+| Act 3: Awakened One | -0.9 ±0.1 | -0.14 ±0.05 | 55% | 134k |
+| Act 3: Time Eater | -0.8 ±0.1 | -0.10 ±0.05 | 55% | 134k |
+| Act 3: Donu and Deca | -0.6 ±0.1 | -0.04 ±0.04 | 55% | 134k |
+| Act 4: Shield and Spear | -0.5 ±0.1 | (-0.01 ±0.02) | 55% | 200k |
+| Act 4: The Heart | -0.3 ±0.2 | -0.55 ±0.09 | 55% | 200k |
 
 </details>
 

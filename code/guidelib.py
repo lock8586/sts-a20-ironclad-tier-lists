@@ -45,8 +45,8 @@ def pct(a: float, b: float, digits: int = 0) -> str:
 
 
 def signed(x: float, se: float, digits: int = 2) -> str:
-    """A difference; in brackets when it is within 2 standard errors of 0 (cannot be told from no difference)."""
-    s = f"{x:+.{digits}f}"
+    """A difference ± 2 standard errors (about a 95% range); in brackets when that range includes 0."""
+    s = f"{x:+.{digits}f} ±{2 * se:.{digits}f}"
     return f"({s})" if abs(x) < 2 * se else s
 
 

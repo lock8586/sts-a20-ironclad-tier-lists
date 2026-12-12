@@ -18,13 +18,13 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | D | -0.64 | 8% | 1.4M |
-| Boss relic | Act 1 | D | -0.91 | 5% | 671k |
-| Boss relic | Act 2 | D | -0.37 | 10% | 688k |
+| Boss relic | All | D | -0.64 ±0.03 | 8% | 1.4M |
+| Boss relic | Act 1 | D | -0.91 ±0.06 | 5% | 671k |
+| Boss relic | Act 2 | D | -0.37 ±0.04 | 10% | 688k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## Synergies and anti-synergies
 
@@ -41,7 +41,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Snecko Eye](snecko-eye.md) | relic | -0.07 | -0.44 | +0.37 | -0.66 | 16% / 7% | 51k |
+| [Snecko Eye](snecko-eye.md) | relic | -0.07 ±0.15 | -0.44 | +0.37 ±0.15 | -0.66 ±0.04 | 16% / 7% | 51k |
 
 </details>
 
@@ -60,7 +60,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.72 | +0.00 | -0.72 | +0.00 | 29k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.72 ±0.26 | +0.00 | -0.72 ±0.26 | +0.00 ±0.01 | 29k |
 
 </details>
 
@@ -68,7 +68,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/busted-crown-bosses.svg)
 
@@ -77,14 +77,14 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | -16.6 | -4.12 | 5% | 220k |
-| Act 2: The Champ | -9.0 | -2.76 | 5% | 221k |
-| Act 2: The Collector | -17.3 | -4.45 | 5% | 220k |
-| Act 3: Awakened One | -5.2 | -0.71 | 7% | 889k |
-| Act 3: Time Eater | -6.6 | -1.12 | 7% | 889k |
-| Act 3: Donu and Deca | -2.5 | -0.49 | 7% | 889k |
-| Act 4: Shield and Spear | -4.3 | -0.27 | 7% | 1.3M |
-| Act 4: The Heart | -8.8 | -3.64 | 7% | 1.3M |
+| Act 2: Bronze Automaton | -16.6 ±1.3 | -4.12 ±0.84 | 5% | 220k |
+| Act 2: The Champ | -9.0 ±1.0 | -2.76 ±0.63 | 5% | 221k |
+| Act 2: The Collector | -17.3 ±1.4 | -4.45 ±0.95 | 5% | 220k |
+| Act 3: Awakened One | -5.2 ±0.4 | -0.71 ±0.16 | 7% | 889k |
+| Act 3: Time Eater | -6.6 ±0.3 | -1.12 ±0.17 | 7% | 889k |
+| Act 3: Donu and Deca | -2.5 ±0.3 | -0.49 ±0.12 | 7% | 889k |
+| Act 4: Shield and Spear | -4.3 ±0.3 | -0.27 ±0.07 | 7% | 1.3M |
+| Act 4: The Heart | -8.8 ±0.5 | -3.64 ±0.29 | 7% | 1.3M |
 
 </details>
 

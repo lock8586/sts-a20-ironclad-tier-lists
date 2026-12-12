@@ -4,7 +4,7 @@
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/pummel.html)** · hover for exact numbers, sortable tables
 
-**Tier D** card reward, ranked 58 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it only 10% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+**Tier D** card reward, ranked 59 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it only 10% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
 - **Loses value with:** Runic Cube.
 
@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.15 | 10% | 2.8M |
-| Act 1 | C | -0.19 | 19% | 1.1M |
-| Act 2 | D | -0.24 | 7% | 756k |
-| Act 3 | C | (-0.02) | 1% | 837k |
-| Act 4 | F | -0.26 | 3% | 78k |
-| Shop (all acts) | Skip | (-0.03) | 1% bought | 1.7M |
+| All | D | -0.15 ±0.02 | 10% | 2.8M |
+| Act 1 | C | -0.19 ±0.04 | 19% | 1.1M |
+| Act 2 | D | -0.24 ±0.04 | 7% | 756k |
+| Act 3 | C | (-0.02 ±0.03) | 1% | 837k |
+| Act 4 | F | -0.26 ±0.09 | 3% | 78k |
+| Shop (all acts) | Skip | (-0.03 ±0.03) | 1% bought | 1.7M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.22 | 19% | 594k |
-| 15-19 | -0.19 | 17% | 678k |
-| 20-24 | -0.22 | 6% | 624k |
-| 25-29 | -0.05 | 1% | 521k |
-| 30 or more | (-0.02) | 1% | 364k |
+| 14 cards or fewer | -0.22 ±0.06 | 19% | 594k |
+| 15-19 | -0.19 ±0.05 | 17% | 678k |
+| 20-24 | -0.22 ±0.04 | 6% | 624k |
+| 25-29 | -0.05 ±0.04 | 1% | 521k |
+| 30 or more | (-0.02 ±0.04) | 1% | 364k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.57 | 20% | 155k |
-| 50-74% | -0.26 | 16% | 478k |
-| 75% or more | -0.10 | 8% | 2.1M |
+| under 50% | -0.57 ±0.16 | 20% | 155k |
+| 50-74% | -0.26 ±0.07 | 16% | 478k |
+| 75% or more | -0.10 ±0.02 | 8% | 2.1M |
 
 </details>
 
@@ -65,9 +65,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.15 | 10% | 2.6M |
-| Second copy | -0.22 | 10% | 159k |
-| Third or later | -0.55 | 9% | 9,464 |
+| First copy | -0.15 ±0.02 | 10% | 2.6M |
+| Second copy | -0.22 ±0.09 | 10% | 159k |
+| Third or later | -0.55 ±0.38 | 9% | 9,464 |
 
 </details>
 
@@ -78,8 +78,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.19 | 11% | 2.3M |
-| Upgraded | (-0.03) | 5% | 466k |
+| Plain | -0.19 ±0.03 | 11% | 2.3M |
+| Upgraded | (-0.03 ±0.05) | 5% | 466k |
 
 </details>
 
@@ -100,7 +100,7 @@ No card or relic passes the bar.
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Runic Cube | relic | -0.21 | -0.07 | -0.13 | -0.16 | 3% / 10% | 211k |
+| Runic Cube | relic | -0.21 ±0.06 | -0.07 | -0.13 ±0.06 | -0.16 ±0.02 | 3% / 10% | 211k |
 
 </details>
 
@@ -108,7 +108,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/pummel-bosses.svg)
 
@@ -117,17 +117,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | (-0.2) | -0.19 | 20% | 377k |
-| Act 1: The Guardian | -1.4 | -0.26 | 17% | 356k |
-| Act 1: Hexaghost | -1.8 | -0.44 | 21% | 373k |
-| Act 2: Bronze Automaton | -4.7 | -0.98 | 7% | 253k |
-| Act 2: The Champ | -3.9 | -0.65 | 6% | 245k |
-| Act 2: The Collector | -3.8 | -1.13 | 8% | 252k |
+| Act 1: Slime Boss | (-0.2 ±0.2) | -0.19 ±0.14 | 20% | 377k |
+| Act 1: The Guardian | -1.4 ±0.3 | -0.26 ±0.15 | 17% | 356k |
+| Act 1: Hexaghost | -1.8 ±0.2 | -0.44 ±0.19 | 21% | 373k |
+| Act 2: Bronze Automaton | -4.7 ±0.8 | -0.98 ±0.48 | 7% | 253k |
+| Act 2: The Champ | -3.9 ±0.8 | -0.65 ±0.46 | 6% | 245k |
+| Act 2: The Collector | -3.8 ±0.8 | -1.13 ±0.50 | 8% | 252k |
 | Act 3: Awakened One | – | – | 1% | 557k |
 | Act 3: Time Eater | – | – | 1% | 556k |
 | Act 3: Donu and Deca | – | – | 1% | 556k |
-| Act 4: Shield and Spear | -0.3 | (-0.02) | 10% | 2.6M |
-| Act 4: The Heart | -1.3 | -0.44 | 10% | 2.6M |
+| Act 4: Shield and Spear | -0.3 ±0.2 | (-0.02 ±0.03) | 10% | 2.6M |
+| Act 4: The Heart | -1.3 ±0.3 | -0.44 ±0.14 | 10% | 2.6M |
 
 </details>
 

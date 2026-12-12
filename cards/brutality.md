@@ -18,12 +18,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.18 | 33% | 2.7M |
-| Act 1 | D | -0.32 | 29% | 1.2M |
-| Act 2 | C | -0.08 | 36% | 1.1M |
-| Act 3 | C | (-0.04) | 39% | 288k |
-| Act 4 | C | (-0.05) | 35% | 54k |
-| Shop (all acts) | Skip | -0.17 | 9% bought | 352k |
+| All | D | -0.18 ±0.02 | 33% | 2.7M |
+| Act 1 | D | -0.32 ±0.04 | 29% | 1.2M |
+| Act 2 | C | -0.08 ±0.03 | 36% | 1.1M |
+| Act 3 | C | (-0.04 ±0.05) | 39% | 288k |
+| Act 4 | C | (-0.05 ±0.11) | 35% | 54k |
+| Shop (all acts) | Skip | -0.17 ±0.06 | 9% bought | 352k |
 
 </details>
 
@@ -38,11 +38,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.43 | 34% | 131k |
-| 15-19 | -0.30 | 31% | 938k |
-| 20-24 | -0.13 | 34% | 831k |
-| 25-29 | -0.06 | 33% | 562k |
-| 30 or more | (-0.02) | 35% | 201k |
+| 14 cards or fewer | -0.43 ±0.13 | 34% | 131k |
+| 15-19 | -0.30 ±0.05 | 31% | 938k |
+| 20-24 | -0.13 ±0.04 | 34% | 831k |
+| 25-29 | -0.06 ±0.04 | 33% | 562k |
+| 30 or more | (-0.02 ±0.06) | 35% | 201k |
 
 </details>
 
@@ -53,9 +53,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.41 | 26% | 418k |
-| 50-74% | -0.23 | 32% | 662k |
-| 75% or more | -0.10 | 35% | 1.6M |
+| under 50% | -0.41 ±0.09 | 26% | 418k |
+| 50-74% | -0.23 ±0.06 | 32% | 662k |
+| 75% or more | -0.10 ±0.02 | 35% | 1.6M |
 
 </details>
 
@@ -66,9 +66,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.18 | 35% | 2.4M |
-| Second copy | -0.20 | 11% | 215k |
-| Third or later | (-0.06) | 4% | 5,042 |
+| First copy | -0.18 ±0.03 | 35% | 2.4M |
+| Second copy | -0.20 ±0.07 | 11% | 215k |
+| Third or later | (-0.06 ±0.42) | 4% | 5,042 |
 
 </details>
 
@@ -79,8 +79,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.19 | 32% | 2.5M |
-| Upgraded | +0.14 | 41% | 175k |
+| Plain | -0.19 ±0.03 | 32% | 2.5M |
+| Upgraded | +0.14 ±0.08 | 41% | 175k |
 
 </details>
 
@@ -97,13 +97,13 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Rupture](rupture.md) | card | +0.23 | -0.14 | +0.37 | -0.18 | 49% / 32% | 86k |
-| [Blood for Blood](blood-for-blood.md) | card | -0.01 | -0.18 | +0.17 | -0.22 | 42% / 30% | 575k |
-| [Reaper](reaper.md) | card | +0.04 | -0.12 | +0.17 | -0.24 | 47% / 29% | 598k |
-| [Second Wind](second-wind.md) | card | -0.03 | -0.14 | +0.12 | -0.26 | 40% / 29% | 896k |
-| [Feed](feed.md) | card | -0.01 | -0.10 | +0.10 | -0.23 | 41% / 31% | 631k |
-| Runic Cube | relic | +0.18 | -0.10 | +0.28 | -0.20 | 60% / 31% | 158k |
-| Self-Forming Clay | relic | +0.08 | -0.10 | +0.17 | -0.19 | 44% / 32% | 188k |
+| [Rupture](rupture.md) | card | +0.23 ±0.11 | -0.14 | +0.37 ±0.12 | -0.18 ±0.02 | 49% / 32% | 86k |
+| [Blood for Blood](blood-for-blood.md) | card | -0.01 ±0.05 | -0.18 | +0.17 ±0.05 | -0.22 ±0.03 | 42% / 30% | 575k |
+| [Reaper](reaper.md) | card | +0.04 ±0.04 | -0.12 | +0.17 ±0.04 | -0.24 ±0.03 | 47% / 29% | 598k |
+| [Second Wind](second-wind.md) | card | -0.03 ±0.03 | -0.14 | +0.12 ±0.04 | -0.26 ±0.03 | 40% / 29% | 896k |
+| [Feed](feed.md) | card | -0.01 ±0.04 | -0.10 | +0.10 ±0.04 | -0.23 ±0.03 | 41% / 31% | 631k |
+| Runic Cube | relic | +0.18 ±0.07 | -0.10 | +0.28 ±0.07 | -0.20 ±0.03 | 60% / 31% | 158k |
+| Self-Forming Clay | relic | +0.08 ±0.07 | -0.10 | +0.17 ±0.07 | -0.19 ±0.03 | 44% / 32% | 188k |
 
 </details>
 
@@ -115,7 +115,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/brutality-bosses.svg)
 
@@ -124,17 +124,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -2.5 | (-0.04) | 46% | 115k |
-| Act 1: The Guardian | -3.1 | -0.17 | 39% | 109k |
-| Act 1: Hexaghost | -1.4 | (+0.08) | 45% | 114k |
-| Act 2: Bronze Automaton | -0.3 | +0.14 | 57% | 92k |
-| Act 2: The Champ | -0.8 | +0.13 | 56% | 90k |
-| Act 2: The Collector | -0.4 | +0.16 | 58% | 92k |
-| Act 3: Awakened One | -1.3 | (-0.06) | 39% | 192k |
-| Act 3: Time Eater | -0.4 | (-0.00) | 39% | 192k |
-| Act 3: Donu and Deca | -0.4 | (+0.01) | 39% | 191k |
-| Act 4: Shield and Spear | -0.8 | (+0.01) | 33% | 2.5M |
-| Act 4: The Heart | -1.6 | -0.15 | 33% | 2.5M |
+| Act 1: Slime Boss | -2.5 ±0.2 | (-0.04 ±0.11) | 46% | 115k |
+| Act 1: The Guardian | -3.1 ±0.2 | -0.17 ±0.11 | 39% | 109k |
+| Act 1: Hexaghost | -1.4 ±0.2 | (+0.08 ±0.15) | 45% | 114k |
+| Act 2: Bronze Automaton | -0.3 ±0.2 | +0.14 ±0.10 | 57% | 92k |
+| Act 2: The Champ | -0.8 ±0.1 | +0.13 ±0.08 | 56% | 90k |
+| Act 2: The Collector | -0.4 ±0.2 | +0.16 ±0.11 | 58% | 92k |
+| Act 3: Awakened One | -1.3 ±0.1 | (-0.06 ±0.06) | 39% | 192k |
+| Act 3: Time Eater | -0.4 ±0.1 | (-0.00 ±0.06) | 39% | 192k |
+| Act 3: Donu and Deca | -0.4 ±0.1 | (+0.01 ±0.05) | 39% | 191k |
+| Act 4: Shield and Spear | -0.8 ±0.0 | (+0.01 ±0.01) | 33% | 2.5M |
+| Act 4: The Heart | -1.6 ±0.1 | -0.15 ±0.05 | 33% | 2.5M |
 
 </details>
 

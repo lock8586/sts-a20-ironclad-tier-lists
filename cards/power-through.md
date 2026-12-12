@@ -20,12 +20,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.18 | 54% | 3.4M |
-| Act 1 | A | +0.44 | 66% | 1.3M |
-| Act 2 | B | +0.09 | 52% | 986k |
-| Act 3 | C | -0.05 | 42% | 998k |
-| Act 4 | C | (+0.06) | 32% | 92k |
-| Shop (all acts) | B | +0.11 | 21% bought | 1.1M |
+| All | B | +0.18 ±0.02 | 54% | 3.4M |
+| Act 1 | A | +0.44 ±0.04 | 66% | 1.3M |
+| Act 2 | B | +0.09 ±0.04 | 52% | 986k |
+| Act 3 | C | -0.05 ±0.03 | 42% | 998k |
+| Act 4 | C | (+0.06 ±0.09) | 32% | 92k |
+| Shop (all acts) | B | +0.11 ±0.04 | 21% bought | 1.1M |
 
 </details>
 
@@ -40,11 +40,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | +0.58 | 69% | 667k |
-| 15-19 | +0.27 | 60% | 840k |
-| 20-24 | +0.08 | 50% | 799k |
-| 25-29 | -0.06 | 43% | 638k |
-| 30 or more | -0.05 | 38% | 422k |
+| 14 cards or fewer | +0.58 ±0.06 | 69% | 667k |
+| 15-19 | +0.27 ±0.05 | 60% | 840k |
+| 20-24 | +0.08 ±0.04 | 50% | 799k |
+| 25-29 | -0.06 ±0.04 | 43% | 638k |
+| 30 or more | -0.05 ±0.04 | 38% | 422k |
 
 </details>
 
@@ -55,9 +55,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | +0.85 | 62% | 189k |
-| 50-74% | +0.36 | 61% | 593k |
-| 75% or more | +0.09 | 52% | 2.6M |
+| under 50% | +0.85 ±0.15 | 62% | 189k |
+| 50-74% | +0.36 ±0.06 | 61% | 593k |
+| 75% or more | +0.09 ±0.02 | 52% | 2.6M |
 
 </details>
 
@@ -68,9 +68,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | +0.28 | 60% | 2.7M |
-| Second copy | -0.16 | 28% | 632k |
-| Third or later | -0.16 | 21% | 59k |
+| First copy | +0.28 ±0.02 | 60% | 2.7M |
+| Second copy | -0.16 ±0.04 | 28% | 632k |
+| Third or later | -0.16 ±0.13 | 21% | 59k |
 
 </details>
 
@@ -81,8 +81,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | +0.08 | 54% | 2.8M |
-| Upgraded | +0.44 | 52% | 610k |
+| Plain | +0.08 ±0.02 | 54% | 2.8M |
+| Upgraded | +0.44 ±0.04 | 52% | 610k |
 
 </details>
 
@@ -99,9 +99,9 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Fire Breathing](fire-breathing.md) | card | +0.25 | +0.10 | +0.16 | +0.13 | 57% / 53% | 455k |
-| [Second Wind](second-wind.md) | card | +0.16 | +0.05 | +0.11 | +0.10 | 60% / 51% | 1.1M |
-| [Evolve](evolve.md) | card | +0.17 | +0.08 | +0.10 | +0.13 | 57% / 53% | 792k |
+| [Fire Breathing](fire-breathing.md) | card | +0.25 ±0.05 | +0.10 | +0.16 ±0.05 | +0.13 ±0.02 | 57% / 53% | 455k |
+| [Second Wind](second-wind.md) | card | +0.16 ±0.03 | +0.05 | +0.11 ±0.03 | +0.10 ±0.03 | 60% / 51% | 1.1M |
+| [Evolve](evolve.md) | card | +0.17 ±0.04 | +0.08 | +0.10 ±0.04 | +0.13 ±0.03 | 57% / 53% | 792k |
 
 </details>
 
@@ -114,18 +114,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Dual Wield](dual-wield.md) | card | -0.19 | +0.12 | -0.30 | +0.16 | 43% / 54% | 105k |
-| [Havoc](havoc.md) | card | -0.09 | +0.14 | -0.23 | +0.19 | 44% / 55% | 489k |
-| [Limit Break](limit-break.md) | card | -0.10 | +0.12 | -0.22 | +0.16 | 42% / 54% | 132k |
-| [Shrug It Off](shrug-it-off.md) | card | -0.01 | +0.21 | -0.22 | +0.33 | 47% / 61% | 1.8M |
-| [Exhume](exhume.md) | card | -0.10 | +0.10 | -0.20 | +0.19 | 43% / 55% | 446k |
-| [Corruption](corruption.md) | card | -0.07 | +0.11 | -0.18 | +0.21 | 45% / 56% | 747k |
-| Sozu | relic | -0.13 | +0.13 | -0.26 | +0.16 | 45% / 54% | 110k |
-| Nilry's Codex | relic | -0.18 | +0.05 | -0.23 | +0.15 | 45% / 54% | 62k |
-| The Abacus | relic | -0.13 | +0.08 | -0.21 | +0.16 | 34% / 55% | 146k |
-| Bottled Lightning | relic | -0.11 | +0.09 | -0.20 | +0.16 | 44% / 54% | 123k |
-| Anchor | relic | -0.09 | +0.11 | -0.20 | +0.17 | 46% / 54% | 250k |
-| Shuriken | relic | -0.09 | +0.11 | -0.20 | +0.16 | 44% / 54% | 178k |
+| [Dual Wield](dual-wield.md) | card | -0.19 ±0.10 | +0.12 | -0.30 ±0.11 | +0.16 ±0.02 | 43% / 54% | 105k |
+| [Havoc](havoc.md) | card | -0.09 ±0.05 | +0.14 | -0.23 ±0.05 | +0.19 ±0.02 | 44% / 55% | 489k |
+| [Limit Break](limit-break.md) | card | -0.10 ±0.09 | +0.12 | -0.22 ±0.10 | +0.16 ±0.02 | 42% / 54% | 132k |
+| [Shrug It Off](shrug-it-off.md) | card | -0.01 ±0.03 | +0.21 | -0.22 ±0.03 | +0.33 ±0.03 | 47% / 61% | 1.8M |
+| [Exhume](exhume.md) | card | -0.10 ±0.04 | +0.10 | -0.20 ±0.05 | +0.19 ±0.02 | 43% / 55% | 446k |
+| [Corruption](corruption.md) | card | -0.07 ±0.03 | +0.11 | -0.18 ±0.04 | +0.21 ±0.03 | 45% / 56% | 747k |
+| Sozu | relic | -0.13 ±0.11 | +0.13 | -0.26 ±0.11 | +0.16 ±0.02 | 45% / 54% | 110k |
+| Nilry's Codex | relic | -0.18 ±0.09 | +0.05 | -0.23 ±0.09 | +0.15 ±0.02 | 45% / 54% | 62k |
+| The Abacus | relic | -0.13 ±0.07 | +0.08 | -0.21 ±0.07 | +0.16 ±0.02 | 34% / 55% | 146k |
+| Bottled Lightning | relic | -0.11 ±0.09 | +0.09 | -0.20 ±0.09 | +0.16 ±0.02 | 44% / 54% | 123k |
+| Anchor | relic | -0.09 ±0.06 | +0.11 | -0.20 ±0.07 | +0.17 ±0.02 | 46% / 54% | 250k |
+| Shuriken | relic | -0.09 ±0.08 | +0.11 | -0.20 ±0.08 | +0.16 ±0.02 | 44% / 54% | 178k |
 
 </details>
 
@@ -133,7 +133,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/power-through-bosses.svg)
 
@@ -142,17 +142,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | +0.6 | +0.06 | 69% | 433k |
-| Act 1: The Guardian | +0.8 | +0.08 | 67% | 419k |
-| Act 1: Hexaghost | +0.3 | (+0.03) | 62% | 431k |
-| Act 2: Bronze Automaton | +0.6 | (+0.05) | 52% | 329k |
-| Act 2: The Champ | +0.2 | (-0.00) | 51% | 324k |
-| Act 2: The Collector | +0.1 | +0.08 | 52% | 327k |
-| Act 3: Awakened One | -0.1 | (+0.00) | 42% | 664k |
-| Act 3: Time Eater | +0.1 | (-0.00) | 42% | 664k |
-| Act 3: Donu and Deca | -0.3 | (-0.01) | 42% | 662k |
-| Act 4: Shield and Spear | -0.2 | (+0.00) | 54% | 3.2M |
-| Act 4: The Heart | +0.7 | +0.04 | 54% | 3.2M |
+| Act 1: Slime Boss | +0.6 ±0.1 | +0.06 ±0.04 | 69% | 433k |
+| Act 1: The Guardian | +0.8 ±0.1 | +0.08 ±0.03 | 67% | 419k |
+| Act 1: Hexaghost | +0.3 ±0.1 | (+0.03 ±0.06) | 62% | 431k |
+| Act 2: Bronze Automaton | +0.6 ±0.1 | (+0.05 ±0.06) | 52% | 329k |
+| Act 2: The Champ | +0.2 ±0.1 | (-0.00 ±0.05) | 51% | 324k |
+| Act 2: The Collector | +0.1 ±0.1 | +0.08 ±0.07 | 52% | 327k |
+| Act 3: Awakened One | -0.1 ±0.1 | (+0.00 ±0.03) | 42% | 664k |
+| Act 3: Time Eater | +0.1 ±0.1 | (-0.00 ±0.03) | 42% | 664k |
+| Act 3: Donu and Deca | -0.3 ±0.0 | (-0.01 ±0.02) | 42% | 662k |
+| Act 4: Shield and Spear | -0.2 ±0.0 | (+0.00 ±0.01) | 54% | 3.2M |
+| Act 4: The Heart | +0.7 ±0.0 | +0.04 ±0.02 | 54% | 3.2M |
 
 </details>
 

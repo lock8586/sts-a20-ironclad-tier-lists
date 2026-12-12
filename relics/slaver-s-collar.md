@@ -20,13 +20,13 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | C | -0.25 | 43% | 1.4M |
-| Boss relic | Act 1 | D | -0.56 | 29% | 671k |
-| Boss relic | Act 2 | C | +0.08 | 57% | 687k |
+| Boss relic | All | C | -0.25 ±0.03 | 43% | 1.4M |
+| Boss relic | Act 1 | D | -0.56 ±0.06 | 29% | 671k |
+| Boss relic | Act 2 | C | +0.08 ±0.04 | 57% | 687k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## Synergies and anti-synergies
 
@@ -43,17 +43,17 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Offering](../cards/offering.md) | card | -0.02 | -0.20 | +0.18 | -0.37 | 51% / 39% | 490k |
-| [Shockwave](../cards/shockwave.md) | card | -0.04 | -0.21 | +0.17 | -0.37 | 50% / 40% | 506k |
-| [Battle Trance](../cards/battle-trance.md) | card | -0.06 | -0.21 | +0.16 | -0.35 | 49% / 40% | 492k |
-| [Shrug It Off](../cards/shrug-it-off.md) | card | -0.16 | -0.31 | +0.15 | -0.37 | 46% / 39% | 805k |
-| [Pommel Strike](../cards/pommel-strike.md) | card | -0.15 | -0.29 | +0.14 | -0.39 | 46% / 40% | 803k |
-| [Snecko Eye](snecko-eye.md) | relic | +0.54 | -0.18 | +0.72 | -0.28 | 72% / 42% | 51k |
-| [Astrolabe](astrolabe.md) | relic | +0.15 | -0.18 | +0.33 | -0.26 | 55% / 43% | 56k |
-| [Red Mask](red-mask.md) | relic | +0.16 | -0.16 | +0.33 | -0.27 | 57% / 42% | 89k |
-| [Runic Cube](runic-cube.md) | relic | +0.13 | -0.14 | +0.27 | -0.26 | 57% / 43% | 56k |
-| [Runic Pyramid](runic-pyramid.md) | relic | +0.18 | -0.07 | +0.24 | -0.28 | 73% / 41% | 91k |
-| [Mercury Hourglass](mercury-hourglass.md) | relic | +0.05 | -0.19 | +0.24 | -0.27 | 51% / 43% | 90k |
+| [Offering](../cards/offering.md) | card | -0.02 ±0.05 | -0.20 | +0.18 ±0.05 | -0.37 ±0.05 | 51% / 39% | 490k |
+| [Shockwave](../cards/shockwave.md) | card | -0.04 ±0.05 | -0.21 | +0.17 ±0.05 | -0.37 ±0.05 | 50% / 40% | 506k |
+| [Battle Trance](../cards/battle-trance.md) | card | -0.06 ±0.05 | -0.21 | +0.16 ±0.06 | -0.35 ±0.05 | 49% / 40% | 492k |
+| [Shrug It Off](../cards/shrug-it-off.md) | card | -0.16 ±0.04 | -0.31 | +0.15 ±0.06 | -0.37 ±0.06 | 46% / 39% | 805k |
+| [Pommel Strike](../cards/pommel-strike.md) | card | -0.15 ±0.04 | -0.29 | +0.14 ±0.06 | -0.39 ±0.06 | 46% / 40% | 803k |
+| [Snecko Eye](snecko-eye.md) | relic | +0.54 ±0.15 | -0.18 | +0.72 ±0.15 | -0.28 ±0.04 | 72% / 42% | 51k |
+| [Astrolabe](astrolabe.md) | relic | +0.15 ±0.14 | -0.18 | +0.33 ±0.15 | -0.26 ±0.04 | 55% / 43% | 56k |
+| [Red Mask](red-mask.md) | relic | +0.16 ±0.11 | -0.16 | +0.33 ±0.11 | -0.27 ±0.04 | 57% / 42% | 89k |
+| [Runic Cube](runic-cube.md) | relic | +0.13 ±0.13 | -0.14 | +0.27 ±0.13 | -0.26 ±0.04 | 57% / 43% | 56k |
+| [Runic Pyramid](runic-pyramid.md) | relic | +0.18 ±0.07 | -0.07 | +0.24 ±0.07 | -0.28 ±0.04 | 73% / 41% | 91k |
+| [Mercury Hourglass](mercury-hourglass.md) | relic | +0.05 ±0.12 | -0.19 | +0.24 ±0.12 | -0.27 ±0.04 | 51% / 43% | 90k |
 
 </details>
 
@@ -72,19 +72,19 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.63 | +0.34 | +0.29 | +0.62 | 182k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.10 | -0.06 | +0.15 | -0.11 | 350k |
-| [Iron Wave](../cards/iron-wave.md) | +0.04 | -0.08 | +0.12 | -0.15 | 355k |
-| [Clash](../cards/clash.md) | +0.06 | -0.06 | +0.12 | -0.11 | 348k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +0.06 | -0.06 | +0.11 | -0.11 | 345k |
-| [Cleave](../cards/cleave.md) | +0.04 | -0.07 | +0.10 | -0.13 | 345k |
-| [Battle Trance](../cards/battle-trance.md) | +0.09 | +0.46 | -0.37 | +0.85 | 170k |
-| [Shockwave](../cards/shockwave.md) | +0.20 | +0.47 | -0.27 | +0.87 | 180k |
-| [Feed](../cards/feed.md) | +0.02 | +0.24 | -0.22 | +0.40 | 90k |
-| [Offering](../cards/offering.md) | +0.46 | +0.67 | -0.21 | +1.13 | 99k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 | +0.00 | -0.19 | +0.01 | 463k |
-| [Uppercut](../cards/uppercut.md) | -0.14 | +0.05 | -0.18 | +0.09 | 142k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.12 | -0.13 | +0.23 | 419k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.63 ±0.07 | +0.34 | +0.29 ±0.07 | +0.62 ±0.02 | 182k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.10 ±0.05 | -0.06 | +0.15 ±0.05 | -0.11 ±0.02 | 350k |
+| [Iron Wave](../cards/iron-wave.md) | +0.04 ±0.05 | -0.08 | +0.12 ±0.05 | -0.15 ±0.02 | 355k |
+| [Clash](../cards/clash.md) | +0.06 ±0.05 | -0.06 | +0.12 ±0.05 | -0.11 ±0.02 | 348k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +0.06 ±0.05 | -0.06 | +0.11 ±0.05 | -0.11 ±0.02 | 345k |
+| [Cleave](../cards/cleave.md) | +0.04 ±0.05 | -0.07 | +0.10 ±0.05 | -0.13 ±0.02 | 345k |
+| [Battle Trance](../cards/battle-trance.md) | +0.09 ±0.07 | +0.46 | -0.37 ±0.07 | +0.85 ±0.02 | 170k |
+| [Shockwave](../cards/shockwave.md) | +0.20 ±0.07 | +0.47 | -0.27 ±0.07 | +0.87 ±0.02 | 180k |
+| [Feed](../cards/feed.md) | +0.02 ±0.10 | +0.24 | -0.22 ±0.10 | +0.40 ±0.02 | 90k |
+| [Offering](../cards/offering.md) | +0.46 ±0.10 | +0.67 | -0.21 ±0.10 | +1.13 ±0.02 | 99k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 ±0.04 | +0.00 | -0.19 ±0.05 | +0.01 ±0.01 | 463k |
+| [Uppercut](../cards/uppercut.md) | -0.14 ±0.08 | +0.05 | -0.18 ±0.08 | +0.09 ±0.02 | 142k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.01 ±0.05 | +0.12 | -0.13 ±0.05 | +0.23 ±0.01 | 419k |
 
 </details>
 
@@ -92,7 +92,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/slaver-s-collar-bosses.svg)
 
@@ -101,14 +101,14 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | (-0.1) | -0.21 | 29% | 220k |
-| Act 2: The Champ | (+0.2) | (-0.04) | 29% | 219k |
-| Act 2: The Collector | (+0.0) | -0.21 | 29% | 221k |
-| Act 3: Awakened One | +0.6 | (+0.03) | 44% | 889k |
-| Act 3: Time Eater | +0.1 | (-0.00) | 44% | 888k |
-| Act 3: Donu and Deca | +0.3 | +0.02 | 43% | 889k |
-| Act 4: Shield and Spear | +0.3 | (+0.01) | 44% | 1.3M |
-| Act 4: The Heart | +0.5 | +0.05 | 44% | 1.3M |
+| Act 2: Bronze Automaton | (-0.1 ±0.2) | -0.21 ±0.15 | 29% | 220k |
+| Act 2: The Champ | (+0.2 ±0.2) | (-0.04 ±0.11) | 29% | 219k |
+| Act 2: The Collector | (+0.0 ±0.2) | -0.21 ±0.17 | 29% | 221k |
+| Act 3: Awakened One | +0.6 ±0.1 | (+0.03 ±0.03) | 44% | 889k |
+| Act 3: Time Eater | +0.1 ±0.1 | (-0.00 ±0.03) | 44% | 888k |
+| Act 3: Donu and Deca | +0.3 ±0.0 | +0.02 ±0.02 | 43% | 889k |
+| Act 4: Shield and Spear | +0.3 ±0.1 | (+0.01 ±0.01) | 44% | 1.3M |
+| Act 4: The Heart | +0.5 ±0.1 | +0.05 ±0.05 | 44% | 1.3M |
 
 </details>
 

@@ -16,15 +16,15 @@
 
 | Offered as | Act | Tier | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|---:|---:|
-| Shop | All | Skip | -0.17 | 3% | 1.4M |
-| Shop | Act 1 | Skip | -0.28 | 0% | 333k |
-| Shop | Act 2 | Skip | -0.17 | 1% | 435k |
-| Shop | Act 3 | Skip | -0.13 | 1% | 391k |
-| Shop | Act 4 | Skip | -0.10 | 10% | 280k |
+| Shop | All | Skip | -0.17 ±0.03 | 3% | 1.4M |
+| Shop | Act 1 | Skip | -0.28 ±0.09 | 0% | 333k |
+| Shop | Act 2 | Skip | -0.17 ±0.06 | 1% | 435k |
+| Shop | Act 3 | Skip | -0.13 ±0.05 | 1% | 391k |
+| Shop | Act 4 | Skip | -0.10 ±0.05 | 10% | 280k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
 
@@ -35,12 +35,12 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Floor | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
-| 1-8 | -0.24 | 1% | 219k |
-| 9-16 | -0.35 | 0% | 114k |
-| 17-25 | -0.19 | 2% | 293k |
-| 26-33 | -0.14 | 0% | 142k |
-| 34-42 | -0.16 | 1% | 267k |
-| 43-60 | -0.09 | 7% | 405k |
+| 1-8 | -0.24 ±0.11 | 1% | 219k |
+| 9-16 | -0.35 ±0.14 | 0% | 114k |
+| 17-25 | -0.19 ±0.08 | 2% | 293k |
+| 26-33 | -0.14 ±0.10 | 0% | 142k |
+| 34-42 | -0.16 ±0.06 | 1% | 267k |
+| 43-60 | -0.09 ±0.04 | 7% | 405k |
 
 </details>
 
@@ -51,10 +51,10 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
-| under 150 | (-0.02) | 0% | 327k |
-| 150-224 | -0.09 | 1% | 355k |
-| 225-299 | -0.23 | 2% | 326k |
-| 300 or more | -0.31 | 6% | 432k |
+| under 150 | (-0.02 ±0.08) | 0% | 327k |
+| 150-224 | -0.09 ±0.06 | 1% | 355k |
+| 225-299 | -0.23 ±0.06 | 2% | 326k |
+| 300 or more | -0.31 ±0.05 | 6% | 432k |
 
 </details>
 
@@ -84,7 +84,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (shop) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (shop) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/sling-of-courage-bosses.svg)
 

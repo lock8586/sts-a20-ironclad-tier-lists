@@ -20,16 +20,16 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | -0.07 | 93% | 702k |
-| Elite or chest | Act 1 | C | (-0.07) | 100% | 213k |
-| Elite or chest | Act 2 | C | (-0.04) | 97% | 197k |
-| Elite or chest | Act 3 | C | -0.09 | 80% | 203k |
-| Elite or chest | Act 4 | C | (-0.07) | 100% | 88k |
-| Shop | All | – | (-0.01) | 2% | 636k |
+| Elite or chest | All | C | -0.07 ±0.04 | 93% | 702k |
+| Elite or chest | Act 1 | C | (-0.07 ±0.10) | 100% | 213k |
+| Elite or chest | Act 2 | C | (-0.04 ±0.08) | 97% | 197k |
+| Elite or chest | Act 3 | C | -0.09 ±0.07 | 80% | 203k |
+| Elite or chest | Act 4 | C | (-0.07 ±0.08) | 100% | 88k |
+| Shop | All | – | (-0.01 ±0.05) | 2% | 636k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
 
@@ -40,12 +40,12 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 1-8 | -0.22 | 100% | 58k |
-| 9-16 | (+0.01) | 100% | 151k |
-| 17-25 | -0.24 | 100% | 57k |
-| 26-33 | (+0.02) | 96% | 141k |
-| 34-42 | -0.19 | 97% | 70k |
-| 43-60 | (-0.06) | 83% | 225k |
+| 1-8 | -0.22 ±0.19 | 100% | 58k |
+| 9-16 | (+0.01 ±0.12) | 100% | 151k |
+| 17-25 | -0.24 ±0.16 | 100% | 57k |
+| 26-33 | (+0.02 ±0.10) | 96% | 141k |
+| 34-42 | -0.19 ±0.12 | 97% | 70k |
+| 43-60 | (-0.06 ±0.06) | 83% | 225k |
 
 </details>
 
@@ -56,10 +56,10 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
-| under 150 | (+0.04) | 0% | 140k |
-| 150-224 | (+0.00) | 0% | 157k |
-| 225-299 | (+0.02) | 1% | 145k |
-| 300 or more | -0.09 | 7% | 194k |
+| under 150 | (+0.04 ±0.12) | 0% | 140k |
+| 150-224 | (+0.00 ±0.09) | 0% | 157k |
+| 225-299 | (+0.02 ±0.09) | 1% | 145k |
+| 300 or more | -0.09 ±0.07 | 7% | 194k |
 
 </details>
 
@@ -80,9 +80,9 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Anger](../cards/anger.md) | card | +0.16 | -0.21 | +0.37 | -0.19 | 94% / 93% | 186k |
-| [Headbutt](../cards/headbutt.md) | card | +0.02 | -0.17 | +0.19 | -0.17 | 93% / 94% | 276k |
-| [Pommel Strike](../cards/pommel-strike.md) | card | +0.00 | -0.16 | +0.17 | -0.25 | 92% / 95% | 424k |
+| [Anger](../cards/anger.md) | card | +0.16 ±0.09 | -0.21 | +0.37 ±0.10 | -0.19 ±0.05 | 94% / 93% | 186k |
+| [Headbutt](../cards/headbutt.md) | card | +0.02 ±0.07 | -0.17 | +0.19 ±0.09 | -0.17 ±0.06 | 93% / 94% | 276k |
+| [Pommel Strike](../cards/pommel-strike.md) | card | +0.00 ±0.05 | -0.16 | +0.17 ±0.07 | -0.25 ±0.08 | 92% / 95% | 424k |
 
 </details>
 
@@ -95,11 +95,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Juggernaut](../cards/juggernaut.md) | card | -0.40 | -0.05 | -0.34 | -0.07 | 90% / 94% | 51k |
-| [Demon Form](../cards/demon-form.md) | card | -0.37 | -0.05 | -0.32 | -0.06 | 89% / 94% | 73k |
-| [Inflame](../cards/inflame.md) | card | -0.26 | -0.05 | -0.21 | -0.05 | 92% / 94% | 140k |
-| [Spot Weakness](../cards/spot-weakness.md) | card | -0.23 | -0.04 | -0.19 | -0.05 | 91% / 94% | 172k |
-| [Second Wind](../cards/second-wind.md) | card | -0.18 | -0.02 | -0.15 | -0.05 | 91% / 95% | 259k |
+| [Juggernaut](../cards/juggernaut.md) | card | -0.40 ±0.14 | -0.05 | -0.34 ±0.14 | -0.07 ±0.05 | 90% / 94% | 51k |
+| [Demon Form](../cards/demon-form.md) | card | -0.37 ±0.12 | -0.05 | -0.32 ±0.12 | -0.06 ±0.05 | 89% / 94% | 73k |
+| [Inflame](../cards/inflame.md) | card | -0.26 ±0.09 | -0.05 | -0.21 ±0.10 | -0.05 ±0.05 | 92% / 94% | 140k |
+| [Spot Weakness](../cards/spot-weakness.md) | card | -0.23 ±0.08 | -0.04 | -0.19 ±0.09 | -0.05 ±0.05 | 91% / 94% | 172k |
+| [Second Wind](../cards/second-wind.md) | card | -0.18 ±0.06 | -0.02 | -0.15 ±0.06 | -0.05 ±0.06 | 91% / 95% | 259k |
 
 </details>
 
@@ -114,14 +114,14 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.74 | +0.42 | +0.32 | +0.61 | 209k |
-| [Cleave](../cards/cleave.md) | +0.03 | -0.09 | +0.12 | -0.13 | 385k |
-| [Clash](../cards/clash.md) | +0.04 | -0.07 | +0.11 | -0.11 | 386k |
-| [Body Slam](../cards/body-slam.md) | +0.12 | +0.01 | +0.11 | +0.02 | 442k |
-| [Battle Trance](../cards/battle-trance.md) | +0.20 | +0.58 | -0.38 | +0.85 | 195k |
-| [Shockwave](../cards/shockwave.md) | +0.30 | +0.59 | -0.30 | +0.87 | 208k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.20 | +0.01 | -0.21 | +0.01 | 533k |
-| [Power Through](../cards/power-through.md) | -0.09 | +0.11 | -0.20 | +0.16 | 178k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.74 ±0.07 | +0.42 | +0.32 ±0.07 | +0.61 ±0.02 | 209k |
+| [Cleave](../cards/cleave.md) | +0.03 ±0.05 | -0.09 | +0.12 ±0.05 | -0.13 ±0.02 | 385k |
+| [Clash](../cards/clash.md) | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 386k |
+| [Body Slam](../cards/body-slam.md) | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.02 ±0.01 | 442k |
+| [Battle Trance](../cards/battle-trance.md) | +0.20 ±0.07 | +0.58 | -0.38 ±0.08 | +0.85 ±0.02 | 195k |
+| [Shockwave](../cards/shockwave.md) | +0.30 ±0.07 | +0.59 | -0.30 ±0.07 | +0.87 ±0.02 | 208k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.20 ±0.05 | +0.01 | -0.21 ±0.05 | +0.01 ±0.01 | 533k |
+| [Power Through](../cards/power-through.md) | -0.09 ±0.08 | +0.11 | -0.20 ±0.08 | +0.16 ±0.02 | 178k |
 
 </details>
 
@@ -129,7 +129,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/shuriken-bosses.svg)
 
@@ -138,17 +138,17 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | +0.9 | +0.17 | 100% | 70k |
-| Act 1: The Guardian | -0.4 | (-0.04) | 100% | 68k |
-| Act 1: Hexaghost | +1.0 | +0.43 | 100% | 69k |
-| Act 2: Bronze Automaton | +0.4 | +0.09 | 99% | 133k |
-| Act 2: The Champ | +0.8 | +0.15 | 98% | 134k |
-| Act 2: The Collector | +0.6 | +0.14 | 99% | 133k |
-| Act 3: Awakened One | +0.2 | (-0.02) | 92% | 402k |
-| Act 3: Time Eater | -0.2 | -0.03 | 92% | 402k |
-| Act 3: Donu and Deca | (+0.0) | (-0.01) | 92% | 401k |
-| Act 4: Shield and Spear | -0.1 | -0.02 | 93% | 612k |
-| Act 4: The Heart | -0.1 | -0.13 | 93% | 687k |
+| Act 1: Slime Boss | +0.9 ±0.1 | +0.17 ±0.06 | 100% | 70k |
+| Act 1: The Guardian | -0.4 ±0.1 | (-0.04 ±0.05) | 100% | 68k |
+| Act 1: Hexaghost | +1.0 ±0.1 | +0.43 ±0.09 | 100% | 69k |
+| Act 2: Bronze Automaton | +0.4 ±0.1 | +0.09 ±0.05 | 99% | 133k |
+| Act 2: The Champ | +0.8 ±0.1 | +0.15 ±0.04 | 98% | 134k |
+| Act 2: The Collector | +0.6 ±0.1 | +0.14 ±0.06 | 99% | 133k |
+| Act 3: Awakened One | +0.2 ±0.0 | (-0.02 ±0.02) | 92% | 402k |
+| Act 3: Time Eater | -0.2 ±0.0 | -0.03 ±0.02 | 92% | 402k |
+| Act 3: Donu and Deca | (+0.0 ±0.0) | (-0.01 ±0.01) | 92% | 401k |
+| Act 4: Shield and Spear | -0.1 ±0.0 | -0.02 ±0.01 | 93% | 612k |
+| Act 4: The Heart | -0.1 ±0.1 | -0.13 ±0.03 | 93% | 687k |
 
 </details>
 

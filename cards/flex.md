@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.11 | 1% | 7.3M |
-| Act 1 | D | -0.25 | 0% | 2.8M |
-| Act 2 | C | -0.07 | 2% | 2.0M |
-| Act 3 | B | +0.03 | 1% | 2.3M |
-| Act 4 | C | (-0.04) | 2% | 190k |
-| Shop (all acts) | Skip | -0.10 | 0% bought | 4.4M |
+| All | C | -0.11 ±0.01 | 1% | 7.3M |
+| Act 1 | D | -0.25 ±0.03 | 0% | 2.8M |
+| Act 2 | C | -0.07 ±0.03 | 2% | 2.0M |
+| Act 3 | B | +0.03 ±0.02 | 1% | 2.3M |
+| Act 4 | C | (-0.04 ±0.06) | 2% | 190k |
+| Shop (all acts) | Skip | -0.10 ±0.02 | 0% bought | 4.4M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.32 | 0% | 1.6M |
-| 15-19 | -0.15 | 1% | 1.7M |
-| 20-24 | -0.05 | 2% | 1.7M |
-| 25-29 | +0.03 | 2% | 1.4M |
-| 30 or more | (+0.01) | 1% | 974k |
+| 14 cards or fewer | -0.32 ±0.04 | 0% | 1.6M |
+| 15-19 | -0.15 ±0.04 | 1% | 1.7M |
+| 20-24 | -0.05 ±0.03 | 2% | 1.7M |
+| 25-29 | +0.03 ±0.02 | 2% | 1.4M |
+| 30 or more | (+0.01 ±0.03) | 1% | 974k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.49 | 1% | 365k |
-| 50-74% | -0.21 | 1% | 1.2M |
-| 75% or more | -0.06 | 1% | 5.8M |
+| under 50% | -0.49 ±0.11 | 1% | 365k |
+| 50-74% | -0.21 ±0.05 | 1% | 1.2M |
+| 75% or more | -0.06 ±0.01 | 1% | 5.8M |
 
 </details>
 
@@ -65,9 +65,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.11 | 1% | 7.1M |
-| Second copy | (-0.01) | 2% | 193k |
-| Third or later | (+0.09) | 3% | 5,392 |
+| First copy | -0.11 ±0.01 | 1% | 7.1M |
+| Second copy | (-0.01 ±0.08) | 2% | 193k |
+| Third or later | (+0.09 ±0.44) | 3% | 5,392 |
 
 </details>
 
@@ -78,8 +78,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.22 | 1% | 6.0M |
-| Upgraded | +0.44 | 5% | 1.3M |
+| Plain | -0.22 ±0.02 | 1% | 6.0M |
+| Upgraded | +0.44 ±0.03 | 5% | 1.3M |
 
 </details>
 
@@ -96,18 +96,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Fiend Fire](fiend-fire.md) | card | +0.01 | -0.09 | +0.10 | -0.12 | 1% / 1% | 1.1M |
-| [True Grit](true-grit.md) | card | +0.02 | -0.07 | +0.10 | -0.12 | 2% / 1% | 1.1M |
-| [Sentinel](sentinel.md) | card | +0.04 | -0.06 | +0.09 | -0.11 | 2% / 1% | 493k |
-| [Shrug It Off](shrug-it-off.md) | card | -0.02 | -0.11 | +0.09 | -0.18 | 1% / 1% | 3.8M |
-| [Pommel Strike](pommel-strike.md) | card | -0.02 | -0.11 | +0.09 | -0.18 | 2% / 1% | 3.7M |
-| [Warcry](warcry.md) | card | +0.01 | -0.07 | +0.08 | -0.12 | 2% / 1% | 1.3M |
-| Ancient Tea Set | relic | +0.04 | -0.09 | +0.14 | -0.11 | 2% / 1% | 451k |
-| Frozen Egg | relic | +0.04 | -0.07 | +0.11 | -0.11 | 1% / 1% | 384k |
-| Preserved Insect | relic | +0.04 | -0.07 | +0.11 | -0.11 | 1% / 1% | 572k |
-| Fusion Hammer | relic | +0.04 | -0.07 | +0.11 | -0.11 | 1% / 1% | 573k |
-| Astrolabe | relic | +0.04 | -0.07 | +0.11 | -0.11 | 2% / 1% | 454k |
-| Nunchaku | relic | +0.03 | -0.08 | +0.10 | -0.11 | 1% / 1% | 500k |
+| [Fiend Fire](fiend-fire.md) | card | +0.01 ±0.03 | -0.09 | +0.10 ±0.04 | -0.12 ±0.02 | 1% / 1% | 1.1M |
+| [True Grit](true-grit.md) | card | +0.02 ±0.03 | -0.07 | +0.10 ±0.03 | -0.12 ±0.02 | 2% / 1% | 1.1M |
+| [Sentinel](sentinel.md) | card | +0.04 ±0.04 | -0.06 | +0.09 ±0.04 | -0.11 ±0.02 | 2% / 1% | 493k |
+| [Shrug It Off](shrug-it-off.md) | card | -0.02 ±0.02 | -0.11 | +0.09 ±0.02 | -0.18 ±0.02 | 1% / 1% | 3.8M |
+| [Pommel Strike](pommel-strike.md) | card | -0.02 ±0.02 | -0.11 | +0.09 ±0.02 | -0.18 ±0.02 | 2% / 1% | 3.7M |
+| [Warcry](warcry.md) | card | +0.01 ±0.03 | -0.07 | +0.08 ±0.03 | -0.12 ±0.02 | 2% / 1% | 1.3M |
+| Ancient Tea Set | relic | +0.04 ±0.06 | -0.09 | +0.14 ±0.06 | -0.11 ±0.02 | 2% / 1% | 451k |
+| Frozen Egg | relic | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 1% / 1% | 384k |
+| Preserved Insect | relic | +0.04 ±0.04 | -0.07 | +0.11 ±0.04 | -0.11 ±0.02 | 1% / 1% | 572k |
+| Fusion Hammer | relic | +0.04 ±0.04 | -0.07 | +0.11 ±0.04 | -0.11 ±0.02 | 1% / 1% | 573k |
+| Astrolabe | relic | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 2% / 1% | 454k |
+| Nunchaku | relic | +0.03 ±0.05 | -0.08 | +0.10 ±0.05 | -0.11 ±0.02 | 1% / 1% | 500k |
 
 </details>
 
@@ -119,7 +119,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/flex-bosses.svg)
 

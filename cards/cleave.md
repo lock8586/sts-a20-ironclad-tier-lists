@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 | 2% | 7.4M |
-| Act 1 | D | -0.30 | 4% | 2.9M |
-| Act 2 | C | -0.09 | 1% | 2.0M |
-| Act 3 | B | +0.03 | 0% | 2.3M |
-| Act 4 | C | (-0.05) | 0% | 183k |
-| Shop (all acts) | Skip | -0.03 | 0% bought | 1.9M |
+| All | D | -0.13 ±0.01 | 2% | 7.4M |
+| Act 1 | D | -0.30 ±0.03 | 4% | 2.9M |
+| Act 2 | C | -0.09 ±0.03 | 1% | 2.0M |
+| Act 3 | B | +0.03 ±0.02 | 0% | 2.3M |
+| Act 4 | C | (-0.05 ±0.06) | 0% | 183k |
+| Shop (all acts) | Skip | -0.03 ±0.03 | 0% bought | 1.9M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.38 | 6% | 1.6M |
-| 15-19 | -0.18 | 1% | 1.7M |
-| 20-24 | -0.06 | 0% | 1.7M |
-| 25-29 | +0.03 | 0% | 1.4M |
-| 30 or more | (+0.02) | 0% | 968k |
+| 14 cards or fewer | -0.38 ±0.04 | 6% | 1.6M |
+| 15-19 | -0.18 ±0.04 | 1% | 1.7M |
+| 20-24 | -0.06 ±0.03 | 0% | 1.7M |
+| 25-29 | +0.03 ±0.02 | 0% | 1.4M |
+| 30 or more | (+0.02 ±0.03) | 0% | 968k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.56 | 1% | 362k |
-| 50-74% | -0.26 | 2% | 1.2M |
-| 75% or more | -0.08 | 2% | 5.8M |
+| under 50% | -0.56 ±0.11 | 1% | 362k |
+| 50-74% | -0.26 ±0.05 | 2% | 1.2M |
+| 75% or more | -0.08 ±0.01 | 2% | 5.8M |
 
 </details>
 
@@ -65,9 +65,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.13 | 2% | 7.1M |
-| Second copy | -0.20 | 1% | 228k |
-| Third or later | (-0.16) | 0% | 3,834 |
+| First copy | -0.13 ±0.01 | 2% | 7.1M |
+| Second copy | -0.20 ±0.09 | 1% | 228k |
+| Third or later | (-0.16 ±0.72) | 0% | 3,834 |
 
 </details>
 
@@ -78,8 +78,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.16 | 2% | 6.1M |
-| Upgraded | +0.09 | 1% | 1.2M |
+| Plain | -0.16 ±0.02 | 2% | 6.1M |
+| Upgraded | +0.09 ±0.03 | 1% | 1.2M |
 
 </details>
 
@@ -96,18 +96,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Immolate](immolate.md) | card | +0.03 | -0.12 | +0.15 | -0.13 | 0% / 2% | 577k |
-| [Havoc](havoc.md) | card | +0.01 | -0.11 | +0.12 | -0.14 | 0% / 2% | 1.1M |
-| [Burning Pact](burning-pact.md) | card | +0.03 | -0.09 | +0.11 | -0.18 | 0% / 2% | 2.0M |
-| [Ghostly Armor](ghostly-armor.md) | card | -0.02 | -0.12 | +0.11 | -0.13 | 1% / 2% | 610k |
-| [Warcry](warcry.md) | card | +0.02 | -0.08 | +0.10 | -0.15 | 0% / 2% | 1.3M |
-| [Shrug It Off](shrug-it-off.md) | card | -0.03 | -0.13 | +0.10 | -0.21 | 1% / 3% | 3.8M |
-| Warped Tongs | relic | +0.08 | -0.09 | +0.16 | -0.13 | 0% / 2% | 179k |
-| Cursed Key | relic | +0.05 | -0.10 | +0.15 | -0.13 | 0% / 2% | 428k |
-| Strike Dummy | relic | +0.06 | -0.08 | +0.15 | -0.13 | 0% / 2% | 380k |
-| Dream Catcher | relic | +0.02 | -0.11 | +0.13 | -0.13 | 0% / 2% | 431k |
-| Mark of Pain | relic | +0.04 | -0.09 | +0.13 | -0.13 | 0% / 2% | 291k |
-| Oddly Smooth Stone | relic | +0.04 | -0.09 | +0.12 | -0.13 | 0% / 2% | 534k |
+| [Immolate](immolate.md) | card | +0.03 ±0.05 | -0.12 | +0.15 ±0.05 | -0.13 ±0.02 | 0% / 2% | 577k |
+| [Havoc](havoc.md) | card | +0.01 ±0.03 | -0.11 | +0.12 ±0.04 | -0.14 ±0.02 | 0% / 2% | 1.1M |
+| [Burning Pact](burning-pact.md) | card | +0.03 ±0.02 | -0.09 | +0.11 ±0.02 | -0.18 ±0.02 | 0% / 2% | 2.0M |
+| [Ghostly Armor](ghostly-armor.md) | card | -0.02 ±0.05 | -0.12 | +0.11 ±0.05 | -0.13 ±0.02 | 1% / 2% | 610k |
+| [Warcry](warcry.md) | card | +0.02 ±0.03 | -0.08 | +0.10 ±0.03 | -0.15 ±0.02 | 0% / 2% | 1.3M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.03 ±0.02 | -0.13 | +0.10 ±0.02 | -0.21 ±0.02 | 1% / 3% | 3.8M |
+| Warped Tongs | relic | +0.08 ±0.08 | -0.09 | +0.16 ±0.08 | -0.13 ±0.02 | 0% / 2% | 179k |
+| Cursed Key | relic | +0.05 ±0.05 | -0.10 | +0.15 ±0.06 | -0.13 ±0.02 | 0% / 2% | 428k |
+| Strike Dummy | relic | +0.06 ±0.05 | -0.08 | +0.15 ±0.05 | -0.13 ±0.02 | 0% / 2% | 380k |
+| Dream Catcher | relic | +0.02 ±0.06 | -0.11 | +0.13 ±0.06 | -0.13 ±0.02 | 0% / 2% | 431k |
+| Mark of Pain | relic | +0.04 ±0.06 | -0.09 | +0.13 ±0.06 | -0.13 ±0.02 | 0% / 2% | 291k |
+| Oddly Smooth Stone | relic | +0.04 ±0.04 | -0.09 | +0.12 ±0.05 | -0.13 ±0.02 | 0% / 2% | 534k |
 
 </details>
 
@@ -119,7 +119,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/cleave-bosses.svg)
 
@@ -128,7 +128,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -4.7 | -1.14 | 6% | 973k |
+| Act 1: Slime Boss | -4.7 ±0.6 | -1.14 ±0.32 | 6% | 973k |
 | Act 1: The Guardian | – | – | 4% | 918k |
 | Act 1: Hexaghost | – | – | 3% | 948k |
 | Act 2: Bronze Automaton | – | – | 1% | 673k |

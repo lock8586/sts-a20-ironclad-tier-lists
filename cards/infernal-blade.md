@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.14 | 21% | 2.9M |
-| Act 1 | C | -0.17 | 39% | 1.2M |
-| Act 2 | D | -0.24 | 15% | 787k |
-| Act 3 | C | (+0.00) | 2% | 841k |
-| Act 4 | F | -0.21 | 1% | 77k |
-| Shop (all acts) | Skip | -0.04 | 2% bought | 1.1M |
+| All | D | -0.14 ±0.02 | 21% | 2.9M |
+| Act 1 | C | -0.17 ±0.04 | 39% | 1.2M |
+| Act 2 | D | -0.24 ±0.04 | 15% | 787k |
+| Act 3 | C | (+0.00 ±0.03) | 2% | 841k |
+| Act 4 | F | -0.21 ±0.09 | 1% | 77k |
+| Shop (all acts) | Skip | -0.04 ±0.04 | 2% bought | 1.1M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.07 | 44% | 639k |
-| 15-19 | -0.30 | 29% | 730k |
-| 20-24 | -0.16 | 13% | 647k |
-| 25-29 | -0.06 | 4% | 529k |
-| 30 or more | (-0.03) | 2% | 365k |
+| 14 cards or fewer | -0.07 ±0.06 | 44% | 639k |
+| 15-19 | -0.30 ±0.05 | 29% | 730k |
+| 20-24 | -0.16 ±0.04 | 13% | 647k |
+| 25-29 | -0.06 ±0.04 | 4% | 529k |
+| 30 or more | (-0.03 ±0.04) | 2% | 365k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.49 | 31% | 165k |
-| 50-74% | -0.33 | 29% | 511k |
-| 75% or more | -0.07 | 18% | 2.2M |
+| under 50% | -0.49 ±0.16 | 31% | 165k |
+| 50-74% | -0.33 ±0.07 | 29% | 511k |
+| 75% or more | -0.07 ±0.02 | 18% | 2.2M |
 
 </details>
 
@@ -65,9 +65,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.14 | 22% | 2.6M |
-| Second copy | -0.16 | 14% | 292k |
-| Third or later | (+0.02) | 11% | 22k |
+| First copy | -0.14 ±0.02 | 22% | 2.6M |
+| Second copy | -0.16 ±0.07 | 14% | 292k |
+| Third or later | (+0.02 ±0.24) | 11% | 22k |
 
 </details>
 
@@ -78,8 +78,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.24 | 22% | 2.4M |
-| Upgraded | +0.30 | 15% | 509k |
+| Plain | -0.24 ±0.03 | 22% | 2.4M |
+| Upgraded | +0.30 ±0.05 | 15% | 509k |
 
 </details>
 
@@ -99,7 +99,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/infernal-blade-bosses.svg)
 
@@ -108,17 +108,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | +0.3 | (+0.06) | 41% | 408k |
-| Act 1: The Guardian | -1.1 | -0.10 | 37% | 391k |
-| Act 1: Hexaghost | -1.3 | -0.16 | 38% | 401k |
-| Act 2: Bronze Automaton | -1.8 | -0.51 | 15% | 264k |
-| Act 2: The Champ | -1.9 | -0.36 | 13% | 255k |
-| Act 2: The Collector | -2.5 | -0.82 | 16% | 262k |
+| Act 1: Slime Boss | +0.3 ±0.1 | (+0.06 ±0.06) | 41% | 408k |
+| Act 1: The Guardian | -1.1 ±0.1 | -0.10 ±0.06 | 37% | 391k |
+| Act 1: Hexaghost | -1.3 ±0.1 | -0.16 ±0.10 | 38% | 401k |
+| Act 2: Bronze Automaton | -1.8 ±0.4 | -0.51 ±0.23 | 15% | 264k |
+| Act 2: The Champ | -1.9 ±0.4 | -0.36 ±0.21 | 13% | 255k |
+| Act 2: The Collector | -2.5 ±0.4 | -0.82 ±0.25 | 16% | 262k |
 | Act 3: Awakened One | – | – | 2% | 560k |
 | Act 3: Time Eater | – | – | 2% | 560k |
 | Act 3: Donu and Deca | – | – | 2% | 559k |
-| Act 4: Shield and Spear | -0.2 | -0.03 | 21% | 2.8M |
-| Act 4: The Heart | -0.4 | -0.13 | 21% | 2.7M |
+| Act 4: Shield and Spear | -0.2 ±0.1 | -0.03 ±0.02 | 21% | 2.8M |
+| Act 4: The Heart | -0.4 ±0.1 | -0.13 ±0.06 | 21% | 2.7M |
 
 </details>
 

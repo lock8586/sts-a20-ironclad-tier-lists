@@ -21,13 +21,13 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | A | +0.75 | 77% | 1.4M |
-| Boss relic | Act 1 | A | +1.12 | 75% | 671k |
-| Boss relic | Act 2 | A | +0.38 | 79% | 685k |
+| Boss relic | All | A | +0.75 ±0.04 | 77% | 1.4M |
+| Boss relic | Act 1 | A | +1.12 ±0.06 | 75% | 671k |
+| Boss relic | Act 2 | A | +0.38 ±0.04 | 79% | 685k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## Synergies and anti-synergies
 
@@ -44,9 +44,9 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | card | +0.69 | +0.50 | +0.20 | +0.78 | 79% / 76% | 421k |
-| [Pommel Strike](../cards/pommel-strike.md) | card | +0.75 | +0.58 | +0.16 | +0.77 | 78% / 75% | 801k |
-| [Snecko Eye](snecko-eye.md) | relic | +0.83 | +0.49 | +0.33 | +0.75 | 98% / 76% | 53k |
+| [Reaper](../cards/reaper.md) | card | +0.69 ±0.05 | +0.50 | +0.20 ±0.06 | +0.78 ±0.04 | 79% / 76% | 421k |
+| [Pommel Strike](../cards/pommel-strike.md) | card | +0.75 ±0.04 | +0.58 | +0.16 ±0.06 | +0.77 ±0.06 | 78% / 75% | 801k |
+| [Snecko Eye](snecko-eye.md) | relic | +0.83 ±0.15 | +0.49 | +0.33 ±0.15 | +0.75 ±0.04 | 98% / 76% | 53k |
 
 </details>
 
@@ -59,15 +59,15 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | card | +0.37 | +0.62 | -0.25 | +0.91 | 74% / 78% | 384k |
-| [Blood for Blood](../cards/blood-for-blood.md) | card | +0.54 | +0.71 | -0.17 | +0.81 | 76% / 77% | 292k |
-| [Offering](../cards/offering.md) | card | +0.38 | +0.52 | -0.13 | +0.96 | 76% / 77% | 490k |
-| [Fusion Hammer](fusion-hammer.md) | relic | -0.07 | +0.61 | -0.68 | +0.79 | 66% / 77% | 63k |
-| [Sozu](sozu.md) | relic | +0.31 | +0.93 | -0.62 | +0.76 | 69% / 77% | 27k |
-| [Dream Catcher](dream-catcher.md) | relic | +0.30 | +0.85 | -0.55 | +0.79 | 75% / 77% | 105k |
-| [Cursed Key](cursed-key.md) | relic | +0.20 | +0.75 | -0.55 | +0.78 | 67% / 77% | 53k |
-| [Philosopher's Stone](philosopher-s-stone.md) | relic | +0.21 | +0.66 | -0.45 | +0.77 | 67% / 77% | 37k |
-| [Regal Pillow](regal-pillow.md) | relic | +0.64 | +1.02 | -0.38 | +0.76 | 75% / 77% | 88k |
+| [Corruption](../cards/corruption.md) | card | +0.37 ±0.06 | +0.62 | -0.25 ±0.06 | +0.91 ±0.04 | 74% / 78% | 384k |
+| [Blood for Blood](../cards/blood-for-blood.md) | card | +0.54 ±0.07 | +0.71 | -0.17 ±0.08 | +0.81 ±0.04 | 76% / 77% | 292k |
+| [Offering](../cards/offering.md) | card | +0.38 ±0.05 | +0.52 | -0.13 ±0.05 | +0.96 ±0.05 | 76% / 77% | 490k |
+| [Fusion Hammer](fusion-hammer.md) | relic | -0.07 ±0.15 | +0.61 | -0.68 ±0.15 | +0.79 ±0.04 | 66% / 77% | 63k |
+| [Sozu](sozu.md) | relic | +0.31 ±0.28 | +0.93 | -0.62 ±0.28 | +0.76 ±0.04 | 69% / 77% | 27k |
+| [Dream Catcher](dream-catcher.md) | relic | +0.30 ±0.13 | +0.85 | -0.55 ±0.14 | +0.79 ±0.04 | 75% / 77% | 105k |
+| [Cursed Key](cursed-key.md) | relic | +0.20 ±0.18 | +0.75 | -0.55 ±0.18 | +0.78 ±0.04 | 67% / 77% | 53k |
+| [Philosopher's Stone](philosopher-s-stone.md) | relic | +0.21 ±0.20 | +0.66 | -0.45 ±0.20 | +0.77 ±0.04 | 67% / 77% | 37k |
+| [Regal Pillow](regal-pillow.md) | relic | +0.64 ±0.16 | +1.02 | -0.38 ±0.16 | +0.76 ±0.04 | 75% / 77% | 88k |
 
 </details>
 
@@ -82,22 +82,22 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.55 | +0.31 | +0.24 | +0.63 | 370k |
-| [Barricade](../cards/barricade.md) | +0.13 | -0.06 | +0.20 | -0.13 | 191k |
-| [Burning Pact](../cards/burning-pact.md) | +0.30 | +0.16 | +0.13 | +0.33 | 374k |
-| [Searing Blow](../cards/searing-blow.md) | +0.06 | -0.06 | +0.11 | -0.12 | 263k |
-| [Reckless Charge](../cards/reckless-charge.md) | +0.12 | +0.02 | +0.11 | +0.03 | 298k |
-| [Clash](../cards/clash.md) | +0.04 | -0.05 | +0.09 | -0.12 | 707k |
-| [Heavy Blade](../cards/heavy-blade.md) | +0.04 | -0.05 | +0.09 | -0.10 | 715k |
-| [Body Slam](../cards/body-slam.md) | +0.10 | +0.01 | +0.09 | +0.01 | 806k |
-| [Battle Trance](../cards/battle-trance.md) | +0.13 | +0.43 | -0.30 | +0.89 | 348k |
-| [Shockwave](../cards/shockwave.md) | +0.15 | +0.44 | -0.29 | +0.91 | 369k |
-| [Fiend Fire](../cards/fiend-fire.md) | -0.26 | -0.03 | -0.24 | -0.05 | 183k |
-| [Offering](../cards/offering.md) | +0.35 | +0.58 | -0.23 | +1.17 | 218k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.05 | +0.12 | -0.16 | +0.25 | 866k |
-| [Feed](../cards/feed.md) | +0.05 | +0.21 | -0.16 | +0.42 | 199k |
-| [Metallicize](../cards/metallicize.md) | -0.19 | -0.05 | -0.15 | -0.10 | 294k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.14 | +0.01 | -0.14 | +0.01 | 955k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.55 ±0.05 | +0.31 | +0.24 ±0.05 | +0.63 ±0.02 | 370k |
+| [Barricade](../cards/barricade.md) | +0.13 ±0.06 | -0.06 | +0.20 ±0.07 | -0.13 ±0.03 | 191k |
+| [Burning Pact](../cards/burning-pact.md) | +0.30 ±0.05 | +0.16 | +0.13 ±0.05 | +0.33 ±0.02 | 374k |
+| [Searing Blow](../cards/searing-blow.md) | +0.06 ±0.05 | -0.06 | +0.11 ±0.06 | -0.12 ±0.03 | 263k |
+| [Reckless Charge](../cards/reckless-charge.md) | +0.12 ±0.05 | +0.02 | +0.11 ±0.05 | +0.03 ±0.02 | 298k |
+| [Clash](../cards/clash.md) | +0.04 ±0.03 | -0.05 | +0.09 ±0.03 | -0.12 ±0.02 | 707k |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.04 ±0.03 | -0.05 | +0.09 ±0.03 | -0.10 ±0.02 | 715k |
+| [Body Slam](../cards/body-slam.md) | +0.10 ±0.03 | +0.01 | +0.09 ±0.03 | +0.01 ±0.01 | 806k |
+| [Battle Trance](../cards/battle-trance.md) | +0.13 ±0.05 | +0.43 | -0.30 ±0.05 | +0.89 ±0.02 | 348k |
+| [Shockwave](../cards/shockwave.md) | +0.15 ±0.05 | +0.44 | -0.29 ±0.05 | +0.91 ±0.02 | 369k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.26 ±0.07 | -0.03 | -0.24 ±0.07 | -0.05 ±0.03 | 183k |
+| [Offering](../cards/offering.md) | +0.35 ±0.06 | +0.58 | -0.23 ±0.06 | +1.17 ±0.02 | 218k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.05 ±0.03 | +0.12 | -0.16 ±0.03 | +0.25 ±0.01 | 866k |
+| [Feed](../cards/feed.md) | +0.05 ±0.06 | +0.21 | -0.16 ±0.07 | +0.42 ±0.02 | 199k |
+| [Metallicize](../cards/metallicize.md) | -0.19 ±0.05 | -0.05 | -0.15 ±0.05 | -0.10 ±0.02 | 294k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.14 ±0.03 | +0.01 | -0.14 ±0.03 | +0.01 ±0.01 | 955k |
 
 </details>
 
@@ -105,7 +105,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/coffee-dripper-bosses.svg)
 
@@ -114,14 +114,14 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | +2.7 | -0.08 | 75% | 221k |
-| Act 2: The Champ | +1.7 | (+0.00) | 75% | 222k |
-| Act 2: The Collector | +3.0 | -0.07 | 75% | 221k |
-| Act 3: Awakened One | +1.2 | +0.12 | 77% | 892k |
-| Act 3: Time Eater | +0.8 | +0.08 | 77% | 891k |
-| Act 3: Donu and Deca | +0.7 | +0.07 | 77% | 891k |
-| Act 4: Shield and Spear | +1.1 | +0.03 | 77% | 1.3M |
-| Act 4: The Heart | +1.7 | +0.44 | 77% | 1.3M |
+| Act 2: Bronze Automaton | +2.7 ±0.1 | -0.08 ±0.06 | 75% | 221k |
+| Act 2: The Champ | +1.7 ±0.1 | (+0.00 ±0.04) | 75% | 222k |
+| Act 2: The Collector | +3.0 ±0.1 | -0.07 ±0.07 | 75% | 221k |
+| Act 3: Awakened One | +1.2 ±0.0 | +0.12 ±0.02 | 77% | 892k |
+| Act 3: Time Eater | +0.8 ±0.0 | +0.08 ±0.02 | 77% | 891k |
+| Act 3: Donu and Deca | +0.7 ±0.0 | +0.07 ±0.01 | 77% | 891k |
+| Act 4: Shield and Spear | +1.1 ±0.0 | +0.03 ±0.01 | 77% | 1.3M |
+| Act 4: The Heart | +1.7 ±0.1 | +0.44 ±0.03 | 77% | 1.3M |
 
 </details>
 

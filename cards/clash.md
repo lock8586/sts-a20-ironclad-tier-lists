@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.11 | 0% | 7.3M |
-| Act 1 | D | -0.29 | 0% | 2.8M |
-| Act 2 | C | -0.06 | 0% | 2.0M |
-| Act 3 | B | +0.04 | 0% | 2.3M |
-| Act 4 | C | (-0.02) | 0% | 194k |
-| Shop (all acts) | Skip | (-0.03) | 0% bought | 1.9M |
+| All | C | -0.11 ±0.01 | 0% | 7.3M |
+| Act 1 | D | -0.29 ±0.03 | 0% | 2.8M |
+| Act 2 | C | -0.06 ±0.03 | 0% | 2.0M |
+| Act 3 | B | +0.04 ±0.02 | 0% | 2.3M |
+| Act 4 | C | (-0.02 ±0.06) | 0% | 194k |
+| Shop (all acts) | Skip | (-0.03 ±0.03) | 0% bought | 1.9M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.36 | 1% | 1.6M |
-| 15-19 | -0.16 | 0% | 1.7M |
-| 20-24 | (-0.02) | 0% | 1.7M |
-| 25-29 | (+0.02) | 0% | 1.4M |
-| 30 or more | (+0.02) | 0% | 980k |
+| 14 cards or fewer | -0.36 ±0.04 | 1% | 1.6M |
+| 15-19 | -0.16 ±0.04 | 0% | 1.7M |
+| 20-24 | (-0.02 ±0.03) | 0% | 1.7M |
+| 25-29 | (+0.02 ±0.02) | 0% | 1.4M |
+| 30 or more | (+0.02 ±0.03) | 0% | 980k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.45 | 0% | 360k |
-| 50-74% | -0.23 | 0% | 1.2M |
-| 75% or more | -0.07 | 0% | 5.7M |
+| under 50% | -0.45 ±0.11 | 0% | 360k |
+| 50-74% | -0.23 ±0.05 | 0% | 1.2M |
+| 75% or more | -0.07 ±0.01 | 0% | 5.7M |
 
 </details>
 
@@ -65,8 +65,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.11 | 0% | 7.2M |
-| Second copy | (-0.07) | 0% | 66k |
+| First copy | -0.11 ±0.01 | 0% | 7.2M |
+| Second copy | (-0.07 ±0.19) | 0% | 66k |
 
 </details>
 
@@ -77,8 +77,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.15 | 0% | 6.0M |
-| Upgraded | +0.13 | 0% | 1.2M |
+| Plain | -0.15 ±0.02 | 0% | 6.0M |
+| Upgraded | +0.13 ±0.03 | 0% | 1.2M |
 
 </details>
 
@@ -95,18 +95,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Limit Break](limit-break.md) | card | +0.06 | -0.08 | +0.14 | -0.11 | 0% / 0% | 294k |
-| [Havoc](havoc.md) | card | +0.04 | -0.10 | +0.14 | -0.13 | 0% / 0% | 1.1M |
-| [Shrug It Off](shrug-it-off.md) | card | -0.01 | -0.12 | +0.11 | -0.20 | 0% / 0% | 3.8M |
-| [Immolate](immolate.md) | card | +0.01 | -0.10 | +0.11 | -0.11 | 0% / 0% | 578k |
-| [Fiend Fire](fiend-fire.md) | card | +0.01 | -0.09 | +0.10 | -0.12 | 0% / 0% | 1.1M |
-| [Dropkick](dropkick.md) | card | +0.01 | -0.09 | +0.10 | -0.11 | 0% / 0% | 696k |
-| Sozu | relic | +0.13 | -0.09 | +0.22 | -0.11 | 0% / 0% | 242k |
-| Philosopher's Stone | relic | +0.06 | -0.08 | +0.14 | -0.11 | 0% / 0% | 306k |
-| The Boot | relic | +0.03 | -0.10 | +0.14 | -0.11 | 0% / 0% | 411k |
-| Cursed Key | relic | +0.05 | -0.08 | +0.13 | -0.11 | 0% / 0% | 432k |
-| Ancient Tea Set | relic | +0.04 | -0.09 | +0.13 | -0.11 | 0% / 0% | 450k |
-| Meal Ticket | relic | +0.03 | -0.10 | +0.13 | -0.11 | 0% / 0% | 412k |
+| [Limit Break](limit-break.md) | card | +0.06 ±0.06 | -0.08 | +0.14 ±0.07 | -0.11 ±0.02 | 0% / 0% | 294k |
+| [Havoc](havoc.md) | card | +0.04 ±0.03 | -0.10 | +0.14 ±0.04 | -0.13 ±0.02 | 0% / 0% | 1.1M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.01 ±0.02 | -0.12 | +0.11 ±0.02 | -0.20 ±0.02 | 0% / 0% | 3.8M |
+| [Immolate](immolate.md) | card | +0.01 ±0.05 | -0.10 | +0.11 ±0.05 | -0.11 ±0.02 | 0% / 0% | 578k |
+| [Fiend Fire](fiend-fire.md) | card | +0.01 ±0.03 | -0.09 | +0.10 ±0.04 | -0.12 ±0.02 | 0% / 0% | 1.1M |
+| [Dropkick](dropkick.md) | card | +0.01 ±0.04 | -0.09 | +0.10 ±0.05 | -0.11 ±0.02 | 0% / 0% | 696k |
+| Sozu | relic | +0.13 ±0.07 | -0.09 | +0.22 ±0.07 | -0.11 ±0.02 | 0% / 0% | 242k |
+| Philosopher's Stone | relic | +0.06 ±0.06 | -0.08 | +0.14 ±0.06 | -0.11 ±0.02 | 0% / 0% | 306k |
+| The Boot | relic | +0.03 ±0.06 | -0.10 | +0.14 ±0.06 | -0.11 ±0.02 | 0% / 0% | 411k |
+| Cursed Key | relic | +0.05 ±0.05 | -0.08 | +0.13 ±0.06 | -0.11 ±0.02 | 0% / 0% | 432k |
+| Ancient Tea Set | relic | +0.04 ±0.06 | -0.09 | +0.13 ±0.06 | -0.11 ±0.02 | 0% / 0% | 450k |
+| Meal Ticket | relic | +0.03 ±0.06 | -0.10 | +0.13 ±0.06 | -0.11 ±0.02 | 0% / 0% | 412k |
 
 </details>
 
@@ -118,7 +118,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/clash-bosses.svg)
 

@@ -18,12 +18,12 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | (+0.04) | 100% | 207k |
-| Elite or chest | Act 2 | C | (+0.04) | 100% | 207k |
+| Elite or chest | All | C | (+0.04 ±0.09) | 100% | 207k |
+| Elite or chest | Act 2 | C | (+0.04 ±0.09) | 100% | 207k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
 
@@ -34,8 +34,8 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 17-25 | +0.27 | 100% | 145k |
-| 26-33 | -0.45 | 100% | 62k |
+| 17-25 | +0.27 ±0.11 | 100% | 145k |
+| 26-33 | -0.45 ±0.13 | 100% | 62k |
 
 </details>
 
@@ -64,11 +64,11 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.60 | +0.31 | +0.29 | +0.62 | 78k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.10 | -0.05 | +0.15 | -0.10 | 150k |
-| [Battle Trance](../cards/battle-trance.md) | +0.15 | +0.41 | -0.26 | +0.83 | 73k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.15 | +0.00 | -0.16 | +0.00 | 199k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.05 | +0.11 | -0.15 | +0.23 | 179k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.60 ±0.10 | +0.31 | +0.29 ±0.10 | +0.62 ±0.02 | 78k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.10 ±0.07 | -0.05 | +0.15 ±0.07 | -0.10 ±0.02 | 150k |
+| [Battle Trance](../cards/battle-trance.md) | +0.15 ±0.10 | +0.41 | -0.26 ±0.10 | +0.83 ±0.02 | 73k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.15 ±0.06 | +0.00 | -0.16 ±0.06 | +0.00 ±0.01 | 199k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.05 ±0.07 | +0.11 | -0.15 ±0.07 | +0.23 ±0.01 | 179k |
 
 </details>
 
@@ -76,7 +76,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/enchiridion-bosses.svg)
 
@@ -85,14 +85,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | +1.8 | (+0.07) | 100% | 68k |
-| Act 2: The Champ | +1.4 | (+0.05) | 100% | 68k |
-| Act 2: The Collector | +2.2 | +0.14 | 100% | 68k |
-| Act 3: Awakened One | -0.4 | -0.05 | 100% | 135k |
-| Act 3: Time Eater | +0.6 | +0.07 | 100% | 135k |
-| Act 3: Donu and Deca | +0.3 | +0.03 | 100% | 135k |
-| Act 4: Shield and Spear | +0.6 | (+0.01) | 100% | 202k |
-| Act 4: The Heart | +1.5 | +0.21 | 100% | 202k |
+| Act 2: Bronze Automaton | +1.8 ±0.1 | (+0.07 ±0.07) | 100% | 68k |
+| Act 2: The Champ | +1.4 ±0.1 | (+0.05 ±0.05) | 100% | 68k |
+| Act 2: The Collector | +2.2 ±0.1 | +0.14 ±0.08 | 100% | 68k |
+| Act 3: Awakened One | -0.4 ±0.1 | -0.05 ±0.03 | 100% | 135k |
+| Act 3: Time Eater | +0.6 ±0.1 | +0.07 ±0.03 | 100% | 135k |
+| Act 3: Donu and Deca | +0.3 ±0.0 | +0.03 ±0.02 | 100% | 135k |
+| Act 4: Shield and Spear | +0.6 ±0.1 | (+0.01 ±0.01) | 100% | 202k |
+| Act 4: The Heart | +1.5 ±0.1 | +0.21 ±0.05 | 100% | 202k |
 
 </details>
 

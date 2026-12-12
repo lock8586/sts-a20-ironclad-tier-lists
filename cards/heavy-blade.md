@@ -17,12 +17,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.10 | 2% | 7.4M |
-| Act 1 | D | -0.26 | 0% | 2.8M |
-| Act 2 | C | -0.06 | 3% | 2.0M |
-| Act 3 | B | +0.04 | 2% | 2.4M |
-| Act 4 | C | -0.06 | 5% | 193k |
-| Shop (all acts) | Skip | (-0.03) | 0% bought | 1.9M |
+| All | C | -0.10 ±0.01 | 2% | 7.4M |
+| Act 1 | D | -0.26 ±0.03 | 0% | 2.8M |
+| Act 2 | C | -0.06 ±0.03 | 3% | 2.0M |
+| Act 3 | B | +0.04 ±0.02 | 2% | 2.4M |
+| Act 4 | C | -0.06 ±0.06 | 5% | 193k |
+| Shop (all acts) | Skip | (-0.03 ±0.03) | 0% bought | 1.9M |
 
 </details>
 
@@ -37,11 +37,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | -0.31 | 0% | 1.6M |
-| 15-19 | -0.17 | 1% | 1.7M |
-| 20-24 | -0.03 | 2% | 1.7M |
-| 25-29 | (+0.02) | 2% | 1.4M |
-| 30 or more | +0.03 | 3% | 997k |
+| 14 cards or fewer | -0.31 ±0.04 | 0% | 1.6M |
+| 15-19 | -0.17 ±0.04 | 1% | 1.7M |
+| 20-24 | -0.03 ±0.03 | 2% | 1.7M |
+| 25-29 | (+0.02 ±0.02) | 2% | 1.4M |
+| 30 or more | +0.03 ±0.03 | 3% | 997k |
 
 </details>
 
@@ -52,9 +52,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | -0.52 | 1% | 363k |
-| 50-74% | -0.19 | 1% | 1.2M |
-| 75% or more | -0.06 | 2% | 5.8M |
+| under 50% | -0.52 ±0.11 | 1% | 363k |
+| 50-74% | -0.19 ±0.05 | 1% | 1.2M |
+| 75% or more | -0.06 ±0.01 | 2% | 5.8M |
 
 </details>
 
@@ -65,9 +65,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | -0.10 | 1% | 7.2M |
-| Second copy | (-0.04) | 5% | 164k |
-| Third or later | -0.52 | 6% | 6,178 |
+| First copy | -0.10 ±0.01 | 1% | 7.2M |
+| Second copy | (-0.04 ±0.09) | 5% | 164k |
+| Third or later | -0.52 ±0.47 | 6% | 6,178 |
 
 </details>
 
@@ -78,8 +78,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | -0.13 | 1% | 6.1M |
-| Upgraded | +0.11 | 4% | 1.3M |
+| Plain | -0.13 ±0.02 | 1% | 6.1M |
+| Upgraded | +0.11 ±0.03 | 4% | 1.3M |
 
 </details>
 
@@ -96,18 +96,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Demon Form](demon-form.md) | card | +0.05 | -0.07 | +0.12 | -0.10 | 3% / 1% | 637k |
-| [Havoc](havoc.md) | card | +0.03 | -0.08 | +0.12 | -0.11 | 1% / 2% | 1.1M |
-| [Rage](rage.md) | card | +0.04 | -0.07 | +0.12 | -0.10 | 1% / 2% | 668k |
-| [Anger](anger.md) | card | +0.00 | -0.11 | +0.11 | -0.11 | 1% / 2% | 1.8M |
-| [Ghostly Armor](ghostly-armor.md) | card | +0.02 | -0.09 | +0.11 | -0.10 | 2% / 2% | 619k |
-| [Battle Trance](battle-trance.md) | card | +0.04 | -0.07 | +0.11 | -0.14 | 2% / 2% | 2.4M |
-| Tiny House | relic | +0.21 | -0.09 | +0.30 | -0.09 | 1% / 2% | 113k |
-| Dolly's Mirror | relic | +0.10 | -0.04 | +0.14 | -0.09 | 2% / 2% | 138k |
-| Maw Bank | relic | +0.05 | -0.08 | +0.13 | -0.10 | 2% / 2% | 466k |
-| Whetstone | relic | +0.05 | -0.07 | +0.13 | -0.10 | 2% / 2% | 451k |
-| Astrolabe | relic | +0.06 | -0.06 | +0.12 | -0.10 | 1% / 2% | 459k |
-| Cursed Key | relic | +0.04 | -0.07 | +0.11 | -0.10 | 1% / 2% | 436k |
+| [Demon Form](demon-form.md) | card | +0.05 ±0.04 | -0.07 | +0.12 ±0.04 | -0.10 ±0.02 | 3% / 1% | 637k |
+| [Havoc](havoc.md) | card | +0.03 ±0.03 | -0.08 | +0.12 ±0.04 | -0.11 ±0.02 | 1% / 2% | 1.1M |
+| [Rage](rage.md) | card | +0.04 ±0.04 | -0.07 | +0.12 ±0.04 | -0.10 ±0.02 | 1% / 2% | 668k |
+| [Anger](anger.md) | card | +0.00 ±0.03 | -0.11 | +0.11 ±0.03 | -0.11 ±0.02 | 1% / 2% | 1.8M |
+| [Ghostly Armor](ghostly-armor.md) | card | +0.02 ±0.05 | -0.09 | +0.11 ±0.05 | -0.10 ±0.02 | 2% / 2% | 619k |
+| [Battle Trance](battle-trance.md) | card | +0.04 ±0.02 | -0.07 | +0.11 ±0.02 | -0.14 ±0.02 | 2% / 2% | 2.4M |
+| Tiny House | relic | +0.21 ±0.12 | -0.09 | +0.30 ±0.12 | -0.09 ±0.01 | 1% / 2% | 113k |
+| Dolly's Mirror | relic | +0.10 ±0.07 | -0.04 | +0.14 ±0.07 | -0.09 ±0.01 | 2% / 2% | 138k |
+| Maw Bank | relic | +0.05 ±0.05 | -0.08 | +0.13 ±0.05 | -0.10 ±0.02 | 2% / 2% | 466k |
+| Whetstone | relic | +0.05 ±0.05 | -0.07 | +0.13 ±0.05 | -0.10 ±0.02 | 2% / 2% | 451k |
+| Astrolabe | relic | +0.06 ±0.05 | -0.06 | +0.12 ±0.05 | -0.10 ±0.02 | 1% / 2% | 459k |
+| Cursed Key | relic | +0.04 ±0.05 | -0.07 | +0.11 ±0.06 | -0.10 ±0.02 | 1% / 2% | 436k |
 
 </details>
 
@@ -119,7 +119,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/heavy-blade-bosses.svg)
 

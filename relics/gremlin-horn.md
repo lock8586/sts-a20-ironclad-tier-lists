@@ -20,16 +20,16 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | -0.11 | 90% | 702k |
-| Elite or chest | Act 1 | C | (+0.01) | 100% | 214k |
-| Elite or chest | Act 2 | C | (+0.05) | 96% | 197k |
-| Elite or chest | Act 3 | D | -0.28 | 79% | 203k |
-| Elite or chest | Act 4 | F | -0.37 | 79% | 88k |
-| Shop | All | – | (-0.02) | 1% | 635k |
+| Elite or chest | All | C | -0.11 ±0.04 | 90% | 702k |
+| Elite or chest | Act 1 | C | (+0.01 ±0.10) | 100% | 214k |
+| Elite or chest | Act 2 | C | (+0.05 ±0.08) | 96% | 197k |
+| Elite or chest | Act 3 | D | -0.28 ±0.07 | 79% | 203k |
+| Elite or chest | Act 4 | F | -0.37 ±0.08 | 79% | 88k |
+| Shop | All | – | (-0.02 ±0.05) | 1% | 635k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
 
@@ -40,12 +40,12 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 1-8 | (-0.04) | 100% | 58k |
-| 9-16 | (+0.03) | 100% | 151k |
-| 17-25 | (-0.01) | 100% | 56k |
-| 26-33 | (+0.09) | 95% | 140k |
-| 34-42 | -0.26 | 96% | 70k |
-| 43-60 | -0.32 | 74% | 226k |
+| 1-8 | (-0.04 ±0.19) | 100% | 58k |
+| 9-16 | (+0.03 ±0.12) | 100% | 151k |
+| 17-25 | (-0.01 ±0.17) | 100% | 56k |
+| 26-33 | (+0.09 ±0.10) | 95% | 140k |
+| 34-42 | -0.26 ±0.12 | 96% | 70k |
+| 43-60 | -0.32 ±0.06 | 74% | 226k |
 
 </details>
 
@@ -56,10 +56,10 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
-| under 150 | (+0.04) | 0% | 140k |
-| 150-224 | (-0.04) | 0% | 157k |
-| 225-299 | (-0.05) | 0% | 144k |
-| 300 or more | (-0.03) | 2% | 193k |
+| under 150 | (+0.04 ±0.12) | 0% | 140k |
+| 150-224 | (-0.04 ±0.09) | 0% | 157k |
+| 225-299 | (-0.05 ±0.09) | 0% | 144k |
+| 300 or more | (-0.03 ±0.07) | 2% | 193k |
 
 </details>
 
@@ -84,15 +84,15 @@ No card or relic passes the bar.
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Havoc](../cards/havoc.md) | card | -0.32 | -0.08 | -0.23 | -0.10 | 87% / 91% | 125k |
-| [Reaper](../cards/reaper.md) | card | -0.26 | -0.04 | -0.22 | -0.09 | 85% / 92% | 194k |
-| [Battle Trance](../cards/battle-trance.md) | card | -0.24 | -0.04 | -0.20 | -0.07 | 87% / 92% | 271k |
-| [Offering](../cards/offering.md) | card | -0.22 | -0.04 | -0.18 | -0.10 | 84% / 93% | 223k |
-| [Burning Pact](../cards/burning-pact.md) | card | -0.23 | -0.05 | -0.18 | -0.09 | 85% / 93% | 232k |
-| [Corruption](../cards/corruption.md) | card | -0.22 | -0.06 | -0.17 | -0.11 | 86% / 92% | 171k |
-| [Eternal Feather](eternal-feather.md) | relic | -0.47 | -0.09 | -0.38 | -0.11 | 86% / 91% | 43k |
-| [Cursed Key](cursed-key.md) | relic | -0.44 | -0.10 | -0.35 | -0.12 | 80% / 91% | 46k |
-| [Blood Vial](blood-vial.md) | relic | -0.40 | -0.09 | -0.30 | -0.11 | 86% / 91% | 56k |
+| [Havoc](../cards/havoc.md) | card | -0.32 ±0.10 | -0.08 | -0.23 ±0.11 | -0.10 ±0.05 | 87% / 91% | 125k |
+| [Reaper](../cards/reaper.md) | card | -0.26 ±0.06 | -0.04 | -0.22 ±0.07 | -0.09 ±0.06 | 85% / 92% | 194k |
+| [Battle Trance](../cards/battle-trance.md) | card | -0.24 ±0.06 | -0.04 | -0.20 ±0.07 | -0.07 ±0.06 | 87% / 92% | 271k |
+| [Offering](../cards/offering.md) | card | -0.22 ±0.06 | -0.04 | -0.18 ±0.06 | -0.10 ±0.06 | 84% / 93% | 223k |
+| [Burning Pact](../cards/burning-pact.md) | card | -0.23 ±0.06 | -0.05 | -0.18 ±0.07 | -0.09 ±0.06 | 85% / 93% | 232k |
+| [Corruption](../cards/corruption.md) | card | -0.22 ±0.07 | -0.06 | -0.17 ±0.08 | -0.11 ±0.05 | 86% / 92% | 171k |
+| [Eternal Feather](eternal-feather.md) | relic | -0.47 ±0.16 | -0.09 | -0.38 ±0.16 | -0.11 ±0.05 | 86% / 91% | 43k |
+| [Cursed Key](cursed-key.md) | relic | -0.44 ±0.16 | -0.10 | -0.35 ±0.16 | -0.12 ±0.05 | 80% / 91% | 46k |
+| [Blood Vial](blood-vial.md) | relic | -0.40 ±0.14 | -0.09 | -0.30 ±0.15 | -0.11 ±0.05 | 86% / 91% | 56k |
 
 </details>
 
@@ -107,17 +107,17 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +0.62 | +0.42 | +0.20 | +0.62 | 210k |
-| [Feel No Pain](../cards/feel-no-pain.md) | +0.72 | +0.57 | +0.16 | +0.83 | 217k |
-| [Clothesline](../cards/clothesline.md) | +0.01 | -0.13 | +0.13 | -0.19 | 409k |
-| [Battle Trance](../cards/battle-trance.md) | +0.14 | +0.57 | -0.43 | +0.86 | 197k |
-| [Shockwave](../cards/shockwave.md) | +0.22 | +0.59 | -0.36 | +0.87 | 210k |
-| [Offering](../cards/offering.md) | +0.65 | +0.90 | -0.25 | +1.13 | 190k |
-| [Fiend Fire](../cards/fiend-fire.md) | -0.27 | -0.04 | -0.23 | -0.05 | 165k |
-| [Reaper](../cards/reaper.md) | +0.34 | +0.54 | -0.20 | +0.69 | 184k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.03 | +0.16 | -0.18 | +0.24 | 485k |
-| [Feed](../cards/feed.md) | +0.14 | +0.32 | -0.18 | +0.41 | 178k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 | +0.01 | -0.17 | +0.01 | 541k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.62 ±0.07 | +0.42 | +0.20 ±0.07 | +0.62 ±0.02 | 210k |
+| [Feel No Pain](../cards/feel-no-pain.md) | +0.72 ±0.07 | +0.57 | +0.16 ±0.07 | +0.83 ±0.02 | 217k |
+| [Clothesline](../cards/clothesline.md) | +0.01 ±0.05 | -0.13 | +0.13 ±0.05 | -0.19 ±0.02 | 409k |
+| [Battle Trance](../cards/battle-trance.md) | +0.14 ±0.07 | +0.57 | -0.43 ±0.07 | +0.86 ±0.02 | 197k |
+| [Shockwave](../cards/shockwave.md) | +0.22 ±0.07 | +0.59 | -0.36 ±0.07 | +0.87 ±0.02 | 210k |
+| [Offering](../cards/offering.md) | +0.65 ±0.08 | +0.90 | -0.25 ±0.08 | +1.13 ±0.02 | 190k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.27 ±0.09 | -0.04 | -0.23 ±0.09 | -0.05 ±0.03 | 165k |
+| [Reaper](../cards/reaper.md) | +0.34 ±0.08 | +0.54 | -0.20 ±0.09 | +0.69 ±0.02 | 184k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.03 ±0.05 | +0.16 | -0.18 ±0.05 | +0.24 ±0.01 | 485k |
+| [Feed](../cards/feed.md) | +0.14 ±0.09 | +0.32 | -0.18 ±0.09 | +0.41 ±0.02 | 178k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.05 | +0.01 | -0.17 ±0.05 | +0.01 ±0.01 | 541k |
 
 </details>
 
@@ -125,7 +125,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/gremlin-horn-bosses.svg)
 
@@ -134,17 +134,17 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | +0.5 | +0.08 | 100% | 70k |
-| Act 1: The Guardian | -1.6 | -0.12 | 100% | 68k |
-| Act 1: Hexaghost | -1.6 | -0.37 | 100% | 70k |
-| Act 2: Bronze Automaton | +1.8 | +0.29 | 98% | 134k |
-| Act 2: The Champ | -0.7 | -0.09 | 98% | 133k |
-| Act 2: The Collector | +2.0 | +0.38 | 99% | 133k |
-| Act 3: Awakened One | +0.8 | +0.04 | 92% | 402k |
-| Act 3: Time Eater | -0.5 | -0.03 | 92% | 402k |
-| Act 3: Donu and Deca | -0.3 | (-0.01) | 92% | 402k |
-| Act 4: Shield and Spear | -0.5 | -0.02 | 92% | 612k |
-| Act 4: The Heart | -1.0 | -0.30 | 90% | 687k |
+| Act 1: Slime Boss | +0.5 ±0.1 | +0.08 ±0.06 | 100% | 70k |
+| Act 1: The Guardian | -1.6 ±0.1 | -0.12 ±0.05 | 100% | 68k |
+| Act 1: Hexaghost | -1.6 ±0.1 | -0.37 ±0.09 | 100% | 70k |
+| Act 2: Bronze Automaton | +1.8 ±0.1 | +0.29 ±0.05 | 98% | 134k |
+| Act 2: The Champ | -0.7 ±0.1 | -0.09 ±0.04 | 98% | 133k |
+| Act 2: The Collector | +2.0 ±0.1 | +0.38 ±0.06 | 99% | 133k |
+| Act 3: Awakened One | +0.8 ±0.0 | +0.04 ±0.02 | 92% | 402k |
+| Act 3: Time Eater | -0.5 ±0.0 | -0.03 ±0.02 | 92% | 402k |
+| Act 3: Donu and Deca | -0.3 ±0.0 | (-0.01 ±0.01) | 92% | 402k |
+| Act 4: Shield and Spear | -0.5 ±0.0 | -0.02 ±0.01 | 92% | 612k |
+| Act 4: The Heart | -1.0 ±0.1 | -0.30 ±0.03 | 90% | 687k |
 
 </details>
 

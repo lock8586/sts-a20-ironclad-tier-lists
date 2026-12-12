@@ -18,12 +18,12 @@
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | D | -0.89 | 10% | 670k |
-| Boss relic | Act 1 | D | -0.89 | 10% | 670k |
+| Boss relic | All | D | -0.89 ±0.06 | 10% | 670k |
+| Boss relic | Act 1 | D | -0.89 ±0.06 | 10% | 670k |
 
 </details>
 
-Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. ± = 2 standard errors. (Brackets) = cannot be told from zero.
 
 ## Synergies and anti-synergies
 
@@ -50,14 +50,14 @@ The other direction: what being offered a card is worth to runs holding this rel
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +2.27 | +1.18 | +1.09 | +0.61 | 35k |
-| [Thunderclap](../cards/thunderclap.md) | +0.20 | -0.26 | +0.47 | -0.14 | 63k |
-| [Battle Trance](../cards/battle-trance.md) | +0.37 | +1.56 | -1.19 | +0.82 | 33k |
-| [Shockwave](../cards/shockwave.md) | +0.59 | +1.61 | -1.02 | +0.84 | 35k |
-| [Offering](../cards/offering.md) | +1.42 | +2.28 | -0.86 | +1.10 | 24k |
-| [Reaper](../cards/reaper.md) | +0.56 | +1.37 | -0.81 | +0.66 | 23k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.18 | +0.42 | -0.60 | +0.23 | 78k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.47 | +0.01 | -0.48 | +0.01 | 90k |
+| [Dark Embrace](../cards/dark-embrace.md) | +2.27 ±0.28 | +1.18 | +1.09 ±0.29 | +0.61 ±0.02 | 35k |
+| [Thunderclap](../cards/thunderclap.md) | +0.20 ±0.21 | -0.26 | +0.47 ±0.21 | -0.14 ±0.01 | 63k |
+| [Battle Trance](../cards/battle-trance.md) | +0.37 ±0.29 | +1.56 | -1.19 ±0.29 | +0.82 ±0.02 | 33k |
+| [Shockwave](../cards/shockwave.md) | +0.59 ±0.28 | +1.61 | -1.02 ±0.29 | +0.84 ±0.02 | 35k |
+| [Offering](../cards/offering.md) | +1.42 ±0.36 | +2.28 | -0.86 ±0.36 | +1.10 ±0.02 | 24k |
+| [Reaper](../cards/reaper.md) | +0.56 ±0.37 | +1.37 | -0.81 ±0.37 | +0.66 ±0.02 | 23k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.18 ±0.20 | +0.42 | -0.60 ±0.20 | +0.23 ±0.01 | 78k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.47 ±0.18 | +0.01 | -0.48 ±0.18 | +0.01 ±0.01 | 90k |
 
 </details>
 
@@ -65,7 +65,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/ectoplasm-bosses.svg)
 
@@ -74,14 +74,14 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 2: Bronze Automaton | -4.9 | -1.30 | 10% | 220k |
-| Act 2: The Champ | -3.1 | -0.62 | 10% | 220k |
-| Act 2: The Collector | -6.5 | -1.91 | 10% | 220k |
-| Act 3: Awakened One | -2.9 | -0.59 | 10% | 433k |
-| Act 3: Time Eater | -4.0 | -0.76 | 10% | 434k |
-| Act 3: Donu and Deca | -1.5 | -0.48 | 10% | 434k |
-| Act 4: Shield and Spear | -6.7 | -0.49 | 10% | 646k |
-| Act 4: The Heart | -11.0 | -4.85 | 10% | 645k |
+| Act 2: Bronze Automaton | -4.9 ±0.7 | -1.30 ±0.43 | 10% | 220k |
+| Act 2: The Champ | -3.1 ±0.5 | -0.62 ±0.32 | 10% | 220k |
+| Act 2: The Collector | -6.5 ±0.7 | -1.91 ±0.49 | 10% | 220k |
+| Act 3: Awakened One | -2.9 ±0.4 | -0.59 ±0.18 | 10% | 433k |
+| Act 3: Time Eater | -4.0 ±0.4 | -0.76 ±0.19 | 10% | 434k |
+| Act 3: Donu and Deca | -1.5 ±0.3 | -0.48 ±0.14 | 10% | 434k |
+| Act 4: Shield and Spear | -6.7 ±0.3 | -0.49 ±0.08 | 10% | 646k |
+| Act 4: The Heart | -11.0 ±0.6 | -4.85 ±0.32 | 10% | 645k |
 
 </details>
 

@@ -19,12 +19,12 @@
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +0.83 | 88% | 3.8M |
-| Act 1 | S | +1.07 | 84% | 1.3M |
-| Act 2 | S | +0.87 | 89% | 1.2M |
-| Act 3 | S | +0.53 | 89% | 1.2M |
-| Act 4 | S | +0.78 | 90% | 136k |
-| Shop (all acts) | S | +0.60 | 74% bought | 2.8M |
+| All | S | +0.83 ±0.02 | 88% | 3.8M |
+| Act 1 | S | +1.07 ±0.04 | 84% | 1.3M |
+| Act 2 | S | +0.87 ±0.03 | 89% | 1.2M |
+| Act 3 | S | +0.53 ±0.03 | 89% | 1.2M |
+| Act 4 | S | +0.78 ±0.07 | 90% | 136k |
+| Shop (all acts) | S | +0.60 ±0.02 | 74% bought | 2.8M |
 
 </details>
 
@@ -39,11 +39,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| 14 cards or fewer | +1.16 | 84% | 652k |
-| 15-19 | +1.00 | 86% | 901k |
-| 20-24 | +0.82 | 89% | 960k |
-| 25-29 | +0.59 | 90% | 783k |
-| 30 or more | +0.45 | 89% | 509k |
+| 14 cards or fewer | +1.16 ±0.06 | 84% | 652k |
+| 15-19 | +1.00 ±0.05 | 86% | 901k |
+| 20-24 | +0.82 ±0.04 | 89% | 960k |
+| 25-29 | +0.59 ±0.03 | 90% | 783k |
+| 30 or more | +0.45 ±0.03 | 89% | 509k |
 
 </details>
 
@@ -54,9 +54,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| under 50% | +2.19 | 82% | 197k |
-| 50-74% | +1.41 | 85% | 638k |
-| 75% or more | +0.61 | 88% | 3.0M |
+| under 50% | +2.19 ±0.15 | 82% | 197k |
+| 50-74% | +1.41 ±0.06 | 85% | 638k |
+| 75% or more | +0.61 ±0.02 | 88% | 3.0M |
 
 </details>
 
@@ -67,9 +67,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | +1.23 | 91% | 2.3M |
-| Second copy | +0.35 | 85% | 1.1M |
-| Third or later | +0.07 | 74% | 457k |
+| First copy | +1.23 ±0.03 | 91% | 2.3M |
+| Second copy | +0.35 ±0.03 | 85% | 1.1M |
+| Third or later | +0.07 ±0.03 | 74% | 457k |
 
 </details>
 
@@ -80,8 +80,8 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | +0.80 | 86% | 3.1M |
-| Upgraded | +0.91 | 94% | 677k |
+| Plain | +0.80 ±0.02 | 86% | 3.1M |
+| Upgraded | +0.91 ±0.04 | 94% | 677k |
 
 </details>
 
@@ -98,18 +98,18 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Corruption](corruption.md) | card | +0.73 | +0.44 | +0.28 | +0.86 | 91% / 87% | 856k |
-| [Sever Soul](sever-soul.md) | card | +0.89 | +0.64 | +0.26 | +0.81 | 91% / 87% | 453k |
-| [Fiend Fire](fiend-fire.md) | card | +0.85 | +0.63 | +0.22 | +0.81 | 91% / 87% | 597k |
-| [Infernal Blade](infernal-blade.md) | card | +0.91 | +0.72 | +0.18 | +0.81 | 90% / 87% | 430k |
-| [Burning Pact](burning-pact.md) | card | +0.64 | +0.46 | +0.18 | +0.89 | 90% / 86% | 1.1M |
-| [Pummel](pummel.md) | card | +0.96 | +0.78 | +0.18 | +0.81 | 89% / 87% | 240k |
-| Velvet Choker | relic | +1.63 | +1.16 | +0.47 | +0.81 | 91% / 88% | 68k |
-| Medical Kit | relic | +0.90 | +0.53 | +0.37 | +0.82 | 91% / 88% | 54k |
-| Frozen Egg | relic | +0.85 | +0.56 | +0.30 | +0.82 | 92% / 87% | 212k |
-| Bird-Faced Urn | relic | +0.72 | +0.46 | +0.26 | +0.83 | 92% / 87% | 120k |
-| Mummified Hand | relic | +0.64 | +0.42 | +0.22 | +0.83 | 93% / 87% | 235k |
-| Calipers | relic | +0.72 | +0.52 | +0.20 | +0.82 | 90% / 88% | 116k |
+| [Corruption](corruption.md) | card | +0.73 ±0.03 | +0.44 | +0.28 ±0.03 | +0.86 ±0.02 | 91% / 87% | 856k |
+| [Sever Soul](sever-soul.md) | card | +0.89 ±0.05 | +0.64 | +0.26 ±0.05 | +0.81 ±0.02 | 91% / 87% | 453k |
+| [Fiend Fire](fiend-fire.md) | card | +0.85 ±0.05 | +0.63 | +0.22 ±0.05 | +0.81 ±0.02 | 91% / 87% | 597k |
+| [Infernal Blade](infernal-blade.md) | card | +0.91 ±0.06 | +0.72 | +0.18 ±0.06 | +0.81 ±0.02 | 90% / 87% | 430k |
+| [Burning Pact](burning-pact.md) | card | +0.64 ±0.03 | +0.46 | +0.18 ±0.03 | +0.89 ±0.03 | 90% / 86% | 1.1M |
+| [Pummel](pummel.md) | card | +0.96 ±0.08 | +0.78 | +0.18 ±0.08 | +0.81 ±0.02 | 89% / 87% | 240k |
+| Velvet Choker | relic | +1.63 ±0.18 | +1.16 | +0.47 ±0.18 | +0.81 ±0.02 | 91% / 88% | 68k |
+| Medical Kit | relic | +0.90 ±0.13 | +0.53 | +0.37 ±0.14 | +0.82 ±0.02 | 91% / 88% | 54k |
+| Frozen Egg | relic | +0.85 ±0.07 | +0.56 | +0.30 ±0.07 | +0.82 ±0.02 | 92% / 87% | 212k |
+| Bird-Faced Urn | relic | +0.72 ±0.08 | +0.46 | +0.26 ±0.09 | +0.83 ±0.02 | 92% / 87% | 120k |
+| Mummified Hand | relic | +0.64 ±0.06 | +0.42 | +0.22 ±0.06 | +0.83 ±0.02 | 93% / 87% | 235k |
+| Calipers | relic | +0.72 ±0.09 | +0.52 | +0.20 ±0.09 | +0.82 ±0.02 | 90% / 88% | 116k |
 
 </details>
 
@@ -122,7 +122,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| The Abacus | relic | +0.27 | +0.43 | -0.16 | +0.85 | 87% / 88% | 194k |
+| The Abacus | relic | +0.27 ±0.06 | +0.43 | -0.16 ±0.06 | +0.85 ±0.02 | 87% / 88% | 194k |
 
 </details>
 
@@ -130,7 +130,7 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 ## Against the bosses
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
 ![Against the bosses](charts/feel-no-pain-bosses.svg)
 
@@ -139,17 +139,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | (+0.0) | +0.22 | 89% | 430k |
-| Act 1: The Guardian | -0.2 | +0.07 | 86% | 420k |
-| Act 1: Hexaghost | -0.6 | -0.12 | 78% | 432k |
-| Act 2: Bronze Automaton | +1.3 | +0.21 | 89% | 387k |
-| Act 2: The Champ | +0.8 | +0.13 | 89% | 386k |
-| Act 2: The Collector | +1.0 | +0.24 | 89% | 386k |
-| Act 3: Awakened One | -0.4 | (-0.01) | 89% | 810k |
-| Act 3: Time Eater | +1.1 | +0.11 | 89% | 808k |
-| Act 3: Donu and Deca | +0.4 | +0.06 | 89% | 807k |
-| Act 4: Shield and Spear | +0.2 | +0.01 | 88% | 3.6M |
-| Act 4: The Heart | +2.9 | +0.48 | 88% | 3.6M |
+| Act 1: Slime Boss | (+0.0 ±0.1) | +0.22 ±0.03 | 89% | 430k |
+| Act 1: The Guardian | -0.2 ±0.0 | +0.07 ±0.03 | 86% | 420k |
+| Act 1: Hexaghost | -0.6 ±0.1 | -0.12 ±0.05 | 78% | 432k |
+| Act 2: Bronze Automaton | +1.3 ±0.1 | +0.21 ±0.03 | 89% | 387k |
+| Act 2: The Champ | +0.8 ±0.0 | +0.13 ±0.02 | 89% | 386k |
+| Act 2: The Collector | +1.0 ±0.1 | +0.24 ±0.04 | 89% | 386k |
+| Act 3: Awakened One | -0.4 ±0.0 | (-0.01 ±0.01) | 89% | 810k |
+| Act 3: Time Eater | +1.1 ±0.0 | +0.11 ±0.01 | 89% | 808k |
+| Act 3: Donu and Deca | +0.4 ±0.0 | +0.06 ±0.01 | 89% | 807k |
+| Act 4: Shield and Spear | +0.2 ±0.0 | +0.01 ±0.00 | 88% | 3.6M |
+| Act 4: The Heart | +2.9 ±0.0 | +0.48 ±0.01 | 88% | 3.6M |
 
 </details>
 
