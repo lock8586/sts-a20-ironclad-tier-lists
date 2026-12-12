@@ -13,6 +13,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `events.py` | event images |
 | `pairs.py` | card pair image |
 | `combo_lists.py`, `combo_images.py` | card + relic and relic + relic pair scores and images |
+| `index_potions.py` | which potions each run held, was given and used (three more tables) |
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
@@ -74,6 +75,16 @@ python build_offers.py tiers --out work --source reward --kind card --act 2
 ## 5. Card guides
 
 After `merge` (with `copies`):
+
+The card guides also need to know which potions each run held. That is a second replay of every part, about as slow as
+step 3. It writes to its own folder; move the three tables next to the others:
+
+```
+python -I index_all.py --script index_potions.py --data data --out index_potions --workers 3
+mv index_potions/potions_held index_potions/potion_drops index_potions/potion_use_detail index/
+```
+
+Then:
 
 ```
 python extract.py --index index --db work/offers.duckdb --out work/guides --workers 2

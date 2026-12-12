@@ -2,7 +2,7 @@
 worker):
 
   syn    per reward-screen stratum: offers / Heart wins / takes of card X, split by what the run already HELD (Y = a card,
-         relic or potion; potions from index/potions_held, scripts/sts_data/index_potions.py). The offer of X is random whatever the run holds, so 'X among holders of Y' is still a random comparison.
+         relic or potion; potions from index/potions_held, index_potions.py). The offer of X is random whatever the run holds, so 'X among holders of Y' is still a random comparison.
   boss   per act boss: HP lost and deaths in that boss fight, for runs offered X earlier vs offered something else
          (which boss a run meets is random too)
   events per event: cards it added, removed, transformed or upgraded, and how often the run held the card at the time

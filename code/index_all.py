@@ -34,6 +34,7 @@ def main() -> int:
     ap.add_argument("--threads", type=int, default=1, help="replay threads per part")
     ap.add_argument("--min-mem-gb", type=float, default=5.0)
     ap.add_argument("--expect", type=int, default=500, help="parts in the collection (exit when all are done)")
+    ap.add_argument("--script", default="index_part.py", help="the per-part script to run, or index_potions.py")
     a = ap.parse_args()
     data, out = Path(a.data), Path(a.out)
     (out / "_done").mkdir(parents=True, exist_ok=True)
@@ -68,7 +69,7 @@ def main() -> int:
             while ready and len(running) < a.workers and mem_available_gb() > a.min_mem_gb:
                 p = ready.pop(0)
                 logf = (out / "_logs" / f"{p}.log").open("w")
-                proc = subprocess.Popen([sys.executable, "-I", str(HERE / "index_part.py"), "--part", str(data / p),
+                proc = subprocess.Popen([sys.executable, "-I", str(HERE / a.script), "--part", str(data / p),
                                          "--out", str(out), "--threads", str(a.threads)], stdout=logf, stderr=subprocess.STDOUT)
                 running[p] = (proc, time.time())
                 time.sleep(20)  # (let its memory settle before judging room for the next)
