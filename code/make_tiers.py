@@ -19,7 +19,7 @@ LISTS = [("cards", "Card rewards", "reward", "card", (0, 1, 2, 3, 4)),
          ("boss-relics", "Boss relics", "boss", "relic", (0, 1, 2)),  # (no relic choice after the last boss)
          ("relic-drops", "Elite and chest relics", "drop", "relic", (0, 1, 2, 3, 4)),
          ("shop-cards", "Shop cards", "shop", "card", (0, 1, 2, 3, 4)),
-         ("shop-relics", "Shop-only relics", "shop", "relic", (0, 1, 2, 3, 4)),
+         ("shop-only-relics", "Shop-only relics", "shop", "relic", (0, 1, 2, 3, 4)),
          ("shop-potions", "Shop potions", "shop", "potion", (0, 1, 2, 3, 4))]
 
 
@@ -83,7 +83,7 @@ if __name__ == "__main__":
     shop_only = {r[0] for r in con.execute("SELECT DISTINCT item FROM relic_offers WHERE tier = 'shop'").fetchall()}
     for name, title, source, kind, acts in LISTS:
         for act in acts:
-            offer_list(con, a, name, title, source, kind, act, only=shop_only if name == "shop-relics" else None)
+            offer_list(con, a, name, title, source, kind, act, only=shop_only if name == "shop-only-relics" else None)
     for act in range(5):
         offer_list(con, a, "colorless", "Colorless cards (shop)", "shop", "card", act, only=COLORLESS)
     if con.execute("SELECT count(*) FROM duckdb_tables() WHERE table_name = 'copy_offers'").fetchone()[0]:
