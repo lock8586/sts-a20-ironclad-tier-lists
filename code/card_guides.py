@@ -398,7 +398,7 @@ def index_page(D: Data) -> str:
              "- It answers \"should I care that I am offered it?\". A card the AI rarely takes scores near the cost of a wasted "
              "offer, whether or not taking it would be bad.",
              "- **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.",
-             "- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../README.md).",
+             "- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).",
              "- Upgraded and plain copies count together unless a table says otherwise.", ""]
     names = D.work["cards"] + D.work["relics"]
     for t in TIER_ORDER:

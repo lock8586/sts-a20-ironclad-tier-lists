@@ -1,273 +1,31 @@
-# Slay the Spire tier lists from 5 million AI games (A20 Ironclad)
+# Slay the Spire A20 Ironclad: tier lists and guides from 5 million AI games
 
-Card, relic and potion tier lists for **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 games
-published by [StS-Apotheosis](https://sts-apotheosis.github.io/).
+For **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 games published by
+[StS-Apotheosis](https://sts-apotheosis.github.io/).
 
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
 
-## Card guides
+## [Tier Lists](tier-lists/README.md)
 
-**[How to value each Ironclad card](cards/README.md)**: one page per card with its tier, when the AI takes it, what it
-works with and against, how it does against each boss, and which events touch it.
+Card, relic and potion tier lists, by act: card rewards, relics, shops, colorless cards, copies and card pairs.
+
+## [Card Guides](cards/README.md)
+
+One page per card with its tier, when the AI takes it, what it works with and against, how it does against each boss,
+and which events touch it.
+
+## [Relic Guides (coming soon)](relics/README.md)
+
+How to value each relic.
+
+## [Potion Guides (coming soon)](potions/README.md)
+
+How to value each potion.
 
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.
-
-The game's random numbers decide what you are offered, not the player. So for each item X, compare the Heart-kill rate
-of **runs that were offered X** with runs **offered something else in the same spot**. That is close to a randomised
-experiment, and it needs no model, only counting.
-
-- **+1.00** means one more Heart kill per 100 runs that were *offered* it. **0** is an average offer.
-- **taken / bought %** is how often the AI picked it when it was offered.
-- "The same spot" means: card rewards, same act, floor, room type, number of choices, HP band and deck-size band; boss,
-  elite and chest relics, same floor and room; shops, same floor and gold band.
-- Relics never repeat, so a relic is compared only among runs that could still be offered it.
-- Tiers (S to F) are relative within one image. Do not compare tier letters across images; compare the numbers.
-- Upgraded and plain cards are counted together.
-
-## Read this before arguing with a placement
-
-- **This is "should I care that I'm offered it?"**, not "how strong is it in hand". It mixes how often the item is worth
-  taking with how much it helps when taken.
-- **Rarely taken items sink toward the cost of a wasted offer slot.** Their order among themselves means little, and it
-  does not tell you how bad taking one would be.
-- **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
-  and per-act lists are noisier than all-acts lists.
-- **Shop relics bought less than 10% of the time get no tier.**
-- Each list only compares items within its own source. Event and Neow items are not covered.
-
-## Card rewards
-
-Cards offered after a fight.
-
-![Card rewards, all acts](images/cards-all.jpg)
-
-<details><summary>Card rewards: Act 1</summary>
-
-![Card rewards, act 1](images/cards-act1.jpg)
-
-</details>
-
-<details><summary>Card rewards: Act 2</summary>
-
-![Card rewards, act 2](images/cards-act2.jpg)
-
-</details>
-
-<details><summary>Card rewards: Act 3</summary>
-
-![Card rewards, act 3](images/cards-act3.jpg)
-
-</details>
-
-<details><summary>Card rewards: Act 4</summary>
-
-![Card rewards, act 4](images/cards-act4.jpg)
-
-</details>
-
-## Elite and chest relics
-
-![Elite and chest relics, all acts](images/relic-drops-all.jpg)
-
-<details><summary>Elite and chest relics: Act 1</summary>
-
-![Elite and chest relics, act 1](images/relic-drops-act1.jpg)
-
-</details>
-
-<details><summary>Elite and chest relics: Act 2</summary>
-
-![Elite and chest relics, act 2](images/relic-drops-act2.jpg)
-
-</details>
-
-<details><summary>Elite and chest relics: Act 3</summary>
-
-![Elite and chest relics, act 3](images/relic-drops-act3.jpg)
-
-</details>
-
-<details><summary>Elite and chest relics: Act 4</summary>
-
-![Elite and chest relics, act 4](images/relic-drops-act4.jpg)
-
-</details>
-
-## Boss relics
-
-![Boss relics, all acts](images/boss-relics-all.jpg)
-
-<details><summary>Boss relics: Act 1</summary>
-
-![Boss relics, act 1](images/boss-relics-act1.jpg)
-
-</details>
-
-<details><summary>Boss relics: Act 2</summary>
-
-![Boss relics, act 2](images/boss-relics-act2.jpg)
-
-</details>
-
-## Shop cards
-
-Ironclad cards bought in shops (colorless cards have their own lists below). Cards bought under 10% of the time are in **Skip**: that is about paying gold for them, not about taking them as a free reward. There is no Situational row here: in half of the card types the AI buys every card at least now and then, so there is nothing sound to compare "one purchase" with.
-
-![Shop cards, all acts](images/shop-cards-all.jpg)
-
-<details><summary>Shop cards: Act 1</summary>
-
-![Shop cards, act 1](images/shop-cards-act1.jpg)
-
-</details>
-
-<details><summary>Shop cards: Act 2</summary>
-
-![Shop cards, act 2](images/shop-cards-act2.jpg)
-
-</details>
-
-<details><summary>Shop cards: Act 3</summary>
-
-![Shop cards, act 3](images/shop-cards-act3.jpg)
-
-</details>
-
-<details><summary>Shop cards: Act 4</summary>
-
-![Shop cards, act 4](images/shop-cards-act4.jpg)
-
-</details>
-
-## Shop potions
-
-![Shop potions, all acts](images/shop-potions-all.jpg)
-
-<details><summary>Shop potions: Act 1</summary>
-
-![Shop potions, act 1](images/shop-potions-act1.jpg)
-
-</details>
-
-<details><summary>Shop potions: Act 2</summary>
-
-![Shop potions, act 2](images/shop-potions-act2.jpg)
-
-</details>
-
-<details><summary>Shop potions: Act 3</summary>
-
-![Shop potions, act 3](images/shop-potions-act3.jpg)
-
-</details>
-
-<details><summary>Shop potions: Act 4</summary>
-
-![Shop potions, act 4](images/shop-potions-act4.jpg)
-
-</details>
-
-## Shop-only relics
-
-The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](METHOD.md#shop-only-relics-and-colorless-cards-the-situational-and-skip-rows)); that is not the same as "always buy". **Skip** ones the AI almost never buys; that is its judgment, not a measured result.
-
-![Shop-only relics, all acts](images/shop-only-relics-all.jpg)
-
-<details><summary>Shop-only relics: Act 1</summary>
-
-![Shop-only relics, act 1](images/shop-only-relics-act1.jpg)
-
-</details>
-
-<details><summary>Shop-only relics: Act 2</summary>
-
-![Shop-only relics, act 2](images/shop-only-relics-act2.jpg)
-
-</details>
-
-<details><summary>Shop-only relics: Act 3</summary>
-
-![Shop-only relics, act 3](images/shop-only-relics-act3.jpg)
-
-</details>
-
-<details><summary>Shop-only relics: Act 4</summary>
-
-![Shop-only relics, act 4](images/shop-only-relics-act4.jpg)
-
-</details>
-
-## Colorless cards
-
-The colorless cards from the shop, ranked among themselves. Most are bought so rarely that they get no tier: they are **Situational** (rarely bought, but clearly add wins when the AI does buy them) or **Skip** (the AI almost never buys them).
-
-![Colorless cards, all acts](images/colorless-all.jpg)
-
-<details><summary>Colorless cards: Act 1</summary>
-
-![Colorless cards, act 1](images/colorless-act1.jpg)
-
-</details>
-
-<details><summary>Colorless cards: Act 2</summary>
-
-![Colorless cards, act 2](images/colorless-act2.jpg)
-
-</details>
-
-<details><summary>Colorless cards: Act 3</summary>
-
-![Colorless cards, act 3](images/colorless-act3.jpg)
-
-</details>
-
-<details><summary>Colorless cards: Act 4</summary>
-
-![Colorless cards, act 4](images/colorless-act4.jpg)
-
-</details>
-
-## How many copies of a card?
-
-Among runs already holding 0, 1, or 2 or more copies of a card, being offered one more compared with not being offered it (card rewards). The row says how many copies are clearly better than an average offer. A minus on a later copy does not mean that taking it loses games.
-
-![Copies, all acts](images/copies-all.jpg)
-
-<details><summary>Copies: Act 1</summary>
-
-![Copies, act 1](images/copies-act1.jpg)
-
-</details>
-
-<details><summary>Copies: Act 2</summary>
-
-![Copies, act 2](images/copies-act2.jpg)
-
-</details>
-
-<details><summary>Copies: Act 3</summary>
-
-![Copies, act 3](images/copies-act3.jpg)
-
-</details>
-
-<details><summary>Copies: Act 4</summary>
-
-![Copies, act 4](images/copies-act4.jpg)
-
-</details>
-
-## Card pairs
-
-A different question from the lists above: how much do two cards add **together**, beyond what each does alone? It is
-built from the same random offers (one card offered after the other), then scaled to "per run that takes both". Only
-cards taken at least 40% of the time, and only pairs that are clearly non-zero and agree between two halves of the
-games. The matching is coarser than above (act and room only), so treat these as leads.
-
-![Card pairs](images/pairs-card-card.jpg)
 
 ## Credit
 

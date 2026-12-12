@@ -7,7 +7,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - **Wins per 100** = extra Heart kills per 100 runs that were *offered* the card, against runs offered something else in the same spot. Offers are random, so this is close to an experiment. [Method](../METHOD.md).
 - It answers "should I care that I am offered it?". A card the AI rarely takes scores near the cost of a wasted offer, whether or not taking it would be bad.
 - **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.
-- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../README.md).
+- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).
 - Upgraded and plain copies count together unless a table says otherwise.
 
 ## Tier S
