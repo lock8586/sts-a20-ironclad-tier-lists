@@ -253,15 +253,7 @@ games. The matching is coarser than above (act and room only), so treat these as
 
 ## Neow
 
-The starting bonus. Each image has its own baseline. [One page per bonus](../neow/README.md).
-
-![Neow: card options](../images/neow-card.jpg)
-
-![Neow: small gifts](../images/neow-small.jpg)
-
-![Neow: bonuses with a drawback](../images/neow-trade.jpg)
-
-![Neow: drawbacks](../images/neow-drawback.jpg)
+The starting bonus. [One page per bonus](../neow/README.md).
 
 ![Neow: every bonus and drawback pair](../images/neow-pair.jpg)
 
