@@ -194,14 +194,15 @@ def bosses(acts: list[tuple]) -> str:
 def scatter(name: str, points: list[tuple], verb: str, named: bool) -> str:
     """points: (name, take %, value, sure, tooltip, href). All dots first, then names on top of them, so no dot can
     cover a name. Value rises with take rate, which leaves the top left and bottom right empty: the names go there."""
-    height, x0, x1, y0, y1 = 520, 58, W - 24, 462, 70
+    height, x0, x1, y0, y1 = 500, 78, W - 24, 442, 50
     lo = min(0.0, *(p[2] for p in points))
     hi = max(0.0, *(p[2] for p in points))
     pad = (hi - lo) * .05
     lo, hi = lo - pad, hi + pad
     X = lambda t: x0 + t / 100 * (x1 - x0)
     Y = lambda v: y0 - (v - lo) / (hi - lo) * (y0 - y1)
-    body = [text(16, 24, name, "head"), text(16, 46, "Up: extra wins per 100 runs", "dim small"),
+    body = [text(16, 24, name, "head"),
+            f'<text class="dim small" text-anchor="middle" transform="translate(22 {(y0 + y1) / 2:.0f}) rotate(-90)">Extra wins per 100 runs</text>',
             text((x0 + x1) / 2, y0 + 42, f"How often the AI {verb} it", "dim small", "middle")]
     for t in (0, 25, 50, 75, 100):
         body.append(f'<line class="rule" x1="{X(t):.1f}" x2="{X(t):.1f}" y1="{y1}" y2="{y0}"/>'
