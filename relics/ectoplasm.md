@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/ectoplasm.html)** · hover for exact numbers, sortable tables
+
 **Tier D** boss relic, ranked 22 of 22. Being offered it is worth -0.89 Heart wins per 100 runs (worse than an average offer). The AI takes it 10% of the time.
 
 - **Cards that gain once you have it:** Dark Embrace, Thunderclap.

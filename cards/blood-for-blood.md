@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/blood-for-blood.html)** · hover for exact numbers, sortable tables
+
 **Tier B** card reward, ranked 19 of 72. Being offered it is worth +0.06 Heart wins per 100 runs (better than an average offer). The AI takes it 42% of the time.
 
 - **Timing:** picked most in Act 1 (59%), least in Act 3 (24%).

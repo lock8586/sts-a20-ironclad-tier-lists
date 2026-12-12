@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/twin-strike.html)** · hover for exact numbers, sortable tables
+
 **Tier D** card reward, ranked 44 of 72. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it only 7% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
 - **Pairs well with:** Philosopher's Stone, Eternal Feather, Warcry, Brutality.

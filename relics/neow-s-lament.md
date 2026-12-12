@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/neow-s-lament.html)** · hover for exact numbers, sortable tables
+
 Only comes from events. It is never offered at random the way reward, boss and shop relics are, so there is no rating, tier or pick rate that could be measured fairly.
 
 ## Events

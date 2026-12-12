@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/horn-cleat.html)** · hover for exact numbers, sortable tables
+
 **Tier S** elite / chest relic, ranked 9 of 96. Being offered it is worth +1.09 Heart wins per 100 runs (better than an average offer). The AI takes it 95% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+2.29), least in Act 4 (+0.16).

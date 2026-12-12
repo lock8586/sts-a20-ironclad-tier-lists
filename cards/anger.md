@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/anger.html)** · hover for exact numbers, sortable tables
+
 **Tier C** card reward, ranked 25 of 72. Being offered it makes no measurable difference. The AI takes it 19% of the time.
 
 - **Timing:** picked most in Act 1 (43%), least in Act 3 (1%).

@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/bottled-lightning.html)** · hover for exact numbers, sortable tables
+
 **Tier D** elite / chest relic, ranked 82 of 96. Being offered it is worth -0.65 Heart wins per 100 runs (worse than an average offer). The AI takes it 79% of the time.
 
 - **Timing:** worth most when offered in Act 3 (+0.00), least in Act 1 (-1.83).

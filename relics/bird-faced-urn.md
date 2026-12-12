@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/bird-faced-urn.html)** · hover for exact numbers, sortable tables
+
 **Tier B** elite / chest relic, ranked 28 of 96. Being offered it is worth +0.33 Heart wins per 100 runs (better than an average offer). The AI takes it 97% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+0.65), least in Act 4 (+0.03).

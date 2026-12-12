@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/pandora-s-box.html)** · hover for exact numbers, sortable tables
+
 **Tier S** boss relic, ranked 2 of 22. Being offered it is worth +1.44 Heart wins per 100 runs (better than an average offer). The AI takes it 67% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+2.42), least in Act 2 (+0.46).

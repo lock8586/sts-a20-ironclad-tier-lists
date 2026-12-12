@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/reaper.html)** · hover for exact numbers, sortable tables
+
 **Tier S** card reward, ranked 5 of 72. Being offered it is worth +0.68 Heart wins per 100 runs (better than an average offer). The AI takes it 70% of the time.
 
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.

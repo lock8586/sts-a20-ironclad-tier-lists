@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/sling-of-courage.html)** · hover for exact numbers, sortable tables
+
 **Skip** shop-only relic: the AI buys it only 3% of the time, so it gets no tier letter. Being offered it is worth -0.17 Heart wins per 100 runs (worse than an average offer).
 
 

@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/blue-candle.html)** · hover for exact numbers, sortable tables
+
 **Tier F** elite / chest relic, ranked 89 of 96. Being offered it is worth -0.89 Heart wins per 100 runs (worse than an average offer). The AI takes it 57% of the time.
 
 - **Timing:** worth most when offered in Act 4 (-0.19), least in Act 1 (-2.01).

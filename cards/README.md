@@ -2,6 +2,8 @@
 
 [Main page](../README.md)
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/README.html)** · hover for exact numbers, sortable tables
+
 How to value each card, from 5,000,000 games played by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
 
 ## How to read a guide

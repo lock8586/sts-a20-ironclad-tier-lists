@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/bash.html)** · hover for exact numbers, sortable tables
+
 A starting card. It is never offered as a reward, so it has no tier, pick rate, synergy or boss numbers. What matters is when to upgrade or get rid of it.
 
 ## Events

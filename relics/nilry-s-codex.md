@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/nilry-s-codex.html)** · hover for exact numbers, sortable tables
+
 **Tier S** elite / chest relic, ranked 8 of 96. Being offered it is worth +1.12 Heart wins per 100 runs (better than an average offer). The AI takes it 100% of the time.
 
 - **Better if you already have:** Feel No Pain.

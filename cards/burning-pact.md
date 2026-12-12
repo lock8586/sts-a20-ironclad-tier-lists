@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/burning-pact.html)** · hover for exact numbers, sortable tables
+
 **Tier A** card reward, ranked 10 of 72. Being offered it is worth +0.35 Heart wins per 100 runs (better than an average offer). The AI takes it 74% of the time.
 
 - **Timing:** picked most in Act 2 (82%), least in Act 1 (65%).

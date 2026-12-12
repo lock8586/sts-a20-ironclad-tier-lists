@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/body-slam.html)** · hover for exact numbers, sortable tables
+
 **Tier C** card reward, ranked 24 of 72. Being offered it makes no measurable difference. The AI takes it 34% of the time.
 
 - **Timing:** picked most in Act 2 (46%), least in Act 1 (21%).

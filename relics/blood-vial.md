@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/blood-vial.html)** · hover for exact numbers, sortable tables
+
 **Tier D** elite / chest relic, ranked 72 of 96. Being offered it is worth -0.43 Heart wins per 100 runs (worse than an average offer). The AI takes it 82% of the time.
 
 - **Timing:** worth most when offered in Act 3 (-0.19), least in Act 1 (-0.79).

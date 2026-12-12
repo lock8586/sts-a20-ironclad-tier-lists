@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/mummified-hand.html)** · hover for exact numbers, sortable tables
+
 **Tier A** elite / chest relic, ranked 17 of 96. Being offered it is worth +0.69 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+1.10), least in Act 4 (+0.22).

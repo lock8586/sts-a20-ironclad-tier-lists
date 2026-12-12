@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/medical-kit.html)** · hover for exact numbers, sortable tables
+
 **Tier B** shop-only relic, ranked 5 of 17. Being offered it is worth +0.05 Heart wins per 100 runs (better than an average offer). The AI buys it 23% of the time.
 
 - **Timing:** worth most when offered in Act 3 (+0.21), least in Act 1 (-0.18).

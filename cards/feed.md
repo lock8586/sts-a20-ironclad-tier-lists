@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/feed.html)** · hover for exact numbers, sortable tables
+
 **Tier A** card reward, ranked 9 of 72. Being offered it is worth +0.38 Heart wins per 100 runs (better than an average offer). The AI takes it 69% of the time.
 
 - **Timing:** picked most in Act 1 (77%), least in Act 3 (50%).

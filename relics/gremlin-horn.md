@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/gremlin-horn.html)** · hover for exact numbers, sortable tables
+
 **Tier C** elite / chest relic, ranked 52 of 96. Being offered it is worth -0.11 Heart wins per 100 runs (worse than an average offer). The AI takes it 90% of the time.
 
 - **Timing:** worth most when offered in Act 2 (+0.05), least in Act 4 (-0.37).

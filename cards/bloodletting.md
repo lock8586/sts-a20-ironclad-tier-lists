@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/bloodletting.html)** · hover for exact numbers, sortable tables
+
 **Tier B** card reward, ranked 16 of 72. Being offered it is worth +0.09 Heart wins per 100 runs (better than an average offer). The AI takes it 46% of the time.
 
 - **Timing:** picked most in Act 2 (55%), least in Act 1 (33%).

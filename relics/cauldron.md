@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/cauldron.html)** · hover for exact numbers, sortable tables
+
 **Situational** shop-only relic: the AI buys it only 4% of the time, so it gets no tier letter. Being offered it is worth -0.11 Heart wins per 100 runs (worse than an average offer). When the AI does buy it, it clearly pays off: about +1.2 wins per 100 purchases compared with an empty shop slot.
 
 

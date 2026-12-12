@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/calipers.html)** · hover for exact numbers, sortable tables
+
 **Tier B** elite / chest relic, ranked 35 of 96. Being offered it is worth +0.17 Heart wins per 100 runs (better than an average offer). The AI takes it 97% of the time.
 
 - **Timing:** worth most when offered in Act 2 (+0.40), least in Act 1 (-0.21).

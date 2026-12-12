@@ -2,6 +2,8 @@
 
 [All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/relics/brimstone.html)** · hover for exact numbers, sortable tables
+
 **Situational** shop-only relic: the AI buys it only 6% of the time, so it gets no tier letter. Being offered it makes no measurable difference. When the AI does buy it, it clearly pays off: about +2.5 wins per 100 purchases compared with an empty shop slot.
 
 - **Worth less if you already have:** Shrug It Off, Pommel Strike.

@@ -2,6 +2,8 @@
 
 [All card guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/feel-no-pain.html)** · hover for exact numbers, sortable tables
+
 **Tier S** card reward, ranked 4 of 72. Being offered it is worth +0.83 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
 
 - **Copies:** a second copy still helps.
