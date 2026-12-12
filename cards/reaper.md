@@ -7,19 +7,19 @@
 **Tier S** card reward, ranked 5 of 72. Being offered it is worth +0.68 Heart wins per 100 runs (better than an average offer). The AI takes it 70% of the time.
 
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Demon Form, Necronomicon, Spot Weakness, Limit Break.
-- **Loses value with:** Ectoplasm, Philosopher's Stone, Barricade, Body Slam.
+- **Pairs well with:** [Demon Form](demon-form.md), [Necronomicon](../relics/necronomicon.md), [Spot Weakness](spot-weakness.md), [Limit Break](limit-break.md).
+- **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Philosopher's Stone](../relics/philosopher-s-stone.md), [Barricade](barricade.md), [Body Slam](body-slam.md).
 
 ## By act
 
 ![By act](charts/reaper-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +0.68 ±0.02 | 70% | 2.9M |
+| All acts | S | +0.68 ±0.02 | 70% | 2.9M |
 | Act 1 | S | +1.00 ±0.04 | 75% | 1.3M |
 | Act 2 | S | +0.51 ±0.03 | 67% | 1.2M |
 | Act 3 | S | +0.23 ±0.05 | 66% | 329k |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reaper-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reaper-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reaper-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reaper-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,14 +87,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/reaper-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,9 +109,9 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Limit Break](limit-break.md) | card | +0.85 ±0.11 | +0.56 | +0.30 ±0.11 | +0.66 ±0.02 | 74% / 70% | 104k |
 | [Inflame](inflame.md) | card | +0.85 ±0.05 | +0.58 | +0.27 ±0.06 | +0.62 ±0.03 | 73% / 69% | 546k |
 | [Shockwave](shockwave.md) | card | +0.52 ±0.03 | +0.40 | +0.12 ±0.04 | +0.75 ±0.03 | 71% / 69% | 1.1M |
-| Necronomicon | relic | +1.13 ±0.21 | +0.70 | +0.43 ±0.21 | +0.66 ±0.02 | 78% / 70% | 37k |
-| Runic Cube | relic | +0.57 ±0.07 | +0.34 | +0.23 ±0.07 | +0.67 ±0.02 | 73% / 70% | 167k |
-| Self-Forming Clay | relic | +0.53 ±0.06 | +0.35 | +0.18 ±0.07 | +0.67 ±0.02 | 72% / 70% | 202k |
+| [Necronomicon](../relics/necronomicon.md) | relic | +1.13 ±0.21 | +0.70 | +0.43 ±0.21 | +0.66 ±0.02 | 78% / 70% | 37k |
+| [Runic Cube](../relics/runic-cube.md) | relic | +0.57 ±0.07 | +0.34 | +0.23 ±0.07 | +0.67 ±0.02 | 73% / 70% | 167k |
+| [Self-Forming Clay](../relics/self-forming-clay.md) | relic | +0.53 ±0.06 | +0.35 | +0.18 ±0.07 | +0.67 ±0.02 | 72% / 70% | 202k |
 
 </details>
 
@@ -114,7 +120,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/reaper-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -124,12 +130,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Fire Breathing](fire-breathing.md) | card | +0.39 ±0.06 | +0.60 | -0.21 ±0.06 | +0.71 ±0.03 | 63% / 71% | 433k |
 | [Juggernaut](juggernaut.md) | card | +0.34 ±0.09 | +0.54 | -0.20 ±0.09 | +0.68 ±0.02 | 63% / 70% | 170k |
 | [True Grit](true-grit.md) | card | +0.33 ±0.05 | +0.52 | -0.19 ±0.06 | +0.72 ±0.03 | 64% / 71% | 429k |
-| Ectoplasm | relic | +0.56 ±0.37 | +1.37 | -0.81 ±0.37 | +0.66 ±0.02 | 63% / 70% | 23k |
-| Philosopher's Stone | relic | +0.19 ±0.12 | +0.56 | -0.37 ±0.12 | +0.68 ±0.02 | 63% / 70% | 94k |
-| Sozu | relic | +0.36 ±0.15 | +0.68 | -0.33 ±0.15 | +0.67 ±0.02 | 62% / 70% | 72k |
-| Meat on the Bone | relic | +0.16 ±0.08 | +0.47 | -0.31 ±0.08 | +0.70 ±0.02 | 62% / 70% | 175k |
-| Eternal Feather | relic | +0.34 ±0.09 | +0.61 | -0.27 ±0.09 | +0.68 ±0.02 | 65% / 70% | 168k |
-| Fusion Hammer | relic | +0.25 ±0.08 | +0.51 | -0.25 ±0.08 | +0.69 ±0.02 | 63% / 70% | 170k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | +0.56 ±0.37 | +1.37 | -0.81 ±0.37 | +0.66 ±0.02 | 63% / 70% | 23k |
+| [Philosopher's Stone](../relics/philosopher-s-stone.md) | relic | +0.19 ±0.12 | +0.56 | -0.37 ±0.12 | +0.68 ±0.02 | 63% / 70% | 94k |
+| [Sozu](../relics/sozu.md) | relic | +0.36 ±0.15 | +0.68 | -0.33 ±0.15 | +0.67 ±0.02 | 62% / 70% | 72k |
+| [Meat on the Bone](../relics/meat-on-the-bone.md) | relic | +0.16 ±0.08 | +0.47 | -0.31 ±0.08 | +0.70 ±0.02 | 62% / 70% | 175k |
+| [Eternal Feather](../relics/eternal-feather.md) | relic | +0.34 ±0.09 | +0.61 | -0.27 ±0.09 | +0.68 ±0.02 | 65% / 70% | 168k |
+| [Fusion Hammer](../relics/fusion-hammer.md) | relic | +0.25 ±0.08 | +0.51 | -0.25 ±0.08 | +0.69 ±0.02 | 63% / 70% | 170k |
 
 </details>
 
@@ -142,7 +148,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/reaper-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -167,21 +173,21 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 59k | – | – | – | – | – |
-| Augmenter | 18k | – | 1 | – | 0 | 165k |
+| Augmenter | 18k | – | 1 | – | <1 | 165k |
 | Duplicator | 13k | – | – | – | – | 122k |
 | The Library | 11k | – | – | – | – | 166k |
-| Transmogrifier | 7,482 | – | 5 | – | 0 | 130k |
+| Transmogrifier | 7,482 | – | 5 | – | <1 | 130k |
 | Living Wall | 6,575 | – | – | – | – | 21k |
 | Designer In-Spire | 3,204 | 2 | – | 2,165 | 2 | 101k |
-| Falling | – | 5,333 | – | – | 1 | 560k |
+| Falling | – | 5,333 | – | – | <1 | 560k |
 | Shining Light | – | – | – | 2,053 | 10 | 20k |
-| We Meet Again! | – | 200 | – | – | 0 | 123k |
+| We Meet Again! | – | 200 | – | – | <1 | 123k |
 
 </details>
 
-Outside events: campfire upgrades 3,000 (0.1 per 100 runs that had it), shop removals 893 (0.0 per 100). n = 2.2M runs had it.
+Outside events: campfire upgrades 3,000 (0.1 per 100 runs that had it), shop removals 893 (<0.1 per 100). n = 2.2M runs had it.

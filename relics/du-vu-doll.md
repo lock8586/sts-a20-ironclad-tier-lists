@@ -7,24 +7,24 @@
 **Tier B** elite / chest relic, ranked 34 of 96. Being offered it is worth +0.19 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+1.24), least in Act 3 (-0.20).
-- **Worth less if you already have:** Philosopher's Stone, Snecko Eye, Demon Form, Shrug It Off.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Shrug It Off.
+- **Worth less if you already have:** [Philosopher's Stone](philosopher-s-stone.md), [Snecko Eye](snecko-eye.md), [Demon Form](../cards/demon-form.md), [Shrug It Off](../cards/shrug-it-off.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Shrug It Off](../cards/shrug-it-off.md).
 
 ## Rating
 
 ![Rating](charts/du-vu-doll-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | B | +0.19 ±0.05 | 94% | 401k |
+| Elite or chest | All acts | B | +0.19 ±0.05 | 94% | 401k |
 | Elite or chest | Act 1 | A | +1.24 ±0.15 | 100% | 94k |
 | Elite or chest | Act 2 | C | (-0.03 ±0.12) | 97% | 89k |
 | Elite or chest | Act 3 | D | -0.20 ±0.07 | 92% | 181k |
 | Elite or chest | Act 4 | D | -0.15 ±0.12 | 86% | 37k |
-| Shop | All | – | +0.09 ±0.06 | 1% | 350k |
+| Shop | All acts | – | +0.09 ±0.06 | 1% | 350k |
 
 </details>
 
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/du-vu-doll-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/du-vu-doll-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,7 +68,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -79,7 +85,7 @@ No card or relic passes the bar.
 ![Worse with](charts/du-vu-doll-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,14 +109,14 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/du-vu-doll-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Battle Trance](../cards/battle-trance.md) | +0.05 ±0.09 | +0.49 | -0.44 ±0.09 | +0.84 ±0.02 | 106k |
 | [Shockwave](../cards/shockwave.md) | +0.24 ±0.09 | +0.50 | -0.26 ±0.09 | +0.85 ±0.02 | 113k |
 | [Offering](../cards/offering.md) | +0.51 ±0.11 | +0.75 | -0.24 ±0.11 | +1.12 ±0.02 | 95k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.06 | +0.00 | -0.18 ±0.06 | +0.01 ±0.01 | 287k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.06 | 0.00 | -0.18 ±0.06 | +0.01 ±0.01 | 287k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 ±0.06 | +0.13 | -0.14 ±0.06 | +0.23 ±0.01 | 257k |
 
 </details>
@@ -124,7 +130,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/du-vu-doll-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -132,13 +138,13 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 1: The Guardian | +1.3 ±0.2 | +0.14 ±0.08 | 100% | 30k |
 | Act 1: Hexaghost | +1.0 ±0.2 | +0.43 ±0.13 | 100% | 30k |
 | Act 2: Bronze Automaton | (+0.1 ±0.1) | +0.13 ±0.07 | 99% | 59k |
-| Act 2: The Champ | (+0.0 ±0.1) | +0.06 ±0.06 | 98% | 59k |
+| Act 2: The Champ | (0.0 ±0.1) | +0.06 ±0.06 | 98% | 59k |
 | Act 2: The Collector | +0.3 ±0.1 | +0.22 ±0.08 | 99% | 59k |
 | Act 3: Awakened One | +0.2 ±0.0 | +0.06 ±0.02 | 95% | 240k |
-| Act 3: Time Eater | (+0.0 ±0.0) | (+0.02 ±0.02) | 95% | 240k |
+| Act 3: Time Eater | (0.0 ±0.0) | (+0.02 ±0.02) | 95% | 240k |
 | Act 3: Donu and Deca | -0.1 ±0.0 | (+0.01 ±0.02) | 95% | 240k |
-| Act 4: Shield and Spear | (-0.0 ±0.0) | (-0.00 ±0.01) | 95% | 358k |
-| Act 4: The Heart | (+0.0 ±0.1) | (-0.01 ±0.04) | 94% | 395k |
+| Act 4: Shield and Spear | (0.0 ±0.0) | (0.00 ±0.01) | 95% | 358k |
+| Act 4: The Heart | (0.0 ±0.1) | (-0.01 ±0.04) | 94% | 395k |
 
 </details>
 
@@ -147,7 +153,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

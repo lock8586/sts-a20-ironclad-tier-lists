@@ -7,21 +7,21 @@
 **Tier A** shop-only relic, ranked 4 of 17. Being offered it is worth +0.24 Heart wins per 100 runs (better than an average offer). The AI buys it 49% of the time.
 
 - **Timing:** worth most when offered in Act 2 (+0.33), least in Act 1 (+0.13).
-- **Better if you already have:** Peace Pipe, Snecko Eye, Bludgeon, Burning Pact.
-- **Worth less if you already have:** Power Through.
-- **Cards that gain once you have it:** Burning Pact, Dark Embrace.
-- **Cards that lose once you have it:** Shockwave, Battle Trance, Power Through, Fiend Fire.
+- **Better if you already have:** [Peace Pipe](peace-pipe.md), [Snecko Eye](snecko-eye.md), [Bludgeon](../cards/bludgeon.md), [Burning Pact](../cards/burning-pact.md).
+- **Worth less if you already have:** [Power Through](../cards/power-through.md).
+- **Cards that gain once you have it:** [Burning Pact](../cards/burning-pact.md), [Dark Embrace](../cards/dark-embrace.md).
+- **Cards that lose once you have it:** [Shockwave](../cards/shockwave.md), [Battle Trance](../cards/battle-trance.md), [Power Through](../cards/power-through.md), [Fiend Fire](../cards/fiend-fire.md).
 
 ## Rating
 
 ![Rating](charts/the-abacus-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|---:|---:|
-| Shop | All | A | +0.24 ±0.03 | 49% | 1.4M |
+| Shop | All acts | A | +0.24 ±0.03 | 49% | 1.4M |
 | Shop | Act 1 | B | +0.13 ±0.09 | 36% | 333k |
 | Shop | Act 2 | A | +0.33 ±0.06 | 54% | 438k |
 | Shop | Act 3 | S | +0.27 ±0.05 | 54% | 392k |
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/the-abacus-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/the-abacus-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,14 +69,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (shop offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/the-abacus-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -100,7 +106,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/the-abacus-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -115,7 +121,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/the-abacus-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -125,7 +131,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Battle Trance](../cards/battle-trance.md) | +0.19 ±0.07 | +0.43 | -0.24 ±0.07 | +0.85 ±0.02 | 174k |
 | [Power Through](../cards/power-through.md) | -0.13 ±0.07 | +0.08 | -0.21 ±0.07 | +0.16 ±0.02 | 146k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.23 ±0.09 | -0.04 | -0.19 ±0.09 | -0.06 ±0.03 | 127k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.04 | +0.00 | -0.18 ±0.04 | +0.01 ±0.01 | 463k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.04 | 0.00 | -0.18 ±0.04 | +0.01 ±0.01 | 463k |
 | [Feel No Pain](../cards/feel-no-pain.md) | +0.27 ±0.06 | +0.43 | -0.16 ±0.06 | +0.85 ±0.02 | 194k |
 | [Intimidate](../cards/intimidate.md) | -0.26 ±0.07 | -0.10 | -0.15 ±0.07 | -0.21 ±0.02 | 170k |
 | [Warcry](../cards/warcry.md) | -0.23 ±0.05 | -0.09 | -0.14 ±0.05 | -0.18 ±0.01 | 409k |
@@ -141,7 +147,7 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 ![Against the bosses](charts/the-abacus-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

@@ -7,18 +7,18 @@
 **Tier S** card reward, ranked 1 of 72. Being offered it is worth +1.11 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
 
 - **Copies:** a second copy still helps.
-- **Loses value with:** Velvet Choker, Snecko Eye, Heavy Blade, Immolate.
+- **Loses value with:** [Velvet Choker](../relics/velvet-choker.md), [Snecko Eye](../relics/snecko-eye.md), [Heavy Blade](heavy-blade.md), [Immolate](immolate.md).
 
 ## By act
 
 ![By act](charts/offering-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +1.11 ±0.02 | 88% | 3.0M |
+| All acts | S | +1.11 ±0.02 | 88% | 3.0M |
 | Act 1 | S | +1.91 ±0.04 | 92% | 1.3M |
 | Act 2 | S | +0.59 ±0.03 | 83% | 1.2M |
 | Act 3 | S | +0.24 ±0.05 | 91% | 340k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/offering-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/offering-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/offering-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/offering-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,7 +103,7 @@ No card or relic passes the bar.
 ![Worse with](charts/offering-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,12 +113,12 @@ No card or relic passes the bar.
 | [Brutality](brutality.md) | card | +0.53 ±0.06 | +0.84 | -0.31 ±0.07 | +1.16 ±0.02 | 86% / 88% | 282k |
 | [Flame Barrier](flame-barrier.md) | card | +0.78 ±0.06 | +1.07 | -0.29 ±0.07 | +1.15 ±0.02 | 84% / 88% | 396k |
 | [Corruption](corruption.md) | card | +0.42 ±0.04 | +0.70 | -0.28 ±0.04 | +1.28 ±0.03 | 83% / 89% | 587k |
-| Velvet Choker | relic | -0.36 ±0.23 | +1.68 | -2.03 ±0.23 | +1.13 ±0.02 | 66% / 88% | 44k |
-| Snecko Eye | relic | -0.18 ±0.08 | +0.70 | -0.88 ±0.08 | +1.17 ±0.02 | 64% / 89% | 142k |
-| Ectoplasm | relic | +1.42 ±0.36 | +2.28 | -0.86 ±0.36 | +1.10 ±0.02 | 89% / 88% | 24k |
-| Necronomicon | relic | +0.34 ±0.21 | +1.14 | -0.80 ±0.21 | +1.11 ±0.02 | 81% / 88% | 37k |
-| Cursed Key | relic | +0.51 ±0.10 | +1.00 | -0.49 ±0.10 | +1.13 ±0.02 | 87% / 88% | 141k |
-| Dolly's Mirror | relic | +0.15 ±0.13 | +0.53 | -0.38 ±0.13 | +1.12 ±0.02 | 78% / 88% | 47k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | -0.36 ±0.23 | +1.68 | -2.03 ±0.23 | +1.13 ±0.02 | 66% / 88% | 44k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | -0.18 ±0.08 | +0.70 | -0.88 ±0.08 | +1.17 ±0.02 | 64% / 89% | 142k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | +1.42 ±0.36 | +2.28 | -0.86 ±0.36 | +1.10 ±0.02 | 89% / 88% | 24k |
+| [Necronomicon](../relics/necronomicon.md) | relic | +0.34 ±0.21 | +1.14 | -0.80 ±0.21 | +1.11 ±0.02 | 81% / 88% | 37k |
+| [Cursed Key](../relics/cursed-key.md) | relic | +0.51 ±0.10 | +1.00 | -0.49 ±0.10 | +1.13 ±0.02 | 87% / 88% | 141k |
+| [Dolly's Mirror](../relics/dolly-s-mirror.md) | relic | +0.15 ±0.13 | +0.53 | -0.38 ±0.13 | +1.12 ±0.02 | 78% / 88% | 47k |
 
 </details>
 
@@ -125,17 +131,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/offering-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +2.1 ±0.1 | +0.26 ±0.05 | 99% | 124k |
-| Act 1: The Guardian | (-0.0 ±0.1) | +0.11 ±0.04 | 99% | 120k |
+| Act 1: The Guardian | (0.0 ±0.1) | +0.11 ±0.04 | 99% | 120k |
 | Act 1: Hexaghost | +1.8 ±0.1 | +0.66 ±0.07 | 99% | 124k |
 | Act 2: Bronze Automaton | +0.3 ±0.1 | +0.23 ±0.06 | 95% | 108k |
 | Act 2: The Champ | -0.8 ±0.1 | +0.08 ±0.04 | 94% | 107k |
 | Act 2: The Collector | +1.0 ±0.1 | +0.42 ±0.06 | 95% | 107k |
-| Act 3: Awakened One | (+0.0 ±0.1) | +0.03 ±0.02 | 91% | 227k |
+| Act 3: Awakened One | (0.0 ±0.1) | +0.03 ±0.02 | 91% | 227k |
 | Act 3: Time Eater | -0.5 ±0.1 | (-0.02 ±0.02) | 91% | 226k |
 | Act 3: Donu and Deca | -0.3 ±0.0 | (+0.01 ±0.02) | 91% | 225k |
 | Act 4: Shield and Spear | +0.6 ±0.0 | +0.04 ±0.00 | 88% | 2.8M |
@@ -150,7 +156,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -167,4 +173,4 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 </details>
 
-Outside events: campfire upgrades 1.3M (50.5 per 100 runs that had it), shop removals 4 (0.0 per 100). n = 2.5M runs had it.
+Outside events: campfire upgrades 1.3M (50.5 per 100 runs that had it), shop removals 4 (<0.1 per 100). n = 2.5M runs had it.

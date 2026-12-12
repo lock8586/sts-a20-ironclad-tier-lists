@@ -8,18 +8,18 @@
 
 - **Timing:** picked most in Act 2 (55%), least in Act 1 (33%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Runic Cube, Darkstone Periapt, Hemokinesis, Fiend Fire.
+- **Pairs well with:** [Runic Cube](../relics/runic-cube.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Hemokinesis](hemokinesis.md), [Fiend Fire](fiend-fire.md).
 
 ## By act
 
 ![By act](charts/bloodletting-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.09 ±0.02 | 46% | 3.2M |
+| All acts | B | +0.09 ±0.02 | 46% | 3.2M |
 | Act 1 | C | -0.13 ±0.04 | 33% | 1.2M |
 | Act 2 | A | +0.31 ±0.04 | 55% | 952k |
 | Act 3 | A | +0.11 ±0.03 | 51% | 1.0M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/bloodletting-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/bloodletting-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/bloodletting-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/bloodletting-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,29 +87,35 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/bloodletting-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Hemokinesis](hemokinesis.md) | card | +0.29 ±0.09 | +0.10 | +0.19 ±0.09 | +0.09 ±0.02 | 51% / 46% | 199k |
 | [Fiend Fire](fiend-fire.md) | card | +0.24 ±0.05 | +0.06 | +0.19 ±0.05 | +0.08 ±0.02 | 54% / 44% | 492k |
 | [Rupture](rupture.md) | card | +0.25 ±0.09 | +0.06 | +0.18 ±0.09 | +0.10 ±0.02 | 63% / 45% | 124k |
-| [Pommel Strike](pommel-strike.md) | card | +0.17 ±0.03 | -0.00 | +0.18 ±0.03 | -0.01 ±0.04 | 55% / 36% | 1.7M |
+| [Pommel Strike](pommel-strike.md) | card | +0.17 ±0.03 | 0.00 | +0.18 ±0.03 | -0.01 ±0.04 | 55% / 36% | 1.7M |
 | [Brutality](brutality.md) | card | +0.23 ±0.06 | +0.06 | +0.17 ±0.06 | +0.09 ±0.02 | 55% / 45% | 341k |
 | [Anger](anger.md) | card | +0.23 ±0.04 | +0.06 | +0.16 ±0.05 | +0.06 ±0.03 | 51% / 44% | 805k |
-| Runic Cube | relic | +0.52 ±0.05 | +0.03 | +0.49 ±0.05 | +0.05 ±0.02 | 85% / 42% | 301k |
-| Darkstone Periapt | relic | +0.38 ±0.13 | +0.10 | +0.28 ±0.13 | +0.09 ±0.02 | 52% / 46% | 99k |
-| Whetstone | relic | +0.27 ±0.08 | +0.07 | +0.20 ±0.08 | +0.09 ±0.02 | 53% / 46% | 207k |
-| Smiling Mask | relic | +0.27 ±0.08 | +0.07 | +0.20 ±0.08 | +0.09 ±0.02 | 52% / 46% | 214k |
-| Meal Ticket | relic | +0.27 ±0.08 | +0.08 | +0.19 ±0.09 | +0.09 ±0.02 | 52% / 46% | 193k |
-| Eternal Feather | relic | +0.26 ±0.08 | +0.07 | +0.19 ±0.09 | +0.09 ±0.02 | 53% / 46% | 161k |
+| [Runic Cube](../relics/runic-cube.md) | relic | +0.52 ±0.05 | +0.03 | +0.49 ±0.05 | +0.05 ±0.02 | 85% / 42% | 301k |
+| [Darkstone Periapt](../relics/darkstone-periapt.md) | relic | +0.38 ±0.13 | +0.10 | +0.28 ±0.13 | +0.09 ±0.02 | 52% / 46% | 99k |
+| [Whetstone](../relics/whetstone.md) | relic | +0.27 ±0.08 | +0.07 | +0.20 ±0.08 | +0.09 ±0.02 | 53% / 46% | 207k |
+| [Smiling Mask](../relics/smiling-mask.md) | relic | +0.27 ±0.08 | +0.07 | +0.20 ±0.08 | +0.09 ±0.02 | 52% / 46% | 214k |
+| [Meal Ticket](../relics/meal-ticket.md) | relic | +0.27 ±0.08 | +0.08 | +0.19 ±0.09 | +0.09 ±0.02 | 52% / 46% | 193k |
+| [Eternal Feather](../relics/eternal-feather.md) | relic | +0.26 ±0.08 | +0.07 | +0.19 ±0.09 | +0.09 ±0.02 | 53% / 46% | 161k |
 
 </details>
 
@@ -126,7 +132,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/bloodletting-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -151,21 +157,21 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | The Library | 28k | – | – | – | – | 107k |
 | Neow | 28k | – | – | – | – | – |
-| Augmenter | 18k | – | 121 | – | 0 | 108k |
+| Augmenter | 18k | – | 121 | – | <1 | 108k |
 | Upgrade Shrine | – | – | – | 9,005 | 10 | 92k |
-| Transmogrifier | 7,247 | – | 41 | – | 0 | 92k |
+| Transmogrifier | 7,247 | – | 41 | – | <1 | 92k |
 | Ominous Forge | – | – | – | 6,778 | 8 | 87k |
-| Living Wall | 6,690 | – | 8 | 13 | 0 | 20k |
+| Living Wall | 6,690 | – | 8 | 13 | <1 | 20k |
 | Designer In-Spire | 3,092 | 35 | – | 2,033 | 3 | 71k |
 | Falling | – | 4,150 | – | – | 1 | 400k |
 | Duplicator | 3,865 | – | – | – | – | 84k |
 
 </details>
 
-Outside events: campfire upgrades 541k (30.3 per 100 runs that had it), shop removals 937 (0.1 per 100). n = 1.8M runs had it.
+Outside events: campfire upgrades 541k (30.3 per 100 runs that had it), shop removals 937 (<0.1 per 100). n = 1.8M runs had it.

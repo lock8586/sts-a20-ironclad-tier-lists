@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 61 of 72. Being offered it is worth -0.18 Heart wins per 100 runs (worse than an average offer). The AI takes it 33% of the time.
 
 - **Timing:** picked most in Act 3 (39%), least in Act 1 (29%).
-- **Pairs well with:** Rupture, Runic Cube, Self-Forming Clay, Blood for Blood.
+- **Pairs well with:** [Rupture](rupture.md), [Runic Cube](../relics/runic-cube.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Blood for Blood](blood-for-blood.md).
 
 ## By act
 
 ![By act](charts/brutality-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.18 ±0.02 | 33% | 2.7M |
+| All acts | D | -0.18 ±0.02 | 33% | 2.7M |
 | Act 1 | D | -0.32 ±0.04 | 29% | 1.2M |
 | Act 2 | C | -0.08 ±0.03 | 36% | 1.1M |
 | Act 3 | C | (-0.04 ±0.05) | 39% | 288k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/brutality-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/brutality-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/brutality-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/brutality-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/brutality-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -102,8 +108,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Reaper](reaper.md) | card | +0.04 ±0.04 | -0.12 | +0.17 ±0.04 | -0.24 ±0.03 | 47% / 29% | 598k |
 | [Second Wind](second-wind.md) | card | -0.03 ±0.03 | -0.14 | +0.12 ±0.04 | -0.26 ±0.03 | 40% / 29% | 896k |
 | [Feed](feed.md) | card | -0.01 ±0.04 | -0.10 | +0.10 ±0.04 | -0.23 ±0.03 | 41% / 31% | 631k |
-| Runic Cube | relic | +0.18 ±0.07 | -0.10 | +0.28 ±0.07 | -0.20 ±0.03 | 60% / 31% | 158k |
-| Self-Forming Clay | relic | +0.08 ±0.07 | -0.10 | +0.17 ±0.07 | -0.19 ±0.03 | 44% / 32% | 188k |
+| [Runic Cube](../relics/runic-cube.md) | relic | +0.18 ±0.07 | -0.10 | +0.28 ±0.07 | -0.20 ±0.03 | 60% / 31% | 158k |
+| [Self-Forming Clay](../relics/self-forming-clay.md) | relic | +0.08 ±0.07 | -0.10 | +0.17 ±0.07 | -0.19 ±0.03 | 44% / 32% | 188k |
 
 </details>
 
@@ -120,7 +126,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/brutality-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -131,7 +137,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 2: The Champ | -0.8 ±0.1 | +0.13 ±0.08 | 56% | 90k |
 | Act 2: The Collector | -0.4 ±0.2 | +0.16 ±0.11 | 58% | 92k |
 | Act 3: Awakened One | -1.3 ±0.1 | (-0.06 ±0.06) | 39% | 192k |
-| Act 3: Time Eater | -0.4 ±0.1 | (-0.00 ±0.06) | 39% | 192k |
+| Act 3: Time Eater | -0.4 ±0.1 | (0.00 ±0.06) | 39% | 192k |
 | Act 3: Donu and Deca | -0.4 ±0.1 | (+0.01 ±0.05) | 39% | 191k |
 | Act 4: Shield and Spear | -0.8 ±0.0 | (+0.01 ±0.01) | 33% | 2.5M |
 | Act 4: The Heart | -1.6 ±0.1 | -0.15 ±0.05 | 33% | 2.5M |
@@ -145,7 +151,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -153,9 +159,9 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 17k | – | 815 | – | 1 | 70k |
 | Falling | – | 9,575 | – | – | 4 | 262k |
 | Upgrade Shrine | – | – | – | 9,112 | 15 | 59k |
-| Transmogrifier | 7,243 | – | 411 | – | 1 | 60k |
+| Transmogrifier | 7,243 | – | 411 | – | <1 | 60k |
 | Ominous Forge | – | – | – | 7,191 | 13 | 55k |
-| Living Wall | 6,728 | 1 | 1 | 7 | 0 | 8,743 |
+| Living Wall | 6,728 | 1 | 1 | 7 | <1 | 8,743 |
 | Designer In-Spire | 3,198 | 417 | – | 1,553 | 4 | 46k |
 | The Library | 2,964 | – | – | – | – | 70k |
 | We Meet Again! | – | 1,105 | – | – | 2 | 56k |

@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 69 of 72. Being offered it is worth -0.29 Heart wins per 100 runs (worse than an average offer). The AI takes it 18% of the time.
 
 - **Timing:** picked most in Act 1 (25%), least in Act 3 (11%).
-- **Loses value with:** Velvet Choker, Juggernaut, Barricade, Demon Form.
+- **Loses value with:** [Velvet Choker](../relics/velvet-choker.md), [Juggernaut](juggernaut.md), [Barricade](barricade.md), [Demon Form](demon-form.md).
 
 ## By act
 
 ![By act](charts/ghostly-armor-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.29 ±0.02 | 18% | 3.0M |
+| All acts | D | -0.29 ±0.02 | 18% | 3.0M |
 | Act 1 | D | -0.32 ±0.04 | 25% | 1.2M |
 | Act 2 | F | -0.38 ±0.04 | 16% | 814k |
 | Act 3 | F | -0.21 ±0.03 | 11% | 901k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/ghostly-armor-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/ghostly-armor-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/ghostly-armor-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/ghostly-armor-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,7 +103,7 @@ No card or relic passes the bar.
 ![Worse with](charts/ghostly-armor-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,8 +113,8 @@ No card or relic passes the bar.
 | [Fire Breathing](fire-breathing.md) | card | -0.38 ±0.05 | -0.25 | -0.13 ±0.06 | -0.34 ±0.02 | 15% / 18% | 387k |
 | [Corruption](corruption.md) | card | -0.31 ±0.04 | -0.18 | -0.13 ±0.04 | -0.37 ±0.03 | 22% / 17% | 698k |
 | [Spot Weakness](spot-weakness.md) | card | -0.34 ±0.04 | -0.22 | -0.11 ±0.05 | -0.35 ±0.03 | 14% / 19% | 596k |
-| Velvet Choker | relic | -0.97 ±0.21 | -0.45 | -0.52 ±0.21 | -0.33 ±0.02 | 23% / 18% | 49k |
-| Pandora's Box | relic | -0.25 ±0.05 | -0.13 | -0.12 ±0.05 | -0.35 ±0.02 | 11% / 19% | 242k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | -0.97 ±0.21 | -0.45 | -0.52 ±0.21 | -0.33 ±0.02 | 23% / 18% | 49k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | -0.25 ±0.05 | -0.13 | -0.12 ±0.05 | -0.35 ±0.02 | 11% / 19% | 242k |
 
 </details>
 
@@ -121,7 +127,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/ghostly-armor-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -146,13 +152,13 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
-| Augmenter | 18k | – | 79 | – | 0 | 61k |
-| Transmogrifier | 7,583 | – | 38 | – | 0 | 45k |
+| Augmenter | 18k | – | 79 | – | <1 | 61k |
+| Transmogrifier | 7,583 | – | 38 | – | <1 | 45k |
 | Living Wall | 6,549 | – | – | – | – | 22k |
 | Falling | – | 5,011 | – | – | 3 | 162k |
 | Designer In-Spire | 3,284 | 13 | – | 744 | 2 | 32k |
@@ -161,4 +167,4 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 </details>
 
-Outside events: campfire upgrades 1,120 (0.2 per 100 runs that had it), shop removals 661 (0.1 per 100). n = 679k runs had it.
+Outside events: campfire upgrades 1,120 (0.2 per 100 runs that had it), shop removals 661 (<0.1 per 100). n = 679k runs had it.

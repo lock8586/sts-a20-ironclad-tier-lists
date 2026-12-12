@@ -7,21 +7,21 @@
 **Tier S** boss relic, ranked 1 of 22. Being offered it is worth +2.69 Heart wins per 100 runs (better than an average offer). The AI takes it 85% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+3.59), least in Act 2 (+1.78).
-- **Better if you already have:** Rage, Second Wind, Anger.
-- **Worth less if you already have:** Snecko Eye, Brimstone, Heavy Blade, Evolve.
-- **Cards that gain once you have it:** Second Wind, Juggernaut, Bloodletting, Feel No Pain.
-- **Cards that lose once you have it:** Shockwave, Battle Trance, Offering, Disarm.
+- **Better if you already have:** [Rage](../cards/rage.md), [Second Wind](../cards/second-wind.md), [Anger](../cards/anger.md).
+- **Worth less if you already have:** [Snecko Eye](snecko-eye.md), [Brimstone](brimstone.md), [Heavy Blade](../cards/heavy-blade.md), [Evolve](../cards/evolve.md).
+- **Cards that gain once you have it:** [Second Wind](../cards/second-wind.md), [Juggernaut](../cards/juggernaut.md), [Bloodletting](../cards/bloodletting.md), [Feel No Pain](../cards/feel-no-pain.md).
+- **Cards that lose once you have it:** [Shockwave](../cards/shockwave.md), [Battle Trance](../cards/battle-trance.md), [Offering](../cards/offering.md), [Disarm](../cards/disarm.md).
 
 ## Rating
 
 ![Rating](charts/runic-pyramid-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | S | +2.69 ±0.04 | 85% | 1.4M |
+| Boss relic | All acts | S | +2.69 ±0.04 | 85% | 1.4M |
 | Boss relic | Act 1 | S | +3.59 ±0.06 | 91% | 669k |
 | Boss relic | Act 2 | S | +1.78 ±0.04 | 79% | 685k |
 
@@ -33,14 +33,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (boss relic offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/runic-pyramid-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -55,7 +61,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/runic-pyramid-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -81,7 +87,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/runic-pyramid-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -96,7 +102,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shockwave](../cards/shockwave.md) | +0.02 ±0.03 | +0.20 | -0.19 ±0.03 | +0.93 ±0.02 | 408k |
 | [Battle Trance](../cards/battle-trance.md) | +0.04 ±0.03 | +0.19 | -0.15 ±0.03 | +0.90 ±0.02 | 400k |
 | [Offering](../cards/offering.md) | +0.12 ±0.04 | +0.26 | -0.15 ±0.04 | +1.19 ±0.02 | 254k |
-| [Disarm](../cards/disarm.md) | -0.11 ±0.03 | +0.00 | -0.11 ±0.03 | +0.02 ±0.02 | 384k |
+| [Disarm](../cards/disarm.md) | -0.11 ±0.03 | 0.00 | -0.11 ±0.03 | +0.02 ±0.02 | 384k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.12 ±0.05 | -0.01 | -0.11 ±0.05 | -0.05 ±0.03 | 183k |
 | [Corruption](../cards/corruption.md) | +0.01 ±0.04 | +0.11 | -0.10 ±0.04 | +0.51 ±0.03 | 200k |
 | [Reaper](../cards/reaper.md) | +0.08 ±0.04 | +0.16 | -0.08 ±0.04 | +0.71 ±0.03 | 234k |
@@ -113,7 +119,7 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 ![Against the bosses](charts/runic-pyramid-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

@@ -8,24 +8,24 @@
 
 - **Timing:** picked most in Act 3 (86%), least in Act 1 (61%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Calipers, Corruption, Barricade.
-- **Loses value with:** Brimstone, Astrolabe, Havoc, Blood for Blood.
+- **Pairs well with:** [Calipers](../relics/calipers.md), [Corruption](corruption.md), [Barricade](barricade.md).
+- **Loses value with:** [Brimstone](../relics/brimstone.md), [Astrolabe](../relics/astrolabe.md), [Havoc](havoc.md), [Blood for Blood](blood-for-blood.md).
 
 ## By act
 
 ![By act](charts/impervious-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.14 ±0.02 | 65% | 3.0M |
+| All acts | B | +0.14 ±0.02 | 65% | 3.0M |
 | Act 1 | B | +0.22 ±0.04 | 61% | 1.3M |
 | Act 2 | B | +0.10 ±0.03 | 63% | 1.2M |
 | Act 3 | C | (-0.05 ±0.05) | 86% | 340k |
 | Act 4 | A | +0.26 ±0.09 | 66% | 76k |
-| Shop (all acts) | C | (-0.00 ±0.04) | 20% bought | 856k |
+| Shop (all acts) | C | (0.00 ±0.04) | 20% bought | 856k |
 
 </details>
 
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/impervious-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/impervious-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/impervious-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/impervious-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,20 +88,26 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/impervious-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Corruption](corruption.md) | card | +0.31 ±0.04 | +0.05 | +0.25 ±0.04 | +0.10 ±0.03 | 76% / 62% | 586k |
 | [Barricade](barricade.md) | card | +0.27 ±0.06 | +0.08 | +0.18 ±0.07 | +0.12 ±0.02 | 76% / 63% | 275k |
-| Calipers | relic | +0.49 ±0.11 | +0.09 | +0.40 ±0.11 | +0.12 ±0.02 | 77% / 64% | 94k |
+| [Calipers](../relics/calipers.md) | relic | +0.49 ±0.11 | +0.09 | +0.40 ±0.11 | +0.12 ±0.02 | 77% / 64% | 94k |
 
 </details>
 
@@ -110,7 +116,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/impervious-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -120,9 +126,9 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Reaper](reaper.md) | card | -0.02 ±0.04 | +0.09 | -0.11 ±0.04 | +0.19 ±0.03 | 64% / 65% | 653k |
 | [Offering](offering.md) | card | -0.02 ±0.03 | +0.09 | -0.11 ±0.04 | +0.20 ±0.03 | 63% / 65% | 751k |
 | [Feel No Pain](feel-no-pain.md) | card | +0.02 ±0.03 | +0.12 | -0.09 ±0.03 | +0.23 ±0.03 | 61% / 67% | 1.3M |
-| Brimstone | relic | -0.39 ±0.21 | +0.17 | -0.56 ±0.21 | +0.14 ±0.02 | 63% / 65% | 46k |
-| Astrolabe | relic | -0.09 ±0.08 | +0.10 | -0.19 ±0.08 | +0.15 ±0.02 | 68% / 64% | 157k |
-| Anchor | relic | -0.04 ±0.07 | +0.11 | -0.16 ±0.07 | +0.15 ±0.02 | 63% / 65% | 260k |
+| [Brimstone](../relics/brimstone.md) | relic | -0.39 ±0.21 | +0.17 | -0.56 ±0.21 | +0.14 ±0.02 | 63% / 65% | 46k |
+| [Astrolabe](../relics/astrolabe.md) | relic | -0.09 ±0.08 | +0.10 | -0.19 ±0.08 | +0.15 ±0.02 | 68% / 64% | 157k |
+| [Anchor](../relics/anchor.md) | relic | -0.04 ±0.07 | +0.11 | -0.16 ±0.07 | +0.15 ±0.02 | 63% / 65% | 260k |
 
 </details>
 
@@ -135,7 +141,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/impervious-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -143,12 +149,12 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: The Guardian | +1.2 ±0.1 | +0.10 ±0.05 | 89% | 121k |
 | Act 1: Hexaghost | +0.7 ±0.1 | -0.37 ±0.08 | 84% | 124k |
 | Act 2: Bronze Automaton | +0.4 ±0.1 | +0.09 ±0.06 | 85% | 107k |
-| Act 2: The Champ | -0.1 ±0.1 | (+0.00 ±0.05) | 85% | 107k |
+| Act 2: The Champ | -0.1 ±0.1 | (0.00 ±0.05) | 85% | 107k |
 | Act 2: The Collector | -0.2 ±0.1 | (+0.02 ±0.07) | 85% | 107k |
-| Act 3: Awakened One | +0.1 ±0.1 | (-0.00 ±0.03) | 86% | 227k |
+| Act 3: Awakened One | +0.1 ±0.1 | (0.00 ±0.03) | 86% | 227k |
 | Act 3: Time Eater | +0.1 ±0.1 | (-0.01 ±0.03) | 86% | 227k |
 | Act 3: Donu and Deca | +0.1 ±0.0 | (+0.01 ±0.02) | 86% | 225k |
-| Act 4: Shield and Spear | (-0.0 ±0.0) | +0.01 ±0.01 | 64% | 2.8M |
+| Act 4: Shield and Spear | (0.0 ±0.0) | +0.01 ±0.01 | 64% | 2.8M |
 | Act 4: The Heart | +0.4 ±0.0 | +0.03 ±0.02 | 64% | 2.8M |
 
 </details>
@@ -160,7 +166,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -169,12 +175,12 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 17k | – | – | – | – | 132k |
 | Transmogrifier | 7,365 | – | – | – | – | 108k |
 | The Library | 6,753 | – | – | – | – | 132k |
-| Living Wall | 6,435 | – | – | 1 | 0 | 17k |
+| Living Wall | 6,435 | – | – | 1 | <1 | 17k |
 | Designer In-Spire | 3,213 | – | – | 2,435 | 3 | 83k |
-| Falling | – | 4,590 | – | – | 1 | 468k |
+| Falling | – | 4,590 | – | – | <1 | 468k |
 | Upgrade Shrine | – | – | – | 3,249 | 3 | 108k |
 | Ominous Forge | – | – | – | 3,026 | 3 | 101k |
 
 </details>
 
-Outside events: campfire upgrades 130k (6.8 per 100 runs that had it), shop removals 4 (0.0 per 100). n = 1.9M runs had it.
+Outside events: campfire upgrades 130k (6.8 per 100 runs that had it), shop removals 4 (<0.1 per 100). n = 1.9M runs had it.

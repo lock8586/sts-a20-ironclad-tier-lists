@@ -7,24 +7,24 @@
 **Tier A** elite / chest relic, ranked 14 of 96. Being offered it is worth +0.83 Heart wins per 100 runs (better than an average offer). The AI takes it 98% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+2.52), least in Act 4 (-0.04).
-- **Worth less if you already have:** Blue Candle, Pantograph, Immolate, Havoc.
-- **Cards that lose once you have it:** Battle Trance, Offering, Shockwave, Pommel Strike.
+- **Worth less if you already have:** [Blue Candle](blue-candle.md), [Pantograph](pantograph.md), [Immolate](../cards/immolate.md), [Havoc](../cards/havoc.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Offering](../cards/offering.md), [Shockwave](../cards/shockwave.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/charon-s-ashes-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | A | +0.83 ±0.05 | 98% | 401k |
+| Elite or chest | All acts | A | +0.83 ±0.05 | 98% | 401k |
 | Elite or chest | Act 1 | S | +2.52 ±0.15 | 100% | 94k |
 | Elite or chest | Act 2 | A | +0.84 ±0.12 | 100% | 90k |
 | Elite or chest | Act 3 | B | +0.11 ±0.07 | 95% | 181k |
 | Elite or chest | Act 4 | C | (-0.04 ±0.12) | 98% | 37k |
-| Shop | All | – | +0.09 ±0.06 | 4% | 349k |
+| Shop | All acts | – | +0.09 ±0.06 | 4% | 349k |
 
 </details>
 
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/charon-s-ashes-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/charon-s-ashes-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,7 +68,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -79,7 +85,7 @@ No card or relic passes the bar.
 ![Worse with](charts/charon-s-ashes-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -105,7 +111,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/charon-s-ashes-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -125,7 +131,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/charon-s-ashes-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -133,7 +139,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 1: The Guardian | +1.6 ±0.2 | +0.16 ±0.08 | 100% | 29k |
 | Act 1: Hexaghost | +0.8 ±0.2 | +0.29 ±0.13 | 100% | 30k |
 | Act 2: Bronze Automaton | +1.6 ±0.1 | +0.40 ±0.07 | 100% | 59k |
-| Act 2: The Champ | (+0.0 ±0.1) | +0.07 ±0.06 | 100% | 59k |
+| Act 2: The Champ | (0.0 ±0.1) | +0.07 ±0.06 | 100% | 59k |
 | Act 2: The Collector | +2.3 ±0.1 | +0.59 ±0.08 | 100% | 60k |
 | Act 3: Awakened One | +0.7 ±0.0 | +0.12 ±0.02 | 97% | 241k |
 | Act 3: Time Eater | +0.3 ±0.0 | +0.10 ±0.02 | 97% | 241k |
@@ -148,7 +154,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

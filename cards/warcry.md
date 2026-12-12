@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 58 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 28% of the time.
 
 - **Timing:** picked most in Act 3 (38%), least in Act 1 (12%).
-- **Loses value with:** Feel No Pain, Feed, The Abacus, Self-Forming Clay.
+- **Loses value with:** [Feel No Pain](feel-no-pain.md), [Feed](feed.md), [The Abacus](../relics/the-abacus.md), [Self-Forming Clay](../relics/self-forming-clay.md).
 
 ## By act
 
 ![By act](charts/warcry-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.15 ±0.01 | 28% | 8.6M |
+| All acts | D | -0.15 ±0.01 | 28% | 8.6M |
 | Act 1 | C | -0.18 ±0.03 | 12% | 3.0M |
 | Act 2 | D | -0.13 ±0.02 | 36% | 2.5M |
 | Act 3 | F | -0.15 ±0.02 | 38% | 2.8M |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/warcry-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/warcry-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/warcry-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/warcry-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,7 +103,7 @@ No card or relic passes the bar.
 ![Worse with](charts/warcry-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,12 +113,12 @@ No card or relic passes the bar.
 | [Entrench](entrench.md) | card | -0.24 ±0.06 | -0.12 | -0.12 ±0.06 | -0.18 ±0.01 | 34% / 27% | 332k |
 | [Second Wind](second-wind.md) | card | -0.18 ±0.02 | -0.08 | -0.10 ±0.02 | -0.18 ±0.02 | 35% / 24% | 2.7M |
 | [Blood for Blood](blood-for-blood.md) | card | -0.22 ±0.03 | -0.12 | -0.10 ±0.03 | -0.17 ±0.02 | 33% / 26% | 1.6M |
-| The Abacus | relic | -0.23 ±0.05 | -0.09 | -0.14 ±0.05 | -0.18 ±0.01 | 34% / 27% | 409k |
-| Self-Forming Clay | relic | -0.21 ±0.04 | -0.08 | -0.13 ±0.04 | -0.18 ±0.01 | 34% / 27% | 529k |
-| Bag of Preparation | relic | -0.21 ±0.03 | -0.09 | -0.12 ±0.03 | -0.18 ±0.01 | 35% / 27% | 908k |
-| Astrolabe | relic | -0.23 ±0.04 | -0.11 | -0.12 ±0.04 | -0.18 ±0.01 | 40% / 27% | 572k |
-| Orrery | relic | -0.20 ±0.04 | -0.09 | -0.11 ±0.04 | -0.18 ±0.01 | 34% / 27% | 522k |
-| Toolbox | relic | -0.20 ±0.04 | -0.09 | -0.11 ±0.04 | -0.18 ±0.01 | 35% / 27% | 594k |
+| [The Abacus](../relics/the-abacus.md) | relic | -0.23 ±0.05 | -0.09 | -0.14 ±0.05 | -0.18 ±0.01 | 34% / 27% | 409k |
+| [Self-Forming Clay](../relics/self-forming-clay.md) | relic | -0.21 ±0.04 | -0.08 | -0.13 ±0.04 | -0.18 ±0.01 | 34% / 27% | 529k |
+| [Bag of Preparation](../relics/bag-of-preparation.md) | relic | -0.21 ±0.03 | -0.09 | -0.12 ±0.03 | -0.18 ±0.01 | 35% / 27% | 908k |
+| [Astrolabe](../relics/astrolabe.md) | relic | -0.23 ±0.04 | -0.11 | -0.12 ±0.04 | -0.18 ±0.01 | 40% / 27% | 572k |
+| [Orrery](../relics/orrery.md) | relic | -0.20 ±0.04 | -0.09 | -0.11 ±0.04 | -0.18 ±0.01 | 34% / 27% | 522k |
+| [Toolbox](../relics/toolbox.md) | relic | -0.20 ±0.04 | -0.09 | -0.11 ±0.04 | -0.18 ±0.01 | 35% / 27% | 594k |
 
 </details>
 
@@ -125,7 +131,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/warcry-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -150,15 +156,15 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
-| Augmenter | 18k | – | 6 | – | 0 | 109k |
+| Augmenter | 18k | – | 6 | – | <1 | 109k |
 | Falling | – | 11k | – | – | 2 | 459k |
-| Transmogrifier | 7,437 | – | 3 | – | 0 | 99k |
-| Living Wall | 6,538 | – | – | 9 | 0 | 13k |
+| Transmogrifier | 7,437 | – | 3 | – | <1 | 99k |
+| Living Wall | 6,538 | – | – | 9 | <1 | 13k |
 | Upgrade Shrine | – | – | – | 5,943 | 6 | 100k |
 | We Meet Again! | – | 4,661 | – | 187 | 5 | 94k |
 | Ominous Forge | – | – | – | 4,777 | 5 | 93k |
@@ -167,4 +173,4 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 </details>
 
-Outside events: campfire upgrades 291k (13.7 per 100 runs that had it), shop removals 88 (0.0 per 100). n = 2.1M runs had it.
+Outside events: campfire upgrades 291k (13.7 per 100 runs that had it), shop removals 88 (<0.1 per 100). n = 2.1M runs had it.

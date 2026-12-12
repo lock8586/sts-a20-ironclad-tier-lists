@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 46 of 72. Being offered it is worth -0.13 Heart wins per 100 runs (worse than an average offer). The AI takes it 21% of the time.
 
 - **Timing:** picked most in Act 3 (31%), least in Act 1 (8%).
-- **Loses value with:** Dark Embrace, Runic Pyramid, Feed.
+- **Loses value with:** [Dark Embrace](dark-embrace.md), [Runic Pyramid](../relics/runic-pyramid.md), [Feed](feed.md).
 
 ## By act
 
 ![By act](charts/true-grit-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 ±0.01 | 21% | 8.2M |
+| All acts | D | -0.13 ±0.01 | 21% | 8.2M |
 | Act 1 | D | -0.21 ±0.03 | 8% | 3.0M |
 | Act 2 | C | -0.08 ±0.03 | 26% | 2.3M |
 | Act 3 | D | -0.09 ±0.02 | 31% | 2.7M |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/true-grit-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/true-grit-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/true-grit-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/true-grit-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,13 +103,13 @@ No card or relic passes the bar.
 ![Worse with](charts/true-grit-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Dark Embrace](dark-embrace.md) | card | -0.12 ±0.02 | -0.07 | -0.05 ±0.02 | -0.17 ±0.02 | 32% / 14% | 3.0M |
 | [Feed](feed.md) | card | -0.10 ±0.02 | -0.06 | -0.04 ±0.02 | -0.14 ±0.02 | 25% / 19% | 2.2M |
-| Runic Pyramid | relic | -0.07 ±0.02 | -0.03 | -0.04 ±0.02 | -0.15 ±0.02 | 29% / 20% | 896k |
+| [Runic Pyramid](../relics/runic-pyramid.md) | relic | -0.07 ±0.02 | -0.03 | -0.04 ±0.02 | -0.15 ±0.02 | 29% / 20% | 896k |
 
 </details>
 
@@ -116,7 +122,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/true-grit-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -141,14 +147,14 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
 | Augmenter | 18k | – | 1,128 | – | 1 | 83k |
 | Upgrade Shrine | – | – | – | 9,776 | 12 | 80k |
-| Transmogrifier | 7,384 | – | 291 | – | 0 | 81k |
+| Transmogrifier | 7,384 | – | 291 | – | <1 | 81k |
 | Falling | – | 7,122 | – | – | 2 | 376k |
 | Ominous Forge | – | – | – | 7,010 | 9 | 77k |
 | Living Wall | 6,528 | – | – | 250 | 2 | 15k |

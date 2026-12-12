@@ -44,9 +44,21 @@ def pct(a: float, b: float, digits: int = 0) -> str:
     return f"{100 * a / b:.{digits}f}%" if b else "–"
 
 
+def plus(x: float, digits: int = 2) -> str:
+    """+0.12 / -0.12; whatever rounds to nothing is written without a sign (no "-0.00")."""
+    s = f"{x:+.{digits}f}"
+    return s[1:] if float(s) == 0 else s
+
+
+def rate(a: float, b: float, digits: int = 0) -> str:
+    """100 * a / b for a non-zero count; "<1" / "<0.1" when it would round to 0."""
+    least = 10.0 ** -digits
+    return f"<{least:g}" if 100 * a / b < least else f"{100 * a / b:.{digits}f}"
+
+
 def signed(x: float, se: float, digits: int = 2) -> str:
     """A difference ± 2 standard errors (about a 95% range); in brackets when that range includes 0."""
-    s = f"{x:+.{digits}f} ±{2 * se:.{digits}f}"
+    s = f"{plus(x, digits)} ±{2 * se:.{digits}f}"
     return f"({s})" if abs(x) < 2 * se else s
 
 

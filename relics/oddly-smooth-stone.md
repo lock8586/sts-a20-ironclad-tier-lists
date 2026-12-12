@@ -6,26 +6,26 @@
 
 **Tier B** elite / chest relic, ranked 37 of 96. Being offered it is worth +0.12 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
 
-- **Timing:** worth most when offered in Act 3 (+0.21), least in Act 1 (-0.00).
-- **Better if you already have:** Odd Mushroom, Iron Wave, Barricade, Armaments.
-- **Cards that gain once you have it:** Dark Embrace, Cleave, Perfected Strike, Body Slam.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Metallicize, Pommel Strike.
+- **Timing:** worth most when offered in Act 3 (+0.21), least in Act 1 (0.00).
+- **Better if you already have:** [Odd Mushroom](odd-mushroom.md), [Iron Wave](../cards/iron-wave.md), [Barricade](../cards/barricade.md), [Armaments](../cards/armaments.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Cleave](../cards/cleave.md), [Perfected Strike](../cards/perfected-strike.md), [Body Slam](../cards/body-slam.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Metallicize](../cards/metallicize.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/oddly-smooth-stone-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | B | +0.12 ±0.04 | 94% | 883k |
-| Elite or chest | Act 1 | C | (-0.00 ±0.09) | 100% | 267k |
+| Elite or chest | All acts | B | +0.12 ±0.04 | 94% | 883k |
+| Elite or chest | Act 1 | C | (0.00 ±0.09) | 100% | 267k |
 | Elite or chest | Act 2 | B | +0.19 ±0.08 | 98% | 240k |
 | Elite or chest | Act 3 | B | +0.21 ±0.06 | 84% | 261k |
 | Elite or chest | Act 4 | C | (+0.06 ±0.07) | 96% | 115k |
-| Shop | All | – | -0.04 ±0.04 | 12% | 852k |
+| Shop | All acts | – | -0.04 ±0.04 | 12% | 852k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/oddly-smooth-stone-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,12 +52,12 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/oddly-smooth-stone-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | -0.18 ±0.10 | 1% | 185k |
-| 150-224 | (-0.00 ±0.08) | 4% | 211k |
+| 150-224 | (0.00 ±0.08) | 4% | 211k |
 | 225-299 | (-0.01 ±0.08) | 9% | 194k |
 | 300 or more | (+0.01 ±0.06) | 28% | 261k |
 
@@ -69,14 +69,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/oddly-smooth-stone-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -85,7 +91,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Armaments](../cards/armaments.md) | card | +0.23 ±0.06 | -0.02 | +0.25 ±0.07 | -0.03 ±0.06 | 93% / 95% | 403k |
 | [Body Slam](../cards/body-slam.md) | card | +0.18 ±0.05 | +0.02 | +0.16 ±0.06 | +0.04 ±0.05 | 91% / 96% | 297k |
 | [Evolve](../cards/evolve.md) | card | +0.18 ±0.06 | +0.03 | +0.15 ±0.07 | +0.05 ±0.05 | 91% / 95% | 258k |
-| [Shrug It Off](../cards/shrug-it-off.md) | card | +0.15 ±0.05 | -0.00 | +0.15 ±0.07 | -0.00 ±0.07 | 93% / 96% | 543k |
+| [Shrug It Off](../cards/shrug-it-off.md) | card | +0.15 ±0.05 | 0.00 | +0.15 ±0.07 | 0.00 ±0.07 | 93% / 96% | 543k |
 | [Odd Mushroom](odd-mushroom.md) | relic | +0.41 ±0.17 | +0.05 | +0.36 ±0.17 | +0.08 ±0.04 | 92% / 94% | 33k |
 
 </details>
@@ -101,7 +107,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/oddly-smooth-stone-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -109,7 +115,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Cleave](../cards/cleave.md) | +0.04 ±0.04 | -0.09 | +0.12 ±0.05 | -0.13 ±0.02 | 534k |
 | [Perfected Strike](../cards/perfected-strike.md) | +0.06 ±0.04 | -0.07 | +0.12 ±0.05 | -0.11 ±0.02 | 539k |
 | [Body Slam](../cards/body-slam.md) | +0.11 ±0.04 | +0.01 | +0.10 ±0.04 | +0.01 ±0.01 | 627k |
-| [Iron Wave](../cards/iron-wave.md) | -0.00 ±0.04 | -0.10 | +0.10 ±0.05 | -0.15 ±0.02 | 548k |
+| [Iron Wave](../cards/iron-wave.md) | 0.00 ±0.04 | -0.10 | +0.10 ±0.05 | -0.15 ±0.02 | 548k |
 | [Battle Trance](../cards/battle-trance.md) | +0.21 ±0.06 | +0.57 | -0.36 ±0.06 | +0.87 ±0.02 | 268k |
 | [Shockwave](../cards/shockwave.md) | +0.28 ±0.06 | +0.58 | -0.30 ±0.06 | +0.88 ±0.02 | 287k |
 | [Metallicize](../cards/metallicize.md) | -0.27 ±0.07 | -0.06 | -0.21 ±0.07 | -0.09 ±0.02 | 223k |
@@ -130,20 +136,20 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/oddly-smooth-stone-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.2 ±0.1 | (-0.02 ±0.06) | 100% | 88k |
 | Act 1: The Guardian | +1.7 ±0.1 | +0.12 ±0.05 | 100% | 86k |
-| Act 1: Hexaghost | +0.6 ±0.1 | (-0.00 ±0.08) | 100% | 87k |
+| Act 1: Hexaghost | +0.6 ±0.1 | (0.00 ±0.08) | 100% | 87k |
 | Act 2: Bronze Automaton | +0.4 ±0.1 | +0.05 ±0.04 | 99% | 165k |
 | Act 2: The Champ | +0.2 ±0.1 | (+0.03 ±0.03) | 99% | 165k |
 | Act 2: The Collector | (+0.1 ±0.1) | (-0.03 ±0.05) | 99% | 165k |
 | Act 3: Awakened One | +0.2 ±0.0 | (+0.01 ±0.02) | 94% | 502k |
 | Act 3: Time Eater | +0.2 ±0.0 | (+0.01 ±0.02) | 94% | 503k |
 | Act 3: Donu and Deca | +0.2 ±0.0 | +0.02 ±0.01 | 94% | 503k |
-| Act 4: Shield and Spear | (-0.0 ±0.0) | (-0.00 ±0.01) | 94% | 750k |
+| Act 4: Shield and Spear | (0.0 ±0.0) | (0.00 ±0.01) | 94% | 750k |
 | Act 4: The Heart | +0.2 ±0.0 | +0.03 ±0.03 | 94% | 864k |
 
 </details>
@@ -153,7 +159,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

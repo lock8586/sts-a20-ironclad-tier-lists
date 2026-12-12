@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 28 of 72. Being offered it is worth -0.04 Heart wins per 100 runs (worse than an average offer). The AI takes it 31% of the time.
 
 - **Timing:** picked most in Act 1 (47%), least in Act 3 (18%).
-- **Loses value with:** Frozen Egg, Omamori, Immolate, Fire Breathing.
+- **Loses value with:** [Frozen Egg](../relics/frozen-egg.md), [Omamori](../relics/omamori.md), [Immolate](immolate.md), [Fire Breathing](fire-breathing.md).
 
 ## By act
 
 ![By act](charts/armaments-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.04 ±0.01 | 31% | 8.3M |
+| All acts | C | -0.04 ±0.01 | 31% | 8.3M |
 | Act 1 | C | (+0.02 ±0.03) | 47% | 3.3M |
 | Act 2 | C | -0.10 ±0.03 | 24% | 2.3M |
 | Act 3 | D | -0.06 ±0.02 | 18% | 2.5M |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/armaments-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/armaments-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,11 +62,11 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/armaments-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| First copy | (-0.00 ±0.02) | 45% | 5.3M |
+| First copy | (0.00 ±0.02) | 45% | 5.3M |
 | Second copy | -0.11 ±0.02 | 8% | 2.8M |
 | Third or later | -0.13 ±0.08 | 10% | 173k |
 
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/armaments-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,7 +103,7 @@ No card or relic passes the bar.
 ![Worse with](charts/armaments-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,11 +113,11 @@ No card or relic passes the bar.
 | [Spot Weakness](spot-weakness.md) | card | -0.09 ±0.03 | -0.02 | -0.07 ±0.03 | -0.03 ±0.02 | 22% / 34% | 1.6M |
 | [Havoc](havoc.md) | card | -0.10 ±0.03 | -0.03 | -0.07 ±0.04 | -0.04 ±0.02 | 21% / 33% | 1.2M |
 | [Uppercut](uppercut.md) | card | -0.10 ±0.03 | -0.03 | -0.07 ±0.03 | -0.04 ±0.02 | 25% / 33% | 1.5M |
-| Frozen Egg | relic | -0.14 ±0.05 | -0.03 | -0.11 ±0.05 | -0.04 ±0.01 | 17% / 32% | 417k |
-| Omamori | relic | -0.14 ±0.05 | -0.03 | -0.11 ±0.05 | -0.04 ±0.01 | 22% / 32% | 522k |
-| Runic Cube | relic | -0.11 ±0.04 | -0.02 | -0.09 ±0.04 | -0.04 ±0.01 | 19% / 32% | 612k |
-| Orichalcum | relic | -0.12 ±0.04 | -0.03 | -0.09 ±0.04 | -0.04 ±0.01 | 21% / 32% | 599k |
-| Membership Card | relic | -0.10 ±0.04 | -0.02 | -0.08 ±0.04 | -0.04 ±0.01 | 19% / 32% | 482k |
+| [Frozen Egg](../relics/frozen-egg.md) | relic | -0.14 ±0.05 | -0.03 | -0.11 ±0.05 | -0.04 ±0.01 | 17% / 32% | 417k |
+| [Omamori](../relics/omamori.md) | relic | -0.14 ±0.05 | -0.03 | -0.11 ±0.05 | -0.04 ±0.01 | 22% / 32% | 522k |
+| [Runic Cube](../relics/runic-cube.md) | relic | -0.11 ±0.04 | -0.02 | -0.09 ±0.04 | -0.04 ±0.01 | 19% / 32% | 612k |
+| [Orichalcum](../relics/orichalcum.md) | relic | -0.12 ±0.04 | -0.03 | -0.09 ±0.04 | -0.04 ±0.01 | 21% / 32% | 599k |
+| [Membership Card](../relics/membership-card.md) | relic | -0.10 ±0.04 | -0.02 | -0.08 ±0.04 | -0.04 ±0.01 | 19% / 32% | 482k |
 
 </details>
 
@@ -124,7 +130,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/armaments-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -132,12 +138,12 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: The Guardian | +1.9 ±0.0 | +0.27 ±0.03 | 54% | 1.1M |
 | Act 1: Hexaghost | (-0.1 ±0.1) | (+0.02 ±0.05) | 44% | 1.1M |
 | Act 2: Bronze Automaton | -0.3 ±0.1 | -0.14 ±0.09 | 24% | 768k |
-| Act 2: The Champ | (-0.0 ±0.1) | (-0.05 ±0.06) | 25% | 762k |
+| Act 2: The Champ | (0.0 ±0.1) | (-0.05 ±0.06) | 25% | 762k |
 | Act 2: The Collector | -0.5 ±0.2 | -0.15 ±0.10 | 23% | 759k |
-| Act 3: Awakened One | +0.3 ±0.1 | (-0.00 ±0.05) | 18% | 1.7M |
+| Act 3: Awakened One | +0.3 ±0.1 | (0.00 ±0.05) | 18% | 1.7M |
 | Act 3: Time Eater | +0.1 ±0.1 | -0.05 ±0.05 | 18% | 1.7M |
-| Act 3: Donu and Deca | +0.1 ±0.1 | (-0.00 ±0.03) | 18% | 1.7M |
-| Act 4: Shield and Spear | -0.1 ±0.0 | (-0.00 ±0.01) | 31% | 7.9M |
+| Act 3: Donu and Deca | +0.1 ±0.1 | (0.00 ±0.03) | 18% | 1.7M |
+| Act 4: Shield and Spear | -0.1 ±0.0 | (0.00 ±0.01) | 31% | 7.9M |
 | Act 4: The Heart | -0.6 ±0.1 | -0.05 ±0.03 | 31% | 7.8M |
 
 </details>
@@ -149,17 +155,17 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 30k | – | – | – | – | – |
 | Upgrade Shrine | – | – | – | 28k | 13 | 219k |
-| Augmenter | 18k | – | 1,689 | 2 | 1 | 293k |
+| Augmenter | 18k | – | 1,689 | 2 | <1 | 293k |
 | Ominous Forge | – | – | – | 18k | 9 | 208k |
 | Living Wall | 6,514 | – | 8 | 7,168 | 6 | 126k |
 | Falling | – | 12k | – | – | 2 | 727k |
-| Transmogrifier | 7,280 | – | 685 | – | 0 | 217k |
+| Transmogrifier | 7,280 | – | 685 | – | <1 | 217k |
 | Shining Light | – | – | – | 6,423 | 5 | 122k |
 | Designer In-Spire | 3,159 | 418 | – | 1,326 | 1 | 147k |
 | We Meet Again! | – | 4,543 | – | 174 | 2 | 205k |

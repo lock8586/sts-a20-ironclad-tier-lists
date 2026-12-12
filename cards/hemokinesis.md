@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 34 of 72. Being offered it is worth -0.09 Heart wins per 100 runs (worse than an average offer). The AI takes it 10% of the time.
 
 - **Timing:** picked most in Act 1 (24%), least in Act 3 (0%).
-- **Pairs well with:** Shockwave.
+- **Pairs well with:** [Shockwave](shockwave.md).
 
 ## By act
 
 ![By act](charts/hemokinesis-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.09 ±0.02 | 10% | 2.7M |
+| All acts | C | -0.09 ±0.02 | 10% | 2.7M |
 | Act 1 | C | -0.18 ±0.05 | 24% | 1.1M |
 | Act 2 | C | -0.10 ±0.04 | 2% | 728k |
 | Act 3 | C | (+0.03 ±0.03) | 0% | 839k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/hemokinesis-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,14 +42,14 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 15-19 | -0.19 ±0.06 | 7% | 636k |
 | 20-24 | -0.07 ±0.05 | 2% | 604k |
 | 25-29 | (+0.01 ±0.04) | 0% | 522k |
-| 30 or more | (+0.00 ±0.04) | 0% | 367k |
+| 30 or more | (0.00 ±0.04) | 0% | 367k |
 
 </details>
 
 ![When to take it](charts/hemokinesis-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/hemokinesis-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/hemokinesis-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/hemokinesis-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -114,7 +120,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/hemokinesis-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -127,7 +133,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 3: Awakened One | – | – | 0% | 559k |
 | Act 3: Time Eater | – | – | 0% | 558k |
 | Act 3: Donu and Deca | – | – | 0% | 558k |
-| Act 4: Shield and Spear | (+0.1 ±0.1) | (-0.00 ±0.03) | 10% | 2.6M |
+| Act 4: Shield and Spear | (+0.1 ±0.1) | (0.00 ±0.03) | 10% | 2.6M |
 | Act 4: The Heart | -0.8 ±0.3 | -0.16 ±0.14 | 10% | 2.6M |
 
 </details>
@@ -139,7 +145,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|

@@ -7,19 +7,19 @@
 **Tier C** card reward, ranked 36 of 72. Being offered it is worth -0.10 Heart wins per 100 runs (worse than an average offer). The AI takes it 35% of the time.
 
 - **Timing:** picked most in Act 3 (50%), least in Act 1 (25%).
-- **Pairs well with:** Velvet Choker, Snecko Eye, Impervious, Body Slam.
-- **Loses value with:** Calipers.
+- **Pairs well with:** [Velvet Choker](../relics/velvet-choker.md), [Snecko Eye](../relics/snecko-eye.md), [Impervious](impervious.md), [Body Slam](body-slam.md).
+- **Loses value with:** [Calipers](../relics/calipers.md).
 
 ## By act
 
 ![By act](charts/barricade-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.10 ±0.02 | 35% | 2.6M |
+| All acts | C | -0.10 ±0.02 | 35% | 2.6M |
 | Act 1 | D | -0.35 ±0.04 | 25% | 1.2M |
 | Act 2 | B | +0.11 ±0.03 | 42% | 1.1M |
 | Act 3 | C | (+0.04 ±0.05) | 50% | 285k |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/barricade-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/barricade-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/barricade-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/barricade-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/barricade-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,12 +109,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Metallicize](metallicize.md) | card | +0.03 ±0.06 | -0.14 | +0.17 ±0.06 | -0.13 ±0.03 | 39% / 34% | 486k |
 | [Sever Soul](sever-soul.md) | card | +0.05 ±0.06 | -0.11 | +0.17 ±0.07 | -0.13 ±0.03 | 40% / 34% | 328k |
 | [Second Wind](second-wind.md) | card | +0.03 ±0.03 | -0.10 | +0.14 ±0.04 | -0.19 ±0.03 | 44% / 30% | 888k |
-| Velvet Choker | relic | +0.83 ±0.24 | -0.18 | +1.01 ±0.25 | -0.12 ±0.02 | 62% / 34% | 40k |
-| Snecko Eye | relic | +0.52 ±0.08 | -0.09 | +0.61 ±0.09 | -0.14 ±0.03 | 64% / 33% | 136k |
-| Philosopher's Stone | relic | +0.19 ±0.12 | -0.10 | +0.29 ±0.12 | -0.11 ±0.02 | 47% / 34% | 85k |
-| Coffee Dripper | relic | +0.13 ±0.06 | -0.06 | +0.20 ±0.07 | -0.13 ±0.03 | 48% / 34% | 191k |
-| Lantern | relic | +0.07 ±0.08 | -0.10 | +0.18 ±0.08 | -0.12 ±0.03 | 40% / 34% | 219k |
-| Art of War | relic | +0.06 ±0.08 | -0.11 | +0.17 ±0.08 | -0.12 ±0.03 | 40% / 34% | 217k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | +0.83 ±0.24 | -0.18 | +1.01 ±0.25 | -0.12 ±0.02 | 62% / 34% | 40k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | +0.52 ±0.08 | -0.09 | +0.61 ±0.09 | -0.14 ±0.03 | 64% / 33% | 136k |
+| [Philosopher's Stone](../relics/philosopher-s-stone.md) | relic | +0.19 ±0.12 | -0.10 | +0.29 ±0.12 | -0.11 ±0.02 | 47% / 34% | 85k |
+| [Coffee Dripper](../relics/coffee-dripper.md) | relic | +0.13 ±0.06 | -0.06 | +0.20 ±0.07 | -0.13 ±0.03 | 48% / 34% | 191k |
+| [Lantern](../relics/lantern.md) | relic | +0.07 ±0.08 | -0.10 | +0.18 ±0.08 | -0.12 ±0.03 | 40% / 34% | 219k |
+| [Art of War](../relics/art-of-war.md) | relic | +0.06 ±0.08 | -0.11 | +0.17 ±0.08 | -0.12 ±0.03 | 40% / 34% | 217k |
 
 </details>
 
@@ -117,11 +123,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/barricade-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Calipers | relic | -0.35 ±0.13 | -0.07 | -0.28 ±0.13 | -0.10 ±0.02 | 11% / 36% | 71k |
+| [Calipers](../relics/calipers.md) | relic | -0.35 ±0.13 | -0.07 | -0.28 ±0.13 | -0.10 ±0.02 | 11% / 36% | 71k |
 
 </details>
 
@@ -134,7 +140,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/barricade-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -159,14 +165,14 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 31k | – | – | – | – | – |
 | Augmenter | 17k | – | 654 | – | 1 | 63k |
-| Transmogrifier | 7,435 | – | 252 | – | 0 | 59k |
-| Living Wall | 6,449 | – | 20 | 4 | 0 | 8,632 |
+| Transmogrifier | 7,435 | – | 252 | – | <1 | 59k |
+| Living Wall | 6,449 | – | 20 | 4 | <1 | 8,632 |
 | Falling | – | 5,435 | – | – | 2 | 273k |
 | Designer In-Spire | 3,270 | 168 | – | 1,185 | 3 | 46k |
 | The Library | 3,823 | – | – | – | – | 64k |

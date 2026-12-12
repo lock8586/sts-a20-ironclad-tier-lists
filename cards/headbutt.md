@@ -8,21 +8,21 @@
 
 - **Timing:** picked most in Act 1 (55%), least in Act 3 (1%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Loses value with:** Tiny Chest, Blue Candle, Clothesline, Hemokinesis.
+- **Loses value with:** [Tiny Chest](../relics/tiny-chest.md), [Blue Candle](../relics/blue-candle.md), [Clothesline](clothesline.md), [Hemokinesis](hemokinesis.md).
 
 ## By act
 
 ![By act](charts/headbutt-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | (+0.01 ±0.01) | 27% | 8.0M |
+| All acts | C | (+0.01 ±0.01) | 27% | 8.0M |
 | Act 1 | B | +0.19 ±0.03 | 55% | 3.3M |
 | Act 2 | D | -0.26 ±0.03 | 11% | 2.2M |
-| Act 3 | C | (+0.00 ±0.02) | 1% | 2.3M |
+| Act 3 | C | (0.00 ±0.02) | 1% | 2.3M |
 | Act 4 | C | -0.07 ±0.06 | 3% | 184k |
 | Shop (all acts) | Skip | +0.05 ±0.03 | 9% bought | 1.9M |
 
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/headbutt-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,14 +43,14 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 15-19 | -0.11 ±0.03 | 36% | 2.0M |
 | 20-24 | -0.18 ±0.03 | 10% | 1.8M |
 | 25-29 | -0.04 ±0.02 | 2% | 1.4M |
-| 30 or more | (-0.00 ±0.03) | 1% | 973k |
+| 30 or more | (0.00 ±0.03) | 1% | 973k |
 
 </details>
 
 ![When to take it](charts/headbutt-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/headbutt-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,18 +76,24 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/headbutt-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
-| Plain | (+0.00 ±0.02) | 30% | 6.7M |
+| Plain | (0.00 ±0.02) | 30% | 6.7M |
 | Upgraded | (-0.01 ±0.03) | 11% | 1.3M |
 
 </details>
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -98,7 +104,7 @@ No card or relic passes the bar.
 ![Worse with](charts/headbutt-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -108,12 +114,12 @@ No card or relic passes the bar.
 | [Anger](anger.md) | card | -0.11 ±0.03 | +0.04 | -0.15 ±0.03 | +0.04 ±0.02 | 20% / 29% | 1.9M |
 | [Whirlwind](whirlwind.md) | card | -0.13 ±0.06 | +0.01 | -0.14 ±0.06 | +0.01 ±0.01 | 14% / 27% | 427k |
 | [Fire Breathing](fire-breathing.md) | card | -0.12 ±0.04 | +0.01 | -0.13 ±0.04 | +0.02 ±0.02 | 9% / 29% | 990k |
-| Tiny Chest | relic | -0.20 ±0.08 | +0.01 | -0.21 ±0.09 | +0.01 ±0.01 | 11% / 27% | 268k |
-| Blue Candle | relic | -0.19 ±0.07 | +0.01 | -0.20 ±0.07 | +0.01 ±0.01 | 8% / 27% | 309k |
-| Regal Pillow | relic | -0.18 ±0.07 | +0.01 | -0.19 ±0.07 | +0.01 ±0.01 | 10% / 27% | 363k |
-| The Courier | relic | -0.14 ±0.05 | +0.01 | -0.15 ±0.06 | +0.01 ±0.01 | 7% / 28% | 391k |
-| Ancient Tea Set | relic | -0.13 ±0.05 | +0.01 | -0.14 ±0.06 | +0.01 ±0.01 | 8% / 28% | 468k |
-| Nunchaku | relic | -0.12 ±0.05 | +0.01 | -0.13 ±0.05 | +0.01 ±0.02 | 9% / 28% | 519k |
+| [Tiny Chest](../relics/tiny-chest.md) | relic | -0.20 ±0.08 | +0.01 | -0.21 ±0.09 | +0.01 ±0.01 | 11% / 27% | 268k |
+| [Blue Candle](../relics/blue-candle.md) | relic | -0.19 ±0.07 | +0.01 | -0.20 ±0.07 | +0.01 ±0.01 | 8% / 27% | 309k |
+| [Regal Pillow](../relics/regal-pillow.md) | relic | -0.18 ±0.07 | +0.01 | -0.19 ±0.07 | +0.01 ±0.01 | 10% / 27% | 363k |
+| [The Courier](../relics/the-courier.md) | relic | -0.14 ±0.05 | +0.01 | -0.15 ±0.06 | +0.01 ±0.01 | 7% / 28% | 391k |
+| [Ancient Tea Set](../relics/ancient-tea-set.md) | relic | -0.13 ±0.05 | +0.01 | -0.14 ±0.06 | +0.01 ±0.01 | 8% / 28% | 468k |
+| [Nunchaku](../relics/nunchaku.md) | relic | -0.12 ±0.05 | +0.01 | -0.13 ±0.05 | +0.01 ±0.02 | 9% / 28% | 519k |
 
 </details>
 
@@ -126,12 +132,12 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/headbutt-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +1.1 ±0.1 | +0.21 ±0.03 | 56% | 1.1M |
-| Act 1: The Guardian | (+0.0 ±0.1) | (+0.01 ±0.03) | 50% | 1.1M |
+| Act 1: The Guardian | (0.0 ±0.1) | (+0.01 ±0.03) | 50% | 1.1M |
 | Act 1: Hexaghost | +0.1 ±0.0 | +0.42 ±0.04 | 59% | 1.1M |
 | Act 2: Bronze Automaton | -3.0 ±0.3 | -0.74 ±0.20 | 11% | 722k |
 | Act 2: The Champ | -1.8 ±0.3 | -0.37 ±0.15 | 11% | 705k |
@@ -139,7 +145,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 3: Awakened One | – | – | 1% | 1.6M |
 | Act 3: Time Eater | – | – | 1% | 1.5M |
 | Act 3: Donu and Deca | – | – | 1% | 1.5M |
-| Act 4: Shield and Spear | (+0.0 ±0.0) | (-0.00 ±0.01) | 27% | 7.6M |
+| Act 4: Shield and Spear | (0.0 ±0.0) | (0.00 ±0.01) | 27% | 7.6M |
 | Act 4: The Heart | -0.6 ±0.1 | -0.10 ±0.03 | 27% | 7.6M |
 
 </details>
@@ -151,7 +157,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -162,7 +168,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 13k | 10 | 127k |
 | We Meet Again! | – | 12k | – | – | 7 | 178k |
 | Designer In-Spire | 3,084 | 5,413 | – | 2,638 | 7 | 122k |
-| Living Wall | 6,404 | – | 1 | 87 | 0 | 127k |
+| Living Wall | 6,404 | – | 1 | 87 | <1 | 127k |
 | Purifier | – | 6,399 | – | – | 3 | 189k |
 | Ancient Writing | – | 4,511 | – | – | 2 | 272k |
 

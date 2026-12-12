@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 29 of 72. Being offered it is worth -0.04 Heart wins per 100 runs (worse than an average offer). The AI takes it 39% of the time.
 
 - **Timing:** picked most in Act 1 (55%), least in Act 2 (24%).
-- **Loses value with:** Necronomicon, Empty Cage, Immolate, Rupture.
+- **Loses value with:** [Necronomicon](../relics/necronomicon.md), [Empty Cage](../relics/empty-cage.md), [Immolate](immolate.md), [Rupture](rupture.md).
 
 ## By act
 
 ![By act](charts/fiend-fire-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.04 ±0.02 | 39% | 2.7M |
+| All acts | C | -0.04 ±0.02 | 39% | 2.7M |
 | Act 1 | B | +0.21 ±0.04 | 55% | 1.3M |
 | Act 2 | D | -0.27 ±0.03 | 24% | 1.1M |
 | Act 3 | F | -0.24 ±0.05 | 24% | 278k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fiend-fire-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fiend-fire-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fiend-fire-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fiend-fire-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,7 +103,7 @@ No card or relic passes the bar.
 ![Worse with](charts/fiend-fire-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,12 +113,12 @@ No card or relic passes the bar.
 | [Demon Form](demon-form.md) | card | -0.31 ±0.08 | -0.03 | -0.28 ±0.08 | -0.04 ±0.03 | 31% / 40% | 222k |
 | [Impervious](impervious.md) | card | -0.27 ±0.05 | -0.01 | -0.26 ±0.05 | -0.02 ±0.03 | 27% / 41% | 457k |
 | [Corruption](corruption.md) | card | -0.26 ±0.04 | -0.01 | -0.25 ±0.05 | -0.01 ±0.03 | 19% / 44% | 501k |
-| Necronomicon | relic | -0.55 ±0.24 | -0.06 | -0.49 ±0.24 | -0.06 ±0.02 | 15% / 39% | 29k |
-| Empty Cage | relic | -0.48 ±0.17 | -0.04 | -0.44 ±0.17 | -0.06 ±0.02 | 18% / 39% | 40k |
-| Sozu | relic | -0.47 ±0.16 | -0.06 | -0.41 ±0.16 | -0.06 ±0.02 | 26% / 39% | 62k |
-| Astrolabe | relic | -0.38 ±0.09 | -0.03 | -0.35 ±0.09 | -0.05 ±0.03 | 16% / 40% | 124k |
-| Red Mask | relic | -0.36 ±0.07 | -0.03 | -0.33 ±0.08 | -0.05 ±0.03 | 22% / 40% | 173k |
-| Cursed Key | relic | -0.36 ±0.11 | -0.05 | -0.31 ±0.11 | -0.05 ±0.03 | 29% / 39% | 118k |
+| [Necronomicon](../relics/necronomicon.md) | relic | -0.55 ±0.24 | -0.06 | -0.49 ±0.24 | -0.06 ±0.02 | 15% / 39% | 29k |
+| [Empty Cage](../relics/empty-cage.md) | relic | -0.48 ±0.17 | -0.04 | -0.44 ±0.17 | -0.06 ±0.02 | 18% / 39% | 40k |
+| [Sozu](../relics/sozu.md) | relic | -0.47 ±0.16 | -0.06 | -0.41 ±0.16 | -0.06 ±0.02 | 26% / 39% | 62k |
+| [Astrolabe](../relics/astrolabe.md) | relic | -0.38 ±0.09 | -0.03 | -0.35 ±0.09 | -0.05 ±0.03 | 16% / 40% | 124k |
+| [Red Mask](../relics/red-mask.md) | relic | -0.36 ±0.07 | -0.03 | -0.33 ±0.08 | -0.05 ±0.03 | 22% / 40% | 173k |
+| [Cursed Key](../relics/cursed-key.md) | relic | -0.36 ±0.11 | -0.05 | -0.31 ±0.11 | -0.05 ±0.03 | 29% / 39% | 118k |
 
 </details>
 
@@ -125,7 +131,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/fiend-fire-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -150,7 +156,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|

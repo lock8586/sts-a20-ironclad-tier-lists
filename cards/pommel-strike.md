@@ -8,18 +8,18 @@
 
 - **Timing:** picked most in Act 1 (75%), least in Act 3 (28%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Loses value with:** Ectoplasm, Velvet Choker, Immolate, Bludgeon.
+- **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Velvet Choker](../relics/velvet-choker.md), [Immolate](immolate.md), [Bludgeon](bludgeon.md).
 
 ## By act
 
 ![By act](charts/pommel-strike-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | A | +0.23 ±0.01 | 52% | 9.2M |
+| All acts | A | +0.23 ±0.01 | 52% | 9.2M |
 | Act 1 | A | +0.58 ±0.03 | 75% | 3.5M |
 | Act 2 | C | +0.03 ±0.02 | 48% | 2.7M |
 | Act 3 | C | -0.03 ±0.02 | 28% | 2.7M |
@@ -35,13 +35,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/pommel-strike-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | 14 cards or fewer | +0.91 ±0.04 | 84% | 1.9M |
 | 15-19 | +0.17 ±0.03 | 62% | 2.3M |
-| 20-24 | (-0.00 ±0.03) | 44% | 2.2M |
+| 20-24 | (0.00 ±0.03) | 44% | 2.2M |
 | 25-29 | -0.03 ±0.02 | 31% | 1.7M |
 | 30 or more | (-0.02 ±0.02) | 24% | 1.1M |
 
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/pommel-strike-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/pommel-strike-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/pommel-strike-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,7 +87,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -98,7 +104,7 @@ No card or relic passes the bar.
 ![Worse with](charts/pommel-strike-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -108,12 +114,12 @@ No card or relic passes the bar.
 | [Shrug It Off](shrug-it-off.md) | card | +0.05 ±0.02 | +0.26 | -0.21 ±0.02 | +0.42 ±0.02 | 41% / 63% | 4.8M |
 | [Fiend Fire](fiend-fire.md) | card | -0.02 ±0.03 | +0.19 | -0.21 ±0.03 | +0.26 ±0.01 | 41% / 54% | 1.3M |
 | [Havoc](havoc.md) | card | -0.01 ±0.03 | +0.20 | -0.21 ±0.03 | +0.26 ±0.01 | 38% / 54% | 1.3M |
-| Ectoplasm | relic | -0.18 ±0.20 | +0.42 | -0.60 ±0.20 | +0.23 ±0.01 | 35% / 52% | 78k |
-| Velvet Choker | relic | -0.15 ±0.13 | +0.31 | -0.46 ±0.13 | +0.23 ±0.01 | 28% / 52% | 132k |
-| Bottled Flame | relic | -0.14 ±0.12 | +0.28 | -0.42 ±0.12 | +0.23 ±0.01 | 33% / 52% | 150k |
-| Brimstone | relic | -0.15 ±0.12 | +0.23 | -0.38 ±0.12 | +0.23 ±0.01 | 41% / 52% | 117k |
-| Calling Bell | relic | -0.06 ±0.09 | +0.24 | -0.30 ±0.10 | +0.23 ±0.01 | 32% / 52% | 196k |
-| Regal Pillow | relic | -0.03 ±0.06 | +0.26 | -0.28 ±0.07 | +0.23 ±0.01 | 40% / 52% | 434k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | -0.18 ±0.20 | +0.42 | -0.60 ±0.20 | +0.23 ±0.01 | 35% / 52% | 78k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | -0.15 ±0.13 | +0.31 | -0.46 ±0.13 | +0.23 ±0.01 | 28% / 52% | 132k |
+| [Bottled Flame](../relics/bottled-flame.md) | relic | -0.14 ±0.12 | +0.28 | -0.42 ±0.12 | +0.23 ±0.01 | 33% / 52% | 150k |
+| [Brimstone](../relics/brimstone.md) | relic | -0.15 ±0.12 | +0.23 | -0.38 ±0.12 | +0.23 ±0.01 | 41% / 52% | 117k |
+| [Calling Bell](../relics/calling-bell.md) | relic | -0.06 ±0.09 | +0.24 | -0.30 ±0.10 | +0.23 ±0.01 | 32% / 52% | 196k |
+| [Regal Pillow](../relics/regal-pillow.md) | relic | -0.03 ±0.06 | +0.26 | -0.28 ±0.07 | +0.23 ±0.01 | 40% / 52% | 434k |
 
 </details>
 
@@ -126,7 +132,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/pommel-strike-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -134,11 +140,11 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: The Guardian | -0.5 ±0.0 | -0.03 ±0.02 | 76% | 1.2M |
 | Act 1: Hexaghost | -0.3 ±0.0 | +0.08 ±0.03 | 73% | 1.2M |
 | Act 2: Bronze Automaton | -0.1 ±0.1 | +0.04 ±0.04 | 47% | 895k |
-| Act 2: The Champ | (-0.0 ±0.1) | +0.05 ±0.03 | 48% | 886k |
+| Act 2: The Champ | (0.0 ±0.1) | +0.05 ±0.03 | 48% | 886k |
 | Act 2: The Collector | +0.1 ±0.1 | (+0.04 ±0.05) | 48% | 891k |
 | Act 3: Awakened One | +0.2 ±0.1 | (+0.02 ±0.03) | 28% | 1.8M |
 | Act 3: Time Eater | -0.3 ±0.1 | (-0.02 ±0.03) | 28% | 1.8M |
-| Act 3: Donu and Deca | (+0.0 ±0.0) | (-0.00 ±0.02) | 28% | 1.8M |
+| Act 3: Donu and Deca | (0.0 ±0.0) | (0.00 ±0.02) | 28% | 1.8M |
 | Act 4: Shield and Spear | +0.1 ±0.0 | +0.01 ±0.00 | 52% | 8.7M |
 | Act 4: The Heart | -0.4 ±0.0 | +0.02 ±0.02 | 52% | 8.7M |
 
@@ -151,7 +157,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -159,12 +165,12 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 51k | 18 | 289k |
 | Neow | 31k | – | – | – | – | – |
 | Ominous Forge | – | – | – | 29k | 10 | 278k |
-| Augmenter | 18k | – | 306 | 1 | 0 | 388k |
+| Augmenter | 18k | – | 306 | 1 | <1 | 388k |
 | Duplicator | 17k | – | – | – | – | 237k |
 | The Library | 17k | – | – | – | – | 389k |
 | Living Wall | 6,475 | – | – | 8,394 | 5 | 169k |
 | Shining Light | – | – | – | 14k | 9 | 162k |
-| Transmogrifier | 7,447 | – | 414 | – | 0 | 292k |
+| Transmogrifier | 7,447 | – | 414 | – | <1 | 292k |
 
 </details>
 

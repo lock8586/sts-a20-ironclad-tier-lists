@@ -8,18 +8,18 @@
 
 - **Timing:** picked most in Act 1 (59%), least in Act 3 (24%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Loses value with:** Fossilized Helix, Anger, Snecko Eye, Reckless Charge.
+- **Loses value with:** [Fossilized Helix](../relics/fossilized-helix.md), [Anger](anger.md), [Snecko Eye](../relics/snecko-eye.md), [Reckless Charge](reckless-charge.md).
 
 ## By act
 
 ![By act](charts/blood-for-blood-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.06 ±0.02 | 42% | 3.1M |
+| All acts | B | +0.06 ±0.02 | 42% | 3.1M |
 | Act 1 | B | +0.19 ±0.04 | 59% | 1.2M |
 | Act 2 | C | -0.05 ±0.04 | 38% | 881k |
 | Act 3 | C | (-0.01 ±0.03) | 24% | 886k |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/blood-for-blood-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/blood-for-blood-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/blood-for-blood-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/blood-for-blood-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,7 +87,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -98,15 +104,15 @@ No card or relic passes the bar.
 ![Worse with](charts/blood-for-blood-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Anger](anger.md) | card | -0.06 ±0.04 | +0.11 | -0.18 ±0.05 | +0.12 ±0.03 | 36% / 44% | 754k |
 | [Reckless Charge](reckless-charge.md) | card | -0.06 ±0.05 | +0.06 | -0.12 ±0.05 | +0.10 ±0.02 | 28% / 44% | 399k |
 | [Spot Weakness](spot-weakness.md) | card | -0.03 ±0.04 | +0.07 | -0.10 ±0.05 | +0.10 ±0.03 | 30% / 45% | 611k |
-| Fossilized Helix | relic | -0.16 ±0.09 | +0.04 | -0.20 ±0.09 | +0.08 ±0.02 | 31% / 42% | 90k |
-| Snecko Eye | relic | -0.12 ±0.07 | +0.05 | -0.17 ±0.07 | +0.09 ±0.02 | 24% / 43% | 182k |
+| [Fossilized Helix](../relics/fossilized-helix.md) | relic | -0.16 ±0.09 | +0.04 | -0.20 ±0.09 | +0.08 ±0.02 | 31% / 42% | 90k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | -0.12 ±0.07 | +0.05 | -0.17 ±0.07 | +0.09 ±0.02 | 24% / 43% | 182k |
 
 </details>
 
@@ -119,17 +125,17 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/blood-for-blood-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -2.3 ±0.1 | (+0.00 ±0.06) | 49% | 399k |
+| Act 1: Slime Boss | -2.3 ±0.1 | (0.00 ±0.06) | 49% | 399k |
 | Act 1: The Guardian | -0.9 ±0.1 | +0.10 ±0.04 | 58% | 393k |
 | Act 1: Hexaghost | +0.7 ±0.1 | +0.72 ±0.05 | 69% | 420k |
 | Act 2: Bronze Automaton | -1.3 ±0.1 | (+0.05 ±0.09) | 37% | 293k |
 | Act 2: The Champ | -0.8 ±0.1 | (+0.05 ±0.07) | 39% | 290k |
 | Act 2: The Collector | -1.1 ±0.2 | (+0.10 ±0.10) | 38% | 292k |
-| Act 3: Awakened One | (-0.0 ±0.1) | (+0.05 ±0.06) | 24% | 590k |
+| Act 3: Awakened One | (0.0 ±0.1) | (+0.05 ±0.06) | 24% | 590k |
 | Act 3: Time Eater | -0.4 ±0.1 | (+0.02 ±0.06) | 24% | 590k |
 | Act 3: Donu and Deca | -0.1 ±0.1 | +0.05 ±0.04 | 23% | 588k |
 | Act 4: Shield and Spear | -0.1 ±0.0 | +0.01 ±0.01 | 42% | 2.9M |
@@ -144,16 +150,16 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
 | Falling | – | 19k | – | – | 5 | 378k |
 | Living Wall | 6,628 | – | – | 11k | 19 | 58k |
-| Augmenter | 18k | – | 238 | – | 0 | 142k |
+| Augmenter | 18k | – | 238 | – | <1 | 142k |
 | Upgrade Shrine | – | – | – | 10k | 10 | 108k |
-| Transmogrifier | 7,169 | – | 411 | – | 0 | 108k |
+| Transmogrifier | 7,169 | – | 411 | – | <1 | 108k |
 | Designer In-Spire | 3,219 | 243 | – | 728 | 1 | 75k |
 | Shining Light | – | – | – | 3,924 | 7 | 58k |
 | The Library | 3,154 | – | – | – | – | 143k |

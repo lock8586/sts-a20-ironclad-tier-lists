@@ -7,25 +7,25 @@
 **Tier B** elite / chest relic, ranked 36 of 96. Being offered it is worth +0.16 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+0.60), least in Act 3 (-0.11).
-- **Worth less if you already have:** Entrench, Cursed Key, Demon Form, Kunai.
-- **Cards that gain once you have it:** Dark Embrace, Iron Wave, Perfected Strike, Body Slam.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Fiend Fire.
+- **Worth less if you already have:** [Entrench](../cards/entrench.md), [Cursed Key](cursed-key.md), [Demon Form](../cards/demon-form.md), [Kunai](kunai.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Iron Wave](../cards/iron-wave.md), [Perfected Strike](../cards/perfected-strike.md), [Body Slam](../cards/body-slam.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Fiend Fire](../cards/fiend-fire.md).
 
 ## Rating
 
 ![Rating](charts/vajra-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | B | +0.16 ±0.04 | 94% | 881k |
+| Elite or chest | All acts | B | +0.16 ±0.04 | 94% | 881k |
 | Elite or chest | Act 1 | B | +0.60 ±0.09 | 100% | 266k |
 | Elite or chest | Act 2 | C | (+0.07 ±0.08) | 98% | 240k |
 | Elite or chest | Act 3 | C | -0.11 ±0.06 | 84% | 261k |
 | Elite or chest | Act 4 | D | -0.10 ±0.07 | 93% | 114k |
-| Shop | All | – | (-0.00 ±0.04) | 17% | 852k |
+| Shop | All acts | – | (0.00 ±0.04) | 17% | 852k |
 
 </details>
 
@@ -36,13 +36,13 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/vajra-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | 1-8 | +0.57 ±0.17 | 100% | 78k |
 | 9-16 | +0.62 ±0.11 | 100% | 184k |
-| 17-25 | (-0.00 ±0.14) | 100% | 74k |
+| 17-25 | (0.00 ±0.14) | 100% | 74k |
 | 26-33 | +0.11 ±0.09 | 97% | 166k |
 | 34-42 | -0.15 ±0.11 | 97% | 93k |
 | 43-60 | -0.09 ±0.05 | 83% | 285k |
@@ -52,13 +52,13 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/vajra-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.04 ±0.10) | 2% | 185k |
 | 150-224 | (-0.06 ±0.08) | 9% | 211k |
-| 225-299 | (-0.00 ±0.08) | 16% | 195k |
+| 225-299 | (0.00 ±0.08) | 16% | 195k |
 | 300 or more | (+0.01 ±0.06) | 34% | 261k |
 
 </details>
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/vajra-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -106,7 +112,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/vajra-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -120,7 +126,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Fiend Fire](../cards/fiend-fire.md) | -0.23 ±0.07 | -0.04 | -0.19 ±0.08 | -0.05 ±0.03 | 238k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.17 ±0.04 | +0.01 | -0.18 ±0.04 | +0.01 ±0.01 | 779k |
 | [Metallicize](../cards/metallicize.md) | -0.23 ±0.07 | -0.06 | -0.17 ±0.07 | -0.10 ±0.02 | 238k |
-| [Pommel Strike](../cards/pommel-strike.md) | +0.00 ±0.04 | +0.15 | -0.15 ±0.04 | +0.24 ±0.01 | 700k |
+| [Pommel Strike](../cards/pommel-strike.md) | 0.00 ±0.04 | +0.15 | -0.15 ±0.04 | +0.24 ±0.01 | 700k |
 | [Havoc](../cards/havoc.md) | -0.26 ±0.04 | -0.16 | -0.10 ±0.04 | -0.25 ±0.02 | 613k |
 
 </details>
@@ -134,7 +140,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/vajra-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -144,9 +150,9 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 2: Bronze Automaton | +0.2 ±0.1 | +0.08 ±0.04 | 99% | 165k |
 | Act 2: The Champ | (-0.1 ±0.1) | +0.07 ±0.03 | 99% | 166k |
 | Act 2: The Collector | +0.2 ±0.1 | +0.08 ±0.05 | 99% | 166k |
-| Act 3: Awakened One | (-0.0 ±0.0) | (-0.01 ±0.02) | 94% | 503k |
+| Act 3: Awakened One | (0.0 ±0.0) | (-0.01 ±0.02) | 94% | 503k |
 | Act 3: Time Eater | -0.1 ±0.0 | (-0.01 ±0.02) | 94% | 503k |
-| Act 3: Donu and Deca | -0.1 ±0.0 | (-0.00 ±0.01) | 94% | 503k |
+| Act 3: Donu and Deca | -0.1 ±0.0 | (0.00 ±0.01) | 94% | 503k |
 | Act 4: Shield and Spear | -0.1 ±0.0 | -0.01 ±0.01 | 94% | 750k |
 | Act 4: The Heart | -0.4 ±0.0 | -0.11 ±0.03 | 93% | 863k |
 
@@ -157,7 +163,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

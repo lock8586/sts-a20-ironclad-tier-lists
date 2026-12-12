@@ -6,18 +6,18 @@
 
 **Tier D** card reward, ranked 47 of 72. Being offered it is worth -0.13 Heart wins per 100 runs (worse than an average offer). The AI takes it only 4% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
-- **Pairs well with:** Brutality, Fiend Fire, Armaments, Runic Pyramid.
+- **Pairs well with:** [Brutality](brutality.md), [Fiend Fire](fiend-fire.md), [Armaments](armaments.md), [Runic Pyramid](../relics/runic-pyramid.md).
 
 ## By act
 
 ![By act](charts/combust-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 ±0.02 | 4% | 2.7M |
+| All acts | D | -0.13 ±0.02 | 4% | 2.7M |
 | Act 1 | D | -0.30 ±0.05 | 8% | 1.0M |
 | Act 2 | C | -0.09 ±0.04 | 4% | 736k |
 | Act 3 | C | (+0.03 ±0.03) | 0% | 840k |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/combust-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/combust-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/combust-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -73,7 +73,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/combust-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -84,14 +84,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/combust-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -100,8 +106,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Armaments](armaments.md) | card | -0.01 ±0.03 | -0.14 | +0.12 ±0.04 | -0.18 ±0.03 | 3% / 5% | 1.1M |
 | [Pommel Strike](pommel-strike.md) | card | -0.01 ±0.03 | -0.13 | +0.12 ±0.04 | -0.22 ±0.04 | 3% / 6% | 1.4M |
 | [Shrug It Off](shrug-it-off.md) | card | -0.03 ±0.03 | -0.13 | +0.10 ±0.04 | -0.21 ±0.04 | 3% / 6% | 1.4M |
-| [Spot Weakness](spot-weakness.md) | card | +0.00 ±0.04 | -0.09 | +0.09 ±0.05 | -0.14 ±0.03 | 1% / 5% | 545k |
-| Runic Pyramid | relic | +0.05 ±0.04 | -0.03 | +0.08 ±0.04 | -0.14 ±0.03 | 2% / 4% | 287k |
+| [Spot Weakness](spot-weakness.md) | card | 0.00 ±0.04 | -0.09 | +0.09 ±0.05 | -0.14 ±0.03 | 1% / 5% | 545k |
+| [Runic Pyramid](../relics/runic-pyramid.md) | relic | +0.05 ±0.04 | -0.03 | +0.08 ±0.04 | -0.14 ±0.03 | 2% / 4% | 287k |
 
 </details>
 
@@ -118,7 +124,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/combust-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -143,7 +149,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -151,7 +157,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 18k | – | 5,986 | 3 | 22 | 27k |
 | Transmogrifier | 7,375 | – | 3,110 | – | 17 | 19k |
 | Falling | – | 10k | – | – | 17 | 61k |
-| Living Wall | 6,596 | 25 | 16 | 6 | 0 | 10k |
+| Living Wall | 6,596 | 25 | 16 | 6 | <1 | 10k |
 | Designer In-Spire | 3,166 | 2,544 | – | 245 | 22 | 13k |
 | Purifier | – | 2,753 | – | – | 15 | 19k |
 | Ancient Writing | – | 2,690 | – | – | 10 | 27k |

@@ -6,18 +6,18 @@
 
 **Tier D** card reward, ranked 55 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 34% of the time.
 
-- **Pairs well with:** Snecko Eye, Dark Embrace.
+- **Pairs well with:** [Snecko Eye](../relics/snecko-eye.md), [Dark Embrace](dark-embrace.md).
 
 ## By act
 
 ![By act](charts/flame-barrier-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.15 ±0.02 | 34% | 3.1M |
+| All acts | D | -0.15 ±0.02 | 34% | 3.1M |
 | Act 1 | D | -0.24 ±0.04 | 35% | 1.2M |
 | Act 2 | C | -0.10 ±0.04 | 32% | 863k |
 | Act 3 | D | -0.10 ±0.03 | 34% | 964k |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/flame-barrier-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/flame-barrier-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/flame-barrier-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/flame-barrier-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -85,19 +85,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/flame-barrier-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Dark Embrace](dark-embrace.md) | card | -0.03 ±0.03 | -0.09 | +0.06 ±0.03 | -0.21 ±0.03 | 35% / 34% | 1.1M |
-| Snecko Eye | relic | +0.03 ±0.06 | -0.09 | +0.13 ±0.06 | -0.17 ±0.02 | 78% / 31% | 234k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | +0.03 ±0.06 | -0.09 | +0.13 ±0.06 | -0.17 ±0.02 | 78% / 31% | 234k |
 
 </details>
 
@@ -114,7 +120,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/flame-barrier-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -126,8 +132,8 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 2: The Collector | (-0.1 ±0.2) | (-0.01 ±0.12) | 31% | 285k |
 | Act 3: Awakened One | -0.2 ±0.1 | (-0.03 ±0.04) | 34% | 642k |
 | Act 3: Time Eater | +0.2 ±0.1 | (-0.02 ±0.04) | 35% | 642k |
-| Act 3: Donu and Deca | (+0.0 ±0.1) | (-0.01 ±0.03) | 34% | 640k |
-| Act 4: Shield and Spear | -0.3 ±0.0 | (-0.00 ±0.01) | 34% | 2.9M |
+| Act 3: Donu and Deca | (0.0 ±0.1) | (-0.01 ±0.03) | 34% | 640k |
+| Act 4: Shield and Spear | -0.3 ±0.0 | (0.00 ±0.01) | 34% | 2.9M |
 | Act 4: The Heart | -0.3 ±0.1 | -0.14 ±0.04 | 34% | 2.9M |
 
 </details>
@@ -139,14 +145,14 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
 | Augmenter | 18k | – | 1,061 | 2 | 1 | 84k |
-| Transmogrifier | 7,317 | – | 470 | – | 1 | 66k |
-| Living Wall | 6,541 | – | – | 272 | 1 | 29k |
+| Transmogrifier | 7,317 | – | 470 | – | <1 | 66k |
+| Living Wall | 6,541 | – | – | 272 | <1 | 29k |
 | Falling | – | 6,356 | – | – | 3 | 250k |
 | Designer In-Spire | 3,241 | 208 | – | 943 | 2 | 47k |
 | Upgrade Shrine | – | – | – | 4,356 | 7 | 67k |

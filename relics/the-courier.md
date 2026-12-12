@@ -6,20 +6,20 @@
 
 **Tier D** elite / chest relic, ranked 70 of 96. Being offered it is worth -0.38 Heart wins per 100 runs (worse than an average offer). The AI takes it 91% of the time.
 
-- **Timing:** worth most when offered in Act 3 (-0.13), least in Act 1 (-0.80).
-- **Better if you already have:** Vajra.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Pommel Strike.
+- **Timing:** hurts least when offered in Act 3 (-0.13), most in Act 1 (-0.80).
+- **Better if you already have:** [Vajra](vajra.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/the-courier-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | D | -0.38 ±0.05 | 91% | 613k |
+| Elite or chest | All acts | D | -0.38 ±0.05 | 91% | 613k |
 | Elite or chest | Act 1 | D | -0.80 ±0.10 | 100% | 214k |
 | Elite or chest | Act 2 | C | -0.19 ±0.08 | 95% | 198k |
 | Elite or chest | Act 3 | C | -0.13 ±0.07 | 78% | 202k |
@@ -33,7 +33,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/the-courier-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,14 +50,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/the-courier-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -76,7 +82,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/the-courier-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -98,7 +104,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/the-courier-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -109,9 +115,9 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 2: The Champ | -0.1 ±0.1 | -0.07 ±0.04 | 97% | 133k |
 | Act 2: The Collector | -0.4 ±0.1 | -0.20 ±0.06 | 98% | 133k |
 | Act 3: Awakened One | -0.1 ±0.0 | -0.03 ±0.02 | 91% | 400k |
-| Act 3: Time Eater | (-0.0 ±0.0) | -0.03 ±0.02 | 91% | 399k |
-| Act 3: Donu and Deca | (-0.0 ±0.0) | -0.03 ±0.01 | 91% | 399k |
-| Act 4: Shield and Spear | +0.3 ±0.0 | (+0.00 ±0.01) | 91% | 595k |
+| Act 3: Time Eater | (0.0 ±0.0) | -0.03 ±0.02 | 91% | 399k |
+| Act 3: Donu and Deca | (0.0 ±0.0) | -0.03 ±0.01 | 91% | 399k |
+| Act 4: Shield and Spear | +0.3 ±0.0 | (0.00 ±0.01) | 91% | 595k |
 | Act 4: The Heart | +0.6 ±0.1 | (+0.02 ±0.03) | 91% | 595k |
 
 </details>
@@ -121,7 +127,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

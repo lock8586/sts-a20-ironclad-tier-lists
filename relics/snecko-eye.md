@@ -7,21 +7,21 @@
 **Tier A** boss relic, ranked 3 of 22. Being offered it is worth +0.77 Heart wins per 100 runs (better than an average offer). The AI takes it 40% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+1.27), least in Act 2 (+0.27).
-- **Better if you already have:** Corruption, Bludgeon, Clothesline.
-- **Worth less if you already have:** Sozu, Brimstone, Offering, Brutality.
-- **Cards that gain once you have it:** Corruption, Barricade, Demon Form, Dark Embrace.
-- **Cards that lose once you have it:** Offering, Battle Trance, Shrug It Off, Burning Pact.
+- **Better if you already have:** [Corruption](../cards/corruption.md), [Bludgeon](../cards/bludgeon.md), [Clothesline](../cards/clothesline.md).
+- **Worth less if you already have:** [Sozu](sozu.md), [Brimstone](brimstone.md), [Offering](../cards/offering.md), [Brutality](../cards/brutality.md).
+- **Cards that gain once you have it:** [Corruption](../cards/corruption.md), [Barricade](../cards/barricade.md), [Demon Form](../cards/demon-form.md), [Dark Embrace](../cards/dark-embrace.md).
+- **Cards that lose once you have it:** [Offering](../cards/offering.md), [Battle Trance](../cards/battle-trance.md), [Shrug It Off](../cards/shrug-it-off.md), [Burning Pact](../cards/burning-pact.md).
 
 ## Rating
 
 ![Rating](charts/snecko-eye-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | A | +0.77 ±0.04 | 40% | 1.4M |
+| Boss relic | All acts | A | +0.77 ±0.04 | 40% | 1.4M |
 | Boss relic | Act 1 | A | +1.27 ±0.06 | 52% | 671k |
 | Boss relic | Act 2 | B | +0.27 ±0.04 | 29% | 685k |
 
@@ -33,14 +33,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (boss relic offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/snecko-eye-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -58,7 +64,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/snecko-eye-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -84,7 +90,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/snecko-eye-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -116,7 +122,7 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 ![Against the bosses](charts/snecko-eye-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

@@ -8,19 +8,19 @@
 
 - **Timing:** picked most in Act 1 (39%), least in Act 3 (12%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Wild Strike, Reckless Charge, Power Through.
-- **Loses value with:** Anger.
+- **Pairs well with:** [Wild Strike](wild-strike.md), [Reckless Charge](reckless-charge.md), [Power Through](power-through.md).
+- **Loses value with:** [Anger](anger.md).
 
 ## By act
 
 ![By act](charts/fire-breathing-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.07 ±0.02 | 26% | 3.0M |
+| All acts | B | +0.07 ±0.02 | 26% | 3.0M |
 | Act 1 | B | +0.11 ±0.04 | 39% | 1.2M |
 | Act 2 | C | (+0.03 ±0.04) | 21% | 845k |
 | Act 3 | B | +0.04 ±0.03 | 12% | 918k |
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fire-breathing-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fire-breathing-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fire-breathing-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/fire-breathing-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,14 +88,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/fire-breathing-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -113,7 +119,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/fire-breathing-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -130,7 +136,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/fire-breathing-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -155,15 +161,15 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
 | Falling | – | 20k | – | – | 7 | 263k |
 | Augmenter | 17k | – | 1,083 | 1 | 1 | 101k |
-| Transmogrifier | 7,280 | – | 547 | – | 1 | 76k |
-| Living Wall | 6,503 | 2 | 1 | 242 | 1 | 42k |
+| Transmogrifier | 7,280 | – | 547 | – | <1 | 76k |
+| Living Wall | 6,503 | 2 | 1 | 242 | <1 | 42k |
 | Designer In-Spire | 3,267 | 371 | – | 1,180 | 3 | 52k |
 | Shining Light | – | – | – | 3,953 | 10 | 41k |
 | Upgrade Shrine | – | – | – | 3,831 | 5 | 76k |

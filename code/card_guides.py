@@ -14,7 +14,7 @@ import duckdb
 import numpy as np
 
 from build_offers import TIERS, copies_sql
-from guidelib import STARTERS, TIER_ORDER, effect, num, signed, slug, table, tiers
+from guidelib import STARTERS, TIER_ORDER, effect, num, plus, rate, signed, slug, table, tiers
 
 W = "source = '{}' AND kind = 'card'"
 FIGHT_ROOMS = " AND room IN ('MONSTER', 'ELITE', 'BOSS')"
@@ -218,6 +218,12 @@ def link(name: str, D: Data) -> str:
     return f"[{name}]({slug(name)}.md)" if name in D.reward[0] or name in STARTERS else name
 
 
+def held_link(D: Data, y: int) -> str:
+    """y: index into cards + relics (what a run holds) -> a link to its guide."""
+    names, cards = D.work["cards"] + D.work["relics"], len(D.work["cards"])
+    return link(names[y], D) if y < cards else f"[{names[y]}](../relics/{slug(names[y])}.md)"
+
+
 def partners(D: Data, card: str, relic: bool, good: bool, most: int) -> list[int]:
     S, x = D.syn, D.ci[card]
     names = D.work["cards"] + D.work["relics"]
@@ -227,22 +233,29 @@ def partners(D: Data, card: str, relic: bool, good: bool, most: int) -> list[int
     return sorted(ys, key=lambda y: -abs(S["d"][x, y]))[:most]
 
 
+def explain(item: str, anchor: str) -> list[str]:
+    """How to read the "Better with" / "Worse with" tables. The bar a case has to pass is in METHOD.md."""
+    return [f"**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered "
+            f"this {item}.", "",
+            f"- **With it:** what being offered this {item} is worth to runs already holding that card or relic.",
+            "- **Without:** what it is worth to runs not holding it.",
+            "- **Better or worse than expected** (\"Difference\" in the table): how far \"With it\" is from what you would "
+            "expect if the two did not interact. Plus is a synergy, minus is a clash.", "",
+            "\"Expected\" is not the same as \"Without\", because runs that lose more often have more to gain. These are strong "
+            f"hints, not proof ([how they are picked](../METHOD.md#{anchor})).", ""]
+
+
 def synergy_section(D: Data, card: str) -> list[str]:
     S, x = D.syn, D.ci[card]
-    names = D.work["cards"] + D.work["relics"]
     out = ["## Synergies and anti-synergies", "",
-           "Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "
-           "\"Expected\" is what it would be if holding that thing made no difference: the value without it, scaled by how often "
-           "each group loses anyway (runs that lose more have more to gain). \"Difference\" is value minus expected. "
-           f"Only clear cases are listed (4 standard errors, same direction in both halves of the games, {num(MIN_SYN)}+ offers); "
-           "treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).", ""]
+           *explain("card", "card-guides")]
     for good, title in ((True, "Better with"), (False, "Worse with")):
         rows = []
         for relic, kind in ((False, "card"), (True, "relic")):
             for y in partners(D, card, relic, good, 6):
-                rows.append([link(names[y], D) if not relic else names[y], kind, f"{S['y']['extra'][x, y]:+.2f} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
-                             f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f} ±{2 * S['dv'][x, y] ** .5:.2f}",
-                             f"{S['n']['extra'][x, y]:+.2f} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
+                rows.append([held_link(D, y), kind, f"{plus(S['y']['extra'][x, y])} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
+                             f"{plus(S['y']['extra'][x, y] - S['d'][x, y])}", f"{plus(S['d'][x, y])} ±{2 * S['dv'][x, y] ** .5:.2f}",
+                             f"{plus(S['n']['extra'][x, y])} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
                              f"{100 * S['take_y'][x, y]:.0f}% / {100 * S['take_n'][x, y]:.0f}%", num(S["y"]["n"][x, y])])
         out += [f"### {title}", ""]
         out += [table(["Already held", "", "Value with it", "Expected", "Difference", "Value without it", "Taken with / without", "n with it"], rows)
@@ -290,7 +303,7 @@ def event_section(D: Data, card: str) -> list[str]:
         held = W_["held"].get((ev, c), 0)
         cell = lambda v: num(v) if v else "–"
         rows.append((gained + acted, [ev, cell(gained), cell(removed), cell(trans), cell(up),
-                                      f"{100 * acted / held:.0f}" if acted and held >= 500 else "–", cell(held)]))
+                                      rate(acted, held) if acted and held >= 500 else "–", cell(held)]))
     rows.sort(key=lambda r: -r[0])
     out = ["## Events", ""]
     if rows:
@@ -305,8 +318,9 @@ def event_section(D: Data, card: str) -> list[str]:
     had = W_["had"].get(card, 0)
     up, gone = W_["picks"].get(("CAMPFIRE", card), 0), W_["picks"].get(("SHOP", card), 0)
     if had:
-        out += [f"Outside events: campfire upgrades {num(up)} ({up / had * 100:.1f} per 100 runs that had it), "
-                f"shop removals {num(gone)} ({gone / had * 100:.1f} per 100). n = {num(had)} runs had it.", ""]
+        per = lambda n: rate(n, had, 1) if n else "0"
+        out += [f"Outside events: campfire upgrades {num(up)} ({per(up)} per 100 runs that had it), "
+                f"shop removals {num(gone)} ({per(gone)} per 100). n = {num(had)} runs had it.", ""]
     return out
 
 
@@ -316,7 +330,7 @@ def timing_sections(D: Data, card: str) -> list[str]:
     for a in range(5):
         r = D.reward[a].get(card)
         if r:
-            rows.append([f"Act {a}" if a else "All", r["tier"], signed(r["extra"], r["se"]), f"{100 * r['take']:.0f}%", num(r["offered"])])
+            rows.append([f"Act {a}" if a else "All acts", r["tier"], signed(r["extra"], r["se"]), f"{100 * r['take']:.0f}%", num(r["offered"])])
     s = D.shop.get(card)
     if s:
         rows.append(["Shop (all acts)", s["tier"], signed(s["extra"], s["se"]), f"{100 * s['take']:.0f}% bought", num(s["offered"])])
@@ -346,7 +360,7 @@ def summary(D: Data, card: str) -> list[str]:
     if abs(e) < 2 * se:
         head = "Being offered it makes no measurable difference."
     else:
-        head = f"Being offered it is worth {e:+.2f} Heart wins per 100 runs" + (" (better than an average offer)." if e > 0 else " (worse than an average offer).")
+        head = f"Being offered it is worth {plus(e)} Heart wins per 100 runs" + (" (better than an average offer)." if e > 0 else " (worse than an average offer).")
     if take < 0.1:
         head += f" The AI takes it only {100 * take:.0f}% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is."
     else:
@@ -366,12 +380,11 @@ def summary(D: Data, card: str) -> list[str]:
             bullets.append("**Copies:** a second copy still helps.")
         elif first["extra"] > 2 * first["se"]:
             bullets.append("**Copies:** one is the sweet spot; a second is not clearly better than an average offer.")
-    names = D.work["cards"] + D.work["relics"]
     for good, lab in ((True, "Pairs well with"), (False, "Loses value with")):
         ys = partners(D, card, False, good, 3) + partners(D, card, True, good, 2)
         ys.sort(key=lambda y: -abs(D.syn["d"][D.ci[card], y]))
         if ys:
-            bullets.append(f"**{lab}:** " + ", ".join(names[y] for y in ys[:4]) + ".")
+            bullets.append(f"**{lab}:** " + ", ".join(held_link(D, y) for y in ys[:4]) + ".")
     return out + [f"- {b}" for b in bullets] + [""]
 
 

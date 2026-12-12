@@ -7,19 +7,19 @@
 **Tier D** card reward, ranked 63 of 72. Being offered it is worth -0.19 Heart wins per 100 runs (worse than an average offer). The AI takes it 50% of the time.
 
 - **Timing:** picked most in Act 3 (56%), least in Act 1 (42%).
-- **Pairs well with:** Dark Embrace.
-- **Loses value with:** The Abacus, Pen Nib, Bloodletting, Shockwave.
+- **Pairs well with:** [Dark Embrace](dark-embrace.md).
+- **Loses value with:** [The Abacus](../relics/the-abacus.md), [Pen Nib](../relics/pen-nib.md), [Bloodletting](bloodletting.md), [Shockwave](shockwave.md).
 
 ## By act
 
 ![By act](charts/intimidate-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.19 ±0.02 | 50% | 3.5M |
+| All acts | D | -0.19 ±0.02 | 50% | 3.5M |
 | Act 1 | D | -0.28 ±0.04 | 42% | 1.3M |
 | Act 2 | C | -0.09 ±0.04 | 56% | 1.0M |
 | Act 3 | F | -0.19 ±0.03 | 56% | 1.1M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/intimidate-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/intimidate-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/intimidate-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/intimidate-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,14 +87,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/intimidate-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -107,7 +113,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/intimidate-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -117,10 +123,10 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Inflame](inflame.md) | card | -0.26 ±0.05 | -0.16 | -0.10 ±0.05 | -0.20 ±0.02 | 53% / 49% | 613k |
 | [Spot Weakness](spot-weakness.md) | card | -0.22 ±0.04 | -0.13 | -0.09 ±0.04 | -0.20 ±0.02 | 54% / 49% | 736k |
 | [Offering](offering.md) | card | -0.17 ±0.03 | -0.09 | -0.08 ±0.03 | -0.21 ±0.03 | 50% / 50% | 941k |
-| The Abacus | relic | -0.26 ±0.07 | -0.10 | -0.15 ±0.07 | -0.21 ±0.02 | 53% / 50% | 170k |
-| Pen Nib | relic | -0.27 ±0.06 | -0.13 | -0.14 ±0.06 | -0.20 ±0.02 | 53% / 50% | 282k |
-| Coffee Dripper | relic | -0.23 ±0.05 | -0.10 | -0.13 ±0.05 | -0.21 ±0.02 | 53% / 50% | 343k |
-| Pandora's Box | relic | -0.18 ±0.05 | -0.08 | -0.10 ±0.05 | -0.21 ±0.02 | 54% / 50% | 299k |
+| [The Abacus](../relics/the-abacus.md) | relic | -0.26 ±0.07 | -0.10 | -0.15 ±0.07 | -0.21 ±0.02 | 53% / 50% | 170k |
+| [Pen Nib](../relics/pen-nib.md) | relic | -0.27 ±0.06 | -0.13 | -0.14 ±0.06 | -0.20 ±0.02 | 53% / 50% | 282k |
+| [Coffee Dripper](../relics/coffee-dripper.md) | relic | -0.23 ±0.05 | -0.10 | -0.13 ±0.05 | -0.21 ±0.02 | 53% / 50% | 343k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | -0.18 ±0.05 | -0.08 | -0.10 ±0.05 | -0.21 ±0.02 | 54% / 50% | 299k |
 
 </details>
 
@@ -133,20 +139,20 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/intimidate-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.8 ±0.1 | -0.15 ±0.06 | 43% | 422k |
 | Act 1: The Guardian | -0.3 ±0.1 | (-0.04 ±0.05) | 45% | 414k |
 | Act 1: Hexaghost | -0.4 ±0.1 | -0.34 ±0.10 | 37% | 417k |
-| Act 2: Bronze Automaton | (-0.0 ±0.1) | (-0.01 ±0.05) | 56% | 349k |
+| Act 2: Bronze Automaton | (0.0 ±0.1) | (-0.01 ±0.05) | 56% | 349k |
 | Act 2: The Champ | -0.1 ±0.1 | (-0.02 ±0.04) | 54% | 345k |
 | Act 2: The Collector | -0.4 ±0.1 | -0.11 ±0.06 | 56% | 346k |
 | Act 3: Awakened One | -0.2 ±0.0 | -0.02 ±0.02 | 56% | 742k |
 | Act 3: Time Eater | -0.4 ±0.0 | -0.08 ±0.02 | 56% | 742k |
 | Act 3: Donu and Deca | -0.4 ±0.0 | -0.02 ±0.02 | 56% | 741k |
-| Act 4: Shield and Spear | -0.2 ±0.0 | (-0.00 ±0.01) | 51% | 3.3M |
+| Act 4: Shield and Spear | -0.2 ±0.0 | (0.00 ±0.01) | 51% | 3.3M |
 | Act 4: The Heart | -0.1 ±0.0 | -0.14 ±0.02 | 51% | 3.3M |
 
 </details>
@@ -158,21 +164,21 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
-| Augmenter | 17k | – | 1 | – | 0 | 113k |
-| Transmogrifier | 7,356 | – | 1 | – | 0 | 94k |
+| Augmenter | 17k | – | 1 | – | <1 | 113k |
+| Transmogrifier | 7,356 | – | 1 | – | <1 | 94k |
 | Falling | – | 7,225 | – | – | 2 | 390k |
-| Living Wall | 6,502 | – | – | 2 | 0 | 27k |
+| Living Wall | 6,502 | – | – | 2 | <1 | 27k |
 | The Library | 6,057 | – | – | – | – | 114k |
 | Designer In-Spire | 3,263 | – | – | 1,587 | 2 | 70k |
 | We Meet Again! | – | 3,789 | – | 306 | 5 | 89k |
 | Shining Light | – | – | – | 2,666 | 10 | 27k |
-| Upgrade Shrine | – | – | – | 899 | 1 | 94k |
+| Upgrade Shrine | – | – | – | 899 | <1 | 94k |
 
 </details>
 
-Outside events: campfire upgrades 41k (2.3 per 100 runs that had it), shop removals 16 (0.0 per 100). n = 1.8M runs had it.
+Outside events: campfire upgrades 41k (2.3 per 100 runs that had it), shop removals 16 (<0.1 per 100). n = 1.8M runs had it.

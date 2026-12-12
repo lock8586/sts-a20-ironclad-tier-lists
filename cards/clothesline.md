@@ -7,21 +7,21 @@
 **Tier D** card reward, ranked 62 of 72. Being offered it is worth -0.18 Heart wins per 100 runs (worse than an average offer). The AI takes it 12% of the time.
 
 - **Timing:** picked most in Act 1 (20%), least in Act 3 (5%).
-- **Pairs well with:** Uppercut, Gremlin Horn, Astrolabe, Juggernaut.
+- **Pairs well with:** [Uppercut](uppercut.md), [Gremlin Horn](../relics/gremlin-horn.md), [Astrolabe](../relics/astrolabe.md), [Juggernaut](juggernaut.md).
 
 ## By act
 
 ![By act](charts/clothesline-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.18 ±0.01 | 12% | 7.6M |
+| All acts | D | -0.18 ±0.01 | 12% | 7.6M |
 | Act 1 | D | -0.34 ±0.03 | 20% | 3.0M |
 | Act 2 | D | -0.16 ±0.03 | 7% | 2.1M |
-| Act 3 | C | (-0.00 ±0.02) | 5% | 2.3M |
+| Act 3 | C | (0.00 ±0.02) | 5% | 2.3M |
 | Act 4 | D | -0.15 ±0.06 | 15% | 184k |
 | Shop (all acts) | Skip | -0.04 ±0.03 | 2% bought | 1.9M |
 
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/clothesline-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/clothesline-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/clothesline-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/clothesline-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/clothesline-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,12 +109,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Shockwave](shockwave.md) | card | -0.01 ±0.02 | -0.11 | +0.10 ±0.02 | -0.25 ±0.02 | 4% / 16% | 2.5M |
 | [Havoc](havoc.md) | card | -0.06 ±0.03 | -0.15 | +0.09 ±0.04 | -0.20 ±0.02 | 6% / 13% | 1.1M |
 | [Barricade](barricade.md) | card | -0.03 ±0.04 | -0.12 | +0.09 ±0.04 | -0.20 ±0.02 | 7% / 12% | 747k |
-| Gremlin Horn | relic | +0.01 ±0.05 | -0.13 | +0.13 ±0.05 | -0.19 ±0.02 | 6% / 12% | 409k |
-| Astrolabe | relic | +0.01 ±0.05 | -0.12 | +0.13 ±0.05 | -0.19 ±0.02 | 2% / 12% | 453k |
-| Pandora's Box | relic | +0.05 ±0.03 | -0.07 | +0.13 ±0.03 | -0.20 ±0.02 | 2% / 13% | 613k |
-| Paper Phrog | relic | -0.01 ±0.05 | -0.13 | +0.12 ±0.05 | -0.19 ±0.02 | 7% / 12% | 394k |
-| Ceramic Fish | relic | -0.03 ±0.05 | -0.15 | +0.12 ±0.05 | -0.19 ±0.02 | 7% / 12% | 472k |
-| Orrery | relic | +0.01 ±0.04 | -0.10 | +0.10 ±0.04 | -0.19 ±0.02 | 5% / 12% | 436k |
+| [Gremlin Horn](../relics/gremlin-horn.md) | relic | +0.01 ±0.05 | -0.13 | +0.13 ±0.05 | -0.19 ±0.02 | 6% / 12% | 409k |
+| [Astrolabe](../relics/astrolabe.md) | relic | +0.01 ±0.05 | -0.12 | +0.13 ±0.05 | -0.19 ±0.02 | 2% / 12% | 453k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | +0.05 ±0.03 | -0.07 | +0.13 ±0.03 | -0.20 ±0.02 | 2% / 13% | 613k |
+| [Paper Phrog](../relics/paper-phrog.md) | relic | -0.01 ±0.05 | -0.13 | +0.12 ±0.05 | -0.19 ±0.02 | 7% / 12% | 394k |
+| [Ceramic Fish](../relics/ceramic-fish.md) | relic | -0.03 ±0.05 | -0.15 | +0.12 ±0.05 | -0.19 ±0.02 | 7% / 12% | 472k |
+| [Orrery](../relics/orrery.md) | relic | +0.01 ±0.04 | -0.10 | +0.10 ±0.04 | -0.19 ±0.02 | 5% / 12% | 436k |
 
 </details>
 
@@ -125,7 +131,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/clothesline-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -150,7 +156,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -159,7 +165,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Falling | – | 21k | – | – | 9 | 233k |
 | Transmogrifier | 7,398 | – | 4,320 | – | 6 | 74k |
 | Designer In-Spire | 3,025 | 3,467 | – | 887 | 9 | 49k |
-| Living Wall | 6,506 | – | – | 12 | 0 | 53k |
+| Living Wall | 6,506 | – | – | 12 | <1 | 53k |
 | We Meet Again! | – | 6,511 | – | – | 9 | 71k |
 | Shining Light | – | – | – | 5,259 | 10 | 51k |
 | Ancient Writing | – | 5,023 | – | – | 5 | 102k |

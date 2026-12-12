@@ -8,19 +8,19 @@
 
 - **Timing:** picked most in Act 3 (76%), least in Act 1 (56%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Brimstone, Singing Bowl.
-- **Loses value with:** Rupture, Astrolabe, Body Slam, Orrery.
+- **Pairs well with:** [Brimstone](../relics/brimstone.md), [Singing Bowl](../relics/singing-bowl.md).
+- **Loses value with:** [Rupture](rupture.md), [Astrolabe](../relics/astrolabe.md), [Body Slam](body-slam.md), [Orrery](../relics/orrery.md).
 
 ## By act
 
 ![By act](charts/disarm-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | (-0.01 ±0.02) | 65% | 3.7M |
+| All acts | C | (-0.01 ±0.02) | 65% | 3.7M |
 | Act 1 | B | +0.14 ±0.04 | 56% | 1.3M |
 | Act 2 | C | -0.09 ±0.04 | 65% | 1.1M |
 | Act 3 | D | -0.11 ±0.03 | 76% | 1.2M |
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/disarm-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/disarm-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/disarm-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/disarm-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,19 +88,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/disarm-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Brimstone | relic | +0.48 ±0.18 | -0.01 | +0.50 ±0.18 | -0.01 ±0.02 | 84% / 65% | 52k |
-| Singing Bowl | relic | +0.20 ±0.07 | -0.02 | +0.22 ±0.08 | -0.02 ±0.02 | 62% / 65% | 213k |
+| [Brimstone](../relics/brimstone.md) | relic | +0.48 ±0.18 | -0.01 | +0.50 ±0.18 | -0.01 ±0.02 | 84% / 65% | 52k |
+| [Singing Bowl](../relics/singing-bowl.md) | relic | +0.20 ±0.07 | -0.02 | +0.22 ±0.08 | -0.02 ±0.02 | 62% / 65% | 213k |
 
 </details>
 
@@ -109,22 +115,22 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/disarm-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Rupture](rupture.md) | card | -0.18 ±0.09 | -0.00 | -0.18 ±0.09 | -0.00 ±0.02 | 70% / 65% | 133k |
+| [Rupture](rupture.md) | card | -0.18 ±0.09 | 0.00 | -0.18 ±0.09 | 0.00 ±0.02 | 70% / 65% | 133k |
 | [Body Slam](body-slam.md) | card | -0.13 ±0.03 | +0.02 | -0.14 ±0.03 | +0.04 ±0.03 | 70% / 63% | 1.0M |
-| [Rage](rage.md) | card | -0.12 ±0.06 | +0.00 | -0.13 ±0.06 | +0.01 ±0.02 | 68% / 65% | 342k |
+| [Rage](rage.md) | card | -0.12 ±0.06 | 0.00 | -0.13 ±0.06 | +0.01 ±0.02 | 68% / 65% | 342k |
 | [Bloodletting](bloodletting.md) | card | -0.12 ±0.04 | +0.01 | -0.12 ±0.04 | +0.02 ±0.02 | 69% / 65% | 597k |
-| [Brutality](brutality.md) | card | -0.11 ±0.05 | +0.00 | -0.12 ±0.05 | +0.01 ±0.02 | 70% / 65% | 383k |
+| [Brutality](brutality.md) | card | -0.11 ±0.05 | 0.00 | -0.12 ±0.05 | +0.01 ±0.02 | 70% / 65% | 383k |
 | [Impervious](impervious.md) | card | -0.10 ±0.04 | +0.01 | -0.11 ±0.04 | +0.02 ±0.02 | 71% / 64% | 726k |
-| Astrolabe | relic | -0.17 ±0.06 | +0.00 | -0.17 ±0.07 | +0.01 ±0.02 | 70% / 65% | 242k |
-| Orrery | relic | -0.14 ±0.06 | +0.00 | -0.14 ±0.06 | +0.00 ±0.02 | 73% / 65% | 229k |
-| Pandora's Box | relic | -0.14 ±0.04 | +0.00 | -0.14 ±0.05 | +0.01 ±0.02 | 70% / 65% | 312k |
-| Fusion Hammer | relic | -0.13 ±0.06 | +0.00 | -0.14 ±0.06 | +0.01 ±0.02 | 75% / 64% | 299k |
-| Red Mask | relic | -0.13 ±0.06 | +0.00 | -0.14 ±0.06 | +0.00 ±0.02 | 72% / 65% | 248k |
-| Coffee Dripper | relic | -0.11 ±0.05 | +0.00 | -0.11 ±0.05 | +0.01 ±0.02 | 74% / 64% | 366k |
+| [Astrolabe](../relics/astrolabe.md) | relic | -0.17 ±0.06 | 0.00 | -0.17 ±0.07 | +0.01 ±0.02 | 70% / 65% | 242k |
+| [Orrery](../relics/orrery.md) | relic | -0.14 ±0.06 | 0.00 | -0.14 ±0.06 | 0.00 ±0.02 | 73% / 65% | 229k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | -0.14 ±0.04 | 0.00 | -0.14 ±0.05 | +0.01 ±0.02 | 70% / 65% | 312k |
+| [Fusion Hammer](../relics/fusion-hammer.md) | relic | -0.13 ±0.06 | 0.00 | -0.14 ±0.06 | +0.01 ±0.02 | 75% / 64% | 299k |
+| [Red Mask](../relics/red-mask.md) | relic | -0.13 ±0.06 | 0.00 | -0.14 ±0.06 | 0.00 ±0.02 | 72% / 65% | 248k |
+| [Coffee Dripper](../relics/coffee-dripper.md) | relic | -0.11 ±0.05 | 0.00 | -0.11 ±0.05 | +0.01 ±0.02 | 74% / 64% | 366k |
 
 </details>
 
@@ -137,7 +143,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/disarm-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -162,16 +168,16 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
-| Augmenter | 18k | – | 11 | – | 0 | 145k |
+| Augmenter | 18k | – | 11 | – | <1 | 145k |
 | Falling | – | 9,428 | – | – | 2 | 488k |
 | The Library | 7,862 | – | – | – | – | 146k |
-| Transmogrifier | 7,302 | – | 2 | – | 0 | 120k |
-| Living Wall | 6,520 | – | – | 194 | 1 | 37k |
+| Transmogrifier | 7,302 | – | 2 | – | <1 | 120k |
+| Living Wall | 6,520 | – | – | 194 | <1 | 37k |
 | Designer In-Spire | 3,227 | – | – | 1,859 | 2 | 88k |
 | We Meet Again! | – | 3,484 | – | 353 | 3 | 113k |
 | Shining Light | – | – | – | 3,471 | 10 | 36k |
@@ -179,4 +185,4 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 </details>
 
-Outside events: campfire upgrades 143k (6.3 per 100 runs that had it), shop removals 31 (0.0 per 100). n = 2.3M runs had it.
+Outside events: campfire upgrades 143k (6.3 per 100 runs that had it), shop removals 31 (<0.1 per 100). n = 2.3M runs had it.

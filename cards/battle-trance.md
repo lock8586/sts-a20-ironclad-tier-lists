@@ -8,18 +8,18 @@
 
 - **Timing:** picked most in Act 1 (90%), least in Act 3 (50%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Loses value with:** Ectoplasm, Velvet Choker, Havoc, Entrench.
+- **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Velvet Choker](../relics/velvet-choker.md), [Havoc](havoc.md), [Entrench](entrench.md).
 
 ## By act
 
 ![By act](charts/battle-trance-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +0.84 ±0.02 | 69% | 3.6M |
+| All acts | S | +0.84 ±0.02 | 69% | 3.6M |
 | Act 1 | S | +1.87 ±0.04 | 90% | 1.3M |
 | Act 2 | S | +0.54 ±0.04 | 69% | 1.1M |
 | Act 3 | C | (+0.01 ±0.03) | 50% | 1.1M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/battle-trance-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/battle-trance-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/battle-trance-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/battle-trance-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,7 +87,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -98,7 +104,7 @@ No card or relic passes the bar.
 ![Worse with](charts/battle-trance-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -108,12 +114,12 @@ No card or relic passes the bar.
 | [Immolate](immolate.md) | card | +0.37 ±0.07 | +0.80 | -0.44 ±0.07 | +0.86 ±0.02 | 65% / 70% | 294k |
 | [Double Tap](double-tap.md) | card | +0.31 ±0.13 | +0.74 | -0.43 ±0.13 | +0.83 ±0.02 | 61% / 70% | 86k |
 | [Pommel Strike](pommel-strike.md) | card | +0.36 ±0.02 | +0.78 | -0.42 ±0.03 | +1.32 ±0.03 | 62% / 78% | 1.9M |
-| Ectoplasm | relic | +0.37 ±0.29 | +1.56 | -1.19 ±0.29 | +0.82 ±0.02 | 62% / 69% | 33k |
-| Velvet Choker | relic | +0.24 ±0.19 | +1.17 | -0.93 ±0.19 | +0.83 ±0.02 | 62% / 69% | 61k |
-| Calling Bell | relic | +0.13 ±0.14 | +0.90 | -0.78 ±0.14 | +0.83 ±0.02 | 56% / 70% | 82k |
-| Tiny House | relic | +0.07 ±0.16 | +0.83 | -0.76 ±0.17 | +0.83 ±0.02 | 54% / 70% | 57k |
-| Brimstone | relic | +0.17 ±0.18 | +0.88 | -0.70 ±0.18 | +0.83 ±0.02 | 62% / 69% | 49k |
-| Necronomicon | relic | +0.12 ±0.18 | +0.76 | -0.64 ±0.18 | +0.83 ±0.02 | 58% / 69% | 43k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | +0.37 ±0.29 | +1.56 | -1.19 ±0.29 | +0.82 ±0.02 | 62% / 69% | 33k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | +0.24 ±0.19 | +1.17 | -0.93 ±0.19 | +0.83 ±0.02 | 62% / 69% | 61k |
+| [Calling Bell](../relics/calling-bell.md) | relic | +0.13 ±0.14 | +0.90 | -0.78 ±0.14 | +0.83 ±0.02 | 56% / 70% | 82k |
+| [Tiny House](../relics/tiny-house.md) | relic | +0.07 ±0.16 | +0.83 | -0.76 ±0.17 | +0.83 ±0.02 | 54% / 70% | 57k |
+| [Brimstone](../relics/brimstone.md) | relic | +0.17 ±0.18 | +0.88 | -0.70 ±0.18 | +0.83 ±0.02 | 62% / 69% | 49k |
+| [Necronomicon](../relics/necronomicon.md) | relic | +0.12 ±0.18 | +0.76 | -0.64 ±0.18 | +0.83 ±0.02 | 58% / 69% | 43k |
 
 </details>
 
@@ -126,7 +132,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/battle-trance-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -138,7 +144,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 2: The Collector | +1.2 ±0.1 | +0.39 ±0.05 | 69% | 356k |
 | Act 3: Awakened One | +0.3 ±0.1 | +0.03 ±0.02 | 50% | 747k |
 | Act 3: Time Eater | -0.1 ±0.1 | (+0.01 ±0.02) | 50% | 747k |
-| Act 3: Donu and Deca | +0.0 ±0.0 | +0.02 ±0.02 | 50% | 747k |
+| Act 3: Donu and Deca | 0.0 ±0.0 | +0.02 ±0.02 | 50% | 747k |
 | Act 4: Shield and Spear | +0.2 ±0.0 | +0.02 ±0.00 | 70% | 3.4M |
 | Act 4: The Heart | +0.1 ±0.0 | +0.13 ±0.02 | 70% | 3.4M |
 
@@ -151,19 +157,19 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | The Library | 41k | – | – | – | – | 228k |
 | Neow | 29k | – | – | – | – | – |
-| Augmenter | 18k | – | 84 | – | 0 | 229k |
+| Augmenter | 18k | – | 84 | – | <1 | 229k |
 | Upgrade Shrine | – | – | – | 12k | 7 | 179k |
 | Falling | – | 10k | – | – | 1 | 669k |
 | Shining Light | – | – | – | 7,543 | 10 | 76k |
-| Transmogrifier | 7,135 | – | 117 | – | 0 | 178k |
+| Transmogrifier | 7,135 | – | 117 | – | <1 | 178k |
 | Ominous Forge | – | – | – | 7,059 | 4 | 170k |
-| Living Wall | 6,512 | – | – | 421 | 1 | 78k |
+| Living Wall | 6,512 | – | – | 421 | <1 | 78k |
 | Designer In-Spire | 3,316 | 46 | – | 2,428 | 2 | 128k |
 
 </details>

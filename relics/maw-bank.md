@@ -6,21 +6,21 @@
 
 **Tier D** elite / chest relic, ranked 77 of 96. Being offered it is worth -0.61 Heart wins per 100 runs (worse than an average offer). The AI takes it 86% of the time.
 
-- **Timing:** worth most when offered in Act 3 (-0.12), least in Act 1 (-1.30).
-- **Better if you already have:** Matryoshka, Philosopher's Stone, Immolate, Barricade.
-- **Cards that gain once you have it:** Dark Embrace, Bloodletting, Heavy Blade.
-- **Cards that lose once you have it:** Battle Trance, Offering, Feed, Shockwave.
+- **Timing:** hurts least when offered in Act 3 (-0.12), most in Act 1 (-1.30).
+- **Better if you already have:** [Matryoshka](matryoshka.md), [Philosopher's Stone](philosopher-s-stone.md), [Immolate](../cards/immolate.md), [Barricade](../cards/barricade.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Bloodletting](../cards/bloodletting.md), [Heavy Blade](../cards/heavy-blade.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Offering](../cards/offering.md), [Feed](../cards/feed.md), [Shockwave](../cards/shockwave.md).
 
 ## Rating
 
 ![Rating](charts/maw-bank-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | D | -0.61 ±0.04 | 86% | 766k |
+| Elite or chest | All acts | D | -0.61 ±0.04 | 86% | 766k |
 | Elite or chest | Act 1 | D | -1.30 ±0.09 | 100% | 267k |
 | Elite or chest | Act 2 | D | -0.35 ±0.08 | 75% | 240k |
 | Elite or chest | Act 3 | C | -0.12 ±0.06 | 82% | 259k |
@@ -34,7 +34,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/maw-bank-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,14 +51,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/maw-bank-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,7 +78,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Philosopher's Stone](philosopher-s-stone.md) | relic | -0.17 ±0.19 | -0.58 | +0.41 ±0.19 | -0.67 ±0.05 | 81% / 87% | 37k |
 | [Fusion Hammer](fusion-hammer.md) | relic | -0.18 ±0.13 | -0.52 | +0.35 ±0.14 | -0.69 ±0.05 | 83% / 87% | 67k |
 | [Pen Nib](pen-nib.md) | relic | -0.23 ±0.13 | -0.50 | +0.27 ±0.13 | -0.69 ±0.05 | 83% / 87% | 68k |
-| [Runic Pyramid](runic-pyramid.md) | relic | +0.00 ±0.07 | -0.19 | +0.19 ±0.07 | -0.73 ±0.05 | 78% / 87% | 86k |
+| [Runic Pyramid](runic-pyramid.md) | relic | 0.00 ±0.07 | -0.19 | +0.19 ±0.07 | -0.73 ±0.05 | 78% / 87% | 86k |
 
 </details>
 
@@ -87,7 +93,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/maw-bank-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -100,7 +106,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shockwave](../cards/shockwave.md) | +0.48 ±0.07 | +0.69 | -0.21 ±0.07 | +0.86 ±0.02 | 247k |
 | [Metallicize](../cards/metallicize.md) | -0.28 ±0.08 | -0.07 | -0.21 ±0.08 | -0.09 ±0.02 | 193k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.25 ±0.09 | -0.05 | -0.20 ±0.09 | -0.05 ±0.03 | 196k |
-| [Pommel Strike](../cards/pommel-strike.md) | -0.00 ±0.05 | +0.19 | -0.19 ±0.05 | +0.24 ±0.01 | 565k |
+| [Pommel Strike](../cards/pommel-strike.md) | 0.00 ±0.05 | +0.19 | -0.19 ±0.05 | +0.24 ±0.01 | 565k |
 | [Uppercut](../cards/uppercut.md) | -0.11 ±0.08 | +0.07 | -0.18 ±0.08 | +0.09 ±0.02 | 192k |
 
 </details>
@@ -114,7 +120,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/maw-bank-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -137,7 +143,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

@@ -18,7 +18,7 @@ import numpy as np
 
 import card_guides
 from build_offers import tiers_sql
-from guidelib import STARTERS, TIER_ORDER, num, signed, slug, table, tiers
+from guidelib import STARTERS, TIER_ORDER, num, plus, rate, signed, slug, table, tiers
 
 BOSSES = card_guides.BOSSES
 MIN_SYN, Z_SYN = 20000, 4.0
@@ -235,6 +235,11 @@ def link(D: Data, name: str, relic: bool) -> str:
     return f"[{name}](../cards/{slug(name)}.md)" if slug(name) in D.card_pages else name
 
 
+def held_link(D: Data, y: int) -> str:
+    """y: index into cards + relics (what a run holds) -> a link to its guide."""
+    return link(D, D.names[y], y >= len(D.work["cards"]))
+
+
 def partners(D: Data, relic: str, held_relic: bool, good: bool, most: int) -> list[int]:
     """Held cards / relics that clearly raise (or lower) the value of being offered this relic."""
     if relic not in D.primary:
@@ -269,12 +274,12 @@ def best_of(D: Data, relic: str) -> list[str]:
     verb = "buys" if s == "shop" else "takes"
     group = [x for x in D.order if D.primary[x] == s]
     head = ("Being offered it makes no measurable difference." if abs(e) < 2 * se else
-            f"Being offered it is worth {e:+.2f} Heart wins per 100 runs" +
+            f"Being offered it is worth {plus(e)} Heart wins per 100 runs" +
             (" (better than an average offer)." if e > 0 else " (worse than an average offer)."))
     if tier in ("Skip", "Situational"):
         lead = f"**{tier}** {what}: the AI buys it only {100 * take:.0f}% of the time, so it gets no tier letter. {head}"
         if tier == "Situational":
-            lead += (f" When the AI does buy it, it clearly pays off: about {r['if_bought']:+.1f} wins per 100 purchases "
+            lead += (f" When the AI does buy it, it clearly pays off: about {plus(r['if_bought'], 1)} wins per 100 purchases "
                      "compared with an empty shop slot.")
     else:
         lead = f"**Tier {tier}** {what}, ranked {group.index(relic) + 1} of {len(group)}. {head}"
@@ -286,18 +291,19 @@ def best_of(D: Data, relic: str) -> list[str]:
         hi = max(acts, key=lambda a: acts[a]["extra"])
         lo = min(acts, key=lambda a: acts[a]["extra"])
         if acts[hi]["extra"] - acts[lo]["extra"] > 2 * np.hypot(acts[hi]["se"], acts[lo]["se"]):
-            bullets.append(f"**Timing:** worth most when offered in Act {hi} ({acts[hi]['extra']:+.2f}), "
-                           f"least in Act {lo} ({acts[lo]['extra']:+.2f}).")
+            best, worst = f"Act {hi} ({plus(acts[hi]['extra'])})", f"Act {lo} ({plus(acts[lo]['extra'])})"
+            bullets.append(f"**Timing:** hurts least when offered in {best}, most in {worst}." if acts[hi]["extra"] < 0 else
+                           f"**Timing:** worth most when offered in {best}, least in {worst}.")
     for good, lab in ((True, "Better if you already have"), (False, "Worth less if you already have")):
         S, x = D.syn[s, D.tier_of[relic]], D.row[relic]
         ys = partners(D, relic, False, good, 3) + partners(D, relic, True, good, 2)
         ys.sort(key=lambda y: -abs(S["d"][x, y]))
         if ys:
-            bullets.append(f"**{lab}:** " + ", ".join(D.names[y] for y in ys[:4]) + ".")
+            bullets.append(f"**{lab}:** " + ", ".join(held_link(D, y) for y in ys[:4]) + ".")
     for good, lab in ((True, "Cards that gain once you have it"), (False, "Cards that lose once you have it")):
         c = cards_with(D, relic, good, 4)
         if c:
-            bullets.append(f"**{lab}:** " + ", ".join(x[0] for x in c) + ".")
+            bullets.append(f"**{lab}:** " + ", ".join(link(D, x[0], False) for x in c) + ".")
     return [lead, ""] + [f"- {b}" for b in bullets] + [""]
 
 
@@ -310,7 +316,7 @@ def rating_section(D: Data, relic: str) -> list[str]:
                 continue
             if D.primary[relic] != s and a:  # (the second source: one line)
                 continue
-            rows.append([SOURCE_NAME[s], f"Act {a}" if a else "All", D.tiers[s, a].get(relic, "–"), signed(r["extra"], r["se"]),
+            rows.append([SOURCE_NAME[s], f"Act {a}" if a else "All acts", D.tiers[s, a].get(relic, "–"), signed(r["extra"], r["se"]),
                          f"{100 * r['take']:.0f}%", num(r["offered"])])
     return ["## Rating", "",
             table(["Offered as", "Act", "Tier", "Wins per 100", "Bought" if D.primary[relic] == "shop" else "Taken", "n offered"], rows), "",
@@ -342,17 +348,14 @@ def synergy_section(D: Data, relic: str) -> list[str]:
         s = D.primary[relic]
         S, x = D.syn[s, D.tier_of[relic]], D.row[relic]
         out += [f"### Taking it, given what you already hold ({SOURCE_NAME[s].lower()} offers)", "",
-                "Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. \"Expected\" is "
-                "what it would be if holding that thing made no difference (the value without it, scaled by how often each group "
-                f"loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, {num(MIN_SYN)}+ "
-                "offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.", ""]
+                *card_guides.explain("relic", "relic-guides")]
         for good, title in ((True, "Better with"), (False, "Worse with")):
             rows = []
             for held_relic, kind in ((False, "card"), (True, "relic")):
                 for y in partners(D, relic, held_relic, good, 6):
-                    rows.append([link(D, D.names[y], held_relic), kind, f"{S['y']['extra'][x, y]:+.2f} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
-                                 f"{S['y']['extra'][x, y] - S['d'][x, y]:+.2f}", f"{S['d'][x, y]:+.2f} ±{2 * S['dv'][x, y] ** .5:.2f}",
-                                 f"{S['n']['extra'][x, y]:+.2f} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
+                    rows.append([link(D, D.names[y], held_relic), kind, f"{plus(S['y']['extra'][x, y])} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
+                                 f"{plus(S['y']['extra'][x, y] - S['d'][x, y])}", f"{plus(S['d'][x, y])} ±{2 * S['dv'][x, y] ** .5:.2f}",
+                                 f"{plus(S['n']['extra'][x, y])} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
                                  f"{100 * S['take_y'][x, y]:.0f}% / {100 * S['take_n'][x, y]:.0f}%", num(S["y"]["n"][x, y])])
             out += [f"**{title}**", "",
                     table(["Already held", "", "Value with it", "Expected", "Difference", "Value without it",
@@ -363,8 +366,8 @@ def synergy_section(D: Data, relic: str) -> list[str]:
     rows = []
     for good in (True, False):
         for c, d, with_, without, n, (ed, ew, eo) in cards_with(D, relic, good, 8):
-            rows.append([link(D, c, False), f"{with_:+.2f} ±{ew:.2f}", f"{with_ - d:+.2f}", f"{d:+.2f} ±{ed:.2f}",
-                         f"{without:+.2f} ±{eo:.2f}", num(n)])
+            rows.append([link(D, c, False), f"{plus(with_)} ±{ew:.2f}", f"{plus(with_ - d)}", f"{plus(d)} ±{ed:.2f}",
+                         f"{plus(without)} ±{eo:.2f}", num(n)])
     out += [table(["Card", "Value with it", "Expected", "Difference", "Value without it", "n with it"], rows)
             if rows else "No card passes the bar.", ""]
     notes = ["Runs holding something can also differ in other ways (a bigger deck, another plan)."]
@@ -397,11 +400,6 @@ def boss_section(D: Data, relic: str) -> list[str]:
         table(["Boss", "HP saved", "Deaths avoided per 100", "Taken", "n offered"], rows), "",
         "This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. "
         "Relics that heal or raise max HP make HP lost harder to read; look at deaths too.", ""]
-
-
-def rate(a: float, b: float, digits: int) -> str:
-    least = 10.0 ** -digits
-    return f"<{least:g}" if 100 * a / b < least else f"{100 * a / b:.{digits}f}"
 
 
 def event_section(D: Data, relic: str) -> list[str]:

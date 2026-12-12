@@ -6,18 +6,18 @@
 
 **Tier D** card reward, ranked 44 of 72. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it only 7% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
-- **Pairs well with:** Philosopher's Stone, Eternal Feather, Warcry, Brutality.
+- **Pairs well with:** [Philosopher's Stone](../relics/philosopher-s-stone.md), [Eternal Feather](../relics/eternal-feather.md), [Warcry](warcry.md), [Brutality](brutality.md).
 
 ## By act
 
 ![By act](charts/twin-strike-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.12 ±0.01 | 7% | 7.5M |
+| All acts | D | -0.12 ±0.01 | 7% | 7.5M |
 | Act 1 | D | -0.27 ±0.03 | 17% | 3.0M |
 | Act 2 | C | -0.07 ±0.03 | 2% | 2.0M |
 | Act 3 | B | +0.02 ±0.02 | 0% | 2.3M |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/twin-strike-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/twin-strike-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/twin-strike-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/twin-strike-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -85,14 +85,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/twin-strike-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -102,12 +108,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Havoc](havoc.md) | card | -0.02 ±0.03 | -0.10 | +0.08 ±0.04 | -0.13 ±0.02 | 1% / 8% | 1.1M |
 | [Shrug It Off](shrug-it-off.md) | card | -0.04 ±0.02 | -0.12 | +0.08 ±0.02 | -0.20 ±0.02 | 3% / 12% | 3.9M |
 | [Offering](offering.md) | card | +0.01 ±0.02 | -0.07 | +0.08 ±0.02 | -0.17 ±0.02 | 1% / 9% | 2.0M |
-| Philosopher's Stone | relic | +0.09 ±0.06 | -0.09 | +0.18 ±0.06 | -0.12 ±0.02 | 0% / 8% | 306k |
-| Eternal Feather | relic | +0.06 ±0.06 | -0.09 | +0.16 ±0.06 | -0.12 ±0.02 | 1% / 8% | 352k |
-| Fusion Hammer | relic | +0.06 ±0.04 | -0.08 | +0.14 ±0.04 | -0.13 ±0.02 | 0% / 8% | 573k |
-| Astrolabe | relic | +0.06 ±0.05 | -0.08 | +0.14 ±0.05 | -0.13 ±0.02 | 0% / 8% | 453k |
-| Snecko Eye | relic | +0.06 ±0.04 | -0.07 | +0.13 ±0.05 | -0.13 ±0.02 | 1% / 8% | 460k |
-| Lantern | relic | +0.04 ±0.05 | -0.09 | +0.13 ±0.05 | -0.13 ±0.02 | 1% / 8% | 514k |
+| [Philosopher's Stone](../relics/philosopher-s-stone.md) | relic | +0.09 ±0.06 | -0.09 | +0.18 ±0.06 | -0.12 ±0.02 | 0% / 8% | 306k |
+| [Eternal Feather](../relics/eternal-feather.md) | relic | +0.06 ±0.06 | -0.09 | +0.16 ±0.06 | -0.12 ±0.02 | 1% / 8% | 352k |
+| [Fusion Hammer](../relics/fusion-hammer.md) | relic | +0.06 ±0.04 | -0.08 | +0.14 ±0.04 | -0.13 ±0.02 | 0% / 8% | 573k |
+| [Astrolabe](../relics/astrolabe.md) | relic | +0.06 ±0.05 | -0.08 | +0.14 ±0.05 | -0.13 ±0.02 | 0% / 8% | 453k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | +0.06 ±0.04 | -0.07 | +0.13 ±0.05 | -0.13 ±0.02 | 1% / 8% | 460k |
+| [Lantern](../relics/lantern.md) | relic | +0.04 ±0.05 | -0.09 | +0.13 ±0.05 | -0.13 ±0.02 | 1% / 8% | 514k |
 
 </details>
 
@@ -124,7 +130,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/twin-strike-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -137,7 +143,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 3: Awakened One | – | – | 0% | 1.5M |
 | Act 3: Time Eater | – | – | 0% | 1.5M |
 | Act 3: Donu and Deca | – | – | 0% | 1.5M |
-| Act 4: Shield and Spear | +0.3 ±0.1 | (-0.00 ±0.03) | 7% | 7.1M |
+| Act 4: Shield and Spear | +0.3 ±0.1 | (0.00 ±0.03) | 7% | 7.1M |
 | Act 4: The Heart | -0.6 ±0.2 | (-0.02 ±0.12) | 7% | 7.1M |
 
 </details>
@@ -149,7 +155,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|

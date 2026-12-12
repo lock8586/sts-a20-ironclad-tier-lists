@@ -7,25 +7,25 @@
 **Tier C** elite / chest relic, ranked 46 of 96. Being offered it is worth +0.07 Heart wins per 100 runs (better than an average offer). The AI takes it 89% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+0.34), least in Act 4 (-0.17).
-- **Worth less if you already have:** The Boot, Entrench, Fusion Hammer, Havoc.
-- **Cards that gain once you have it:** Dark Embrace, Clash, Cleave, Sword Boomerang.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Shrug It Off, Offering.
+- **Worth less if you already have:** [The Boot](the-boot.md), [Entrench](../cards/entrench.md), [Fusion Hammer](fusion-hammer.md), [Havoc](../cards/havoc.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Sword Boomerang](../cards/sword-boomerang.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Offering](../cards/offering.md).
 
 ## Rating
 
 ![Rating](charts/bag-of-marbles-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | +0.07 ±0.04 | 89% | 880k |
+| Elite or chest | All acts | C | +0.07 ±0.04 | 89% | 880k |
 | Elite or chest | Act 1 | B | +0.34 ±0.09 | 100% | 266k |
 | Elite or chest | Act 2 | C | (+0.04 ±0.08) | 95% | 240k |
 | Elite or chest | Act 3 | C | (-0.06 ±0.06) | 82% | 260k |
 | Elite or chest | Act 4 | D | -0.17 ±0.07 | 70% | 114k |
-| Shop | All | – | (+0.02 ±0.04) | 7% | 851k |
+| Shop | All acts | – | (+0.02 ±0.04) | 7% | 851k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/bag-of-marbles-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,12 +52,12 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/bag-of-marbles-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.01 ±0.10) | 0% | 186k |
-| 150-224 | (+0.00 ±0.08) | 2% | 211k |
+| 150-224 | (0.00 ±0.08) | 2% | 211k |
 | 225-299 | (+0.06 ±0.08) | 5% | 194k |
 | 300 or more | (+0.02 ±0.06) | 17% | 260k |
 
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/bag-of-marbles-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -102,7 +108,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/bag-of-marbles-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -111,7 +117,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Cleave](../cards/cleave.md) | +0.03 ±0.05 | -0.09 | +0.11 ±0.05 | -0.13 ±0.02 | 528k |
 | [Sword Boomerang](../cards/sword-boomerang.md) | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 528k |
 | [Heavy Blade](../cards/heavy-blade.md) | +0.04 ±0.05 | -0.06 | +0.10 ±0.05 | -0.10 ±0.02 | 540k |
-| [Iron Wave](../cards/iron-wave.md) | -0.00 ±0.04 | -0.10 | +0.10 ±0.05 | -0.15 ±0.02 | 543k |
+| [Iron Wave](../cards/iron-wave.md) | 0.00 ±0.04 | -0.10 | +0.10 ±0.05 | -0.15 ±0.02 | 543k |
 | [Battle Trance](../cards/battle-trance.md) | +0.20 ±0.06 | +0.58 | -0.38 ±0.06 | +0.87 ±0.02 | 266k |
 | [Shockwave](../cards/shockwave.md) | +0.30 ±0.06 | +0.59 | -0.29 ±0.06 | +0.88 ±0.02 | 282k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.19 ±0.04 | +0.01 | -0.20 ±0.04 | +0.02 ±0.01 | 724k |
@@ -131,7 +137,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/bag-of-marbles-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -154,7 +160,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

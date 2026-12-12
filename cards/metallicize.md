@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 35 of 72. Being offered it is worth -0.09 Heart wins per 100 runs (worse than an average offer). The AI takes it 32% of the time.
 
 - **Timing:** picked most in Act 1 (55%), least in Act 3 (10%).
-- **Loses value with:** Regal Pillow, Juzu Bracelet, Demon Form, Shrug It Off.
+- **Loses value with:** [Regal Pillow](../relics/regal-pillow.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Demon Form](demon-form.md), [Shrug It Off](shrug-it-off.md).
 
 ## By act
 
 ![By act](charts/metallicize-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.09 ±0.02 | 32% | 3.1M |
+| All acts | C | -0.09 ±0.02 | 32% | 3.1M |
 | Act 1 | B | +0.17 ±0.04 | 55% | 1.3M |
 | Act 2 | F | -0.39 ±0.04 | 23% | 857k |
 | Act 3 | F | -0.18 ±0.03 | 10% | 905k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/metallicize-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/metallicize-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/metallicize-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/metallicize-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,7 +86,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,22 +103,22 @@ No card or relic passes the bar.
 ![Worse with](charts/metallicize-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Demon Form](demon-form.md) | card | -0.29 ±0.06 | -0.06 | -0.23 ±0.07 | -0.09 ±0.02 | 22% / 33% | 263k |
-| [Shrug It Off](shrug-it-off.md) | card | -0.21 ±0.03 | +0.00 | -0.21 ±0.04 | +0.00 ±0.04 | 22% / 43% | 1.6M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.21 ±0.03 | 0.00 | -0.21 ±0.04 | 0.00 ±0.04 | 22% / 43% | 1.6M |
 | [Fiend Fire](fiend-fire.md) | card | -0.27 ±0.05 | -0.06 | -0.21 ±0.05 | -0.08 ±0.02 | 19% / 34% | 444k |
 | [Flame Barrier](flame-barrier.md) | card | -0.27 ±0.06 | -0.06 | -0.20 ±0.06 | -0.08 ±0.02 | 23% / 34% | 395k |
 | [Entrench](entrench.md) | card | -0.27 ±0.10 | -0.07 | -0.20 ±0.10 | -0.10 ±0.02 | 17% / 33% | 114k |
 | [Impervious](impervious.md) | card | -0.23 ±0.04 | -0.05 | -0.18 ±0.04 | -0.08 ±0.03 | 17% / 35% | 577k |
-| Regal Pillow | relic | -0.47 ±0.11 | -0.10 | -0.37 ±0.11 | -0.09 ±0.02 | 22% / 33% | 147k |
-| Juzu Bracelet | relic | -0.41 ±0.12 | -0.10 | -0.31 ±0.12 | -0.09 ±0.02 | 22% / 33% | 122k |
-| Tiny Chest | relic | -0.40 ±0.13 | -0.11 | -0.29 ±0.13 | -0.10 ±0.02 | 23% / 32% | 109k |
-| Pear | relic | -0.35 ±0.08 | -0.06 | -0.28 ±0.08 | -0.09 ±0.02 | 19% / 33% | 165k |
-| Blue Candle | relic | -0.35 ±0.11 | -0.09 | -0.26 ±0.11 | -0.10 ±0.02 | 20% / 33% | 125k |
-| Frozen Egg | relic | -0.31 ±0.08 | -0.06 | -0.25 ±0.08 | -0.10 ±0.02 | 32% / 32% | 173k |
+| [Regal Pillow](../relics/regal-pillow.md) | relic | -0.47 ±0.11 | -0.10 | -0.37 ±0.11 | -0.09 ±0.02 | 22% / 33% | 147k |
+| [Juzu Bracelet](../relics/juzu-bracelet.md) | relic | -0.41 ±0.12 | -0.10 | -0.31 ±0.12 | -0.09 ±0.02 | 22% / 33% | 122k |
+| [Tiny Chest](../relics/tiny-chest.md) | relic | -0.40 ±0.13 | -0.11 | -0.29 ±0.13 | -0.10 ±0.02 | 23% / 32% | 109k |
+| [Pear](../relics/pear.md) | relic | -0.35 ±0.08 | -0.06 | -0.28 ±0.08 | -0.09 ±0.02 | 19% / 33% | 165k |
+| [Blue Candle](../relics/blue-candle.md) | relic | -0.35 ±0.11 | -0.09 | -0.26 ±0.11 | -0.10 ±0.02 | 20% / 33% | 125k |
+| [Frozen Egg](../relics/frozen-egg.md) | relic | -0.31 ±0.08 | -0.06 | -0.25 ±0.08 | -0.10 ±0.02 | 32% / 32% | 173k |
 
 </details>
 
@@ -125,7 +131,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/metallicize-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -150,7 +156,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -158,7 +164,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Falling | – | 27k | – | – | 9 | 291k |
 | Augmenter | 18k | – | 2,771 | 3 | 2 | 122k |
 | Transmogrifier | 7,125 | – | 1,878 | – | 2 | 87k |
-| Living Wall | 6,628 | – | – | 32 | 0 | 49k |
+| Living Wall | 6,628 | – | – | 32 | <1 | 49k |
 | Designer In-Spire | 3,173 | 884 | – | 1,370 | 4 | 59k |
 | Shining Light | – | – | – | 4,930 | 10 | 48k |
 | We Meet Again! | – | 4,592 | – | – | 6 | 83k |

@@ -7,25 +7,25 @@
 **Tier S** elite / chest relic, ranked 6 of 96. Being offered it is worth +1.18 Heart wins per 100 runs (better than an average offer). The AI takes it 95% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+2.08), least in Act 4 (+0.25).
-- **Worth less if you already have:** Calling Bell, Snecko Eye, Shrug It Off, Offering.
-- **Cards that gain once you have it:** Dark Embrace, Bloodletting, Feel No Pain, Wild Strike.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Shrug It Off.
+- **Worth less if you already have:** [Calling Bell](calling-bell.md), [Snecko Eye](snecko-eye.md), [Shrug It Off](../cards/shrug-it-off.md), [Offering](../cards/offering.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Bloodletting](../cards/bloodletting.md), [Feel No Pain](../cards/feel-no-pain.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Shrug It Off](../cards/shrug-it-off.md).
 
 ## Rating
 
 ![Rating](charts/centennial-puzzle-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | S | +1.18 ±0.04 | 95% | 880k |
+| Elite or chest | All acts | S | +1.18 ±0.04 | 95% | 880k |
 | Elite or chest | Act 1 | A | +2.08 ±0.09 | 100% | 266k |
 | Elite or chest | Act 2 | S | +1.22 ±0.08 | 100% | 239k |
 | Elite or chest | Act 3 | S | +0.62 ±0.06 | 84% | 261k |
 | Elite or chest | Act 4 | A | +0.25 ±0.07 | 100% | 114k |
-| Shop | All | – | +0.31 ±0.04 | 60% | 853k |
+| Shop | All acts | – | +0.31 ±0.04 | 60% | 853k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/centennial-puzzle-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/centennial-puzzle-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/centennial-puzzle-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -106,7 +112,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/centennial-puzzle-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -114,8 +120,8 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Bloodletting](../cards/bloodletting.md) | +0.21 ±0.05 | +0.04 | +0.17 ±0.05 | +0.08 ±0.02 | 360k |
 | [Feel No Pain](../cards/feel-no-pain.md) | +0.51 ±0.04 | +0.39 | +0.13 ±0.04 | +0.86 ±0.02 | 407k |
 | [Wild Strike](../cards/wild-strike.md) | +0.02 ±0.03 | -0.06 | +0.07 ±0.03 | -0.13 ±0.02 | 762k |
-| [Iron Wave](../cards/iron-wave.md) | +0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 780k |
-| [Thunderclap](../cards/thunderclap.md) | +0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 751k |
+| [Iron Wave](../cards/iron-wave.md) | 0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 780k |
+| [Thunderclap](../cards/thunderclap.md) | 0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 751k |
 | [Heavy Blade](../cards/heavy-blade.md) | +0.02 ±0.03 | -0.04 | +0.07 ±0.03 | -0.10 ±0.02 | 774k |
 | [Battle Trance](../cards/battle-trance.md) | +0.10 ±0.04 | +0.40 | -0.29 ±0.05 | +0.90 ±0.02 | 366k |
 | [Shockwave](../cards/shockwave.md) | +0.18 ±0.04 | +0.41 | -0.22 ±0.04 | +0.91 ±0.02 | 391k |
@@ -136,7 +142,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/centennial-puzzle-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -159,7 +165,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

@@ -6,21 +6,21 @@
 
 **Tier D** elite / chest relic, ranked 80 of 96. Being offered it is worth -0.63 Heart wins per 100 runs (worse than an average offer). The AI takes it 100% of the time.
 
-- **Better if you already have:** Cursed Key, Immolate, Bag of Marbles, Fiend Fire.
-- **Worth less if you already have:** Feed.
-- **Cards that gain once you have it:** Dark Embrace, Perfected Strike, Clash, Cleave.
-- **Cards that lose once you have it:** Battle Trance, Fiend Fire, Shockwave, Offering.
+- **Better if you already have:** [Cursed Key](cursed-key.md), [Immolate](../cards/immolate.md), [Bag of Marbles](bag-of-marbles.md), [Fiend Fire](../cards/fiend-fire.md).
+- **Worth less if you already have:** [Feed](../cards/feed.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Perfected Strike](../cards/perfected-strike.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Fiend Fire](../cards/fiend-fire.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md).
 
 ## Rating
 
 ![Rating](charts/red-mask-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | D | -0.63 ±0.06 | 100% | 638k |
+| Elite or chest | All acts | D | -0.63 ±0.06 | 100% | 638k |
 | Elite or chest | Act 2 | D | -0.63 ±0.06 | 100% | 638k |
 
 </details>
@@ -32,7 +32,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/red-mask-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -45,14 +45,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/red-mask-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,7 +78,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/red-mask-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -87,7 +93,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/red-mask-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -97,7 +103,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Cleave](../cards/cleave.md) | +0.04 ±0.04 | -0.07 | +0.10 ±0.04 | -0.13 ±0.02 | 474k |
 | [Heavy Blade](../cards/heavy-blade.md) | +0.05 ±0.04 | -0.05 | +0.10 ±0.04 | -0.10 ±0.02 | 484k |
 | [Twin Strike](../cards/twin-strike.md) | +0.03 ±0.04 | -0.07 | +0.10 ±0.04 | -0.13 ±0.02 | 476k |
-| [Clothesline](../cards/clothesline.md) | -0.00 ±0.04 | -0.10 | +0.10 ±0.04 | -0.19 ±0.02 | 481k |
+| [Clothesline](../cards/clothesline.md) | 0.00 ±0.04 | -0.10 | +0.10 ±0.04 | -0.19 ±0.02 | 481k |
 | [Sword Boomerang](../cards/sword-boomerang.md) | +0.04 ±0.04 | -0.06 | +0.10 ±0.04 | -0.11 ±0.02 | 474k |
 | [Battle Trance](../cards/battle-trance.md) | +0.04 ±0.06 | +0.47 | -0.43 ±0.06 | +0.87 ±0.02 | 238k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.36 ±0.07 | -0.03 | -0.33 ±0.08 | -0.05 ±0.03 | 173k |
@@ -119,7 +125,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/red-mask-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -139,7 +145,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

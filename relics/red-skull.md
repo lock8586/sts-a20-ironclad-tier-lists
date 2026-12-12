@@ -6,26 +6,26 @@
 
 **Tier A** elite / chest relic, ranked 19 of 96. Being offered it is worth +0.54 Heart wins per 100 runs (better than an average offer). The AI takes it 90% of the time.
 
-- **Timing:** worth most when offered in Act 1 (+1.39), least in Act 4 (-0.00).
-- **Worth less if you already have:** Cursed Key, Immolate, Sozu, Juggernaut.
-- **Cards that gain once you have it:** Dark Embrace, Wild Strike, Clothesline, Perfected Strike.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Shrug It Off, Offering.
+- **Timing:** worth most when offered in Act 1 (+1.39), least in Act 4 (0.00).
+- **Worth less if you already have:** [Cursed Key](cursed-key.md), [Immolate](../cards/immolate.md), [Sozu](sozu.md), [Juggernaut](../cards/juggernaut.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Wild Strike](../cards/wild-strike.md), [Clothesline](../cards/clothesline.md), [Perfected Strike](../cards/perfected-strike.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Offering](../cards/offering.md).
 
 ## Rating
 
 ![Rating](charts/red-skull-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | A | +0.54 ±0.04 | 90% | 878k |
+| Elite or chest | All acts | A | +0.54 ±0.04 | 90% | 878k |
 | Elite or chest | Act 1 | A | +1.39 ±0.09 | 100% | 265k |
 | Elite or chest | Act 2 | B | +0.32 ±0.08 | 91% | 239k |
 | Elite or chest | Act 3 | B | +0.09 ±0.06 | 79% | 260k |
-| Elite or chest | Act 4 | C | (-0.00 ±0.07) | 90% | 114k |
-| Shop | All | – | (+0.04 ±0.04) | 12% | 852k |
+| Elite or chest | Act 4 | C | (0.00 ±0.07) | 90% | 114k |
+| Shop | All acts | – | (+0.04 ±0.04) | 12% | 852k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/red-skull-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/red-skull-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/red-skull-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -92,7 +98,7 @@ No card or relic passes the bar.
 | [Havoc](../cards/havoc.md) | card | +0.20 ±0.09 | +0.49 | -0.30 ±0.10 | +0.57 ±0.04 | 87% / 91% | 156k |
 | [Cursed Key](cursed-key.md) | relic | +0.03 ±0.14 | +0.45 | -0.42 ±0.15 | +0.53 ±0.04 | 84% / 91% | 58k |
 | [Sozu](sozu.md) | relic | +0.07 ±0.18 | +0.48 | -0.41 ±0.19 | +0.52 ±0.04 | 84% / 90% | 37k |
-| [Fusion Hammer](fusion-hammer.md) | relic | +0.00 ±0.11 | +0.41 | -0.41 ±0.12 | +0.56 ±0.04 | 85% / 91% | 86k |
+| [Fusion Hammer](fusion-hammer.md) | relic | 0.00 ±0.11 | +0.41 | -0.41 ±0.12 | +0.56 ±0.04 | 85% / 91% | 86k |
 | [Enchiridion](enchiridion.md) | relic | -0.10 ±0.19 | +0.29 | -0.39 ±0.19 | +0.52 ±0.04 | 84% / 90% | 23k |
 | [Slaver's Collar](slaver-s-collar.md) | relic | -0.07 ±0.12 | +0.32 | -0.39 ±0.13 | +0.54 ±0.04 | 85% / 90% | 56k |
 | [Sundial](sundial.md) | relic | +0.04 ±0.16 | +0.42 | -0.38 ±0.16 | +0.53 ±0.04 | 88% / 90% | 44k |
@@ -106,7 +112,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/red-skull-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -119,7 +125,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.18 ±0.04 | +0.01 | -0.18 ±0.04 | +0.01 ±0.01 | 758k |
 | [Offering](../cards/offering.md) | +0.65 ±0.07 | +0.81 | -0.16 ±0.07 | +1.15 ±0.02 | 271k |
 | [Metallicize](../cards/metallicize.md) | -0.22 ±0.06 | -0.06 | -0.16 ±0.07 | -0.10 ±0.02 | 232k |
-| [Pommel Strike](../cards/pommel-strike.md) | +0.00 ±0.04 | +0.14 | -0.14 ±0.04 | +0.24 ±0.01 | 681k |
+| [Pommel Strike](../cards/pommel-strike.md) | 0.00 ±0.04 | +0.14 | -0.14 ±0.04 | +0.24 ±0.01 | 681k |
 | [Power Through](../cards/power-through.md) | -0.03 ±0.06 | +0.10 | -0.13 ±0.06 | +0.16 ±0.02 | 255k |
 | [Headbutt](../cards/headbutt.md) | -0.08 ±0.04 | +0.01 | -0.09 ±0.04 | +0.01 ±0.02 | 573k |
 
@@ -134,7 +140,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/red-skull-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -147,7 +153,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 3: Awakened One | -0.3 ±0.0 | +0.03 ±0.02 | 90% | 503k |
 | Act 3: Time Eater | -0.3 ±0.0 | +0.04 ±0.02 | 90% | 503k |
 | Act 3: Donu and Deca | -0.1 ±0.0 | +0.01 ±0.01 | 90% | 502k |
-| Act 4: Shield and Spear | -0.2 ±0.0 | (+0.00 ±0.01) | 90% | 750k |
+| Act 4: Shield and Spear | -0.2 ±0.0 | (0.00 ±0.01) | 90% | 750k |
 | Act 4: The Heart | -0.6 ±0.1 | +0.04 ±0.03 | 90% | 863k |
 
 </details>
@@ -157,7 +163,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

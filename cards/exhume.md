@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 64 of 72. Being offered it is worth -0.21 Heart wins per 100 runs (worse than an average offer). The AI takes it 50% of the time.
 
 - **Timing:** picked most in Act 3 (84%), least in Act 1 (33%).
-- **Pairs well with:** Corruption, Feed, Feel No Pain.
+- **Pairs well with:** [Corruption](corruption.md), [Feed](feed.md), [Feel No Pain](feel-no-pain.md).
 
 ## By act
 
 ![By act](charts/exhume-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.21 ±0.02 | 50% | 2.9M |
+| All acts | D | -0.21 ±0.02 | 50% | 2.9M |
 | Act 1 | D | -0.41 ±0.04 | 33% | 1.2M |
 | Act 2 | C | -0.05 ±0.03 | 59% | 1.2M |
 | Act 3 | D | -0.08 ±0.05 | 84% | 335k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/exhume-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/exhume-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/exhume-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/exhume-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/exhume-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -117,7 +123,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/exhume-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -127,10 +133,10 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 2: Bronze Automaton | +0.1 ±0.1 | +0.09 ±0.06 | 83% | 106k |
 | Act 2: The Champ | -0.3 ±0.1 | (-0.03 ±0.05) | 83% | 105k |
 | Act 2: The Collector | -0.2 ±0.1 | (+0.06 ±0.07) | 83% | 106k |
-| Act 3: Awakened One | +0.7 ±0.1 | (-0.00 ±0.03) | 84% | 223k |
+| Act 3: Awakened One | +0.7 ±0.1 | (0.00 ±0.03) | 84% | 223k |
 | Act 3: Time Eater | -0.2 ±0.1 | -0.03 ±0.03 | 84% | 223k |
-| Act 3: Donu and Deca | +0.3 ±0.0 | (-0.00 ±0.02) | 84% | 223k |
-| Act 4: Shield and Spear | +0.1 ±0.0 | (-0.00 ±0.01) | 50% | 2.7M |
+| Act 3: Donu and Deca | +0.3 ±0.0 | (0.00 ±0.02) | 84% | 223k |
+| Act 4: Shield and Spear | +0.1 ±0.0 | (0.00 ±0.01) | 50% | 2.7M |
 | Act 4: The Heart | -0.2 ±0.1 | -0.07 ±0.03 | 50% | 2.7M |
 
 </details>
@@ -142,7 +148,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -152,11 +158,11 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Living Wall | 6,557 | – | – | – | – | 8,638 |
 | Designer In-Spire | 3,067 | – | – | 1,383 | 2 | 60k |
 | The Library | 4,406 | – | – | – | – | 83k |
-| Falling | – | 3,520 | – | – | 1 | 368k |
+| Falling | – | 3,520 | – | – | <1 | 368k |
 | Upgrade Shrine | – | – | – | 1,264 | 2 | 77k |
 | We Meet Again! | – | 860 | – | 212 | 1 | 73k |
 | Ominous Forge | – | – | – | 963 | 1 | 72k |
 
 </details>
 
-Outside events: campfire upgrades 68k (4.4 per 100 runs that had it), shop removals 14 (0.0 per 100). n = 1.5M runs had it.
+Outside events: campfire upgrades 68k (4.4 per 100 runs that had it), shop removals 14 (<0.1 per 100). n = 1.5M runs had it.

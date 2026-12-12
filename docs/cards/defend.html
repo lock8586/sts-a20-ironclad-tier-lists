@@ -6,7 +6,7 @@
 body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
 a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
 svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
-details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:20px;line-height:1;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:15px;line-height:1.3;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 #tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
 th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
@@ -18,8 +18,8 @@ td:first-child,th:first-child{text-align:left}th{cursor:pointer}
 <h2>Events</h2>
 <p>What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.</p>
 <details>
-<summary title="Show the table">▦</summary>
-<div class="scroll"><table><thead><tr><th>Event</th><th>Added</th><th>Removed</th><th>Transformed</th><th>Upgraded</th><th>Changed per 100 visits holding it</th><th>Visits holding it</th></tr></thead><tbody><tr><td>Ancient Writing</td><td>–</td><td>26k</td><td>–</td><td>228k</td><td>44</td><td>585k</td></tr><tr><td>Shining Light</td><td>–</td><td>–</td><td>–</td><td>249k</td><td>41</td><td>608k</td></tr><tr><td>Falling</td><td>–</td><td>204k</td><td>–</td><td>–</td><td>19</td><td>1.1M</td></tr><tr><td>Augmenter</td><td>–</td><td>–</td><td>110k</td><td>–</td><td>19</td><td>580k</td></tr><tr><td>Neow</td><td>–</td><td>–</td><td>–</td><td>48k</td><td>1</td><td>5.0M</td></tr><tr><td>Designer In-Spire</td><td>–</td><td>24k</td><td>–</td><td>18k</td><td>17</td><td>244k</td></tr><tr><td>Purifier</td><td>–</td><td>33k</td><td>–</td><td>–</td><td>7</td><td>478k</td></tr><tr><td>Old Beggar</td><td>–</td><td>27k</td><td>–</td><td>–</td><td>6</td><td>459k</td></tr><tr><td>Transmogrifier</td><td>–</td><td>–</td><td>24k</td><td>–</td><td>5</td><td>474k</td></tr><tr><td>Wing Statue</td><td>–</td><td>13k</td><td>–</td><td>–</td><td>2</td><td>607k</td></tr></tbody></table></div>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Event</th><th>Added</th><th>Removed</th><th>Transformed</th><th>Upgraded</th><th>Changed per 100 visits holding it</th><th>Visits holding it</th></tr></thead><tbody><tr><td>Ancient Writing</td><td>–</td><td>26k</td><td>–</td><td>228k</td><td>44</td><td>585k</td></tr><tr><td>Shining Light</td><td>–</td><td>–</td><td>–</td><td>249k</td><td>41</td><td>608k</td></tr><tr><td>Falling</td><td>–</td><td>204k</td><td>–</td><td>–</td><td>19</td><td>1.1M</td></tr><tr><td>Augmenter</td><td>–</td><td>–</td><td>110k</td><td>–</td><td>19</td><td>580k</td></tr><tr><td>Neow</td><td>–</td><td>–</td><td>–</td><td>48k</td><td>&lt;1</td><td>5.0M</td></tr><tr><td>Designer In-Spire</td><td>–</td><td>24k</td><td>–</td><td>18k</td><td>17</td><td>244k</td></tr><tr><td>Purifier</td><td>–</td><td>33k</td><td>–</td><td>–</td><td>7</td><td>478k</td></tr><tr><td>Old Beggar</td><td>–</td><td>27k</td><td>–</td><td>–</td><td>6</td><td>459k</td></tr><tr><td>Transmogrifier</td><td>–</td><td>–</td><td>24k</td><td>–</td><td>5</td><td>474k</td></tr><tr><td>Wing Statue</td><td>–</td><td>13k</td><td>–</td><td>–</td><td>2</td><td>607k</td></tr></tbody></table></div>
 </details>
 <p>Outside events: campfire upgrades 158k (3.2 per 100 runs that had it), shop removals 452k (9.0 per 100). n = 5.0M runs had it.</p>
 <div id="tip"></div>
@@ -46,7 +46,7 @@ addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
 document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
   const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
   th.dataset.dir = dir;
-  const key = tr => tr.cells[i].textContent.replace(/[(),%+]/g, '');
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+<]/g, '');
   const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
   [...body.rows].sort((a, b) => {
     const x = key(a), y = key(b), p = num(x), q = num(y);

@@ -8,23 +8,23 @@
 
 - **Timing:** picked most in Act 1 (39%), least in Act 3 (25%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Intimidate, Fire Breathing, Pandora's Box, Second Wind.
+- **Pairs well with:** [Intimidate](intimidate.md), [Fire Breathing](fire-breathing.md), [Pandora's Box](../relics/pandora-s-box.md), [Second Wind](second-wind.md).
 
 ## By act
 
 ![By act](charts/reckless-charge-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | +0.03 ±0.02 | 33% | 3.1M |
+| All acts | C | +0.03 ±0.02 | 33% | 3.1M |
 | Act 1 | C | -0.09 ±0.04 | 39% | 1.2M |
 | Act 2 | B | +0.10 ±0.04 | 32% | 864k |
 | Act 3 | A | +0.10 ±0.03 | 25% | 942k |
 | Act 4 | C | (+0.06 ±0.08) | 35% | 99k |
-| Shop (all acts) | Skip | (+0.00 ±0.03) | 10% bought | 1.7M |
+| Shop (all acts) | Skip | (0.00 ±0.03) | 10% bought | 1.7M |
 
 </details>
 
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reckless-charge-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,12 +50,12 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reckless-charge-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | (+0.01 ±0.16) | 31% | 161k |
-| 50-74% | (+0.00 ±0.07) | 34% | 516k |
+| 50-74% | (0.00 ±0.07) | 34% | 516k |
 | 75% or more | +0.04 ±0.02 | 32% | 2.4M |
 
 </details>
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reckless-charge-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/reckless-charge-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,25 +87,31 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/reckless-charge-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Intimidate](intimidate.md) | card | +0.15 ±0.05 | +0.01 | +0.13 ±0.05 | +0.02 ±0.03 | 31% / 33% | 540k |
 | [Fire Breathing](fire-breathing.md) | card | +0.14 ±0.05 | +0.02 | +0.12 ±0.06 | +0.03 ±0.02 | 38% / 32% | 419k |
-| [Second Wind](second-wind.md) | card | +0.11 ±0.03 | +0.00 | +0.11 ±0.03 | +0.00 ±0.03 | 33% / 33% | 942k |
-| [Evolve](evolve.md) | card | +0.11 ±0.04 | +0.00 | +0.10 ±0.04 | +0.01 ±0.03 | 44% / 29% | 759k |
+| [Second Wind](second-wind.md) | card | +0.11 ±0.03 | 0.00 | +0.11 ±0.03 | 0.00 ±0.03 | 33% / 33% | 942k |
+| [Evolve](evolve.md) | card | +0.11 ±0.04 | 0.00 | +0.10 ±0.04 | +0.01 ±0.03 | 44% / 29% | 759k |
 | [Exhume](exhume.md) | card | +0.12 ±0.05 | +0.02 | +0.10 ±0.05 | +0.03 ±0.02 | 28% / 33% | 421k |
 | [Pommel Strike](pommel-strike.md) | card | +0.09 ±0.03 | -0.01 | +0.10 ±0.03 | -0.02 ±0.04 | 31% / 34% | 1.6M |
-| Pandora's Box | relic | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.03 ±0.02 | 33% / 33% | 269k |
-| Coffee Dripper | relic | +0.12 ±0.05 | +0.02 | +0.11 ±0.05 | +0.03 ±0.02 | 28% / 33% | 298k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.03 ±0.02 | 33% / 33% | 269k |
+| [Coffee Dripper](../relics/coffee-dripper.md) | relic | +0.12 ±0.05 | +0.02 | +0.11 ±0.05 | +0.03 ±0.02 | 28% / 33% | 298k |
 
 </details>
 
@@ -122,20 +128,20 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/reckless-charge-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +1.0 ±0.1 | +0.10 ±0.06 | 42% | 397k |
 | Act 1: The Guardian | -0.4 ±0.1 | (-0.04 ±0.07) | 35% | 374k |
-| Act 1: Hexaghost | (-0.1 ±0.1) | (+0.00 ±0.10) | 38% | 390k |
+| Act 1: Hexaghost | (-0.1 ±0.1) | (0.00 ±0.10) | 38% | 390k |
 | Act 2: Bronze Automaton | +1.0 ±0.2 | (+0.09 ±0.10) | 32% | 289k |
 | Act 2: The Champ | +0.6 ±0.1 | +0.09 ±0.08 | 32% | 283k |
 | Act 2: The Collector | +0.7 ±0.2 | +0.14 ±0.12 | 33% | 287k |
 | Act 3: Awakened One | +0.5 ±0.1 | +0.08 ±0.05 | 25% | 627k |
-| Act 3: Time Eater | (-0.0 ±0.1) | (+0.05 ±0.05) | 25% | 625k |
+| Act 3: Time Eater | (0.0 ±0.1) | (+0.05 ±0.05) | 25% | 625k |
 | Act 3: Donu and Deca | +0.1 ±0.1 | +0.05 ±0.04 | 25% | 626k |
-| Act 4: Shield and Spear | (-0.0 ±0.0) | +0.01 ±0.01 | 32% | 2.9M |
+| Act 4: Shield and Spear | (0.0 ±0.0) | +0.01 ±0.01 | 32% | 2.9M |
 | Act 4: The Heart | +0.4 ±0.1 | +0.13 ±0.04 | 32% | 2.9M |
 
 </details>
@@ -147,7 +153,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -155,12 +161,12 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 18k | – | 1,244 | – | 1 | 98k |
 | Falling | – | 14k | – | – | 5 | 296k |
 | Transmogrifier | 7,438 | – | 1,066 | – | 1 | 78k |
-| Living Wall | 6,608 | – | – | 9 | 0 | 35k |
+| Living Wall | 6,608 | – | – | 9 | <1 | 35k |
 | The Library | 5,857 | – | – | – | – | 98k |
 | Designer In-Spire | 3,244 | 759 | – | 1,411 | 4 | 55k |
 | Shining Light | – | – | – | 3,526 | 10 | 34k |
 | We Meet Again! | – | 2,632 | – | – | 4 | 74k |
-| Purifier | – | 773 | – | – | 1 | 78k |
+| Purifier | – | 773 | – | – | <1 | 78k |
 
 </details>
 

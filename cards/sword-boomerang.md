@@ -4,20 +4,20 @@
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/sword-boomerang.html)** · hover for exact numbers, sortable tables
 
-**Tier C** card reward, ranked 40 of 72. Being offered it is worth -0.11 Heart wins per 100 runs (worse than an average offer). The AI takes it only 1% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+**Tier C** card reward, ranked 41 of 72. Being offered it is worth -0.11 Heart wins per 100 runs (worse than an average offer). The AI takes it only 1% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
-- **Pairs well with:** Cursed Key, Pear, True Grit, Dropkick.
+- **Pairs well with:** [Cursed Key](../relics/cursed-key.md), [Pear](../relics/pear.md), [True Grit](true-grit.md), [Dropkick](dropkick.md).
 
 ## By act
 
 ![By act](charts/sword-boomerang-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.11 ±0.01 | 1% | 7.3M |
+| All acts | C | -0.11 ±0.01 | 1% | 7.3M |
 | Act 1 | D | -0.25 ±0.03 | 1% | 2.8M |
 | Act 2 | C | -0.10 ±0.03 | 0% | 2.0M |
 | Act 3 | B | +0.04 ±0.02 | 1% | 2.3M |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/sword-boomerang-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/sword-boomerang-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/sword-boomerang-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -73,7 +73,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/sword-boomerang-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -84,14 +84,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/sword-boomerang-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -100,13 +106,13 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Exhume](exhume.md) | card | +0.04 ±0.03 | -0.06 | +0.10 ±0.03 | -0.12 ±0.02 | 1% / 1% | 995k |
 | [Demon Form](demon-form.md) | card | +0.02 ±0.04 | -0.08 | +0.10 ±0.04 | -0.11 ±0.02 | 1% / 1% | 615k |
 | [Warcry](warcry.md) | card | +0.02 ±0.03 | -0.07 | +0.09 ±0.03 | -0.13 ±0.02 | 1% / 1% | 1.3M |
-| [Uppercut](uppercut.md) | card | -0.00 ±0.03 | -0.09 | +0.09 ±0.03 | -0.12 ±0.02 | 1% / 1% | 1.3M |
-| Cursed Key | relic | +0.07 ±0.05 | -0.09 | +0.16 ±0.06 | -0.11 ±0.02 | 1% / 1% | 430k |
-| Pear | relic | +0.05 ±0.05 | -0.07 | +0.12 ±0.05 | -0.11 ±0.02 | 1% / 1% | 393k |
-| Dream Catcher | relic | +0.02 ±0.06 | -0.09 | +0.12 ±0.06 | -0.11 ±0.02 | 1% / 1% | 431k |
-| Slaver's Collar | relic | +0.06 ±0.05 | -0.06 | +0.11 ±0.05 | -0.11 ±0.02 | 1% / 1% | 345k |
-| Bag of Marbles | relic | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 1% / 1% | 528k |
-| Fusion Hammer | relic | +0.03 ±0.04 | -0.07 | +0.10 ±0.04 | -0.11 ±0.02 | 1% / 1% | 574k |
+| [Uppercut](uppercut.md) | card | 0.00 ±0.03 | -0.09 | +0.09 ±0.03 | -0.12 ±0.02 | 1% / 1% | 1.3M |
+| [Cursed Key](../relics/cursed-key.md) | relic | +0.07 ±0.05 | -0.09 | +0.16 ±0.06 | -0.11 ±0.02 | 1% / 1% | 430k |
+| [Pear](../relics/pear.md) | relic | +0.05 ±0.05 | -0.07 | +0.12 ±0.05 | -0.11 ±0.02 | 1% / 1% | 393k |
+| [Dream Catcher](../relics/dream-catcher.md) | relic | +0.02 ±0.06 | -0.09 | +0.12 ±0.06 | -0.11 ±0.02 | 1% / 1% | 431k |
+| [Slaver's Collar](../relics/slaver-s-collar.md) | relic | +0.06 ±0.05 | -0.06 | +0.11 ±0.05 | -0.11 ±0.02 | 1% / 1% | 345k |
+| [Bag of Marbles](../relics/bag-of-marbles.md) | relic | +0.04 ±0.05 | -0.07 | +0.11 ±0.05 | -0.11 ±0.02 | 1% / 1% | 528k |
+| [Fusion Hammer](../relics/fusion-hammer.md) | relic | +0.03 ±0.04 | -0.07 | +0.10 ±0.04 | -0.11 ±0.02 | 1% / 1% | 574k |
 
 </details>
 
@@ -123,7 +129,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/sword-boomerang-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -148,7 +154,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|

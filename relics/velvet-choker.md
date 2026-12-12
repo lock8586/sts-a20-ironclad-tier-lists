@@ -6,22 +6,22 @@
 
 **Tier D** boss relic, ranked 12 of 22. Being offered it is worth -0.42 Heart wins per 100 runs (worse than an average offer). The AI takes it 11% of the time.
 
-- **Timing:** worth most when offered in Act 2 (-0.37), least in Act 1 (-0.47).
-- **Better if you already have:** Barricade.
-- **Worth less if you already have:** Bloodletting, Havoc, Anger.
-- **Cards that gain once you have it:** Barricade, Demon Form, Second Wind, Feel No Pain.
-- **Cards that lose once you have it:** Offering, Battle Trance, Ghostly Armor, Pommel Strike.
+- **Timing:** hurts least when offered in Act 2 (-0.37), most in Act 1 (-0.47).
+- **Better if you already have:** [Barricade](../cards/barricade.md).
+- **Worth less if you already have:** [Bloodletting](../cards/bloodletting.md), [Havoc](../cards/havoc.md), [Anger](../cards/anger.md).
+- **Cards that gain once you have it:** [Barricade](../cards/barricade.md), [Demon Form](../cards/demon-form.md), [Second Wind](../cards/second-wind.md), [Feel No Pain](../cards/feel-no-pain.md).
+- **Cards that lose once you have it:** [Offering](../cards/offering.md), [Battle Trance](../cards/battle-trance.md), [Ghostly Armor](../cards/ghostly-armor.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/velvet-choker-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | D | -0.42 ±0.03 | 11% | 1.4M |
+| Boss relic | All acts | D | -0.42 ±0.03 | 11% | 1.4M |
 | Boss relic | Act 1 | C | -0.47 ±0.06 | 18% | 670k |
 | Boss relic | Act 2 | D | -0.37 ±0.04 | 5% | 687k |
 
@@ -33,14 +33,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (boss relic offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/velvet-choker-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -53,7 +59,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/velvet-choker-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,7 +78,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/velvet-choker-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -97,7 +103,7 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 ![Against the bosses](charts/velvet-choker-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|

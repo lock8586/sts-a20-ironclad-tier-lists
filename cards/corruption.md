@@ -8,19 +8,19 @@
 
 - **Timing:** picked most in Act 1 (74%), least in Act 3 (45%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Snecko Eye, Heavy Blade, Dead Branch, Dark Embrace.
-- **Loses value with:** Empty Cage, Second Wind, Sundial, Bloodletting.
+- **Pairs well with:** [Snecko Eye](../relics/snecko-eye.md), [Heavy Blade](heavy-blade.md), [Dead Branch](../relics/dead-branch.md), [Dark Embrace](dark-embrace.md).
+- **Loses value with:** [Empty Cage](../relics/empty-cage.md), [Second Wind](second-wind.md), [Sundial](../relics/sundial.md), [Bloodletting](bloodletting.md).
 
 ## By act
 
 ![By act](charts/corruption-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +0.48 ±0.02 | 62% | 2.7M |
+| All acts | S | +0.48 ±0.02 | 62% | 2.7M |
 | Act 1 | A | +0.69 ±0.04 | 74% | 1.3M |
 | Act 2 | A | +0.36 ±0.03 | 54% | 1.1M |
 | Act 3 | A | +0.15 ±0.05 | 45% | 284k |
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/corruption-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/corruption-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/corruption-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/corruption-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,14 +88,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/corruption-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -105,8 +111,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Flame Barrier](flame-barrier.md) | card | +0.66 ±0.06 | +0.42 | +0.24 ±0.07 | +0.44 ±0.03 | 59% / 63% | 357k |
 | [Feel No Pain](feel-no-pain.md) | card | +0.45 ±0.03 | +0.24 | +0.21 ±0.04 | +0.47 ±0.04 | 62% / 63% | 1.2M |
 | [Infernal Blade](infernal-blade.md) | card | +0.65 ±0.07 | +0.45 | +0.21 ±0.07 | +0.44 ±0.03 | 62% / 62% | 327k |
-| Snecko Eye | relic | +1.20 ±0.08 | +0.27 | +0.93 ±0.08 | +0.43 ±0.03 | 74% / 62% | 142k |
-| Dead Branch | relic | +0.57 ±0.06 | +0.11 | +0.46 ±0.06 | +0.46 ±0.02 | 90% / 61% | 104k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | +1.20 ±0.08 | +0.27 | +0.93 ±0.08 | +0.43 ±0.03 | 74% / 62% | 142k |
+| [Dead Branch](../relics/dead-branch.md) | relic | +0.57 ±0.06 | +0.11 | +0.46 ±0.06 | +0.46 ±0.02 | 90% / 61% | 104k |
 
 </details>
 
@@ -115,7 +121,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/corruption-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -125,12 +131,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Evolve](evolve.md) | card | +0.20 ±0.04 | +0.38 | -0.18 ±0.05 | +0.56 ±0.03 | 52% / 66% | 656k |
 | [Brutality](brutality.md) | card | +0.19 ±0.07 | +0.36 | -0.17 ±0.07 | +0.50 ±0.03 | 53% / 63% | 244k |
 | [Barricade](barricade.md) | card | +0.17 ±0.07 | +0.34 | -0.16 ±0.07 | +0.50 ±0.03 | 54% / 63% | 236k |
-| Empty Cage | relic | +0.01 ±0.16 | +0.35 | -0.34 ±0.17 | +0.48 ±0.02 | 39% / 63% | 42k |
-| Sundial | relic | +0.17 ±0.10 | +0.43 | -0.26 ±0.11 | +0.48 ±0.02 | 58% / 63% | 134k |
-| Philosopher's Stone | relic | +0.14 ±0.12 | +0.39 | -0.26 ±0.13 | +0.48 ±0.02 | 52% / 63% | 84k |
-| Cursed Key | relic | +0.18 ±0.11 | +0.43 | -0.25 ±0.11 | +0.48 ±0.02 | 53% / 63% | 122k |
-| Toxic Egg | relic | +0.06 ±0.06 | +0.20 | -0.15 ±0.06 | +0.50 ±0.03 | 52% / 63% | 186k |
-| Pandora's Box | relic | +0.04 ±0.06 | +0.18 | -0.14 ±0.06 | +0.50 ±0.03 | 40% / 64% | 173k |
+| [Empty Cage](../relics/empty-cage.md) | relic | +0.01 ±0.16 | +0.35 | -0.34 ±0.17 | +0.48 ±0.02 | 39% / 63% | 42k |
+| [Sundial](../relics/sundial.md) | relic | +0.17 ±0.10 | +0.43 | -0.26 ±0.11 | +0.48 ±0.02 | 58% / 63% | 134k |
+| [Philosopher's Stone](../relics/philosopher-s-stone.md) | relic | +0.14 ±0.12 | +0.39 | -0.26 ±0.13 | +0.48 ±0.02 | 52% / 63% | 84k |
+| [Cursed Key](../relics/cursed-key.md) | relic | +0.18 ±0.11 | +0.43 | -0.25 ±0.11 | +0.48 ±0.02 | 53% / 63% | 122k |
+| [Toxic Egg](../relics/toxic-egg.md) | relic | +0.06 ±0.06 | +0.20 | -0.15 ±0.06 | +0.50 ±0.03 | 52% / 63% | 186k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | +0.04 ±0.06 | +0.18 | -0.14 ±0.06 | +0.50 ±0.03 | 40% / 64% | 173k |
 
 </details>
 
@@ -143,7 +149,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/corruption-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -168,12 +174,12 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 45k | – | – | – | – | – |
-| Augmenter | 18k | – | 1,151 | 1 | 1 | 147k |
+| Augmenter | 18k | – | 1,151 | 1 | <1 | 147k |
 | Upgrade Shrine | – | – | – | 17k | 15 | 114k |
 | Ominous Forge | – | – | – | 12k | 12 | 106k |
 | The Library | 9,136 | – | – | – | – | 149k |

@@ -7,18 +7,18 @@
 **Tier D** card reward, ranked 49 of 72. Being offered it is worth -0.13 Heart wins per 100 runs (worse than an average offer). The AI takes it 27% of the time.
 
 - **Timing:** picked most in Act 3 (46%), least in Act 1 (23%).
-- **Pairs well with:** Velvet Choker, Snecko Eye, Reaper, Feed.
+- **Pairs well with:** [Velvet Choker](../relics/velvet-choker.md), [Snecko Eye](../relics/snecko-eye.md), [Reaper](reaper.md), [Feed](feed.md).
 
 ## By act
 
 ![By act](charts/demon-form-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.13 ±0.02 | 27% | 2.6M |
+| All acts | D | -0.13 ±0.02 | 27% | 2.6M |
 | Act 1 | D | -0.23 ±0.04 | 23% | 1.2M |
 | Act 2 | C | -0.08 ±0.03 | 25% | 1.0M |
 | Act 3 | C | (-0.05 ±0.05) | 46% | 275k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/demon-form-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/demon-form-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/demon-form-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/demon-form-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,21 +86,27 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/demon-form-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Reaper](reaper.md) | card | +0.11 ±0.04 | -0.10 | +0.21 ±0.04 | -0.19 ±0.03 | 46% / 21% | 591k |
 | [Feed](feed.md) | card | +0.01 ±0.04 | -0.07 | +0.08 ±0.04 | -0.15 ±0.03 | 37% / 24% | 613k |
-| Velvet Choker | relic | +0.44 ±0.24 | -0.17 | +0.61 ±0.25 | -0.11 ±0.02 | 46% / 27% | 39k |
-| Snecko Eye | relic | +0.22 ±0.08 | -0.08 | +0.30 ±0.08 | -0.13 ±0.03 | 70% / 24% | 141k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | +0.44 ±0.24 | -0.17 | +0.61 ±0.25 | -0.11 ±0.02 | 46% / 27% | 39k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | +0.22 ±0.08 | -0.08 | +0.30 ±0.08 | -0.13 ±0.03 | 70% / 24% | 141k |
 
 </details>
 
@@ -117,7 +123,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/demon-form-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -142,7 +148,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -150,7 +156,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 18k | – | 2,283 | – | 4 | 60k |
 | Transmogrifier | 7,487 | – | 616 | – | 1 | 49k |
 | Falling | – | 7,799 | – | – | 4 | 204k |
-| Living Wall | 6,601 | – | – | 63 | 0 | 16k |
+| Living Wall | 6,601 | – | – | 63 | <1 | 16k |
 | Upgrade Shrine | – | – | – | 5,105 | 10 | 50k |
 | Designer In-Spire | 3,172 | 448 | – | 1,071 | 4 | 37k |
 | Ominous Forge | – | – | – | 3,508 | 8 | 46k |

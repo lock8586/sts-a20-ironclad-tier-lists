@@ -8,19 +8,19 @@
 
 - **Timing:** picked most in Act 1 (66%), least in Act 3 (42%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Fire Breathing, Second Wind, Evolve.
-- **Loses value with:** Dual Wield, Sozu, Nilry's Codex, Havoc.
+- **Pairs well with:** [Fire Breathing](fire-breathing.md), [Second Wind](second-wind.md), [Evolve](evolve.md).
+- **Loses value with:** [Dual Wield](dual-wield.md), [Sozu](../relics/sozu.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Havoc](havoc.md).
 
 ## By act
 
 ![By act](charts/power-through-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.18 ±0.02 | 54% | 3.4M |
+| All acts | B | +0.18 ±0.02 | 54% | 3.4M |
 | Act 1 | A | +0.44 ±0.04 | 66% | 1.3M |
 | Act 2 | B | +0.09 ±0.04 | 52% | 986k |
 | Act 3 | C | -0.05 ±0.03 | 42% | 998k |
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/power-through-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/power-through-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/power-through-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/power-through-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,14 +88,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/power-through-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -110,7 +116,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/power-through-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -120,12 +126,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Shrug It Off](shrug-it-off.md) | card | -0.01 ±0.03 | +0.21 | -0.22 ±0.03 | +0.33 ±0.03 | 47% / 61% | 1.8M |
 | [Exhume](exhume.md) | card | -0.10 ±0.04 | +0.10 | -0.20 ±0.05 | +0.19 ±0.02 | 43% / 55% | 446k |
 | [Corruption](corruption.md) | card | -0.07 ±0.03 | +0.11 | -0.18 ±0.04 | +0.21 ±0.03 | 45% / 56% | 747k |
-| Sozu | relic | -0.13 ±0.11 | +0.13 | -0.26 ±0.11 | +0.16 ±0.02 | 45% / 54% | 110k |
-| Nilry's Codex | relic | -0.18 ±0.09 | +0.05 | -0.23 ±0.09 | +0.15 ±0.02 | 45% / 54% | 62k |
-| The Abacus | relic | -0.13 ±0.07 | +0.08 | -0.21 ±0.07 | +0.16 ±0.02 | 34% / 55% | 146k |
-| Bottled Lightning | relic | -0.11 ±0.09 | +0.09 | -0.20 ±0.09 | +0.16 ±0.02 | 44% / 54% | 123k |
-| Anchor | relic | -0.09 ±0.06 | +0.11 | -0.20 ±0.07 | +0.17 ±0.02 | 46% / 54% | 250k |
-| Shuriken | relic | -0.09 ±0.08 | +0.11 | -0.20 ±0.08 | +0.16 ±0.02 | 44% / 54% | 178k |
+| [Sozu](../relics/sozu.md) | relic | -0.13 ±0.11 | +0.13 | -0.26 ±0.11 | +0.16 ±0.02 | 45% / 54% | 110k |
+| [Nilry's Codex](../relics/nilry-s-codex.md) | relic | -0.18 ±0.09 | +0.05 | -0.23 ±0.09 | +0.15 ±0.02 | 45% / 54% | 62k |
+| [The Abacus](../relics/the-abacus.md) | relic | -0.13 ±0.07 | +0.08 | -0.21 ±0.07 | +0.16 ±0.02 | 34% / 55% | 146k |
+| [Bottled Lightning](../relics/bottled-lightning.md) | relic | -0.11 ±0.09 | +0.09 | -0.20 ±0.09 | +0.16 ±0.02 | 44% / 54% | 123k |
+| [Anchor](../relics/anchor.md) | relic | -0.09 ±0.06 | +0.11 | -0.20 ±0.07 | +0.17 ±0.02 | 46% / 54% | 250k |
+| [Shuriken](../relics/shuriken.md) | relic | -0.09 ±0.08 | +0.11 | -0.20 ±0.08 | +0.16 ±0.02 | 44% / 54% | 178k |
 
 </details>
 
@@ -138,7 +144,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/power-through-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -146,12 +152,12 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: The Guardian | +0.8 ±0.1 | +0.08 ±0.03 | 67% | 419k |
 | Act 1: Hexaghost | +0.3 ±0.1 | (+0.03 ±0.06) | 62% | 431k |
 | Act 2: Bronze Automaton | +0.6 ±0.1 | (+0.05 ±0.06) | 52% | 329k |
-| Act 2: The Champ | +0.2 ±0.1 | (-0.00 ±0.05) | 51% | 324k |
+| Act 2: The Champ | +0.2 ±0.1 | (0.00 ±0.05) | 51% | 324k |
 | Act 2: The Collector | +0.1 ±0.1 | +0.08 ±0.07 | 52% | 327k |
-| Act 3: Awakened One | -0.1 ±0.1 | (+0.00 ±0.03) | 42% | 664k |
-| Act 3: Time Eater | +0.1 ±0.1 | (-0.00 ±0.03) | 42% | 664k |
+| Act 3: Awakened One | -0.1 ±0.1 | (0.00 ±0.03) | 42% | 664k |
+| Act 3: Time Eater | +0.1 ±0.1 | (0.00 ±0.03) | 42% | 664k |
 | Act 3: Donu and Deca | -0.3 ±0.0 | (-0.01 ±0.02) | 42% | 662k |
-| Act 4: Shield and Spear | -0.2 ±0.0 | (+0.00 ±0.01) | 54% | 3.2M |
+| Act 4: Shield and Spear | -0.2 ±0.0 | (0.00 ±0.01) | 54% | 3.2M |
 | Act 4: The Heart | +0.7 ±0.0 | +0.04 ±0.02 | 54% | 3.2M |
 
 </details>
@@ -163,15 +169,15 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
 | The Library | 18k | – | – | – | – | 162k |
-| Augmenter | 18k | – | 585 | – | 0 | 164k |
-| Transmogrifier | 7,304 | – | 740 | – | 1 | 132k |
-| Living Wall | 6,477 | – | 2 | 15 | 0 | 53k |
+| Augmenter | 18k | – | 585 | – | <1 | 164k |
+| Transmogrifier | 7,304 | – | 740 | – | <1 | 132k |
+| Living Wall | 6,477 | – | 2 | 15 | <1 | 53k |
 | Designer In-Spire | 3,252 | 539 | – | 2,475 | 3 | 91k |
 | Falling | – | 5,925 | – | – | 1 | 484k |
 | Shining Light | – | – | – | 5,309 | 10 | 51k |

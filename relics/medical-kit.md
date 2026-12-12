@@ -7,20 +7,20 @@
 **Tier B** shop-only relic, ranked 5 of 17. Being offered it is worth +0.05 Heart wins per 100 runs (better than an average offer). The AI buys it 23% of the time.
 
 - **Timing:** worth most when offered in Act 3 (+0.21), least in Act 1 (-0.18).
-- **Better if you already have:** Power Through, Mark of Pain, Nunchaku, Havoc.
-- **Cards that gain once you have it:** Dark Embrace, Feel No Pain.
-- **Cards that lose once you have it:** Offering, Shrug It Off, Battle Trance.
+- **Better if you already have:** [Power Through](../cards/power-through.md), [Mark of Pain](mark-of-pain.md), [Nunchaku](nunchaku.md), [Havoc](../cards/havoc.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Feel No Pain](../cards/feel-no-pain.md).
+- **Cards that lose once you have it:** [Offering](../cards/offering.md), [Shrug It Off](../cards/shrug-it-off.md), [Battle Trance](../cards/battle-trance.md).
 
 ## Rating
 
 ![Rating](charts/medical-kit-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|---:|---:|
-| Shop | All | B | +0.05 ±0.03 | 23% | 1.4M |
+| Shop | All acts | B | +0.05 ±0.03 | 23% | 1.4M |
 | Shop | Act 1 | Situational | -0.18 ±0.09 | 4% | 332k |
 | Shop | Act 2 | C | (+0.01 ±0.06) | 16% | 438k |
 | Shop | Act 3 | S | +0.21 ±0.05 | 34% | 391k |
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/medical-kit-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/medical-kit-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,14 +68,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (shop offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/medical-kit-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -103,14 +109,14 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/medical-kit-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Dark Embrace](../cards/dark-embrace.md) | +0.93 ±0.14 | +0.39 | +0.54 ±0.14 | +0.62 ±0.02 | 50k |
 | [Feel No Pain](../cards/feel-no-pain.md) | +0.90 ±0.13 | +0.53 | +0.37 ±0.14 | +0.82 ±0.02 | 54k |
 | [Offering](../cards/offering.md) | +0.43 ±0.17 | +0.80 | -0.37 ±0.17 | +1.11 ±0.02 | 38k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.33 ±0.09 | +0.00 | -0.34 ±0.09 | +0.00 ±0.01 | 123k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.33 ±0.09 | 0.00 | -0.34 ±0.09 | 0.00 ±0.01 | 123k |
 | [Battle Trance](../cards/battle-trance.md) | +0.18 ±0.14 | +0.51 | -0.33 ±0.15 | +0.83 ±0.02 | 47k |
 
 </details>
@@ -124,7 +130,7 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 ![Against the bosses](charts/medical-kit-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -135,8 +141,8 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 | Act 2: The Champ | (-0.4 ±0.4) | (-0.23 ±0.27) | 11% | 252k |
 | Act 2: The Collector | -1.3 ±0.6 | (-0.37 ±0.41) | 11% | 253k |
 | Act 3: Awakened One | +0.4 ±0.1 | +0.09 ±0.07 | 19% | 757k |
-| Act 3: Time Eater | -0.3 ±0.1 | (-0.00 ±0.07) | 19% | 757k |
-| Act 3: Donu and Deca | (-0.0 ±0.1) | (+0.00 ±0.05) | 19% | 758k |
+| Act 3: Time Eater | -0.3 ±0.1 | (0.00 ±0.07) | 19% | 757k |
+| Act 3: Donu and Deca | (0.0 ±0.1) | (0.00 ±0.05) | 19% | 758k |
 | Act 4: Shield and Spear | +1.2 ±0.1 | +0.03 ±0.02 | 23% | 1.4M |
 | Act 4: The Heart | +0.3 ±0.2 | +0.28 ±0.09 | 23% | 1.4M |
 

@@ -4,7 +4,7 @@
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/infernal-blade.html)** · hover for exact numbers, sortable tables
 
-**Tier D** card reward, ranked 52 of 72. Being offered it is worth -0.14 Heart wins per 100 runs (worse than an average offer). The AI takes it 21% of the time.
+**Tier D** card reward, ranked 51 of 72. Being offered it is worth -0.14 Heart wins per 100 runs (worse than an average offer). The AI takes it 21% of the time.
 
 - **Timing:** picked most in Act 1 (39%), least in Act 3 (2%).
 
@@ -13,14 +13,14 @@
 ![By act](charts/infernal-blade-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.14 ±0.02 | 21% | 2.9M |
+| All acts | D | -0.14 ±0.02 | 21% | 2.9M |
 | Act 1 | C | -0.17 ±0.04 | 39% | 1.2M |
 | Act 2 | D | -0.24 ±0.04 | 15% | 787k |
-| Act 3 | C | (+0.00 ±0.03) | 2% | 841k |
+| Act 3 | C | (0.00 ±0.03) | 2% | 841k |
 | Act 4 | F | -0.21 ±0.09 | 1% | 77k |
 | Shop (all acts) | Skip | -0.04 ±0.04 | 2% bought | 1.1M |
 
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/infernal-blade-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/infernal-blade-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/infernal-blade-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/infernal-blade-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -85,7 +85,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -104,7 +110,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/infernal-blade-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -129,7 +135,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -137,7 +143,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 18k | – | 906 | 1 | 1 | 88k |
 | Falling | – | 8,229 | – | – | 4 | 195k |
 | Transmogrifier | 7,354 | – | 833 | – | 1 | 60k |
-| Living Wall | 6,648 | – | – | 289 | 1 | 33k |
+| Living Wall | 6,648 | – | – | 289 | <1 | 33k |
 | Designer In-Spire | 3,212 | 508 | – | 781 | 3 | 40k |
 | We Meet Again! | – | 3,772 | – | 158 | 7 | 56k |
 | Upgrade Shrine | – | – | – | 2,942 | 5 | 61k |

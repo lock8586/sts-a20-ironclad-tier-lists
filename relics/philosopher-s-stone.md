@@ -6,21 +6,21 @@
 
 **Tier C** boss relic, ranked 10 of 22. Being offered it is worth -0.23 Heart wins per 100 runs (worse than an average offer). The AI takes it 34% of the time.
 
-- **Timing:** worth most when offered in Act 2 (-0.19), least in Act 1 (-0.27).
-- **Worth less if you already have:** Mark of Pain, Fusion Hammer, Corruption, Second Wind.
-- **Cards that gain once you have it:** Dark Embrace, Barricade, Twin Strike, Perfected Strike.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Reaper, Feed.
+- **Timing:** hurts least when offered in Act 2 (-0.19), most in Act 1 (-0.27).
+- **Worth less if you already have:** [Mark of Pain](mark-of-pain.md), [Fusion Hammer](fusion-hammer.md), [Corruption](../cards/corruption.md), [Second Wind](../cards/second-wind.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Barricade](../cards/barricade.md), [Twin Strike](../cards/twin-strike.md), [Perfected Strike](../cards/perfected-strike.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 
 ## Rating
 
 ![Rating](charts/philosopher-s-stone-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | C | -0.23 ±0.03 | 34% | 1.4M |
+| Boss relic | All acts | C | -0.23 ±0.03 | 34% | 1.4M |
 | Boss relic | Act 1 | C | -0.27 ±0.06 | 34% | 670k |
 | Boss relic | Act 2 | C | -0.19 ±0.04 | 35% | 688k |
 
@@ -32,7 +32,13 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (boss relic offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -43,7 +49,7 @@ No card or relic passes the bar.
 ![Worse with](charts/philosopher-s-stone-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -61,7 +67,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/philosopher-s-stone-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -90,14 +96,14 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 ![Against the bosses](charts/philosopher-s-stone-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 2: Bronze Automaton | (-0.1 ±0.2) | (-0.10 ±0.13) | 34% | 220k |
 | Act 2: The Champ | (+0.1 ±0.2) | (-0.02 ±0.10) | 34% | 220k |
 | Act 2: The Collector | -0.9 ±0.2 | (-0.10 ±0.14) | 34% | 220k |
-| Act 3: Awakened One | (+0.0 ±0.1) | (+0.02 ±0.04) | 34% | 889k |
+| Act 3: Awakened One | (0.0 ±0.1) | (+0.02 ±0.04) | 34% | 889k |
 | Act 3: Time Eater | -0.5 ±0.1 | -0.08 ±0.04 | 34% | 889k |
 | Act 3: Donu and Deca | -0.1 ±0.1 | (-0.02 ±0.03) | 34% | 889k |
 | Act 4: Shield and Spear | -0.3 ±0.1 | (-0.01 ±0.02) | 34% | 1.3M |

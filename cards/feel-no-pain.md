@@ -7,19 +7,19 @@
 **Tier S** card reward, ranked 4 of 72. Being offered it is worth +0.83 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
 
 - **Copies:** a second copy still helps.
-- **Pairs well with:** Velvet Choker, Medical Kit, Corruption, Sever Soul.
-- **Loses value with:** The Abacus.
+- **Pairs well with:** [Velvet Choker](../relics/velvet-choker.md), [Medical Kit](../relics/medical-kit.md), [Corruption](corruption.md), [Sever Soul](sever-soul.md).
+- **Loses value with:** [The Abacus](../relics/the-abacus.md).
 
 ## By act
 
 ![By act](charts/feel-no-pain-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | S | +0.83 ±0.02 | 88% | 3.8M |
+| All acts | S | +0.83 ±0.02 | 88% | 3.8M |
 | Act 1 | S | +1.07 ±0.04 | 84% | 1.3M |
 | Act 2 | S | +0.87 ±0.03 | 89% | 1.2M |
 | Act 3 | S | +0.53 ±0.03 | 89% | 1.2M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/feel-no-pain-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/feel-no-pain-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/feel-no-pain-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/feel-no-pain-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,14 +87,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/feel-no-pain-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -104,12 +110,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Infernal Blade](infernal-blade.md) | card | +0.91 ±0.06 | +0.72 | +0.18 ±0.06 | +0.81 ±0.02 | 90% / 87% | 430k |
 | [Burning Pact](burning-pact.md) | card | +0.64 ±0.03 | +0.46 | +0.18 ±0.03 | +0.89 ±0.03 | 90% / 86% | 1.1M |
 | [Pummel](pummel.md) | card | +0.96 ±0.08 | +0.78 | +0.18 ±0.08 | +0.81 ±0.02 | 89% / 87% | 240k |
-| Velvet Choker | relic | +1.63 ±0.18 | +1.16 | +0.47 ±0.18 | +0.81 ±0.02 | 91% / 88% | 68k |
-| Medical Kit | relic | +0.90 ±0.13 | +0.53 | +0.37 ±0.14 | +0.82 ±0.02 | 91% / 88% | 54k |
-| Frozen Egg | relic | +0.85 ±0.07 | +0.56 | +0.30 ±0.07 | +0.82 ±0.02 | 92% / 87% | 212k |
-| Bird-Faced Urn | relic | +0.72 ±0.08 | +0.46 | +0.26 ±0.09 | +0.83 ±0.02 | 92% / 87% | 120k |
-| Mummified Hand | relic | +0.64 ±0.06 | +0.42 | +0.22 ±0.06 | +0.83 ±0.02 | 93% / 87% | 235k |
-| Calipers | relic | +0.72 ±0.09 | +0.52 | +0.20 ±0.09 | +0.82 ±0.02 | 90% / 88% | 116k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | +1.63 ±0.18 | +1.16 | +0.47 ±0.18 | +0.81 ±0.02 | 91% / 88% | 68k |
+| [Medical Kit](../relics/medical-kit.md) | relic | +0.90 ±0.13 | +0.53 | +0.37 ±0.14 | +0.82 ±0.02 | 91% / 88% | 54k |
+| [Frozen Egg](../relics/frozen-egg.md) | relic | +0.85 ±0.07 | +0.56 | +0.30 ±0.07 | +0.82 ±0.02 | 92% / 87% | 212k |
+| [Bird-Faced Urn](../relics/bird-faced-urn.md) | relic | +0.72 ±0.08 | +0.46 | +0.26 ±0.09 | +0.83 ±0.02 | 92% / 87% | 120k |
+| [Mummified Hand](../relics/mummified-hand.md) | relic | +0.64 ±0.06 | +0.42 | +0.22 ±0.06 | +0.83 ±0.02 | 93% / 87% | 235k |
+| [Calipers](../relics/calipers.md) | relic | +0.72 ±0.09 | +0.52 | +0.20 ±0.09 | +0.82 ±0.02 | 90% / 88% | 116k |
 
 </details>
 
@@ -118,11 +124,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/feel-no-pain-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| The Abacus | relic | +0.27 ±0.06 | +0.43 | -0.16 ±0.06 | +0.85 ±0.02 | 87% / 88% | 194k |
+| [The Abacus](../relics/the-abacus.md) | relic | +0.27 ±0.06 | +0.43 | -0.16 ±0.06 | +0.85 ±0.02 | 87% / 88% | 194k |
 
 </details>
 
@@ -135,11 +141,11 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/feel-no-pain-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | (+0.0 ±0.1) | +0.22 ±0.03 | 89% | 430k |
+| Act 1: Slime Boss | (0.0 ±0.1) | +0.22 ±0.03 | 89% | 430k |
 | Act 1: The Guardian | -0.2 ±0.0 | +0.07 ±0.03 | 86% | 420k |
 | Act 1: Hexaghost | -0.6 ±0.1 | -0.12 ±0.05 | 78% | 432k |
 | Act 2: Bronze Automaton | +1.3 ±0.1 | +0.21 ±0.03 | 89% | 387k |
@@ -160,7 +166,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -169,12 +175,12 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 53k | 25 | 214k |
 | Ominous Forge | – | – | – | 40k | 20 | 202k |
 | Neow | 29k | – | – | – | – | – |
-| Augmenter | 18k | – | 9 | – | 0 | 263k |
+| Augmenter | 18k | – | 9 | – | <1 | 263k |
 | Designer In-Spire | 3,228 | 7 | – | 6,669 | 4 | 152k |
-| Transmogrifier | 7,423 | – | 4 | – | 0 | 212k |
+| Transmogrifier | 7,423 | – | 4 | – | <1 | 212k |
 | Shining Light | – | – | – | 7,083 | 9 | 77k |
-| Living Wall | 6,593 | – | – | 484 | 1 | 79k |
+| Living Wall | 6,593 | – | – | 484 | <1 | 79k |
 
 </details>
 
-Outside events: campfire upgrades 3.3M (90.6 per 100 runs that had it), shop removals 249 (0.0 per 100). n = 3.6M runs had it.
+Outside events: campfire upgrades 3.3M (90.6 per 100 runs that had it), shop removals 249 (<0.1 per 100). n = 3.6M runs had it.

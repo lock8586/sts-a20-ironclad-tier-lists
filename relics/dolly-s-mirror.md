@@ -7,20 +7,20 @@
 **Tier C** shop-only relic, ranked 6 of 17. Being offered it is worth -0.05 Heart wins per 100 runs (worse than an average offer). The AI buys it 30% of the time.
 
 - **Timing:** worth most when offered in Act 4 (+0.07), least in Act 1 (-0.16).
-- **Better if you already have:** Offering, Feel No Pain.
-- **Cards that gain once you have it:** Iron Wave, Heavy Blade.
-- **Cards that lose once you have it:** Battle Trance, Offering, Shockwave, Shrug It Off.
+- **Better if you already have:** [Offering](../cards/offering.md), [Feel No Pain](../cards/feel-no-pain.md).
+- **Cards that gain once you have it:** [Iron Wave](../cards/iron-wave.md), [Heavy Blade](../cards/heavy-blade.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Offering](../cards/offering.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md).
 
 ## Rating
 
 ![Rating](charts/dolly-s-mirror-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|---:|---:|
-| Shop | All | C | -0.05 ±0.03 | 30% | 1.4M |
+| Shop | All acts | C | -0.05 ±0.03 | 30% | 1.4M |
 | Shop | Act 1 | Skip | -0.16 ±0.09 | 1% | 332k |
 | Shop | Act 2 | D | -0.11 ±0.06 | 24% | 437k |
 | Shop | Act 3 | C | (+0.03 ±0.05) | 46% | 393k |
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/dolly-s-mirror-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/dolly-s-mirror-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,14 +68,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (shop offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/dolly-s-mirror-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -95,7 +101,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/dolly-s-mirror-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -104,7 +110,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Battle Trance](../cards/battle-trance.md) | -0.06 ±0.10 | +0.34 | -0.40 ±0.10 | +0.83 ±0.02 | 64k |
 | [Offering](../cards/offering.md) | +0.15 ±0.13 | +0.53 | -0.38 ±0.13 | +1.12 ±0.02 | 47k |
 | [Shockwave](../cards/shockwave.md) | +0.08 ±0.10 | +0.35 | -0.27 ±0.10 | +0.85 ±0.02 | 68k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 ±0.06 | +0.00 | -0.18 ±0.06 | +0.00 ±0.01 | 171k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 ±0.06 | 0.00 | -0.18 ±0.06 | 0.00 ±0.01 | 171k |
 
 </details>
 
@@ -117,7 +123,7 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 ![Against the bosses](charts/dolly-s-mirror-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -130,7 +136,7 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 | Act 3: Awakened One | -0.4 ±0.1 | (+0.01 ±0.05) | 25% | 758k |
 | Act 3: Time Eater | -0.2 ±0.1 | (-0.02 ±0.05) | 25% | 759k |
 | Act 3: Donu and Deca | -0.1 ±0.1 | (-0.02 ±0.04) | 25% | 757k |
-| Act 4: Shield and Spear | -0.2 ±0.1 | (+0.00 ±0.02) | 31% | 1.4M |
+| Act 4: Shield and Spear | -0.2 ±0.1 | (0.00 ±0.02) | 31% | 1.4M |
 | Act 4: The Heart | -0.1 ±0.1 | (-0.04 ±0.07) | 31% | 1.4M |
 
 </details>
@@ -140,7 +146,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

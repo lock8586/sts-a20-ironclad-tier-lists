@@ -7,21 +7,21 @@
 **Tier A** boss relic, ranked 4 of 22. Being offered it is worth +0.75 Heart wins per 100 runs (better than an average offer). The AI takes it 77% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+1.12), least in Act 2 (+0.38).
-- **Better if you already have:** Snecko Eye, Reaper, Pommel Strike.
-- **Worth less if you already have:** Fusion Hammer, Sozu, Corruption, Blood for Blood.
-- **Cards that gain once you have it:** Dark Embrace, Barricade, Burning Pact, Searing Blow.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Fiend Fire, Offering.
+- **Better if you already have:** [Snecko Eye](snecko-eye.md), [Reaper](../cards/reaper.md), [Pommel Strike](../cards/pommel-strike.md).
+- **Worth less if you already have:** [Fusion Hammer](fusion-hammer.md), [Sozu](sozu.md), [Corruption](../cards/corruption.md), [Blood for Blood](../cards/blood-for-blood.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Barricade](../cards/barricade.md), [Burning Pact](../cards/burning-pact.md), [Searing Blow](../cards/searing-blow.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Fiend Fire](../cards/fiend-fire.md), [Offering](../cards/offering.md).
 
 ## Rating
 
 ![Rating](charts/coffee-dripper-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Boss relic | All | A | +0.75 ±0.04 | 77% | 1.4M |
+| Boss relic | All acts | A | +0.75 ±0.04 | 77% | 1.4M |
 | Boss relic | Act 1 | A | +1.12 ±0.06 | 75% | 671k |
 | Boss relic | Act 2 | A | +0.38 ±0.04 | 79% | 685k |
 
@@ -33,14 +33,20 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 
 ### Taking it, given what you already hold (boss relic offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/coffee-dripper-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -55,7 +61,7 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 ![Worse with](charts/coffee-dripper-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -78,7 +84,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/coffee-dripper-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -110,12 +116,12 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 ![Against the bosses](charts/coffee-dripper-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 2: Bronze Automaton | +2.7 ±0.1 | -0.08 ±0.06 | 75% | 221k |
-| Act 2: The Champ | +1.7 ±0.1 | (+0.00 ±0.04) | 75% | 222k |
+| Act 2: The Champ | +1.7 ±0.1 | (0.00 ±0.04) | 75% | 222k |
 | Act 2: The Collector | +3.0 ±0.1 | -0.07 ±0.07 | 75% | 221k |
 | Act 3: Awakened One | +1.2 ±0.0 | +0.12 ±0.02 | 77% | 892k |
 | Act 3: Time Eater | +0.8 ±0.0 | +0.08 ±0.02 | 77% | 891k |

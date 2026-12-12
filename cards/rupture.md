@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 32 of 72. Being offered it is worth -0.07 Heart wins per 100 runs (worse than an average offer). The AI takes it 10% of the time.
 
 - **Timing:** picked most in Act 3 (17%), least in Act 1 (2%).
-- **Pairs well with:** Feed, Bloodletting, Pommel Strike.
+- **Pairs well with:** [Feed](feed.md), [Bloodletting](bloodletting.md), [Pommel Strike](pommel-strike.md).
 
 ## By act
 
 ![By act](charts/rupture-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | -0.07 ±0.02 | 10% | 2.8M |
+| All acts | C | -0.07 ±0.02 | 10% | 2.8M |
 | Act 1 | C | -0.17 ±0.05 | 2% | 1.0M |
 | Act 2 | C | -0.05 ±0.04 | 11% | 772k |
 | Act 3 | C | (+0.02 ±0.03) | 17% | 883k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/rupture-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/rupture-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/rupture-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,7 +75,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/rupture-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -86,14 +86,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/rupture-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -116,7 +122,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/rupture-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -125,11 +131,11 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: Hexaghost | – | – | 2% | 335k |
 | Act 2: Bronze Automaton | +1.1 ±0.5 | +0.39 ±0.33 | 11% | 257k |
 | Act 2: The Champ | +0.9 ±0.4 | (+0.20 ±0.22) | 12% | 255k |
-| Act 2: The Collector | +0.7 ±0.6 | (+0.00 ±0.38) | 11% | 255k |
-| Act 3: Awakened One | (+0.0 ±0.2) | (-0.04 ±0.08) | 17% | 588k |
+| Act 2: The Collector | +0.7 ±0.6 | (0.00 ±0.38) | 11% | 255k |
+| Act 3: Awakened One | (0.0 ±0.2) | (-0.04 ±0.08) | 17% | 588k |
 | Act 3: Time Eater | +1.1 ±0.2 | +0.13 ±0.08 | 17% | 587k |
 | Act 3: Donu and Deca | +0.6 ±0.1 | (+0.03 ±0.06) | 17% | 586k |
-| Act 4: Shield and Spear | +0.9 ±0.2 | (-0.00 ±0.04) | 9% | 2.6M |
+| Act 4: Shield and Spear | +0.9 ±0.2 | (0.00 ±0.04) | 9% | 2.6M |
 | Act 4: The Heart | +1.1 ±0.3 | (+0.08 ±0.15) | 9% | 2.6M |
 
 </details>
@@ -141,7 +147,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|

@@ -100,7 +100,8 @@ more ways. Boss relics, elite and chest relics and shop relics are separate list
 
 - **By act, floor, shop gold:** the calculation above on just those offers.
 - **Synergies:** as for cards, among offers where the relic was still possible, matched on act, room, how many relics of
-  its rarity the run had seen, and (shops) gold. The card tables on a relic page turn the card synergies around: what
+  its rarity the run had seen, and (shops) gold. A case is listed only if the AI takes the relic at least 10% of the
+  time with or without that item. The card tables on a relic page turn the card synergies around: what
   being offered a card is worth to runs holding the relic.
 - **Bosses:** HP lost and deaths in that fight after an offer of the relic, against offers where it was possible and not
   shown, divided by the take rate.

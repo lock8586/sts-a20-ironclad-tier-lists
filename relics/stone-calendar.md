@@ -6,26 +6,26 @@
 
 **Tier D** elite / chest relic, ranked 69 of 96. Being offered it is worth -0.38 Heart wins per 100 runs (worse than an average offer). The AI takes it 92% of the time.
 
-- **Timing:** worth most when offered in Act 1 (-0.07), least in Act 2 (-0.68).
-- **Worth less if you already have:** Reaper.
-- **Cards that gain once you have it:** Thunderclap.
-- **Cards that lose once you have it:** Battle Trance, Shockwave.
+- **Timing:** hurts least when offered in Act 1 (-0.07), most in Act 2 (-0.68).
+- **Worth less if you already have:** [Reaper](../cards/reaper.md).
+- **Cards that gain once you have it:** [Thunderclap](../cards/thunderclap.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md).
 
 ## Rating
 
 ![Rating](charts/stone-calendar-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | D | -0.38 ±0.05 | 92% | 401k |
+| Elite or chest | All acts | D | -0.38 ±0.05 | 92% | 401k |
 | Elite or chest | Act 1 | C | (-0.07 ±0.15) | 100% | 94k |
 | Elite or chest | Act 2 | F | -0.68 ±0.12 | 89% | 90k |
 | Elite or chest | Act 3 | F | -0.44 ±0.07 | 89% | 180k |
 | Elite or chest | Act 4 | C | (-0.11 ±0.12) | 93% | 37k |
-| Shop | All | – | (+0.06 ±0.06) | 0% | 350k |
+| Shop | All acts | – | (+0.06 ±0.06) | 0% | 350k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/stone-calendar-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/stone-calendar-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/stone-calendar-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -95,7 +101,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/stone-calendar-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -114,14 +120,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/stone-calendar-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +3.0 ±0.2 | +0.42 ±0.09 | 100% | 30k |
 | Act 1: The Guardian | +1.0 ±0.2 | +0.11 ±0.08 | 100% | 29k |
 | Act 1: Hexaghost | +3.4 ±0.2 | +0.88 ±0.13 | 100% | 30k |
-| Act 2: Bronze Automaton | (+0.0 ±0.1) | (-0.05 ±0.08) | 94% | 59k |
+| Act 2: Bronze Automaton | (0.0 ±0.1) | (-0.05 ±0.08) | 94% | 59k |
 | Act 2: The Champ | -0.2 ±0.1 | -0.13 ±0.06 | 94% | 59k |
 | Act 2: The Collector | +0.3 ±0.1 | +0.15 ±0.09 | 95% | 59k |
 | Act 3: Awakened One | -0.2 ±0.1 | -0.05 ±0.02 | 92% | 239k |
@@ -137,7 +143,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

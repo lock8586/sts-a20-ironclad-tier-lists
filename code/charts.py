@@ -170,16 +170,17 @@ def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = 
 
 
 def versus(name: str, rows: list[tuple]) -> str:
-    """rows: (label, note, difference from expected, value with, value without, tooltip)."""
+    """rows: (label, note, difference from expected, value with, value without, tooltip, href)."""
     x = axis(reach(r[2] for r in rows), 196, 470)
     top = 44
     body = header([(16, name, "start"), (333, "Better or worse than expected", "middle"), (546, "With it", "end"),
                    (W - 16, "Without", "end")])
     marks, y = [], top
-    for label, note, diff, with_, without, tip in rows:
-        name_ = f'<text x="16" y="{y + 20}">{esc(label)}' + (f'<tspan class="dim small"> {note}</tspan>' if note else "") + "</text>"
+    for label, note, diff, with_, without, tip, href in rows:
+        cls = ' class="link"' if href else ""
+        name_ = f'<text x="16" y="{y + 20}"{cls}>{esc(label)}' + (f'<tspan class="dim small"> {note}</tspan>' if note else "") + "</text>"
         marks.append(row(y, tip, name_ + bar(x, y, diff, True) + text(546, y + 20, with_.text, "num", "end")
-                         + text(W - 16, y + 20, without.text, "dim num", "end")))
+                         + text(W - 16, y + 20, without.text, "dim num", "end"), href))
         y += ROW
     return svg(y + 30, body + [zero(x, top, y)] + marks + footnote(y + 6, False), f"{name}: better or worse than expected")
 
@@ -204,6 +205,59 @@ def bosses(acts: list[tuple]) -> str:
         spans.append((first, y))
     body += [zero(x, a, b) for x in xs for a, b in spans] + marks + footnote(y + 6, unsure)
     return svg(y + 30, body, "Against the bosses")
+
+
+def leader(x0: float, y0: float, x: float, y: float) -> str:
+    """A line from a name to the edge of its dot."""
+    length = ((x - x0) ** 2 + (y - y0) ** 2) ** .5 or 1
+    return (f'<line class="leader" x1="{x0:.1f}" y1="{y0:.1f}" x2="{x - 8 * (x - x0) / length:.1f}" '
+            f'y2="{y - 8 * (y - y0) / length:.1f}"/>')
+
+
+def place_names(group: list[tuple], dots: list[tuple], boxes: list[tuple], frame: tuple, left_of: bool) -> list[str]:
+    """group: (label, x, y of its dot). Each name goes right beside its dot if every one of the group fits there without
+    covering a dot or another name. A crowded group is instead listed in one column, in the order of its dots, on the
+    empty side of the chart (left of the best, right of the worst), so the lines to the dots are short and do not cross.
+    boxes (dots and names already placed) is added to."""
+    left, top, right, bottom = frame
+
+    def free(a: tuple) -> bool:
+        return (a[0] >= left and a[1] >= top and a[2] <= right and a[3] <= bottom
+                and not any(a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3] for b in boxes))
+
+    def label_box(label: str, x: float, y: float) -> tuple | None:
+        w, h = 6.6 * len(label) + 4, 15
+        for gap in (10, 18):
+            for bx, by in ((x - gap - w, y - h / 2), (x + gap, y - h / 2), (x - w / 2, y - gap - h), (x - w / 2, y + gap)):
+                if free((bx, by, bx + w, by + h)):
+                    return bx, by, bx + w, by + h
+        return None
+
+    out, before = [], len(boxes)
+    for label, x, y in group:
+        box = label_box(label, x, y)
+        if not box:
+            break
+        boxes.append(box)
+        out.append(text((box[0] + box[2]) / 2, box[3] - 3, label, "halo", "middle"))
+    else:
+        return out
+    del boxes[before:]
+
+    out, gap, group = [], 18, sorted(group, key=lambda g: (g[2], g[1]))
+    height = gap * (len(group) - 1)
+    first = min(max(sum(g[2] for g in group) / len(group) - height / 2, top + 14), bottom - 8 - height)
+    near = [x for x, y in dots if first - 6 <= y <= first + height + 8]
+    edge = [g[1] for g in group]
+    wide = max(6.6 * len(g[0]) for g in group)
+    column = max(min(near + edge) - 28, left + wide) if left_of else min(max(near + edge) + 28, right - wide)
+    for i, (label, x, y) in enumerate(group):
+        ly = first + i * gap
+        out.append(leader(column + (5 if left_of else -5), ly, x, y))
+        out.append(text(column, ly + 4, label, "halo", "end" if left_of else "start"))
+        w = 6.6 * len(label)
+        boxes.append((column - w, ly - 8, column, ly + 8) if left_of else (column, ly - 8, column + w, ly + 8))
+    return out
 
 
 def scatter(name: str, points: list[tuple], verb: str, named: bool) -> str:
@@ -233,18 +287,13 @@ def scatter(name: str, points: list[tuple], verb: str, named: bool) -> str:
                f'<circle class="{cls} ring" cx="{X(take):.1f}" cy="{Y(v):.1f}" r="6"/></g>')
         body.append(f'<a href="{esc(href)}">{dot}</a>' if href else dot)
     ranked = sorted((p for p in points if p[3]), key=lambda p: -p[2])
-    best = [p for p in ranked if p[2] > 0][:6]
+    best = [p for p in ranked if p[2] > 0][:8]
     worst = [p for p in ranked if p[2] < 0][-4:]
-    gap = 20
-    for group, column, anchor, first in ((best, X(36), "end", y1 + 16),
-                                         (worst, X(66), "start", y0 - 14 - gap * (len(worst) - 1))):
-        for i, (label, take, v, *_) in enumerate(group if named else []):
-            ly = first + i * gap
-            start = column + (6 if anchor == "end" else -6)
-            dx, dy = X(take) - start, Y(v) - (ly - 4)
-            length = (dx * dx + dy * dy) ** .5 or 1
-            body.append(f'<line class="leader" x1="{start:.1f}" y1="{ly - 4:.1f}" x2="{X(take) - 8 * dx / length:.1f}" '
-                        f'y2="{Y(v) - 8 * dy / length:.1f}"/>' + text(column, ly, label, "halo", anchor))
+    if named:
+        dots = [(X(p[1]), Y(p[2])) for p in points]
+        boxes = [(x - 7, y - 7, x + 7, y + 7) for x, y in dots]
+        for group, left_of in ((best, True), (worst, False)):
+            body += place_names([(p[0], X(p[1]), Y(p[2])) for p in group], dots, boxes, (x0, y1 - 14, x1 + 16, y0), left_of)
     return svg(height, body, f"{name}: value against how often the AI {verb} it")
 
 
@@ -273,7 +322,7 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
 
 # ---- which chart a table gets ----
 
-def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
+def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[str, str]]:
     """-> [(file suffix, svg)] for one table of an item page; [] leaves it as a table only."""
     head = [plain(h) for h in head]
     col = {h: i for i, h in enumerate(head)}
@@ -285,21 +334,26 @@ def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
                 label, n = plain(r[0]), plain(r[col["n with it"]])
                 tip = (f"{label}: {with_[0].full} wins per 100 with it, {without[0].full} without. "
                        f"{d[0].full} against expected. n with it {n}")
-                out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip))
+                m = re.search(r"\]\(([^)]+)\)", r[0])
+                out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip,
+                            href(m[1]) if m and href else ""))
         out.sort(key=lambda r: (r[2] < 0, -abs(r[2])))  # one order, biggest first (the table lists cards, then relics)
         name = head[0]
         suffix = "cards-once-held" if name == "Card" else "with-" + ("higher" if out and out[0][2] > 0 else "lower")
         return [(suffix, versus(name, out))] if out else []
     if head[0] == "Boss":
         acts: dict[str, list] = {}
+        takes: dict[str, list[int]] = {}
         for r in rows:
             act, boss = plain(r[0]).split(": ", 1)
             hp, deaths = value(r[col["HP saved"]]), value(r[col["Deaths avoided per 100"]])
             taken = plain(r[col["Taken"]])
             tip = (f"{boss}: HP saved {plain(r[col['HP saved']])}, deaths avoided per 100 "
                    f"{plain(r[col['Deaths avoided per 100']])}, n {plain(r[col['n offered']])}")
-            acts.setdefault(f"{act}, taken {taken}", []).append((boss, hp, deaths, tip))
-        return [("bosses", bosses(list(acts.items())))] if acts else []
+            acts.setdefault(act, []).append((boss, hp, deaths, tip))
+            takes.setdefault(act, []).append(int(taken.rstrip("%")))
+        span = lambda t: f"{min(t)}%" if min(t) == max(t) else f"{min(t)}-{max(t)}%"  # it differs a little by boss
+        return [("bosses", bosses([(f"{act}, taken {span(takes[act])}", r) for act, r in acts.items()]))] if acts else []
     if "Wins per 100" in col:
         take = "Bought" if "Bought" in col else "Taken"
         data = []
@@ -362,7 +416,7 @@ def tier_chart(table: list[str], domain: list[float], href, clickable: bool) -> 
 
 
 def details(table: list[str]) -> list[str]:
-    return ["<details>", '<summary title="Show the table">▦</summary>', "", *table, "", "</details>"]
+    return ["<details>", '<summary title="Show the table">▦ Table</summary>', "", *table, "", "</details>"]
 
 
 def strip(page: str) -> str:
@@ -407,7 +461,8 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
             if static and links:  # a picture cannot be clicked
                 out += [OPEN + ", ".join(links) + "</sub>", ""]
         else:
-            for suffix, pic in charts_for(cells(lines[0]), [cells(x) for x in lines[2:]]):
+            for suffix, pic in charts_for(cells(lines[0]), [cells(x) for x in lines[2:]],
+                                          None if static else href):
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
         out += details(lines)
     return out
@@ -461,7 +516,7 @@ def to_html(lines: list[str], href, title: str) -> str:
 body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
 a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
 svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
-details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:20px;line-height:1;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:15px;line-height:1.3;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 #tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
 th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
@@ -492,7 +547,7 @@ addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
 document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
   const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
   th.dataset.dir = dir;
-  const key = tr => tr.cells[i].textContent.replace(/[(),%+]/g, '');
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+<]/g, '');
   const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
   [...body.rows].sort((a, b) => {
     const x = key(a), y = key(b), p = num(x), q = num(y);

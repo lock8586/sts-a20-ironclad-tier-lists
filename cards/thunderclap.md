@@ -4,20 +4,20 @@
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/thunderclap.html)** · hover for exact numbers, sortable tables
 
-**Tier D** card reward, ranked 51 of 72. Being offered it is worth -0.14 Heart wins per 100 runs (worse than an average offer). The AI takes it only 2% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+**Tier D** card reward, ranked 53 of 72. Being offered it is worth -0.14 Heart wins per 100 runs (worse than an average offer). The AI takes it only 2% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
-- **Pairs well with:** Ectoplasm, Stone Calendar, Fiend Fire, Flame Barrier.
+- **Pairs well with:** [Ectoplasm](../relics/ectoplasm.md), [Stone Calendar](../relics/stone-calendar.md), [Fiend Fire](fiend-fire.md), [Flame Barrier](flame-barrier.md).
 
 ## By act
 
 ![By act](charts/thunderclap-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.14 ±0.01 | 2% | 7.3M |
+| All acts | D | -0.14 ±0.01 | 2% | 7.3M |
 | Act 1 | D | -0.27 ±0.03 | 3% | 2.8M |
 | Act 2 | D | -0.12 ±0.03 | 3% | 2.0M |
 | Act 3 | C | (+0.01 ±0.02) | 0% | 2.3M |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/thunderclap-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/thunderclap-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/thunderclap-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/thunderclap-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -85,14 +85,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/thunderclap-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -102,10 +108,10 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Fire Breathing](fire-breathing.md) | card | -0.03 ±0.04 | -0.11 | +0.08 ±0.04 | -0.16 ±0.02 | 1% / 2% | 931k |
 | [Intimidate](intimidate.md) | card | -0.03 ±0.03 | -0.11 | +0.08 ±0.03 | -0.16 ±0.02 | 1% / 2% | 1.2M |
 | [Warcry](warcry.md) | card | -0.01 ±0.03 | -0.09 | +0.08 ±0.03 | -0.17 ±0.02 | 1% / 2% | 1.3M |
-| Ectoplasm | relic | +0.20 ±0.21 | -0.26 | +0.47 ±0.21 | -0.14 ±0.01 | 1% / 2% | 63k |
-| Stone Calendar | relic | +0.08 ±0.08 | -0.10 | +0.18 ±0.08 | -0.15 ±0.02 | 1% / 2% | 199k |
-| Red Mask | relic | +0.02 ±0.04 | -0.08 | +0.09 ±0.04 | -0.15 ±0.02 | 1% / 2% | 466k |
-| Centennial Puzzle | relic | +0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 1% / 2% | 751k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | +0.20 ±0.21 | -0.26 | +0.47 ±0.21 | -0.14 ±0.01 | 1% / 2% | 63k |
+| [Stone Calendar](../relics/stone-calendar.md) | relic | +0.08 ±0.08 | -0.10 | +0.18 ±0.08 | -0.15 ±0.02 | 1% / 2% | 199k |
+| [Red Mask](../relics/red-mask.md) | relic | +0.02 ±0.04 | -0.08 | +0.09 ±0.04 | -0.15 ±0.02 | 1% / 2% | 466k |
+| [Centennial Puzzle](../relics/centennial-puzzle.md) | relic | 0.00 ±0.03 | -0.07 | +0.07 ±0.03 | -0.16 ±0.02 | 1% / 2% | 751k |
 
 </details>
 
@@ -122,7 +128,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/thunderclap-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -147,7 +153,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -155,7 +161,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 17k | – | 3,298 | – | 11 | 30k |
 | Transmogrifier | 7,312 | – | 2,031 | – | 9 | 22k |
 | Falling | – | 8,042 | – | – | 10 | 77k |
-| Living Wall | 6,606 | – | 1 | 5 | 0 | 9,602 |
+| Living Wall | 6,606 | – | 1 | 5 | <1 | 9,602 |
 | Designer In-Spire | 3,149 | 1,682 | – | 267 | 13 | 16k |
 | Purifier | – | 1,949 | – | – | 9 | 22k |
 | We Meet Again! | – | 1,567 | – | – | 8 | 21k |

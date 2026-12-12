@@ -6,7 +6,7 @@
 body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
 a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
 svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
-details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:20px;line-height:1;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:15px;line-height:1.3;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 #tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
 th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
@@ -17,7 +17,7 @@ td:first-child,th:first-child{text-align:left}th{cursor:pointer}
 <p>Only comes from events. It is never offered at random the way reward, boss and shop relics are, so there is no rating, tier or pick rate that could be measured fairly.</p>
 <h2>Events</h2>
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 <div class="scroll"><table><thead><tr><th>Event</th><th>Gave it</th><th>Per 100 visits</th><th>Took it away</th><th>Per 100 visits holding it</th><th>Visits</th></tr></thead><tbody><tr><td>Face Trader</td><td>157</td><td>&lt;0.1</td><td>–</td><td>–</td><td>334k</td></tr></tbody></table></div>
 </details>
 <p>Plain counts over all 5M games (Neow is the starting bonus), not a comparison.</p>
@@ -51,7 +51,7 @@ addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
 document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
   const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
   th.dataset.dir = dir;
-  const key = tr => tr.cells[i].textContent.replace(/[(),%+]/g, '');
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+<]/g, '');
   const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
   [...body.rows].sort((a, b) => {
     const x = key(a), y = key(b), p = num(x), q = num(y);

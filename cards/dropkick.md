@@ -13,11 +13,11 @@
 ![By act](charts/dropkick-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.17 ±0.02 | 21% | 2.9M |
+| All acts | D | -0.17 ±0.02 | 21% | 2.9M |
 | Act 1 | D | -0.26 ±0.04 | 30% | 1.2M |
 | Act 2 | D | -0.17 ±0.04 | 24% | 831k |
 | Act 3 | D | -0.06 ±0.03 | 9% | 870k |
@@ -33,7 +33,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/dropkick-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/dropkick-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -61,7 +61,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/dropkick-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/dropkick-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -85,7 +85,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -104,7 +110,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/dropkick-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -114,7 +120,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 2: Bronze Automaton | -1.7 ±0.2 | -0.26 ±0.15 | 23% | 277k |
 | Act 2: The Champ | -0.7 ±0.2 | -0.18 ±0.11 | 24% | 274k |
 | Act 2: The Collector | -0.5 ±0.2 | (-0.12 ±0.16) | 24% | 275k |
-| Act 3: Awakened One | (-0.0 ±0.3) | (-0.03 ±0.15) | 9% | 579k |
+| Act 3: Awakened One | (0.0 ±0.3) | (-0.03 ±0.15) | 9% | 579k |
 | Act 3: Time Eater | -0.7 ±0.3 | -0.17 ±0.15 | 9% | 578k |
 | Act 3: Donu and Deca | (-0.1 ±0.2) | (-0.09 ±0.11) | 9% | 578k |
 | Act 4: Shield and Spear | -0.4 ±0.1 | (-0.01 ±0.02) | 21% | 2.8M |
@@ -129,15 +135,15 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
-| Augmenter | 17k | – | 612 | – | 1 | 71k |
+| Augmenter | 17k | – | 612 | – | <1 | 71k |
 | Falling | – | 18k | – | – | 9 | 197k |
 | Transmogrifier | 7,337 | – | 851 | – | 2 | 54k |
-| Living Wall | 6,547 | – | – | 5 | 0 | 25k |
+| Living Wall | 6,547 | – | – | 5 | <1 | 25k |
 | Designer In-Spire | 3,204 | 386 | – | 918 | 3 | 39k |
 | We Meet Again! | – | 3,562 | – | – | 7 | 52k |
 | Shining Light | – | – | – | 2,917 | 12 | 25k |

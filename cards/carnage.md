@@ -7,18 +7,18 @@
 **Tier C** card reward, ranked 27 of 72. Being offered it makes no measurable difference. The AI takes it 25% of the time.
 
 - **Timing:** picked most in Act 1 (51%), least in Act 3 (3%).
-- **Loses value with:** Hemokinesis, Art of War, Anger, Metallicize.
+- **Loses value with:** [Hemokinesis](hemokinesis.md), [Art of War](../relics/art-of-war.md), [Anger](anger.md), [Metallicize](metallicize.md).
 
 ## By act
 
 ![By act](charts/carnage-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | (-0.01 ±0.02) | 25% | 2.9M |
+| All acts | C | (-0.01 ±0.02) | 25% | 2.9M |
 | Act 1 | B | +0.15 ±0.04 | 51% | 1.2M |
 | Act 2 | D | -0.26 ±0.04 | 14% | 788k |
 | Act 3 | C | (-0.01 ±0.03) | 3% | 860k |
@@ -34,7 +34,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/carnage-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/carnage-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/carnage-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -75,18 +75,24 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/carnage-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | (-0.02 ±0.03) | 27% | 2.4M |
-| Upgraded | (-0.00 ±0.05) | 16% | 498k |
+| Upgraded | (0.00 ±0.05) | 16% | 498k |
 
 </details>
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
@@ -97,17 +103,17 @@ No card or relic passes the bar.
 ![Worse with](charts/carnage-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Hemokinesis](hemokinesis.md) | card | -0.21 ±0.10 | -0.00 | -0.21 ±0.10 | -0.00 ±0.02 | 17% / 26% | 174k |
+| [Hemokinesis](hemokinesis.md) | card | -0.21 ±0.10 | 0.00 | -0.21 ±0.10 | 0.00 ±0.02 | 17% / 26% | 174k |
 | [Anger](anger.md) | card | -0.15 ±0.05 | +0.03 | -0.18 ±0.05 | +0.03 ±0.03 | 17% / 28% | 700k |
 | [Metallicize](metallicize.md) | card | -0.17 ±0.06 | +0.01 | -0.18 ±0.06 | +0.01 ±0.03 | 15% / 27% | 462k |
-| [Infernal Blade](infernal-blade.md) | card | -0.17 ±0.07 | +0.00 | -0.17 ±0.07 | +0.00 ±0.02 | 14% / 27% | 314k |
+| [Infernal Blade](infernal-blade.md) | card | -0.17 ±0.07 | 0.00 | -0.17 ±0.07 | 0.00 ±0.02 | 14% / 27% | 314k |
 | [Pommel Strike](pommel-strike.md) | card | -0.12 ±0.03 | +0.06 | -0.17 ±0.04 | +0.10 ±0.04 | 11% / 39% | 1.5M |
 | [Headbutt](headbutt.md) | card | -0.12 ±0.04 | +0.04 | -0.16 ±0.04 | +0.04 ±0.03 | 15% / 31% | 1.0M |
-| Art of War | relic | -0.19 ±0.08 | -0.00 | -0.18 ±0.08 | -0.00 ±0.02 | 9% / 27% | 201k |
+| [Art of War](../relics/art-of-war.md) | relic | -0.19 ±0.08 | 0.00 | -0.18 ±0.08 | 0.00 ±0.02 | 9% / 27% | 201k |
 
 </details>
 
@@ -120,7 +126,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/carnage-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -133,7 +139,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 3: Awakened One | – | – | 3% | 572k |
 | Act 3: Time Eater | – | – | 3% | 572k |
 | Act 3: Donu and Deca | – | – | 3% | 571k |
-| Act 4: Shield and Spear | -0.2 ±0.1 | (+0.00 ±0.01) | 25% | 2.8M |
+| Act 4: Shield and Spear | -0.2 ±0.1 | (0.00 ±0.01) | 25% | 2.8M |
 | Act 4: The Heart | -0.4 ±0.1 | -0.07 ±0.05 | 25% | 2.8M |
 
 </details>
@@ -145,13 +151,13 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 29k | – | – | – | – | – |
 | Falling | – | 23k | – | – | 9 | 249k |
-| Augmenter | 18k | – | 702 | 1 | 1 | 107k |
+| Augmenter | 18k | – | 702 | 1 | <1 | 107k |
 | Living Wall | 6,545 | – | – | 6,689 | 12 | 54k |
 | Transmogrifier | 7,373 | – | 990 | – | 1 | 78k |
 | Upgrade Shrine | – | – | – | 6,289 | 8 | 78k |

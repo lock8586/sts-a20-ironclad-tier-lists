@@ -7,19 +7,19 @@
 **Tier B** card reward, ranked 13 of 72. Being offered it is worth +0.14 Heart wins per 100 runs (better than an average offer). The AI takes it 49% of the time.
 
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Mark of Pain, Wild Strike, Power Through, Reckless Charge.
-- **Loses value with:** Snecko Eye.
+- **Pairs well with:** [Mark of Pain](../relics/mark-of-pain.md), [Wild Strike](wild-strike.md), [Power Through](power-through.md), [Reckless Charge](reckless-charge.md).
+- **Loses value with:** [Snecko Eye](../relics/snecko-eye.md).
 
 ## By act
 
 ![By act](charts/evolve-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | B | +0.14 ±0.02 | 49% | 3.3M |
+| All acts | B | +0.14 ±0.02 | 49% | 3.3M |
 | Act 1 | B | +0.16 ±0.04 | 50% | 1.2M |
 | Act 2 | B | +0.16 ±0.04 | 53% | 973k |
 | Act 3 | A | +0.10 ±0.03 | 44% | 1.0M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/evolve-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/evolve-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/evolve-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/evolve-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,14 +87,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/evolve-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -104,8 +110,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Fire Breathing](fire-breathing.md) | card | +0.24 ±0.05 | +0.10 | +0.14 ±0.05 | +0.14 ±0.02 | 52% / 48% | 451k |
 | [Second Wind](second-wind.md) | card | +0.17 ±0.03 | +0.06 | +0.11 ±0.03 | +0.13 ±0.03 | 52% / 47% | 1.0M |
 | [Body Slam](body-slam.md) | card | +0.16 ±0.03 | +0.07 | +0.10 ±0.03 | +0.15 ±0.03 | 47% / 49% | 909k |
-| Mark of Pain | relic | +0.50 ±0.09 | +0.10 | +0.40 ±0.09 | +0.14 ±0.02 | 55% / 48% | 138k |
-| Singing Bowl | relic | +0.28 ±0.07 | +0.11 | +0.18 ±0.08 | +0.14 ±0.02 | 38% / 49% | 211k |
+| [Mark of Pain](../relics/mark-of-pain.md) | relic | +0.50 ±0.09 | +0.10 | +0.40 ±0.09 | +0.14 ±0.02 | 55% / 48% | 138k |
+| [Singing Bowl](../relics/singing-bowl.md) | relic | +0.28 ±0.07 | +0.11 | +0.18 ±0.08 | +0.14 ±0.02 | 38% / 49% | 211k |
 
 </details>
 
@@ -114,11 +120,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/evolve-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Snecko Eye | relic | -0.08 ±0.07 | +0.09 | -0.18 ±0.07 | +0.17 ±0.02 | 46% / 49% | 208k |
+| [Snecko Eye](../relics/snecko-eye.md) | relic | -0.08 ±0.07 | +0.09 | -0.18 ±0.07 | +0.17 ±0.02 | 46% / 49% | 208k |
 
 </details>
 
@@ -131,7 +137,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/evolve-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -139,7 +145,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 1: The Guardian | -0.6 ±0.1 | -0.08 ±0.07 | 36% | 391k |
 | Act 1: Hexaghost | +2.2 ±0.1 | +0.46 ±0.07 | 53% | 417k |
 | Act 2: Bronze Automaton | -0.6 ±0.1 | (+0.01 ±0.06) | 53% | 323k |
-| Act 2: The Champ | (-0.0 ±0.1) | +0.06 ±0.04 | 55% | 323k |
+| Act 2: The Champ | (0.0 ±0.1) | +0.06 ±0.04 | 55% | 323k |
 | Act 2: The Collector | -1.0 ±0.1 | (-0.05 ±0.07) | 52% | 321k |
 | Act 3: Awakened One | -1.2 ±0.1 | -0.09 ±0.03 | 44% | 675k |
 | Act 3: Time Eater | +0.3 ±0.1 | +0.06 ±0.03 | 44% | 674k |
@@ -156,7 +162,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -166,8 +172,8 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 16k | 12 | 133k |
 | Ominous Forge | – | – | – | 12k | 10 | 125k |
 | Falling | – | 12k | – | – | 2 | 540k |
-| Transmogrifier | 7,367 | – | 658 | – | 0 | 133k |
-| Living Wall | 6,586 | – | – | 105 | 0 | 43k |
+| Transmogrifier | 7,367 | – | 658 | – | <1 | 133k |
+| Living Wall | 6,586 | – | – | 105 | <1 | 43k |
 | Designer In-Spire | 3,249 | 645 | – | 2,701 | 3 | 96k |
 | Shining Light | – | – | – | 4,332 | 10 | 45k |
 

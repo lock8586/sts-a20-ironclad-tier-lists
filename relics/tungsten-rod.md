@@ -7,25 +7,25 @@
 **Tier A** elite / chest relic, ranked 13 of 96. Being offered it is worth +0.85 Heart wins per 100 runs (better than an average offer). The AI takes it 97% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+1.84), least in Act 3 (+0.50).
-- **Worth less if you already have:** Rupture.
-- **Cards that gain once you have it:** Bloodletting, Dark Embrace.
-- **Cards that lose once you have it:** Fiend Fire, Battle Trance.
+- **Worth less if you already have:** [Rupture](../cards/rupture.md).
+- **Cards that gain once you have it:** [Bloodletting](../cards/bloodletting.md), [Dark Embrace](../cards/dark-embrace.md).
+- **Cards that lose once you have it:** [Fiend Fire](../cards/fiend-fire.md), [Battle Trance](../cards/battle-trance.md).
 
 ## Rating
 
 ![Rating](charts/tungsten-rod-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | A | +0.85 ±0.05 | 97% | 401k |
+| Elite or chest | All acts | A | +0.85 ±0.05 | 97% | 401k |
 | Elite or chest | Act 1 | A | +1.84 ±0.15 | 100% | 95k |
 | Elite or chest | Act 2 | A | +0.59 ±0.12 | 100% | 90k |
 | Elite or chest | Act 3 | A | +0.50 ±0.07 | 94% | 179k |
 | Elite or chest | Act 4 | S | +0.57 ±0.12 | 98% | 37k |
-| Shop | All | – | (+0.03 ±0.06) | 8% | 350k |
+| Shop | All acts | – | (+0.03 ±0.06) | 8% | 350k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/tungsten-rod-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/tungsten-rod-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,7 +69,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -80,7 +86,7 @@ No card or relic passes the bar.
 ![Worse with](charts/tungsten-rod-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -95,7 +101,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/tungsten-rod-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -115,7 +121,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/tungsten-rod-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -138,7 +144,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

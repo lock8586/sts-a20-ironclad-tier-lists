@@ -7,19 +7,19 @@
 **Tier D** card reward, ranked 65 of 72. Being offered it is worth -0.22 Heart wins per 100 runs (worse than an average offer). The AI takes it 16% of the time.
 
 - **Timing:** picked most in Act 2 (24%), least in Act 1 (13%).
-- **Pairs well with:** Singing Bowl.
-- **Loses value with:** Tiny House, Sozu, Bludgeon, Rage.
+- **Pairs well with:** [Singing Bowl](../relics/singing-bowl.md).
+- **Loses value with:** [Tiny House](../relics/tiny-house.md), [Sozu](../relics/sozu.md), [Bludgeon](bludgeon.md), [Rage](rage.md).
 
 ## By act
 
 ![By act](charts/havoc-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | D | -0.22 ±0.01 | 16% | 7.9M |
+| All acts | D | -0.22 ±0.01 | 16% | 7.9M |
 | Act 1 | C | -0.20 ±0.03 | 13% | 3.0M |
 | Act 2 | D | -0.24 ±0.03 | 24% | 2.3M |
 | Act 3 | F | -0.22 ±0.02 | 13% | 2.5M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/havoc-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,7 +50,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/havoc-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -63,7 +63,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/havoc-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/havoc-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,18 +87,24 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/havoc-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Singing Bowl | relic | -0.04 ±0.05 | -0.19 | +0.15 ±0.05 | -0.27 ±0.02 | 9% / 16% | 570k |
+| [Singing Bowl](../relics/singing-bowl.md) | relic | -0.04 ±0.05 | -0.19 | +0.15 ±0.05 | -0.27 ±0.02 | 9% / 16% | 570k |
 
 </details>
 
@@ -107,7 +113,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/havoc-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -117,12 +123,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Body Slam](body-slam.md) | card | -0.25 ±0.02 | -0.11 | -0.14 ±0.02 | -0.24 ±0.02 | 13% / 17% | 2.0M |
 | [Warcry](warcry.md) | card | -0.27 ±0.03 | -0.13 | -0.14 ±0.03 | -0.25 ±0.02 | 20% / 15% | 1.5M |
 | [Immolate](immolate.md) | card | -0.35 ±0.05 | -0.22 | -0.13 ±0.05 | -0.24 ±0.02 | 21% / 15% | 645k |
-| Tiny House | relic | -0.48 ±0.11 | -0.24 | -0.24 ±0.12 | -0.24 ±0.01 | 20% / 16% | 124k |
-| Sozu | relic | -0.44 ±0.07 | -0.20 | -0.24 ±0.07 | -0.24 ±0.01 | 18% / 16% | 258k |
-| Astrolabe | relic | -0.35 ±0.05 | -0.15 | -0.20 ±0.05 | -0.24 ±0.01 | 17% / 16% | 492k |
-| Pandora's Box | relic | -0.27 ±0.03 | -0.09 | -0.18 ±0.03 | -0.25 ±0.02 | 14% / 16% | 640k |
-| Letter Opener | relic | -0.33 ±0.05 | -0.17 | -0.16 ±0.05 | -0.24 ±0.01 | 21% / 16% | 435k |
-| Red Mask | relic | -0.28 ±0.04 | -0.13 | -0.15 ±0.04 | -0.25 ±0.02 | 15% / 16% | 505k |
+| [Tiny House](../relics/tiny-house.md) | relic | -0.48 ±0.11 | -0.24 | -0.24 ±0.12 | -0.24 ±0.01 | 20% / 16% | 124k |
+| [Sozu](../relics/sozu.md) | relic | -0.44 ±0.07 | -0.20 | -0.24 ±0.07 | -0.24 ±0.01 | 18% / 16% | 258k |
+| [Astrolabe](../relics/astrolabe.md) | relic | -0.35 ±0.05 | -0.15 | -0.20 ±0.05 | -0.24 ±0.01 | 17% / 16% | 492k |
+| [Pandora's Box](../relics/pandora-s-box.md) | relic | -0.27 ±0.03 | -0.09 | -0.18 ±0.03 | -0.25 ±0.02 | 14% / 16% | 640k |
+| [Letter Opener](../relics/letter-opener.md) | relic | -0.33 ±0.05 | -0.17 | -0.16 ±0.05 | -0.24 ±0.01 | 21% / 16% | 435k |
+| [Red Mask](../relics/red-mask.md) | relic | -0.28 ±0.04 | -0.13 | -0.15 ±0.04 | -0.25 ±0.02 | 15% / 16% | 505k |
 
 </details>
 
@@ -135,7 +141,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/havoc-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -160,7 +166,7 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -168,7 +174,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Augmenter | 18k | – | 1,356 | – | 1 | 104k |
 | Living Wall | 6,631 | – | 1 | 1,874 | 11 | 17k |
 | Falling | – | 8,422 | – | – | 3 | 335k |
-| Transmogrifier | 7,102 | – | 702 | – | 1 | 81k |
+| Transmogrifier | 7,102 | – | 702 | – | <1 | 81k |
 | Upgrade Shrine | – | – | – | 6,374 | 8 | 81k |
 | Designer In-Spire | 3,237 | 352 | – | 726 | 2 | 60k |
 | Ominous Forge | – | – | – | 3,909 | 5 | 76k |

@@ -6,26 +6,26 @@
 
 **Tier C** elite / chest relic, ranked 62 of 96. Being offered it is worth -0.22 Heart wins per 100 runs (worse than an average offer). The AI takes it 91% of the time.
 
-- **Timing:** worth most when offered in Act 3 (-0.10), least in Act 1 (-0.36).
-- **Better if you already have:** Shockwave.
-- **Cards that gain once you have it:** Dark Embrace, Clothesline, Twin Strike, Cleave.
-- **Cards that lose once you have it:** Battle Trance, Shrug It Off, Shockwave, Pommel Strike.
+- **Timing:** hurts least when offered in Act 3 (-0.10), most in Act 1 (-0.36).
+- **Better if you already have:** [Shockwave](../cards/shockwave.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Clothesline](../cards/clothesline.md), [Twin Strike](../cards/twin-strike.md), [Cleave](../cards/cleave.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shrug It Off](../cards/shrug-it-off.md), [Shockwave](../cards/shockwave.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/paper-phrog-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | -0.22 ±0.04 | 91% | 703k |
+| Elite or chest | All acts | C | -0.22 ±0.04 | 91% | 703k |
 | Elite or chest | Act 1 | C | -0.36 ±0.10 | 100% | 213k |
 | Elite or chest | Act 2 | D | -0.25 ±0.08 | 95% | 197k |
 | Elite or chest | Act 3 | C | -0.10 ±0.07 | 80% | 204k |
 | Elite or chest | Act 4 | D | -0.11 ±0.08 | 89% | 88k |
-| Shop | All | – | (-0.04 ±0.05) | 3% | 635k |
+| Shop | All acts | – | (-0.04 ±0.05) | 3% | 635k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/paper-phrog-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/paper-phrog-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,14 +69,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/paper-phrog-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -95,7 +101,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/paper-phrog-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -122,7 +128,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/paper-phrog-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -145,7 +151,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

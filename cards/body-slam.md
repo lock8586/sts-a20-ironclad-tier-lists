@@ -8,18 +8,18 @@
 
 - **Timing:** picked most in Act 2 (46%), least in Act 1 (21%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Berserk, Odd Mushroom, Bottled Lightning, Brutality.
+- **Pairs well with:** [Berserk](berserk.md), [Odd Mushroom](../relics/odd-mushroom.md), [Bottled Lightning](../relics/bottled-lightning.md), [Brutality](brutality.md).
 
 ## By act
 
 ![By act](charts/body-slam-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | (+0.00 ±0.01) | 34% | 8.4M |
+| All acts | C | (0.00 ±0.01) | 34% | 8.4M |
 | Act 1 | C | -0.15 ±0.03 | 21% | 3.0M |
 | Act 2 | B | +0.11 ±0.02 | 46% | 2.5M |
 | Act 3 | B | +0.07 ±0.02 | 38% | 2.6M |
@@ -35,7 +35,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/body-slam-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -50,20 +50,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/body-slam-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | (-0.08 ±0.10) | 24% | 410k |
 | 50-74% | (+0.02 ±0.04) | 29% | 1.4M |
-| 75% or more | (+0.00 ±0.01) | 36% | 6.6M |
+| 75% or more | (0.00 ±0.01) | 36% | 6.6M |
 
 </details>
 
 ![When to take it](charts/body-slam-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -76,7 +76,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/body-slam-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -87,14 +87,20 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/body-slam-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -104,12 +110,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Burning Pact](burning-pact.md) | card | +0.10 ±0.02 | -0.01 | +0.11 ±0.02 | -0.02 ±0.02 | 43% / 31% | 2.3M |
 | [Juggernaut](juggernaut.md) | card | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.01 ±0.01 | 40% / 34% | 520k |
 | [Rage](rage.md) | card | +0.12 ±0.04 | +0.01 | +0.11 ±0.04 | +0.01 ±0.01 | 44% / 33% | 784k |
-| Odd Mushroom | relic | +0.15 ±0.06 | +0.01 | +0.14 ±0.06 | +0.02 ±0.01 | 42% / 34% | 286k |
-| Bottled Lightning | relic | +0.13 ±0.06 | +0.01 | +0.13 ±0.06 | +0.02 ±0.01 | 40% / 34% | 314k |
-| Whetstone | relic | +0.13 ±0.05 | +0.01 | +0.12 ±0.05 | +0.01 ±0.01 | 38% / 34% | 519k |
-| Mummified Hand | relic | +0.12 ±0.04 | +0.01 | +0.11 ±0.04 | +0.02 ±0.01 | 37% / 34% | 490k |
-| Shuriken | relic | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.02 ±0.01 | 35% / 34% | 442k |
-| Orichalcum | relic | +0.12 ±0.04 | +0.01 | +0.11 ±0.04 | +0.01 ±0.01 | 38% / 34% | 626k |
+| [Odd Mushroom](../relics/odd-mushroom.md) | relic | +0.15 ±0.06 | +0.01 | +0.14 ±0.06 | +0.02 ±0.01 | 42% / 34% | 286k |
+| [Bottled Lightning](../relics/bottled-lightning.md) | relic | +0.13 ±0.06 | +0.01 | +0.13 ±0.06 | +0.02 ±0.01 | 40% / 34% | 314k |
+| [Whetstone](../relics/whetstone.md) | relic | +0.13 ±0.05 | +0.01 | +0.12 ±0.05 | +0.01 ±0.01 | 38% / 34% | 519k |
+| [Mummified Hand](../relics/mummified-hand.md) | relic | +0.12 ±0.04 | +0.01 | +0.11 ±0.04 | +0.02 ±0.01 | 37% / 34% | 490k |
+| [Shuriken](../relics/shuriken.md) | relic | +0.12 ±0.05 | +0.01 | +0.11 ±0.05 | +0.02 ±0.01 | 35% / 34% | 442k |
+| [Orichalcum](../relics/orichalcum.md) | relic | +0.12 ±0.04 | +0.01 | +0.11 ±0.04 | +0.01 ±0.01 | 38% / 34% | 626k |
 
 </details>
 
@@ -126,7 +132,7 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/body-slam-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -151,18 +157,18 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | 28k | – | – | – | – | – |
 | The Library | 22k | – | – | – | – | 179k |
 | Falling | – | 22k | – | – | 3 | 682k |
-| Augmenter | 18k | – | 253 | 1 | 0 | 179k |
+| Augmenter | 18k | – | 253 | 1 | <1 | 179k |
 | Upgrade Shrine | – | – | – | 16k | 10 | 157k |
 | Ominous Forge | – | – | – | 10k | 7 | 145k |
 | Living Wall | 6,567 | – | – | 1,813 | 6 | 32k |
-| Transmogrifier | 7,377 | – | 172 | – | 0 | 155k |
+| Transmogrifier | 7,377 | – | 172 | – | <1 | 155k |
 | Designer In-Spire | 3,212 | 133 | – | 2,390 | 2 | 118k |
 | Shining Light | – | – | – | 2,470 | 8 | 31k |
 

@@ -7,25 +7,25 @@
 **Tier A** elite / chest relic, ranked 22 of 96. Being offered it is worth +0.51 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
 
 - **Timing:** worth most when offered in Act 2 (+0.71), least in Act 4 (+0.13).
-- **Better if you already have:** Anger, Headbutt.
-- **Cards that gain once you have it:** Feel No Pain, Dark Embrace, Body Slam.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Fiend Fire, Pommel Strike.
+- **Better if you already have:** [Anger](../cards/anger.md), [Headbutt](../cards/headbutt.md).
+- **Cards that gain once you have it:** [Feel No Pain](../cards/feel-no-pain.md), [Dark Embrace](../cards/dark-embrace.md), [Body Slam](../cards/body-slam.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Fiend Fire](../cards/fiend-fire.md), [Pommel Strike](../cards/pommel-strike.md).
 
 ## Rating
 
 ![Rating](charts/ink-bottle-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | A | +0.51 ±0.04 | 94% | 703k |
+| Elite or chest | All acts | A | +0.51 ±0.04 | 94% | 703k |
 | Elite or chest | Act 1 | B | +0.58 ±0.10 | 100% | 213k |
 | Elite or chest | Act 2 | A | +0.71 ±0.08 | 100% | 197k |
 | Elite or chest | Act 3 | A | +0.41 ±0.07 | 81% | 204k |
 | Elite or chest | Act 4 | B | +0.13 ±0.08 | 97% | 89k |
-| Shop | All | – | -0.07 ±0.05 | 6% | 635k |
+| Shop | All acts | – | -0.07 ±0.05 | 6% | 635k |
 
 </details>
 
@@ -36,7 +36,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/ink-bottle-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -52,7 +52,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/ink-bottle-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -69,14 +69,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/ink-bottle-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -96,7 +102,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/ink-bottle-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -106,8 +112,8 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Battle Trance](../cards/battle-trance.md) | +0.15 ±0.07 | +0.47 | -0.32 ±0.07 | +0.86 ±0.02 | 200k |
 | [Shockwave](../cards/shockwave.md) | +0.22 ±0.06 | +0.48 | -0.25 ±0.06 | +0.87 ±0.02 | 212k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.23 ±0.08 | -0.03 | -0.20 ±0.08 | -0.06 ±0.03 | 166k |
-| [Pommel Strike](../cards/pommel-strike.md) | +0.00 ±0.04 | +0.13 | -0.13 ±0.04 | +0.24 ±0.01 | 492k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.11 ±0.04 | +0.00 | -0.11 ±0.04 | +0.01 ±0.01 | 545k |
+| [Pommel Strike](../cards/pommel-strike.md) | 0.00 ±0.04 | +0.13 | -0.13 ±0.04 | +0.24 ±0.01 | 492k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.11 ±0.04 | 0.00 | -0.11 ±0.04 | +0.01 ±0.01 | 545k |
 
 </details>
 
@@ -120,12 +126,12 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/ink-bottle-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +0.3 ±0.1 | (-0.02 ±0.06) | 100% | 70k |
-| Act 1: The Guardian | (+0.0 ±0.1) | -0.08 ±0.05 | 100% | 69k |
+| Act 1: The Guardian | (0.0 ±0.1) | -0.08 ±0.05 | 100% | 69k |
 | Act 1: Hexaghost | +0.7 ±0.1 | -0.14 ±0.09 | 100% | 69k |
 | Act 2: Bronze Automaton | +0.8 ±0.1 | +0.13 ±0.05 | 100% | 134k |
 | Act 2: The Champ | +0.6 ±0.1 | +0.11 ±0.04 | 100% | 133k |
@@ -143,7 +149,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

@@ -5,32 +5,9 @@
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
 
-## How the numbers are made
+**Jump to:** [Card rewards](#card-rewards) · [Elite and chest relics](#elite-and-chest-relics) · [Boss relics](#boss-relics) · [Shop cards](#shop-cards) · [Shop potions](#shop-potions) · [Shop-only relics](#shop-only-relics) · [Colorless cards](#colorless-cards) · [How many copies of a card?](#how-many-copies-of-a-card) · [Card pairs](#card-pairs) · [Neow](#neow)
 
-Full write-up: **[METHOD.md](../METHOD.md)**. Code to reproduce them: **[code/](../code/README.md)**.
-
-The game's random numbers decide what you are offered, not the player. So for each item X, compare the Heart-kill rate
-of **runs that were offered X** with runs **offered something else in the same spot**. That is close to a randomised
-experiment, and it needs no model, only counting.
-
-- **+1.00** means one more Heart kill per 100 runs that were *offered* it. **0** is an average offer.
-- **taken / bought %** is how often the AI picked it when it was offered.
-- "The same spot" means: card rewards, same act, floor, room type, number of choices, HP band and deck-size band; boss,
-  elite and chest relics, same floor and room; shops, same floor and gold band.
-- Relics never repeat, so a relic is compared only among runs that could still be offered it.
-- Tiers (S to F) are relative within one image. Do not compare tier letters across images; compare the numbers.
-- Upgraded and plain cards are counted together.
-
-## Read this before arguing with a placement
-
-- **This is "should I care that I'm offered it?"**, not "how strong is it in hand". It mixes how often the item is worth
-  taking with how much it helps when taken.
-- **Rarely taken items sink toward the cost of a wasted offer slot.** Their order among themselves means little, and it
-  does not tell you how bad taking one would be.
-- **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
-  and per-act lists are noisier than all-acts lists.
-- **Shop relics bought less than 10% of the time get no tier.**
-- Each list only compares items within its own source. Event items are not covered; [Neow's options](#neow) have their own lists.
+**Before arguing with a placement:** [how to read these lists](#read-this-before-arguing-with-a-placement).
 
 ## Card rewards
 
@@ -276,3 +253,30 @@ The starting bonus. Each image has its own baseline. [One page per bonus](../neo
 ![Neow: drawbacks](../images/neow-drawback.jpg)
 
 ![Neow: every bonus and drawback pair](../images/neow-pair.jpg)
+
+## How the numbers are made
+
+Full write-up: **[METHOD.md](../METHOD.md)**. Code to reproduce them: **[code/](../code/README.md)**.
+
+The game's random numbers decide what you are offered, not the player. So for each item X, compare the Heart-kill rate
+of **runs that were offered X** with runs **offered something else in the same spot**. That is close to a randomised
+experiment, and it needs no model, only counting.
+
+- **+1.00** means one more Heart kill per 100 runs that were *offered* it. **0** is an average offer.
+- **taken / bought %** is how often the AI picked it when it was offered.
+- "The same spot" means: card rewards, same act, floor, room type, number of choices, HP band and deck-size band; boss,
+  elite and chest relics, same floor and room; shops, same floor and gold band.
+- Relics never repeat, so a relic is compared only among runs that could still be offered it.
+- Tiers (S to F) are relative within one image. Do not compare tier letters across images; compare the numbers.
+- Upgraded and plain cards are counted together.
+
+## Read this before arguing with a placement
+
+- **This is "should I care that I'm offered it?"**, not "how strong is it in hand". It mixes how often the item is worth
+  taking with how much it helps when taken.
+- **Rarely taken items sink toward the cost of a wasted offer slot.** Their order among themselves means little, and it
+  does not tell you how bad taking one would be.
+- **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
+  and per-act lists are noisier than all-acts lists.
+- **Shop relics bought less than 10% of the time get no tier.**
+- Each list only compares items within its own source. Event items are not covered; [Neow's options](#neow) have their own lists.

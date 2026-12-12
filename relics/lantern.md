@@ -6,25 +6,25 @@
 
 **Tier C** elite / chest relic, ranked 53 of 96. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it 87% of the time.
 
-- **Timing:** worth most when offered in Act 3 (-0.04), least in Act 2 (-0.22).
-- **Cards that gain once you have it:** Dark Embrace, Barricade, Twin Strike, Clash.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Metallicize, Offering.
+- **Timing:** hurts least when offered in Act 3 (-0.04), most in Act 2 (-0.22).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Barricade](../cards/barricade.md), [Twin Strike](../cards/twin-strike.md), [Clash](../cards/clash.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md).
 
 ## Rating
 
 ![Rating](charts/lantern-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | -0.12 ±0.04 | 87% | 880k |
+| Elite or chest | All acts | C | -0.12 ±0.04 | 87% | 880k |
 | Elite or chest | Act 1 | C | -0.12 ±0.09 | 100% | 266k |
 | Elite or chest | Act 2 | C | -0.22 ±0.08 | 92% | 240k |
 | Elite or chest | Act 3 | C | (-0.04 ±0.06) | 83% | 260k |
 | Elite or chest | Act 4 | C | -0.09 ±0.07 | 53% | 114k |
-| Shop | All | – | (+0.04 ±0.04) | 4% | 852k |
+| Shop | All acts | – | (+0.04 ±0.04) | 4% | 852k |
 
 </details>
 
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/lantern-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,7 +43,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 9-16 | (-0.09 ±0.11) | 100% | 184k |
 | 17-25 | -0.17 ±0.14 | 100% | 74k |
 | 26-33 | -0.23 ±0.09 | 89% | 165k |
-| 34-42 | (-0.00 ±0.11) | 97% | 93k |
+| 34-42 | (0.00 ±0.11) | 97% | 93k |
 | 43-60 | -0.08 ±0.05 | 67% | 285k |
 
 </details>
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/lantern-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,7 +68,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -85,7 +91,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/lantern-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -114,20 +120,20 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/lantern-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| Act 1: Slime Boss | (-0.0 ±0.1) | (+0.04 ±0.06) | 100% | 88k |
-| Act 1: The Guardian | (-0.0 ±0.1) | (-0.04 ±0.05) | 100% | 86k |
+| Act 1: Slime Boss | (0.0 ±0.1) | (+0.04 ±0.06) | 100% | 88k |
+| Act 1: The Guardian | (0.0 ±0.1) | (-0.04 ±0.05) | 100% | 86k |
 | Act 1: Hexaghost | -0.5 ±0.1 | -0.08 ±0.08 | 100% | 88k |
 | Act 2: Bronze Automaton | -0.5 ±0.1 | -0.11 ±0.05 | 96% | 165k |
 | Act 2: The Champ | -0.2 ±0.1 | -0.04 ±0.04 | 96% | 165k |
 | Act 2: The Collector | -0.5 ±0.1 | -0.16 ±0.05 | 97% | 165k |
 | Act 3: Awakened One | -0.1 ±0.0 | -0.03 ±0.02 | 92% | 502k |
 | Act 3: Time Eater | -0.1 ±0.0 | -0.04 ±0.02 | 92% | 501k |
-| Act 3: Donu and Deca | (+0.0 ±0.0) | -0.03 ±0.01 | 92% | 501k |
-| Act 4: Shield and Spear | (+0.0 ±0.0) | -0.01 ±0.01 | 92% | 747k |
+| Act 3: Donu and Deca | (0.0 ±0.0) | -0.03 ±0.01 | 92% | 501k |
+| Act 4: Shield and Spear | (0.0 ±0.0) | -0.01 ±0.01 | 92% | 747k |
 | Act 4: The Heart | -0.1 ±0.1 | -0.10 ±0.03 | 86% | 861k |
 
 </details>
@@ -137,7 +143,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

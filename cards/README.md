@@ -27,7 +27,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Offering](offering.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Feel No Pain](feel-no-pain.md), [Reaper](reaper.md), [Dark Embrace](dark-embrace.md), [Second Wind](second-wind.md), [Corruption](corruption.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Feed](feed.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -66,7 +66,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Power Through](power-through.md), [Evolve](evolve.md), [Impervious](impervious.md), [Spot Weakness](spot-weakness.md), [Bloodletting](bloodletting.md), [Uppercut](uppercut.md), [Fire Breathing](fire-breathing.md), [Blood for Blood](blood-for-blood.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -85,10 +85,10 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ![Card rewards, Tier C](charts/README-card-rewards-tier-c.svg)
 
-<sub>Open a guide: [Reckless Charge](reckless-charge.md), [Shrug It Off](shrug-it-off.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Sword Boomerang](sword-boomerang.md), [Perfected Strike](perfected-strike.md), [Clash](clash.md)</sub>
+<sub>Open a guide: [Reckless Charge](reckless-charge.md), [Shrug It Off](shrug-it-off.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Perfected Strike](perfected-strike.md), [Sword Boomerang](sword-boomerang.md), [Clash](clash.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -96,8 +96,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Shrug It Off](shrug-it-off.md) | +0.03 ±0.01 | 60% | 9.9M | Dark Embrace |
 | [Inflame](inflame.md) | (+0.02 ±0.02) | 36% | 3.1M | Reaper |
 | [Headbutt](headbutt.md) | (+0.01 ±0.01) | 27% | 8.0M | Dark Embrace |
-| [Body Slam](body-slam.md) | (+0.00 ±0.01) | 34% | 8.4M | Barricade |
-| [Anger](anger.md) | (+0.00 ±0.01) | 19% | 7.6M | Dark Embrace |
+| [Body Slam](body-slam.md) | (0.00 ±0.01) | 34% | 8.4M | Barricade |
+| [Anger](anger.md) | (0.00 ±0.01) | 19% | 7.6M | Dark Embrace |
 | [Disarm](disarm.md) | (-0.01 ±0.02) | 65% | 3.7M | Dark Embrace |
 | [Carnage](carnage.md) | (-0.01 ±0.02) | 25% | 2.9M | Dark Embrace |
 | [Armaments](armaments.md) | -0.04 ±0.01 | 31% | 8.3M | Dark Embrace |
@@ -112,8 +112,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Heavy Blade](heavy-blade.md) | -0.10 ±0.01 | 2% | 7.4M | Corruption |
 | [Rage](rage.md) | -0.11 ±0.02 | 25% | 3.0M | Dark Embrace |
 | [Flex](flex.md) | -0.11 ±0.01 | 1% | 7.3M | – |
-| [Sword Boomerang](sword-boomerang.md) | -0.11 ±0.01 | 1% | 7.3M | – |
 | [Perfected Strike](perfected-strike.md) | -0.11 ±0.01 | 1% | 7.4M | – |
+| [Sword Boomerang](sword-boomerang.md) | -0.11 ±0.01 | 1% | 7.3M | – |
 | [Clash](clash.md) | -0.11 ±0.01 | 0% | 7.3M | – |
 
 </details>
@@ -122,10 +122,10 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ![Card rewards, Tier D](charts/README-card-rewards-tier-d.svg)
 
-<sub>Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Thunderclap](thunderclap.md), [Infernal Blade](infernal-blade.md), [Entrench](entrench.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Warcry](warcry.md), [Pummel](pummel.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)</sub>
+<sub>Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Infernal Blade](infernal-blade.md), [Entrench](entrench.md), [Thunderclap](thunderclap.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Warcry](warcry.md), [Pummel](pummel.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -137,9 +137,9 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Cleave](cleave.md) | -0.13 ±0.01 | 2% | 7.4M | – |
 | [Demon Form](demon-form.md) | -0.13 ±0.02 | 27% | 2.6M | Reaper |
 | [Rampage](rampage.md) | -0.14 ±0.02 | 9% | 2.7M | – |
-| [Thunderclap](thunderclap.md) | -0.14 ±0.01 | 2% | 7.3M | – |
 | [Infernal Blade](infernal-blade.md) | -0.14 ±0.02 | 21% | 2.9M | Dark Embrace |
 | [Entrench](entrench.md) | -0.14 ±0.02 | 13% | 2.8M | – |
+| [Thunderclap](thunderclap.md) | -0.14 ±0.01 | 2% | 7.3M | – |
 | [Iron Wave](iron-wave.md) | -0.14 ±0.01 | 11% | 7.7M | – |
 | [Flame Barrier](flame-barrier.md) | -0.15 ±0.02 | 34% | 3.1M | Dark Embrace |
 | [Whirlwind](whirlwind.md) | -0.15 ±0.02 | 9% | 2.7M | Dark Embrace |
@@ -168,7 +168,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Double Tap](double-tap.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -187,7 +187,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Feel No Pain](feel-no-pain.md), [Dark Embrace](dark-embrace.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Offering](offering.md), [Second Wind](second-wind.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -207,7 +207,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Reaper](reaper.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -224,7 +224,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Feed](feed.md), [Power Through](power-through.md), [Shrug It Off](shrug-it-off.md), [Evolve](evolve.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -242,15 +242,15 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Bloodletting](bloodletting.md), [Corruption](corruption.md), [Body Slam](body-slam.md), [Spot Weakness](spot-weakness.md), [Impervious](impervious.md), [Disarm](disarm.md), [Armaments](armaments.md), [Seeing Red](seeing-red.md), [Exhume](exhume.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Bloodletting](bloodletting.md) | (+0.03 ±0.04) | 23% | 1.1M | Dark Embrace |
 | [Corruption](corruption.md) | (+0.01 ±0.06) | 23% | 352k | Dark Embrace |
 | [Body Slam](body-slam.md) | (+0.01 ±0.03) | 16% | 1.9M | Barricade |
-| [Spot Weakness](spot-weakness.md) | (-0.00 ±0.04) | 21% | 1.1M | Reaper |
-| [Impervious](impervious.md) | (-0.00 ±0.04) | 20% | 856k | Barricade |
+| [Spot Weakness](spot-weakness.md) | (0.00 ±0.04) | 21% | 1.1M | Reaper |
+| [Impervious](impervious.md) | (0.00 ±0.04) | 20% | 856k | Barricade |
 | [Disarm](disarm.md) | -0.04 ±0.04 | 22% | 1.1M | Dark Embrace |
 | [Armaments](armaments.md) | -0.04 ±0.02 | 10% | 4.4M | Dark Embrace |
 | [Seeing Red](seeing-red.md) | -0.05 ±0.04 | 13% | 1.1M | Dark Embrace |
@@ -265,7 +265,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Barricade](barricade.md), [Inflame](inflame.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -281,7 +281,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 <sub>Open a guide: [Anger](anger.md), [Headbutt](headbutt.md), [Fiend Fire](fiend-fire.md), [Uppercut](uppercut.md), [Blood for Blood](blood-for-blood.md), [Carnage](carnage.md), [Sever Soul](sever-soul.md), [Reckless Charge](reckless-charge.md), [Searing Blow](searing-blow.md), [Hemokinesis](hemokinesis.md), [Whirlwind](whirlwind.md), [Bludgeon](bludgeon.md), [Iron Wave](iron-wave.md), [Heavy Blade](heavy-blade.md), [Dropkick](dropkick.md), [Clash](clash.md), [Rampage](rampage.md), [Pummel](pummel.md), [Cleave](cleave.md), [Sword Boomerang](sword-boomerang.md), [Immolate](immolate.md), [Wild Strike](wild-strike.md), [Perfected Strike](perfected-strike.md), [Sentinel](sentinel.md), [Infernal Blade](infernal-blade.md), [Clothesline](clothesline.md), [Thunderclap](thunderclap.md), [Twin Strike](twin-strike.md), [Flame Barrier](flame-barrier.md), [Entrench](entrench.md), [Dual Wield](dual-wield.md), [Rage](rage.md), [Havoc](havoc.md), [Intimidate](intimidate.md), [True Grit](true-grit.md), [Warcry](warcry.md), [Limit Break](limit-break.md), [Flex](flex.md), [Ghostly Armor](ghostly-armor.md), [Double Tap](double-tap.md), [Demon Form](demon-form.md), [Brutality](brutality.md), [Fire Breathing](fire-breathing.md), [Metallicize](metallicize.md), [Berserk](berserk.md), [Rupture](rupture.md), [Combust](combust.md), [Juggernaut](juggernaut.md)</sub>
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -292,7 +292,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Blood for Blood](blood-for-blood.md) | +0.03 ±0.03 | 10% | 1.7M | Dark Embrace |
 | [Carnage](carnage.md) | (+0.01 ±0.03) | 5% | 1.7M | Dark Embrace |
 | [Sever Soul](sever-soul.md) | (+0.01 ±0.03) | 6% | 1.7M | Feel No Pain |
-| [Reckless Charge](reckless-charge.md) | (+0.00 ±0.03) | 10% | 1.7M | Evolve |
+| [Reckless Charge](reckless-charge.md) | (0.00 ±0.03) | 10% | 1.7M | Evolve |
 | [Searing Blow](searing-blow.md) | (-0.02 ±0.03) | 0% | 1.7M | – |
 | [Hemokinesis](hemokinesis.md) | (-0.02 ±0.03) | 1% | 1.7M | Bloodletting |
 | [Whirlwind](whirlwind.md) | (-0.02 ±0.03) | 1% | 1.7M | Dark Embrace |

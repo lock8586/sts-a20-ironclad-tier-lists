@@ -8,19 +8,19 @@
 
 - **Timing:** picked most in Act 1 (67%), least in Act 3 (55%).
 - **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
-- **Pairs well with:** Singing Bowl.
-- **Loses value with:** Busted Crown, Ectoplasm, Fiend Fire, True Grit.
+- **Pairs well with:** [Singing Bowl](../relics/singing-bowl.md).
+- **Loses value with:** [Busted Crown](../relics/busted-crown.md), [Ectoplasm](../relics/ectoplasm.md), [Fiend Fire](fiend-fire.md), [True Grit](true-grit.md).
 
 ## By act
 
 ![By act](charts/shrug-it-off-by-offered-in.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
-| All | C | +0.03 ±0.01 | 60% | 9.9M |
+| All acts | C | +0.03 ±0.01 | 60% | 9.9M |
 | Act 1 | B | +0.28 ±0.03 | 67% | 3.6M |
 | Act 2 | C | -0.04 ±0.02 | 60% | 3.0M |
 | Act 3 | F | -0.20 ±0.02 | 55% | 3.1M |
@@ -36,7 +36,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-deck-size.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-hp.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-copies.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -77,7 +77,7 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 ![When to take it](charts/shrug-it-off-by-offered-as.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -88,18 +88,24 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 ## Synergies and anti-synergies
 
-Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
+
+- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
 ### Better with
 
 ![Better with](charts/shrug-it-off-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Singing Bowl | relic | +0.11 ±0.05 | -0.01 | +0.12 ±0.05 | -0.01 ±0.01 | 42% / 61% | 574k |
+| [Singing Bowl](../relics/singing-bowl.md) | relic | +0.11 ±0.05 | -0.01 | +0.12 ±0.05 | -0.01 ±0.01 | 42% / 61% | 574k |
 
 </details>
 
@@ -108,7 +114,7 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 ![Worse with](charts/shrug-it-off-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -118,12 +124,12 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Impervious](impervious.md) | card | -0.18 ±0.02 | +0.03 | -0.21 ±0.03 | +0.04 ±0.01 | 53% / 62% | 1.9M |
 | [Power Through](power-through.md) | card | -0.17 ±0.02 | +0.03 | -0.21 ±0.03 | +0.05 ±0.02 | 52% / 63% | 2.2M |
 | [Rage](rage.md) | card | -0.19 ±0.04 | +0.01 | -0.21 ±0.04 | +0.02 ±0.01 | 52% / 61% | 888k |
-| Busted Crown | relic | -0.72 ±0.26 | +0.00 | -0.72 ±0.26 | +0.00 ±0.01 | 78% / 60% | 29k |
-| Ectoplasm | relic | -0.47 ±0.18 | +0.01 | -0.48 ±0.18 | +0.01 ±0.01 | 59% / 60% | 90k |
-| Velvet Choker | relic | -0.43 ±0.12 | +0.01 | -0.44 ±0.12 | +0.01 ±0.01 | 54% / 60% | 161k |
-| Brimstone | relic | -0.39 ±0.12 | +0.01 | -0.40 ±0.12 | +0.01 ±0.01 | 54% / 60% | 129k |
-| Medical Kit | relic | -0.33 ±0.09 | +0.00 | -0.34 ±0.09 | +0.00 ±0.01 | 50% / 60% | 123k |
-| Tiny House | relic | -0.31 ±0.11 | +0.00 | -0.32 ±0.11 | +0.00 ±0.01 | 53% / 60% | 150k |
+| [Busted Crown](../relics/busted-crown.md) | relic | -0.72 ±0.26 | 0.00 | -0.72 ±0.26 | 0.00 ±0.01 | 78% / 60% | 29k |
+| [Ectoplasm](../relics/ectoplasm.md) | relic | -0.47 ±0.18 | +0.01 | -0.48 ±0.18 | +0.01 ±0.01 | 59% / 60% | 90k |
+| [Velvet Choker](../relics/velvet-choker.md) | relic | -0.43 ±0.12 | +0.01 | -0.44 ±0.12 | +0.01 ±0.01 | 54% / 60% | 161k |
+| [Brimstone](../relics/brimstone.md) | relic | -0.39 ±0.12 | +0.01 | -0.40 ±0.12 | +0.01 ±0.01 | 54% / 60% | 129k |
+| [Medical Kit](../relics/medical-kit.md) | relic | -0.33 ±0.09 | 0.00 | -0.34 ±0.09 | 0.00 ±0.01 | 50% / 60% | 123k |
+| [Tiny House](../relics/tiny-house.md) | relic | -0.31 ±0.11 | 0.00 | -0.32 ±0.11 | 0.00 ±0.01 | 53% / 60% | 150k |
 
 </details>
 
@@ -136,20 +142,20 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 ![Against the bosses](charts/shrug-it-off-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.5 ±0.0 | -0.04 ±0.03 | 65% | 1.2M |
 | Act 1: The Guardian | +1.4 ±0.0 | +0.15 ±0.02 | 72% | 1.2M |
-| Act 1: Hexaghost | (-0.0 ±0.0) | (+0.02 ±0.04) | 63% | 1.2M |
+| Act 1: Hexaghost | (0.0 ±0.0) | (+0.02 ±0.04) | 63% | 1.2M |
 | Act 2: Bronze Automaton | -0.2 ±0.1 | (+0.01 ±0.03) | 61% | 989k |
 | Act 2: The Champ | +0.1 ±0.0 | (+0.02 ±0.02) | 61% | 985k |
 | Act 2: The Collector | -0.4 ±0.1 | (-0.03 ±0.04) | 59% | 977k |
-| Act 3: Awakened One | -0.1 ±0.0 | (-0.00 ±0.01) | 55% | 2.1M |
+| Act 3: Awakened One | -0.1 ±0.0 | (0.00 ±0.01) | 55% | 2.1M |
 | Act 3: Time Eater | -0.3 ±0.0 | -0.04 ±0.01 | 55% | 2.1M |
 | Act 3: Donu and Deca | -0.2 ±0.0 | -0.02 ±0.01 | 54% | 2.1M |
-| Act 4: Shield and Spear | -0.1 ±0.0 | -0.00 ±0.00 | 61% | 9.4M |
+| Act 4: Shield and Spear | -0.1 ±0.0 | 0.00 ±0.00 | 61% | 9.4M |
 | Act 4: The Heart | -0.3 ±0.0 | -0.13 ±0.01 | 61% | 9.4M |
 
 </details>
@@ -161,21 +167,21 @@ This assumes that seeing the card without taking it changes nothing. It only cou
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Falling | – | 32k | – | – | 3 | 1.0M |
 | Neow | 31k | – | – | – | – | – |
 | The Library | 23k | – | – | – | – | 388k |
-| Augmenter | 18k | – | 47 | – | 0 | 387k |
+| Augmenter | 18k | – | 47 | – | <1 | 387k |
 | Shining Light | – | – | – | 16k | 11 | 143k |
 | We Meet Again! | – | 11k | – | 1,086 | 4 | 273k |
 | Upgrade Shrine | – | – | – | 9,663 | 3 | 289k |
 | Designer In-Spire | 3,228 | 11 | – | 6,279 | 3 | 200k |
-| Transmogrifier | 7,343 | – | 13 | – | 0 | 288k |
-| Living Wall | 6,593 | – | – | 62 | 0 | 144k |
+| Transmogrifier | 7,343 | – | 13 | – | <1 | 288k |
+| Living Wall | 6,593 | – | – | 62 | <1 | 144k |
 
 </details>
 
-Outside events: campfire upgrades 491k (12.0 per 100 runs that had it), shop removals 461 (0.0 per 100). n = 4.1M runs had it.
+Outside events: campfire upgrades 491k (12.0 per 100 runs that had it), shop removals 461 (<0.1 per 100). n = 4.1M runs had it.

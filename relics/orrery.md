@@ -7,20 +7,20 @@
 **Tier S** shop-only relic, ranked 1 of 17. Being offered it is worth +0.40 Heart wins per 100 runs (better than an average offer). The AI buys it 61% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+0.53), least in Act 4 (+0.16).
-- **Better if you already have:** Singing Bowl, Snecko Eye.
-- **Cards that gain once you have it:** Dark Embrace, Iron Wave, Clothesline, Heavy Blade.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Shrug It Off.
+- **Better if you already have:** [Singing Bowl](singing-bowl.md), [Snecko Eye](snecko-eye.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md), [Iron Wave](../cards/iron-wave.md), [Clothesline](../cards/clothesline.md), [Heavy Blade](../cards/heavy-blade.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Shrug It Off](../cards/shrug-it-off.md).
 
 ## Rating
 
 ![Rating](charts/orrery-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|---:|---:|
-| Shop | All | S | +0.40 ±0.03 | 61% | 1.4M |
+| Shop | All acts | S | +0.40 ±0.03 | 61% | 1.4M |
 | Shop | Act 1 | S | +0.53 ±0.09 | 43% | 333k |
 | Shop | Act 2 | S | +0.52 ±0.06 | 64% | 440k |
 | Shop | Act 3 | S | +0.31 ±0.05 | 70% | 392k |
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/orrery-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/orrery-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,14 +68,20 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (shop offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
 ![Better with](charts/orrery-with-higher.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -95,7 +101,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/orrery-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -114,7 +120,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Fiend Fire](../cards/fiend-fire.md) | -0.21 ±0.08 | -0.04 | -0.17 ±0.08 | -0.06 ±0.03 | 159k |
 | [Uppercut](../cards/uppercut.md) | -0.12 ±0.07 | +0.04 | -0.16 ±0.07 | +0.09 ±0.02 | 179k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.03 ±0.04 | +0.12 | -0.15 ±0.04 | +0.24 ±0.01 | 520k |
-| [Disarm](../cards/disarm.md) | -0.14 ±0.06 | +0.00 | -0.14 ±0.06 | +0.00 ±0.02 | 229k |
+| [Disarm](../cards/disarm.md) | -0.14 ±0.06 | 0.00 | -0.14 ±0.06 | 0.00 ±0.02 | 229k |
 
 </details>
 
@@ -127,7 +133,7 @@ What one taken copy is worth in that fight: runs offered it (shop) at any earlie
 ![Against the bosses](charts/orrery-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -150,7 +156,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|

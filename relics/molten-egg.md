@@ -7,24 +7,24 @@
 **Tier C** elite / chest relic, ranked 49 of 96. Being offered it makes no measurable difference. The AI takes it 90% of the time.
 
 - **Timing:** worth most when offered in Act 1 (+0.94), least in Act 3 (-0.50).
-- **Worth less if you already have:** Sozu, The Boot, Fiend Fire, Armaments.
-- **Cards that gain once you have it:** Dark Embrace.
-- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Shrug It Off.
+- **Worth less if you already have:** [Sozu](sozu.md), [The Boot](the-boot.md), [Fiend Fire](../cards/fiend-fire.md), [Armaments](../cards/armaments.md).
+- **Cards that gain once you have it:** [Dark Embrace](../cards/dark-embrace.md).
+- **Cards that lose once you have it:** [Battle Trance](../cards/battle-trance.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md), [Shrug It Off](../cards/shrug-it-off.md).
 
 ## Rating
 
 ![Rating](charts/molten-egg-rating.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
-| Elite or chest | All | C | (+0.01 ±0.05) | 90% | 613k |
+| Elite or chest | All acts | C | (+0.01 ±0.05) | 90% | 613k |
 | Elite or chest | Act 1 | B | +0.94 ±0.10 | 100% | 214k |
 | Elite or chest | Act 2 | D | -0.47 ±0.08 | 92% | 197k |
 | Elite or chest | Act 3 | F | -0.50 ±0.07 | 79% | 202k |
-| Shop | All | – | (-0.05 ±0.06) | 1% | 476k |
+| Shop | All acts | – | (-0.05 ±0.06) | 1% | 476k |
 
 </details>
 
@@ -35,7 +35,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/molten-egg-by-floor.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -51,7 +51,7 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 ![When it is worth most](charts/molten-egg-by-gold-on-entering-the-shop.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
@@ -68,7 +68,13 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 
 ### Taking it, given what you already hold (elite or chest offers)
 
-Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this relic.
+
+- **With it:** what being offered this relic is worth to runs already holding that card or relic.
+- **Without:** what it is worth to runs not holding it.
+- **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
+
+"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#relic-guides)).
 
 **Better with**
 
@@ -79,15 +85,15 @@ No card or relic passes the bar.
 ![Worse with](charts/molten-egg-with-lower.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Fiend Fire](../cards/fiend-fire.md) | card | -0.56 ±0.11 | +0.07 | -0.64 ±0.12 | +0.09 ±0.05 | 87% / 91% | 99k |
 | [Armaments](../cards/armaments.md) | card | -0.39 ±0.07 | +0.24 | -0.62 ±0.09 | +0.28 ±0.07 | 88% / 92% | 273k |
-| [Dual Wield](../cards/dual-wield.md) | card | -0.62 ±0.24 | +0.00 | -0.62 ±0.24 | +0.00 ±0.05 | 84% / 91% | 20k |
+| [Dual Wield](../cards/dual-wield.md) | card | -0.62 ±0.24 | 0.00 | -0.62 ±0.24 | 0.00 ±0.05 | 84% / 91% | 20k |
 | [Havoc](../cards/havoc.md) | card | -0.52 ±0.11 | +0.07 | -0.59 ±0.12 | +0.08 ±0.05 | 85% / 91% | 100k |
-| [Entrench](../cards/entrench.md) | card | -0.55 ±0.21 | +0.00 | -0.55 ±0.21 | +0.00 ±0.05 | 82% / 91% | 25k |
+| [Entrench](../cards/entrench.md) | card | -0.55 ±0.21 | 0.00 | -0.55 ±0.21 | 0.00 ±0.05 | 82% / 91% | 25k |
 | [Pommel Strike](../cards/pommel-strike.md) | card | -0.29 ±0.06 | +0.23 | -0.52 ±0.08 | +0.35 ±0.08 | 88% / 94% | 353k |
 | [Sozu](sozu.md) | relic | -0.78 ±0.25 | +0.01 | -0.79 ±0.26 | +0.01 ±0.05 | 84% / 91% | 23k |
 | [The Boot](the-boot.md) | relic | -0.75 ±0.20 | +0.03 | -0.78 ±0.21 | +0.03 ±0.05 | 86% / 91% | 39k |
@@ -105,7 +111,7 @@ The other direction: what being offered a card is worth to runs holding this rel
 ![Cards, once you have it](charts/molten-egg-cards-once-held.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -127,7 +133,7 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 ![Against the bosses](charts/molten-egg-bosses.svg)
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -135,9 +141,9 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 1: The Guardian | -0.4 ±0.1 | +0.09 ±0.05 | 100% | 69k |
 | Act 1: Hexaghost | (+0.1 ±0.1) | +0.30 ±0.09 | 100% | 70k |
 | Act 2: Bronze Automaton | -0.4 ±0.1 | (+0.03 ±0.05) | 96% | 134k |
-| Act 2: The Champ | -0.5 ±0.1 | (-0.00 ±0.04) | 95% | 134k |
+| Act 2: The Champ | -0.5 ±0.1 | (0.00 ±0.04) | 95% | 134k |
 | Act 2: The Collector | -0.3 ±0.1 | (+0.05 ±0.06) | 97% | 134k |
-| Act 3: Awakened One | (-0.0 ±0.0) | -0.02 ±0.02 | 90% | 402k |
+| Act 3: Awakened One | (0.0 ±0.0) | -0.02 ±0.02 | 90% | 402k |
 | Act 3: Time Eater | -0.4 ±0.0 | -0.05 ±0.02 | 90% | 403k |
 | Act 3: Donu and Deca | -0.1 ±0.0 | -0.02 ±0.01 | 90% | 401k |
 | Act 4: Shield and Spear | -0.4 ±0.0 | -0.01 ±0.01 | 90% | 599k |
@@ -150,7 +156,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 ## Events
 
 <details>
-<summary title="Show the table">▦</summary>
+<summary title="Show the table">▦ Table</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
