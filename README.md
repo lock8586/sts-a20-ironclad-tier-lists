@@ -8,7 +8,7 @@ For **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 gam
 
 ## [Tier Lists](tier-lists/README.md)
 
-Card, relic and potion tier lists, by act: card rewards, relics, shops, colorless cards, copies and card pairs.
+Card, relic and potion tier lists, by act: card rewards, relics, shops, colorless cards, copies, and pairs (card + card, card + relic, relic + relic).
 
 ## [Card Guides](cards/README.md)
 

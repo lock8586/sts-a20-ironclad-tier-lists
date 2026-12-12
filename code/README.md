@@ -12,6 +12,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `colorless.py` | colorless card images, with the Situational and Skip rows |
 | `events.py` | event images |
 | `pairs.py` | card pair image |
+| `combo_lists.py`, `combo_images.py` | card + relic and relic + relic pair scores and images |
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
@@ -115,6 +116,15 @@ python neow_guides.py --sums work/neow_sums.pkl --subs work/neow_subs.pkl --card
 ```
 
 About 10 minutes for all 500 parts.
+
+## 9. Card + relic and relic + relic pairs
+
+After steps 5 and 6 (needs their `extract.py` and `relic_extract.py` output). Seconds, about 2 GB:
+
+```
+python combo_lists.py  --db work/offers.duckdb --cards work/guides --relics work/relics --out work/pairs.json
+python combo_images.py work/pairs.json ../images
+```
 
 ## Differences from the images in this repo
 

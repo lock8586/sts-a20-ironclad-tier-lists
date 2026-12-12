@@ -16,6 +16,8 @@
 - [Colorless cards](#colorless-cards)
 - [How many copies of a card?](#how-many-copies-of-a-card)
 - [Card pairs](#card-pairs)
+- [Card + relic pairs](#card--relic-pairs)
+- [Relic + relic pairs](#relic--relic-pairs)
 - [Neow](#neow)
 - [How to read these lists](#read-this-before-arguing-with-a-placement)
 - [How the numbers are made](#how-the-numbers-are-made)
@@ -250,6 +252,27 @@ cards taken at least 40% of the time, and only pairs that are clearly non-zero a
 games. The matching is coarser than above (act and room only), so treat these as leads.
 
 ![Card pairs](../images/pairs-card-card.jpg)
+
+## Card + relic pairs
+
+Which cards and relics work **together**: the extra Heart wins from having both, on top of what each does alone, per
+time taken. A pair of two strong things is not on this list unless they also help each other. **BAD** pairs add less
+together than separately. **n** is the number of offers behind the pair ([how](../METHOD.md#card--relic-and-relic--relic-pairs)).
+
+![Card + relic pairs](../images/pairs-card-relic.jpg)
+
+## Relic + relic pairs
+
+The same for two relics. Relics only sold in shops are not included.
+
+![Relic + relic pairs](../images/pairs-relic-relic.jpg)
+
+Read both lists with care:
+
+- Go by which way a pair points more than by its exact number: the biggest ones tend to come out smaller on other games.
+- Bottled Flame, Lightning and Tornado can only appear if the deck already has the right type of card, so their pairs are
+  less reliable.
+- Holding the other half is not random, so runs with and without it can differ in other ways too.
 
 ## Neow
 

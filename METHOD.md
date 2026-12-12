@@ -76,6 +76,23 @@ bought it. It also assumes that seeing a relic without buying it changes nothing
   beyond what each does alone? Matched on act and room type only. Shown only if at least 4 standard errors from zero and
   the same sign in two halves of the games. Treat as leads.
 
+## Card + relic and relic + relic pairs
+
+`code/combo_lists.py` and `code/combo_images.py`, from the same sums as the card and relic guides.
+
+- **Score:** synergy, not strength. The value of offering X to runs that already hold Y, minus its value to runs without Y
+  (scaled as for the card guides' synergies), both divided by how often the AI takes X, so it reads "per time taken".
+- **Both orders:** "had the relic, then offered the card" and "had the card, then offered the relic" (or relic then relic,
+  either way round) are measured separately and averaged, the more precise one counting more. Where only one order can be
+  measured, that one is used.
+- **Minimum:** an order needs 20,000+ offers both with and without Y, and X taken at least 25% of the time in both.
+- **Which items:** cards from card rewards; elite, chest and boss relics. Relics are compared only among runs still able
+  to be offered them.
+- **Noise:** thousands of pairs are tested. Listed only if at least 4 standard errors from zero with the same sign in two
+  halves of the games, and the number shown is pulled toward zero by its noise.
+- **Check:** the top and bottom 20 picked on one half of the games stay on the same side of zero on the other half on average, but shrink (by
+  about 20-40% for relic pairs and 30-65% for card + relic pairs).
+
 ## Card guides
 
 The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
