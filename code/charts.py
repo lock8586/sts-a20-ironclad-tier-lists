@@ -286,6 +286,7 @@ def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
                 tip = (f"{label}: {with_[0].full} wins per 100 with it, {without[0].full} without. "
                        f"{d[0].full} against expected. n with it {n}")
                 out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip))
+        out.sort(key=lambda r: (r[2] < 0, -abs(r[2])))  # one order, biggest first (the table lists cards, then relics)
         name = head[0]
         suffix = "cards-once-held" if name == "Card" else "with-" + ("higher" if out and out[0][2] > 0 else "lower")
         return [(suffix, versus(name, out))] if out else []
