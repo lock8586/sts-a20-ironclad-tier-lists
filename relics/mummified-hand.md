@@ -12,6 +12,11 @@
 
 ## Rating
 
+![Rating](charts/mummified-hand-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | A | +0.69 | 94% | 703k |
@@ -21,9 +26,16 @@
 | Elite or chest | Act 4 | A | +0.22 | 98% | 88k |
 | Shop | All | – | -0.07 | 12% | 634k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/mummified-hand-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -34,12 +46,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | +0.50 | 100% | 70k |
 | 43-60 | +0.29 | 82% | 226k |
 
+</details>
+
+![When it is worth most](charts/mummified-hand-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.03) | 1% | 139k |
 | 150-224 | -0.10 | 4% | 156k |
 | 225-299 | (-0.04) | 8% | 144k |
 | 300 or more | -0.09 | 31% | 194k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -51,6 +72,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/mummified-hand-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Metallicize](../cards/metallicize.md) | card | +1.10 | +0.59 | +0.51 | +0.57 | 93% / 95% | 125k |
@@ -59,15 +85,29 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Snecko Eye](snecko-eye.md) | relic | +0.77 | +0.44 | +0.34 | +0.65 | 91% / 95% | 49k |
 | [Pandora's Box](pandora-s-box.md) | relic | +0.50 | +0.30 | +0.20 | +0.68 | 91% / 95% | 74k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/mummified-hand-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Cursed Key](cursed-key.md) | relic | +0.24 | +0.58 | -0.34 | +0.69 | 86% / 95% | 45k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/mummified-hand-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -82,11 +122,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.12 | -0.12 | +0.24 | 527k |
 | [Headbutt](../cards/headbutt.md) | -0.09 | +0.00 | -0.09 | +0.01 | 443k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/mummified-hand-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/mummified-hand-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -102,9 +151,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.6 | +0.03 | 94% | 615k |
 | Act 4: The Heart | +1.5 | +0.29 | 94% | 690k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -116,6 +170,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | The Mausoleum | 1,028 | 0.2 | – | – | 653k |
 | Big Fish | 148 | <0.1 | – | – | 604k |
 | Wheel of Change | 42 | 0.2 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

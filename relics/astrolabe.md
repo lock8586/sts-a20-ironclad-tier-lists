@@ -12,11 +12,18 @@
 
 ## Rating
 
+![Rating](charts/astrolabe-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | B | +0.51 | 51% | 1.4M |
 | Boss relic | Act 1 | B | +0.82 | 59% | 670k |
 | Boss relic | Act 2 | B | +0.19 | 43% | 686k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -28,11 +35,23 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/astrolabe-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Offering](../cards/offering.md) | card | +0.50 | +0.28 | +0.22 | +0.51 | 54% / 49% | 488k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/astrolabe-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -45,9 +64,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Strike Dummy](strike-dummy.md) | relic | +0.07 | +0.44 | -0.37 | +0.53 | 45% / 51% | 87k |
 | [Pandora's Box](pandora-s-box.md) | relic | -0.06 | +0.19 | -0.24 | +0.54 | 24% / 53% | 81k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/astrolabe-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (16 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -68,11 +94,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Impervious](../cards/impervious.md) | -0.09 | +0.10 | -0.19 | +0.15 | 157k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.03 | +0.15 | -0.18 | +0.24 | 555k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/astrolabe-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/astrolabe-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -85,13 +120,20 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 4: Shield and Spear | +0.7 | +0.03 | 51% | 1.3M |
 | Act 4: The Heart | +0.7 | +0.42 | 50% | 1.3M |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | N'loth | – | – | 2,173 | 17 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

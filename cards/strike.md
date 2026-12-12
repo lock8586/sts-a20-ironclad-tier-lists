@@ -8,6 +8,9 @@ A starting card. It is never offered as a reward, so it has no tier, pick rate, 
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
+<details>
+<summary>Raw data (10 rows)</summary>
+
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Neow | – | 2.3M | 646k | 30k | 60 | 5.0M |
@@ -20,5 +23,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 365k | – | – | 90 | 404k |
 | The Cleric | – | 319k | – | – | 59 | 540k |
 | Shining Light | – | – | – | 250k | 41 | 607k |
+
+</details>
 
 Outside events: campfire upgrades 12k (0.2 per 100 runs that had it), shop removals 8.9M (177.5 per 100). n = 5.0M runs had it.

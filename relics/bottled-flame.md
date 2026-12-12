@@ -11,6 +11,11 @@
 
 ## Rating
 
+![Rating](charts/bottled-flame-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | F | -1.06 | 27% | 689k |
@@ -20,9 +25,16 @@
 | Elite or chest | Act 4 | D | -0.25 | 10% | 87k |
 | Shop | All | – | (-0.00) | 0% | 618k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/bottled-flame-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -33,12 +45,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.44 | 26% | 66k |
 | 43-60 | -0.28 | 14% | 225k |
 
+</details>
+
+![When it is worth most](charts/bottled-flame-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.02) | 0% | 131k |
 | 150-224 | (+0.02) | 0% | 154k |
 | 225-299 | (+0.00) | 0% | 143k |
 | 300 or more | (-0.04) | 0% | 190k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -49,6 +70,11 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
 
 **Better with**
+
+![Better with](charts/bottled-flame-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -65,6 +91,8 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Lantern](lantern.md) | relic | -0.43 | -0.84 | +0.40 | -1.13 | 21% / 27% | 59k |
 | [Sundial](sundial.md) | relic | -0.51 | -0.91 | +0.40 | -1.10 | 30% / 27% | 36k |
 
+</details>
+
 **Worse with**
 
 No card or relic passes the bar.
@@ -73,6 +101,11 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/bottled-flame-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Dark Embrace](../cards/dark-embrace.md) | +1.27 | +0.78 | +0.50 | +0.61 | 68k |
@@ -80,11 +113,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Battle Trance](../cards/battle-trance.md) | +0.51 | +1.04 | -0.53 | +0.82 | 63k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.14 | +0.28 | -0.42 | +0.23 | 150k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/bottled-flame-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/bottled-flame-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -100,15 +142,22 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | -1.6 | -0.09 | 28% | 595k |
 | Act 4: The Heart | -3.3 | -1.13 | 26% | 669k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | The Colosseum | 1,791 | 0.8 | – | – | 214k |
 | Dead Adventurer | 852 | 0.3 | – | – | 257k |
 | N'loth | – | – | 395 | 11 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

@@ -11,6 +11,11 @@
 
 ## Rating
 
+![Rating](charts/smiling-mask-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | D | -0.61 | 86% | 766k |
@@ -18,9 +23,16 @@
 | Elite or chest | Act 2 | D | -0.32 | 87% | 241k |
 | Elite or chest | Act 3 | D | -0.18 | 70% | 258k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/smiling-mask-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,6 +43,8 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.28 | 85% | 93k |
 | 43-60 | -0.12 | 62% | 169k |
 
+</details>
+
 ## Synergies and anti-synergies
 
 ### Taking it, given what you already hold (elite or chest offers)
@@ -38,6 +52,11 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
 
 **Better with**
+
+![Better with](charts/smiling-mask-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -52,6 +71,8 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Red Mask](red-mask.md) | relic | -0.14 | -0.45 | +0.30 | -0.69 | 76% / 87% | 59k |
 | [Centennial Puzzle](centennial-puzzle.md) | relic | -0.16 | -0.37 | +0.20 | -0.71 | 77% / 87% | 88k |
 
+</details>
+
 **Worse with**
 
 No card or relic passes the bar.
@@ -59,6 +80,11 @@ No card or relic passes the bar.
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/smiling-mask-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -73,11 +99,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Pommel Strike](../cards/pommel-strike.md) | +0.05 | +0.18 | -0.13 | +0.23 | 579k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.09 | +0.01 | -0.10 | +0.01 | 645k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/smiling-mask-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/smiling-mask-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -93,9 +128,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.1 | (-0.00) | 86% | 743k |
 | Act 4: The Heart | -0.1 | -0.04 | 86% | 742k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -108,6 +148,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | Big Fish | 185 | <0.1 | – | – | 604k |
 | N'loth | – | – | 85 | <1 | 162k |
 | Wheel of Change | 45 | 0.2 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

@@ -10,6 +10,11 @@
 
 ## By act
 
+![By act](charts/anger-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | (+0.00) | 19% | 7.6M |
@@ -19,9 +24,16 @@
 | Act 4 | D | -0.17 | 1% | 179k |
 | Shop (all acts) | Skip | +0.06 | 6% bought | 1.9M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/anger-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,11 +43,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.03 | 1% | 1.4M |
 | 30 or more | (+0.00) | 1% | 951k |
 
+</details>
+
+![When to take it](charts/anger-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.32 | 23% | 388k |
 | 50-74% | -0.07 | 25% | 1.3M |
 | 75% or more | +0.04 | 18% | 5.9M |
+
+</details>
+
+![When to take it](charts/anger-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,10 +69,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.12 | 3% | 1.7M |
 | Third or later | (-0.16) | 1% | 70k |
 
+</details>
+
+![When to take it](charts/anger-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.02 | 22% | 6.3M |
 | Upgraded | +0.06 | 4% | 1.2M |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -58,17 +93,31 @@ No card or relic passes the bar.
 
 ### Worse with
 
+![Worse with](charts/anger-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Headbutt](headbutt.md) | card | -0.06 | +0.02 | -0.07 | +0.02 | 10% / 24% | 2.6M |
 | [Power Through](power-through.md) | card | -0.06 | +0.01 | -0.07 | +0.01 | 6% / 23% | 1.6M |
 | Runic Cube | relic | -0.08 | -0.00 | -0.08 | -0.00 | 3% / 20% | 559k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/anger-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/anger-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -84,11 +133,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | +0.3 | (-0.01) | 19% | 7.2M |
 | Act 4: The Heart | -0.5 | (-0.01) | 19% | 7.2M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -102,5 +156,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 11k | 10 | 107k |
 | Ancient Writing | – | 10k | – | – | 5 | 200k |
 | We Meet Again! | – | 8,686 | – | – | 7 | 127k |
+
+</details>
 
 Outside events: campfire upgrades 62k (3.7 per 100 runs that had it), shop removals 437k (26.1 per 100). n = 1.7M runs had it.

@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/rampage-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.14 | 9% | 2.7M |
@@ -17,9 +22,16 @@
 | Act 4 | D | -0.14 | 9% | 77k |
 | Shop (all acts) | Skip | (-0.03) | 1% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/rampage-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,21 +41,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | (-0.02) | 4% | 518k |
 | 30 or more | (+0.01) | 5% | 362k |
 
+</details>
+
+![When to take it](charts/rampage-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.40 | 7% | 143k |
 | 50-74% | -0.25 | 9% | 451k |
 | 75% or more | -0.10 | 9% | 2.1M |
 
+</details>
+
+![When to take it](charts/rampage-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.14 | 9% | 2.6M |
 | Second copy | (-0.08) | 2% | 129k |
 
+</details>
+
+![When to take it](charts/rampage-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.17 | 9% | 2.3M |
 | Upgraded | +0.08 | 8% | 459k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -51,12 +86,19 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/rampage-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Battle Trance](battle-trance.md) | card | -0.01 | -0.09 | +0.07 | -0.18 | 6% / 10% | 875k |
 | Bronze Scales | relic | +0.07 | -0.08 | +0.16 | -0.14 | 5% / 10% | 222k |
 | Pen Nib | relic | +0.06 | -0.09 | +0.14 | -0.14 | 5% / 9% | 210k |
 | Pandora's Box | relic | +0.06 | -0.05 | +0.11 | -0.14 | 3% / 10% | 223k |
+
+</details>
 
 ### Worse with
 
@@ -67,6 +109,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/rampage-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/rampage-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -82,11 +131,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | (-0.1) | (+0.00) | 9% | 2.6M |
 | Act 4: The Heart | -1.3 | (-0.15) | 9% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -100,5 +154,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ancient Writing | – | 2,125 | – | – | 5 | 39k |
 | Old Beggar | – | 2,055 | – | – | 6 | 34k |
 | Shining Light | – | – | – | 2,010 | 11 | 18k |
+
+</details>
 
 Outside events: campfire upgrades 20k (4.7 per 100 runs that had it), shop removals 63k (14.7 per 100). n = 430k runs had it.

@@ -10,11 +10,18 @@
 
 ## Rating
 
+![Rating](charts/tiny-house-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | D | -0.65 | 14% | 1.4M |
 | Boss relic | Act 1 | D | -0.92 | 11% | 670k |
 | Boss relic | Act 2 | D | -0.37 | 16% | 688k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -36,6 +43,11 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/tiny-house-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Dark Embrace](../cards/dark-embrace.md) | +1.16 | +0.63 | +0.53 | +0.61 | 60k |
@@ -45,11 +57,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.31 | +0.00 | -0.32 | +0.00 | 150k |
 | [Havoc](../cards/havoc.md) | -0.48 | -0.24 | -0.24 | -0.24 | 124k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/tiny-house-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/tiny-house-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -62,13 +83,20 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 4: Shield and Spear | -2.1 | -0.10 | 14% | 1.3M |
 | Act 4: The Heart | -4.2 | -1.41 | 14% | 1.3M |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | N'loth | – | – | 626 | 24 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

@@ -14,6 +14,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `pairs.py` | card pair image |
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
+| `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -89,6 +90,16 @@ python relic_guides.py --db work/offers.duckdb --work work/relics --card-work wo
 ```
 
 About 20 minutes and 1 GB per worker for all 500 parts.
+
+## 7. Charts
+
+After any change to `cards/` or `relics/`:
+
+```
+python code/charts.py . --pages-url https://lock8586.github.io/sts-a20-ironclad-tier-lists/
+```
+
+Run from the top of this repo. Standard library only, a few seconds. It rewrites the guide pages and rebuilds `docs/`.
 
 ## Differences from the images in this repo
 

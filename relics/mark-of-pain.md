@@ -11,11 +11,18 @@
 
 ## Rating
 
+![Rating](charts/mark-of-pain-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | C | -0.21 | 33% | 1.4M |
 | Boss relic | Act 1 | C | -0.23 | 34% | 670k |
 | Boss relic | Act 2 | C | -0.20 | 31% | 688k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -27,6 +34,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/mark-of-pain-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Evolve](../cards/evolve.md) | card | +0.32 | -0.30 | +0.62 | -0.39 | 54% / 26% | 337k |
@@ -34,7 +46,14 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Wild Strike](../cards/wild-strike.md) | card | +0.07 | -0.27 | +0.34 | -0.23 | 43% / 32% | 72k |
 | [Snecko Eye](snecko-eye.md) | relic | +0.26 | -0.15 | +0.41 | -0.23 | 49% / 32% | 51k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/mark-of-pain-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -45,9 +64,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Offering](../cards/offering.md) | card | -0.23 | -0.11 | -0.12 | -0.20 | 30% / 34% | 490k |
 | [Coffee Dripper](coffee-dripper.md) | relic | -0.37 | -0.10 | -0.27 | -0.20 | 27% / 33% | 73k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/mark-of-pain-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (14 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -66,11 +92,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.17 | +0.01 | -0.17 | +0.01 | 403k |
 | [Havoc](../cards/havoc.md) | -0.31 | -0.17 | -0.14 | -0.25 | 315k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/mark-of-pain-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/mark-of-pain-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -82,6 +117,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | -0.1 | -0.04 | 33% | 890k |
 | Act 4: Shield and Spear | -0.5 | (-0.01) | 33% | 1.3M |
 | Act 4: The Heart | -0.4 | -0.21 | 33% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

@@ -11,11 +11,18 @@
 
 ## Rating
 
+![Rating](charts/empty-cage-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | D | -0.52 | 21% | 1.4M |
 | Boss relic | Act 1 | D | -0.82 | 17% | 670k |
 | Boss relic | Act 2 | D | -0.21 | 26% | 687k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -27,6 +34,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/empty-cage-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Offering](../cards/offering.md) | card | -0.17 | -0.38 | +0.21 | -0.71 | 28% / 17% | 491k |
@@ -35,15 +47,29 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Second Wind](../cards/second-wind.md) | card | -0.25 | -0.37 | +0.11 | -0.65 | 25% / 19% | 454k |
 | [Mercury Hourglass](mercury-hourglass.md) | relic | -0.14 | -0.39 | +0.24 | -0.54 | 24% / 21% | 90k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/empty-cage-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Reaper](../cards/reaper.md) | card | -0.45 | -0.33 | -0.12 | -0.54 | 20% / 22% | 421k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/empty-cage-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -54,11 +80,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.25 | +0.00 | -0.26 | +0.01 | 226k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.16 | -0.17 | +0.23 | 205k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/empty-cage-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/empty-cage-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -71,13 +106,20 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 4: Shield and Spear | -0.5 | -0.04 | 21% | 1.3M |
 | Act 4: The Heart | -2.0 | -0.65 | 21% | 1.3M |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | N'loth | – | – | 858 | 23 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

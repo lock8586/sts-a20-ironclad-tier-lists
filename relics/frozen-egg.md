@@ -10,6 +10,11 @@
 
 ## Rating
 
+![Rating](charts/frozen-egg-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | -0.22 | 89% | 613k |
@@ -18,9 +23,16 @@
 | Elite or chest | Act 3 | D | -0.26 | 75% | 201k |
 | Shop | All | – | -0.09 | 0% | 475k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/frozen-egg-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,12 +43,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.35 | 93% | 70k |
 | 43-60 | -0.22 | 66% | 136k |
 
+</details>
+
+![When it is worth most](charts/frozen-egg-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.04) | 0% | 111k |
 | 150-224 | (-0.12) | 0% | 111k |
 | 225-299 | -0.14 | 0% | 106k |
 | 300 or more | (-0.07) | 0% | 147k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -52,6 +73,11 @@ No card or relic passes the bar.
 
 **Worse with**
 
+![Worse with](charts/frozen-egg-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Evolve](../cards/evolve.md) | card | -0.39 | -0.14 | -0.26 | -0.21 | 83% / 91% | 157k |
@@ -59,9 +85,16 @@ No card or relic passes the bar.
 | [Corruption](../cards/corruption.md) | card | -0.33 | -0.13 | -0.19 | -0.23 | 82% / 91% | 134k |
 | [Snecko Eye](snecko-eye.md) | relic | -0.56 | -0.15 | -0.41 | -0.23 | 84% / 90% | 40k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/frozen-egg-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -77,11 +110,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.14 | +0.01 | -0.15 | +0.01 | 528k |
 | [Havoc](../cards/havoc.md) | -0.28 | -0.16 | -0.12 | -0.25 | 414k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/frozen-egg-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/frozen-egg-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -97,9 +139,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | -0.2 | -0.01 | 89% | 597k |
 | Act 4: The Heart | +0.3 | (-0.03) | 89% | 596k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -111,6 +158,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | The Mausoleum | 1,072 | 0.2 | – | – | 653k |
 | Big Fish | 132 | <0.1 | – | – | 604k |
 | Wheel of Change | 34 | 0.2 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

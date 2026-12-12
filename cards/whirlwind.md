@@ -7,6 +7,11 @@
 
 ## By act
 
+![By act](charts/whirlwind-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.15 | 9% | 2.7M |
@@ -16,9 +21,16 @@
 | Act 4 | D | -0.15 | 1% | 79k |
 | Shop (all acts) | Skip | (-0.02) | 1% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/whirlwind-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -28,21 +40,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.06 | 1% | 518k |
 | 30 or more | (-0.01) | 0% | 362k |
 
+</details>
+
+![When to take it](charts/whirlwind-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.60 | 9% | 146k |
 | 50-74% | -0.29 | 11% | 462k |
 | 75% or more | -0.09 | 9% | 2.1M |
 
+</details>
+
+![When to take it](charts/whirlwind-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.15 | 9% | 2.6M |
 | Second copy | (-0.08) | 1% | 144k |
 
+</details>
+
+![When to take it](charts/whirlwind-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.17 | 9% | 2.3M |
 | Upgraded | (+0.01) | 8% | 475k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -62,6 +97,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/whirlwind-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/whirlwind-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.3 | -0.14 | 26% | 375k |
@@ -76,11 +118,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.4 | (+0.02) | 9% | 2.6M |
 | Act 4: The Heart | -1.5 | -0.42 | 9% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -94,5 +141,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 3,749 | – | – | 12 | 32k |
 | Ancient Writing | – | 2,969 | – | – | 6 | 46k |
 | Old Beggar | – | 1,921 | – | – | 5 | 37k |
+
+</details>
 
 Outside events: campfire upgrades 206k (47.7 per 100 runs that had it), shop removals 150k (34.8 per 100). n = 431k runs had it.

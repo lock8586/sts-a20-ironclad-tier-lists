@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/dropkick-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.17 | 21% | 2.9M |
@@ -17,9 +22,16 @@
 | Act 4 | D | -0.14 | 11% | 84k |
 | Shop (all acts) | Skip | (-0.03) | 2% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/dropkick-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.12 | 11% | 548k |
 | 30 or more | (+0.01) | 8% | 376k |
 
+</details>
+
+![When to take it](charts/dropkick-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.43 | 27% | 162k |
 | 50-74% | -0.26 | 27% | 508k |
 | 75% or more | -0.13 | 20% | 2.3M |
+
+</details>
+
+![When to take it](charts/dropkick-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,10 +67,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.15 | 19% | 264k |
 | Third or later | (-0.20) | 12% | 19k |
 
+</details>
+
+![When to take it](charts/dropkick-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.22 | 22% | 2.4M |
 | Upgraded | (-0.01) | 20% | 504k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -64,6 +99,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/dropkick-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/dropkick-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.9 | -0.30 | 25% | 380k |
@@ -78,11 +120,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.4 | (-0.01) | 21% | 2.8M |
 | Act 4: The Heart | -1.1 | -0.19 | 21% | 2.8M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -96,5 +143,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 2,917 | 12 | 25k |
 | The Library | 1,019 | – | – | – | – | 73k |
 | Purifier | – | 695 | – | – | 1 | 54k |
+
+</details>
 
 Outside events: campfire upgrades 9,984 (1.3 per 100 runs that had it), shop removals 29k (3.7 per 100). n = 790k runs had it.

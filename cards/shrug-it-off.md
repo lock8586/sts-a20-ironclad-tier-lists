@@ -11,6 +11,11 @@
 
 ## By act
 
+![By act](charts/shrug-it-off-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | +0.03 | 60% | 9.9M |
@@ -20,9 +25,16 @@
 | Act 4 | C | -0.06 | 33% | 226k |
 | Shop (all acts) | B | +0.07 | 30% bought | 4.4M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/shrug-it-off-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -32,11 +44,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.17 | 54% | 1.9M |
 | 30 or more | -0.15 | 53% | 1.2M |
 
+</details>
+
+![When to take it](charts/shrug-it-off-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | +0.55 | 67% | 499k |
 | 50-74% | +0.15 | 66% | 1.7M |
 | 75% or more | -0.03 | 59% | 7.7M |
+
+</details>
+
+![When to take it](charts/shrug-it-off-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -44,10 +70,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.13 | 56% | 3.2M |
 | Third or later | -0.20 | 52% | 2.0M |
 
+</details>
+
+![When to take it](charts/shrug-it-off-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.09 | 58% | 8.0M |
 | Upgraded | +0.39 | 69% | 1.8M |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -55,11 +90,23 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/shrug-it-off-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Singing Bowl | relic | +0.11 | -0.01 | +0.12 | -0.01 | 42% / 61% | 574k |
 
+</details>
+
 ### Worse with
+
+![Worse with](charts/shrug-it-off-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -76,11 +123,20 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Medical Kit | relic | -0.33 | +0.00 | -0.34 | +0.00 | 50% / 60% | 123k |
 | Tiny House | relic | -0.31 | +0.00 | -0.32 | +0.00 | 53% / 60% | 150k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/shrug-it-off-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/shrug-it-off-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -96,11 +152,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.1 | -0.00 | 61% | 9.4M |
 | Act 4: The Heart | -0.3 | -0.13 | 61% | 9.4M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -114,5 +175,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Designer In-Spire | 3,228 | 11 | – | 6,279 | 3 | 200k |
 | Transmogrifier | 7,343 | – | 13 | – | 0 | 288k |
 | Living Wall | 6,593 | – | – | 62 | 0 | 144k |
+
+</details>
 
 Outside events: campfire upgrades 491k (12.0 per 100 runs that had it), shop removals 461 (0.0 per 100). n = 4.1M runs had it.

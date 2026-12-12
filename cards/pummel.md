@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/pummel-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.15 | 10% | 2.8M |
@@ -17,9 +22,16 @@
 | Act 4 | F | -0.26 | 3% | 78k |
 | Shop (all acts) | Skip | (-0.03) | 1% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/pummel-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.05 | 1% | 521k |
 | 30 or more | (-0.02) | 1% | 364k |
 
+</details>
+
+![When to take it](charts/pummel-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.57 | 20% | 155k |
 | 50-74% | -0.26 | 16% | 478k |
 | 75% or more | -0.10 | 8% | 2.1M |
+
+</details>
+
+![When to take it](charts/pummel-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,10 +67,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.22 | 10% | 159k |
 | Third or later | -0.55 | 9% | 9,464 |
 
+</details>
+
+![When to take it](charts/pummel-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.19 | 11% | 2.3M |
 | Upgraded | (-0.03) | 5% | 466k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -56,15 +91,29 @@ No card or relic passes the bar.
 
 ### Worse with
 
+![Worse with](charts/pummel-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Runic Cube | relic | -0.21 | -0.07 | -0.13 | -0.16 | 3% / 10% | 211k |
+
+</details>
 
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/pummel-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/pummel-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -80,11 +129,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.3 | (-0.02) | 10% | 2.6M |
 | Act 4: The Heart | -1.3 | -0.44 | 10% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -98,5 +152,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 1,663 | 11 | 16k |
 | Purifier | – | 907 | – | – | 3 | 33k |
 | Old Beggar | – | 405 | – | – | 1 | 39k |
+
+</details>
 
 Outside events: campfire upgrades 732 (0.2 per 100 runs that had it), shop removals 18k (4.1 per 100). n = 448k runs had it.

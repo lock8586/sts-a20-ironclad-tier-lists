@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/warcry-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.15 | 28% | 8.6M |
@@ -18,9 +23,16 @@
 | Act 4 | D | -0.19 | 19% | 196k |
 | Shop (all acts) | Skip | -0.09 | 5% bought | 4.4M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/warcry-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.14 | 38% | 1.8M |
 | 30 or more | -0.16 | 35% | 1.1M |
 
+</details>
+
+![When to take it](charts/warcry-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.23 | 26% | 426k |
 | 50-74% | -0.17 | 25% | 1.4M |
 | 75% or more | -0.15 | 28% | 6.7M |
+
+</details>
+
+![When to take it](charts/warcry-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.19 | 38% | 1.3M |
 | Third or later | -0.20 | 45% | 338k |
 
+</details>
+
+![When to take it](charts/warcry-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.32 | 17% | 6.7M |
 | Upgraded | +0.33 | 67% | 1.9M |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -56,6 +91,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 No card or relic passes the bar.
 
 ### Worse with
+
+![Worse with](charts/warcry-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,11 +112,20 @@ No card or relic passes the bar.
 | Orrery | relic | -0.20 | -0.09 | -0.11 | -0.18 | 34% / 27% | 522k |
 | Toolbox | relic | -0.20 | -0.09 | -0.11 | -0.18 | 35% / 27% | 594k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/warcry-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/warcry-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -92,11 +141,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.3 | -0.01 | 28% | 8.2M |
 | Act 4: The Heart | -0.1 | -0.16 | 28% | 8.1M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -110,5 +164,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ominous Forge | – | – | – | 4,777 | 5 | 93k |
 | Designer In-Spire | 3,228 | 4 | – | 1,477 | 2 | 77k |
 | The Library | 2,117 | – | – | – | – | 111k |
+
+</details>
 
 Outside events: campfire upgrades 291k (13.7 per 100 runs that had it), shop removals 88 (0.0 per 100). n = 2.1M runs had it.

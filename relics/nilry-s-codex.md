@@ -10,19 +10,33 @@
 
 ## Rating
 
+![Rating](charts/nilry-s-codex-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | S | +1.12 | 100% | 206k |
 | Elite or chest | Act 2 | S | +1.12 | 100% | 206k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/nilry-s-codex-by-floor.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | 17-25 | +1.40 | 100% | 145k |
 | 26-33 | +0.53 | 100% | 61k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -32,9 +46,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/nilry-s-codex-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Feel No Pain](../cards/feel-no-pain.md) | card | +1.24 | +0.94 | +0.30 | +1.58 | 100% / 100% | 84k |
+
+</details>
 
 **Worse with**
 
@@ -43,6 +64,11 @@ No card or relic passes the bar.
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/nilry-s-codex-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (7 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -54,11 +80,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Power Through](../cards/power-through.md) | -0.18 | +0.05 | -0.23 | +0.15 | 62k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.18 | +0.00 | -0.18 | +0.00 | 187k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/nilry-s-codex-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/nilry-s-codex-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -71,13 +106,20 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.9 | +0.03 | 100% | 203k |
 | Act 4: The Heart | +3.3 | +0.56 | 100% | 203k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | Cursed Tome | 206k | 31.4 | – | – | 658k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

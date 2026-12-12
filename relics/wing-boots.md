@@ -8,6 +8,11 @@
 
 ## Rating
 
+![Rating](charts/wing-boots-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | -0.15 | 94% | 250k |
@@ -16,9 +21,16 @@
 | Elite or chest | Act 3 | C | -0.13 | 90% | 68k |
 | Shop | All | – | (+0.06) | 0% | 229k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/wing-boots-by-floor.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -28,12 +40,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 26-33 | (-0.05) | 86% | 58k |
 | 34-42 | -0.17 | 91% | 72k |
 
+</details>
+
+![When it is worth most](charts/wing-boots-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.14) | 0% | 57k |
 | 150-224 | +0.24 | 0% | 55k |
 | 225-299 | (-0.14) | 0% | 52k |
 | 300 or more | (+0.01) | 0% | 64k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -55,17 +76,31 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/wing-boots-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Battle Trance](../cards/battle-trance.md) | +0.31 | +0.56 | -0.25 | +0.83 | 95k |
 | [Shockwave](../cards/shockwave.md) | +0.35 | +0.57 | -0.22 | +0.85 | 101k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.15 | -0.16 | +0.23 | 231k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/wing-boots-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/wing-boots-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -81,9 +116,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.2 | (+0.01) | 94% | 243k |
 | Act 4: The Heart | +0.5 | +0.19 | 94% | 243k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -97,6 +137,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | Dead Adventurer | 1,250 | 0.5 | – | – | 257k |
 | The Mausoleum | 488 | <0.1 | – | – | 653k |
 | N'loth | – | – | 209 | 5 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

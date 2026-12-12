@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strike</title><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#191919;--ink2:#666;--line:#e4e4e4;--link:#1b64be}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--link:#6aabf1}}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
+a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+svg,img{display:block;width:100%;max-width:600px;height:auto;margin:14px 0 6px}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:14px;padding:6px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
+th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{cursor:pointer}
+</style></head><body>
+<h1>Strike</h1>
+<p><a href="README.html">All card guides</a> · A20 Ironclad · played by an AI, not a human</p>
+<p>A starting card. It is never offered as a reward, so it has no tier, pick rate, synergy or boss numbers. What matters is when to upgrade or get rid of it.</p>
+<h2>Events</h2>
+<p>What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.</p>
+<details>
+<summary>Raw data (10 rows)</summary>
+<div class="scroll"><table><thead><tr><th>Event</th><th>Added</th><th>Removed</th><th>Transformed</th><th>Upgraded</th><th>Changed per 100 visits holding it</th><th>Visits holding it</th></tr></thead><tbody><tr><td>Neow</td><td>–</td><td>2.3M</td><td>646k</td><td>30k</td><td>60</td><td>5.0M</td></tr><tr><td>Augmenter</td><td>–</td><td>–</td><td>912k</td><td>–</td><td>172</td><td>531k</td></tr><tr><td>Living Wall</td><td>–</td><td>97k</td><td>459k</td><td>210</td><td>84</td><td>665k</td></tr><tr><td>Wing Statue</td><td>–</td><td>517k</td><td>–</td><td>–</td><td>85</td><td>607k</td></tr><tr><td>Ancient Writing</td><td>–</td><td>287k</td><td>–</td><td>212k</td><td>95</td><td>527k</td></tr><tr><td>Transmogrifier</td><td>–</td><td>–</td><td>371k</td><td>–</td><td>93</td><td>399k</td></tr><tr><td>Old Beggar</td><td>–</td><td>369k</td><td>–</td><td>–</td><td>89</td><td>416k</td></tr><tr><td>Purifier</td><td>–</td><td>365k</td><td>–</td><td>–</td><td>90</td><td>404k</td></tr><tr><td>The Cleric</td><td>–</td><td>319k</td><td>–</td><td>–</td><td>59</td><td>540k</td></tr><tr><td>Shining Light</td><td>–</td><td>–</td><td>–</td><td>250k</td><td>41</td><td>607k</td></tr></tbody></table></div>
+</details>
+<p>Outside events: campfire upgrades 12k (0.2 per 100 runs that had it), shop removals 8.9M (177.5 per 100). n = 5.0M runs had it.</p>
+<div id="tip"></div>
+<script>
+// instant tooltip on hover or tap (the built-in <title> one is slow and missing on phones)
+const tip = document.getElementById('tip');
+document.querySelectorAll('svg g.mark').forEach(g => {
+  const t = g.querySelector('title'), text = t.textContent;
+  t.remove();
+  g.setAttribute('aria-label', text);
+  const show = e => {
+    tip.textContent = text;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 6) + 'px';
+    tip.style.top = Math.max(6, e.clientY - tip.offsetHeight - 10) + 'px';
+  };
+  g.addEventListener('pointermove', show);
+  g.addEventListener('pointerdown', show);
+  g.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tip.style.display = 'none'; });
+});
+document.addEventListener('pointerdown', e => { if (!e.target.closest('g.mark')) tip.style.display = 'none'; });
+addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
+// click a column header to sort
+document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
+  const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
+  th.dataset.dir = dir;
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+]/g, '');
+  const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
+  [...body.rows].sort((a, b) => {
+    const x = key(a), y = key(b), p = num(x), q = num(y);
+    return dir * (isNaN(p) || isNaN(q) ? x.localeCompare(y) : p - q);
+  }).forEach(r => body.appendChild(r));
+}));
+</script></body></html>

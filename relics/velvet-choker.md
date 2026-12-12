@@ -12,11 +12,18 @@
 
 ## Rating
 
+![Rating](charts/velvet-choker-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | D | -0.42 | 11% | 1.4M |
 | Boss relic | Act 1 | C | -0.47 | 18% | 670k |
 | Boss relic | Act 2 | D | -0.37 | 5% | 687k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -28,11 +35,23 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/velvet-choker-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Barricade](../cards/barricade.md) | card | -0.17 | -0.39 | +0.23 | -0.46 | 14% / 11% | 173k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/velvet-choker-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -42,9 +61,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Corruption](../cards/corruption.md) | card | -0.45 | -0.28 | -0.17 | -0.41 | 4% / 14% | 385k |
 | [Offering](../cards/offering.md) | card | -0.36 | -0.24 | -0.13 | -0.45 | 2% / 16% | 491k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/velvet-choker-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -58,11 +84,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Pommel Strike](../cards/pommel-strike.md) | -0.15 | +0.31 | -0.46 | +0.23 | 132k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.43 | +0.01 | -0.44 | +0.01 | 161k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/velvet-choker-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/velvet-choker-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -74,6 +109,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | -1.4 | -0.31 | 11% | 889k |
 | Act 4: Shield and Spear | -3.6 | -0.14 | 11% | 1.3M |
 | Act 4: The Heart | -4.8 | -2.34 | 11% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

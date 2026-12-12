@@ -10,6 +10,11 @@
 
 ## By act
 
+![By act](charts/havoc-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.22 | 16% | 7.9M |
@@ -19,9 +24,16 @@
 | Act 4 | F | -0.23 | 7% | 179k |
 | Shop (all acts) | Skip | -0.07 | 4% bought | 4.4M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/havoc-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,11 +43,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.24 | 16% | 1.5M |
 | 30 or more | -0.16 | 12% | 1.0M |
 
+</details>
+
+![When to take it](charts/havoc-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.41 | 25% | 410k |
 | 50-74% | -0.29 | 21% | 1.3M |
 | 75% or more | -0.19 | 14% | 6.2M |
+
+</details>
+
+![When to take it](charts/havoc-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,10 +69,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.27 | 18% | 1.0M |
 | Third or later | -0.32 | 23% | 156k |
 
+</details>
+
+![When to take it](charts/havoc-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.35 | 12% | 6.4M |
 | Upgraded | +0.17 | 32% | 1.5M |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -54,11 +89,23 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/havoc-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Singing Bowl | relic | -0.04 | -0.19 | +0.15 | -0.27 | 9% / 16% | 570k |
 
+</details>
+
 ### Worse with
+
+![Worse with](charts/havoc-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -75,11 +122,20 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Letter Opener | relic | -0.33 | -0.17 | -0.16 | -0.24 | 21% / 16% | 435k |
 | Red Mask | relic | -0.28 | -0.13 | -0.15 | -0.25 | 15% / 16% | 505k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/havoc-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/havoc-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -95,11 +151,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.5 | -0.03 | 16% | 7.5M |
 | Act 4: The Heart | -1.0 | -0.47 | 16% | 7.5M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -113,5 +174,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ominous Forge | – | – | – | 3,909 | 5 | 76k |
 | We Meet Again! | – | 3,330 | – | 111 | 4 | 77k |
 | The Library | 2,039 | – | – | – | – | 106k |
+
+</details>
 
 Outside events: campfire upgrades 465k (33.5 per 100 runs that had it), shop removals 18k (1.3 per 100). n = 1.4M runs had it.

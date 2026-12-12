@@ -11,6 +11,11 @@
 
 ## Rating
 
+![Rating](charts/thread-and-needle-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | A | +0.70 | 98% | 400k |
@@ -20,9 +25,16 @@
 | Elite or chest | Act 4 | C | (-0.06) | 99% | 37k |
 | Shop | All | – | (+0.04) | 3% | 350k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/thread-and-needle-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -33,12 +45,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | +0.11 | 100% | 100k |
 | 43-60 | (+0.02) | 92% | 122k |
 
+</details>
+
+![When it is worth most](charts/thread-and-needle-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.02) | 0% | 77k |
 | 150-224 | (+0.02) | 0% | 87k |
 | 225-299 | (+0.10) | 1% | 79k |
 | 300 or more | (+0.03) | 8% | 107k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -53,6 +74,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 No card or relic passes the bar.
 
 **Worse with**
+
+![Worse with](charts/thread-and-needle-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -69,9 +95,16 @@ No card or relic passes the bar.
 | [Snecko Eye](snecko-eye.md) | relic | +0.19 | +0.57 | -0.39 | +0.81 | 96% / 98% | 31k |
 | [Kunai](kunai.md) | relic | +0.25 | +0.63 | -0.38 | +0.80 | 97% / 98% | 29k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/thread-and-needle-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -82,11 +115,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.14 | +0.00 | -0.14 | +0.01 | 295k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.10 | -0.11 | +0.23 | 267k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/thread-and-needle-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/thread-and-needle-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -102,9 +144,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.4 | (+0.01) | 97% | 358k |
 | Act 4: The Heart | +0.9 | +0.17 | 98% | 395k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -118,6 +165,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | Dead Adventurer | 1,287 | 0.5 | – | – | 257k |
 | The Mausoleum | 543 | <0.1 | – | – | 653k |
 | Big Fish | 47 | <0.1 | – | – | 604k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

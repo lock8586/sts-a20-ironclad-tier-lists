@@ -12,11 +12,18 @@
 
 ## Rating
 
+![Rating](charts/sozu-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | D | -0.59 | 29% | 1.4M |
 | Boss relic | Act 1 | D | -0.84 | 25% | 670k |
 | Boss relic | Act 2 | D | -0.34 | 32% | 688k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -28,12 +35,24 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/sozu-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Feed](../cards/feed.md) | card | -0.28 | -0.44 | +0.15 | -0.74 | 48% / 19% | 452k |
 | [Runic Pyramid](runic-pyramid.md) | relic | +0.07 | -0.15 | +0.22 | -0.64 | 57% / 27% | 91k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/sozu-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -42,9 +61,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Toy Ornithopter](toy-ornithopter.md) | relic | -0.82 | -0.54 | -0.28 | -0.57 | 24% / 29% | 108k |
 | [White Beast Statue](white-beast-statue.md) | relic | -0.67 | -0.41 | -0.26 | -0.58 | 21% / 29% | 88k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/sozu-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -60,11 +86,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.24 | +0.01 | -0.25 | +0.01 | 338k |
 | [Havoc](../cards/havoc.md) | -0.44 | -0.20 | -0.24 | -0.24 | 258k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/sozu-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/sozu-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -76,6 +111,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | +0.1 | -0.06 | 29% | 888k |
 | Act 4: Shield and Spear | -2.2 | -0.13 | 29% | 1.3M |
 | Act 4: The Heart | -2.5 | -1.00 | 29% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

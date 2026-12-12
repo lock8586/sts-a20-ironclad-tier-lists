@@ -6,9 +6,14 @@ The starting relic. It is never offered at random the way reward, boss and shop 
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | N'loth | – | – | 14 | <1 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

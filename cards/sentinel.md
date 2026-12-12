@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/sentinel-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | -0.06 | 22% | 3.0M |
@@ -18,9 +23,16 @@
 | Act 4 | C | (+0.01) | 26% | 92k |
 | Shop (all acts) | Skip | -0.04 | 4% bought | 1.1M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/sentinel-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | (+0.03) | 32% | 620k |
 | 30 or more | (-0.01) | 33% | 429k |
 
+</details>
+
+![When to take it](charts/sentinel-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.26 | 14% | 153k |
 | 50-74% | (-0.05) | 16% | 482k |
 | 75% or more | -0.05 | 23% | 2.3M |
+
+</details>
+
+![When to take it](charts/sentinel-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,16 +68,30 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.09 | 35% | 198k |
 | Third or later | (-0.11) | 37% | 17k |
 
+</details>
+
+![When to take it](charts/sentinel-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.18 | 16% | 2.4M |
 | Upgraded | +0.41 | 44% | 597k |
+
+</details>
 
 ## Synergies and anti-synergies
 
 Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ### Better with
+
+![Better with](charts/sentinel-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -62,6 +102,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | [Shrug It Off](shrug-it-off.md) | card | -0.01 | -0.08 | +0.07 | -0.12 | 27% / 15% | 1.6M |
 | Ancient Tea Set | relic | +0.12 | -0.06 | +0.19 | -0.07 | 29% / 21% | 193k |
 
+</details>
+
 ### Worse with
 
 No card or relic passes the bar.
@@ -71,6 +113,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/sentinel-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/sentinel-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -86,11 +135,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | (+0.0) | (+0.00) | 22% | 2.8M |
 | Act 4: The Heart | +0.3 | (+0.03) | 22% | 2.8M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -104,5 +158,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | The Library | 1,600 | – | – | – | – | 35k |
 | Upgrade Shrine | – | – | – | 1,151 | 3 | 35k |
 | Ominous Forge | – | – | – | 894 | 3 | 32k |
+
+</details>
 
 Outside events: campfire upgrades 93k (11.7 per 100 runs that had it), shop removals 1,420 (0.2 per 100). n = 800k runs had it.

@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/double-tap-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | F | -0.35 | 2% | 2.4M |
@@ -17,9 +22,16 @@
 | Act 4 | F | -0.22 | 3% | 47k |
 | Shop (all acts) | Skip | -0.11 | 0% bought | 857k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/double-tap-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,21 +41,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.14 | 1% | 503k |
 | 30 or more | -0.15 | 2% | 178k |
 
+</details>
+
+![When to take it](charts/double-tap-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.78 | 2% | 388k |
 | 50-74% | -0.48 | 2% | 593k |
 | 75% or more | -0.18 | 1% | 1.4M |
 
+</details>
+
+![When to take it](charts/double-tap-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.35 | 2% | 2.3M |
 | Second copy | -0.31 | 1% | 50k |
 
+</details>
+
+![When to take it](charts/double-tap-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.48 | 2% | 2.2M |
 | Upgraded | +1.27 | 4% | 179k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -51,10 +86,17 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/double-tap-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Offering](offering.md) | card | -0.11 | -0.19 | +0.08 | -0.42 | 1% / 2% | 586k |
 | Cursed Key | relic | -0.09 | -0.33 | +0.24 | -0.36 | 1% / 2% | 105k |
+
+</details>
 
 ### Worse with
 
@@ -65,6 +107,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/double-tap-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/double-tap-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -80,11 +129,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | – | – | 2% | 2.3M |
 | Act 4: The Heart | – | – | 2% | 2.3M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -98,5 +152,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ancient Writing | – | 1,251 | – | – | 7 | 18k |
 | We Meet Again! | – | 895 | – | 44 | 7 | 13k |
 | Old Beggar | – | 698 | – | – | 5 | 15k |
+
+</details>
 
 Outside events: campfire upgrades 1,570 (0.7 per 100 runs that had it), shop removals 30k (13.6 per 100). n = 217k runs had it.

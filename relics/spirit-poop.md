@@ -6,10 +6,15 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 ## Events
 
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | Bonfire Spirits | 360 | 2.3 | – | – | 16k |
 | N'loth | – | – | 4 | 2 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

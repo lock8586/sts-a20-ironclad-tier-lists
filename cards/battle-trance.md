@@ -10,6 +10,11 @@
 
 ## By act
 
+![By act](charts/battle-trance-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | S | +0.84 | 69% | 3.6M |
@@ -19,9 +24,16 @@
 | Act 4 | D | -0.10 | 27% | 88k |
 | Shop (all acts) | S | +0.44 | 36% bought | 1.1M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/battle-trance-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,11 +43,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | +0.08 | 54% | 714k |
 | 30 or more | -0.07 | 44% | 457k |
 
+</details>
+
+![When to take it](charts/battle-trance-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | +2.65 | 84% | 193k |
 | 50-74% | +1.48 | 81% | 614k |
 | 75% or more | +0.57 | 66% | 2.8M |
+
+</details>
+
+![When to take it](charts/battle-trance-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,10 +69,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.13 | 39% | 986k |
 | Third or later | (+0.02) | 18% | 126k |
 
+</details>
+
+![When to take it](charts/battle-trance-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | +0.85 | 70% | 2.9M |
 | Upgraded | +0.65 | 65% | 658k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -57,6 +92,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 No card or relic passes the bar.
 
 ### Worse with
+
+![Worse with](charts/battle-trance-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -73,11 +113,20 @@ No card or relic passes the bar.
 | Brimstone | relic | +0.17 | +0.88 | -0.70 | +0.83 | 62% / 69% | 49k |
 | Necronomicon | relic | +0.12 | +0.76 | -0.64 | +0.83 | 58% / 69% | 43k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/battle-trance-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/battle-trance-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -93,11 +142,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | +0.2 | +0.02 | 70% | 3.4M |
 | Act 4: The Heart | +0.1 | +0.13 | 70% | 3.4M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -111,5 +165,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ominous Forge | – | – | – | 7,059 | 4 | 170k |
 | Living Wall | 6,512 | – | – | 421 | 1 | 78k |
 | Designer In-Spire | 3,316 | 46 | – | 2,428 | 2 | 128k |
+
+</details>
 
 Outside events: campfire upgrades 693k (25.4 per 100 runs that had it), shop removals 5,399 (0.2 per 100). n = 2.7M runs had it.

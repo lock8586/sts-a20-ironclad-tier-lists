@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/demon-form-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.13 | 27% | 2.6M |
@@ -18,9 +23,16 @@
 | Act 4 | A | +0.20 | 50% | 62k |
 | Shop (all acts) | Skip | -0.15 | 10% bought | 354k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/demon-form-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.05 | 29% | 543k |
 | 30 or more | (+0.05) | 46% | 203k |
 
+</details>
+
+![When to take it](charts/demon-form-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.38 | 16% | 401k |
 | 50-74% | -0.17 | 22% | 632k |
 | 75% or more | -0.06 | 32% | 1.5M |
+
+</details>
+
+![When to take it](charts/demon-form-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.17 | 13% | 200k |
 | Third or later | (-0.01) | 15% | 4,445 |
 
+</details>
+
+![When to take it](charts/demon-form-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.12 | 27% | 2.4M |
 | Upgraded | +0.09 | 31% | 169k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -53,12 +88,19 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/demon-form-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Reaper](reaper.md) | card | +0.11 | -0.10 | +0.21 | -0.19 | 46% / 21% | 591k |
 | [Feed](feed.md) | card | +0.01 | -0.07 | +0.08 | -0.15 | 37% / 24% | 613k |
 | Velvet Choker | relic | +0.44 | -0.17 | +0.61 | -0.11 | 46% / 27% | 39k |
 | Snecko Eye | relic | +0.22 | -0.08 | +0.30 | -0.13 | 70% / 24% | 141k |
+
+</details>
 
 ### Worse with
 
@@ -69,6 +111,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/demon-form-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/demon-form-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -84,11 +133,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.2 | -0.05 | 26% | 2.4M |
 | Act 4: The Heart | +0.9 | -0.21 | 26% | 2.4M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -102,5 +156,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ominous Forge | – | – | – | 3,508 | 8 | 46k |
 | The Library | 2,524 | – | – | – | – | 65k |
 | Shining Light | – | – | – | 1,302 | 9 | 15k |
+
+</details>
 
 Outside events: campfire upgrades 321k (36.5 per 100 runs that had it), shop removals 12k (1.4 per 100). n = 880k runs had it.

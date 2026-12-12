@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/metallicize-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | -0.09 | 32% | 3.1M |
@@ -18,9 +23,16 @@
 | Act 4 | C | (-0.02) | 22% | 96k |
 | Shop (all acts) | Skip | -0.18 | 5% bought | 2.9M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/metallicize-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.20 | 14% | 577k |
 | 30 or more | -0.12 | 13% | 399k |
 
+</details>
+
+![When to take it](charts/metallicize-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | (+0.13) | 48% | 178k |
 | 50-74% | -0.12 | 44% | 554k |
 | 75% or more | -0.10 | 28% | 2.4M |
+
+</details>
+
+![When to take it](charts/metallicize-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.22 | 26% | 452k |
 | Third or later | -0.41 | 26% | 53k |
 
+</details>
+
+![When to take it](charts/metallicize-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.08 | 32% | 2.6M |
 | Upgraded | -0.23 | 31% | 543k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -56,6 +91,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 No card or relic passes the bar.
 
 ### Worse with
+
+![Worse with](charts/metallicize-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,11 +112,20 @@ No card or relic passes the bar.
 | Blue Candle | relic | -0.35 | -0.09 | -0.26 | -0.10 | 20% / 33% | 125k |
 | Frozen Egg | relic | -0.31 | -0.06 | -0.25 | -0.10 | 32% / 32% | 173k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/metallicize-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/metallicize-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -92,11 +141,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.7 | -0.02 | 32% | 2.9M |
 | Act 4: The Heart | -1.3 | -0.29 | 32% | 2.9M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -110,5 +164,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | We Meet Again! | – | 4,592 | – | – | 6 | 83k |
 | Upgrade Shrine | – | – | – | 1,886 | 2 | 87k |
 | Purifier | – | 1,801 | – | – | 2 | 87k |
+
+</details>
 
 Outside events: campfire upgrades 92k (7.9 per 100 runs that had it), shop removals 19k (1.6 per 100). n = 1.2M runs had it.

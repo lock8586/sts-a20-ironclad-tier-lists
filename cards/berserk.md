@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/berserk-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.32 | 5% | 2.4M |
@@ -17,9 +22,16 @@
 | Act 4 | C | (-0.11) | 32% | 54k |
 | Shop (all acts) | Skip | -0.22 | 1% bought | 354k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/berserk-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,21 +41,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.17 | 6% | 514k |
 | 30 or more | -0.11 | 10% | 184k |
 
+</details>
+
+![When to take it](charts/berserk-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.66 | 3% | 389k |
 | 50-74% | -0.51 | 4% | 600k |
 | 75% or more | -0.16 | 6% | 1.4M |
 
+</details>
+
+![When to take it](charts/berserk-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.32 | 5% | 2.3M |
 | Second copy | -0.35 | 4% | 62k |
 
+</details>
+
+![When to take it](charts/berserk-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.33 | 5% | 2.2M |
 | Upgraded | -0.13 | 13% | 164k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -51,9 +86,16 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/berserk-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Battle Trance](battle-trance.md) | card | -0.15 | -0.23 | +0.08 | -0.42 | 6% / 5% | 868k |
+
+</details>
 
 ### Worse with
 
@@ -64,6 +106,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/berserk-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/berserk-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -79,11 +128,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | – | – | 4% | 2.3M |
 | Act 4: The Heart | – | – | 4% | 2.3M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -97,5 +151,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 1,067 | – | – | 7 | 16k |
 | Old Beggar | – | 1,032 | – | – | 6 | 16k |
 | We Meet Again! | – | 940 | – | – | 6 | 15k |
+
+</details>
 
 Outside events: campfire upgrades 29k (10.0 per 100 runs that had it), shop removals 20k (6.7 per 100). n = 291k runs had it.

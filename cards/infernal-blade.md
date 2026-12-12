@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/infernal-blade-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.14 | 21% | 2.9M |
@@ -17,9 +22,16 @@
 | Act 4 | F | -0.21 | 1% | 77k |
 | Shop (all acts) | Skip | -0.04 | 2% bought | 1.1M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/infernal-blade-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.06 | 4% | 529k |
 | 30 or more | (-0.03) | 2% | 365k |
 
+</details>
+
+![When to take it](charts/infernal-blade-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.49 | 31% | 165k |
 | 50-74% | -0.33 | 29% | 511k |
 | 75% or more | -0.07 | 18% | 2.2M |
+
+</details>
+
+![When to take it](charts/infernal-blade-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,10 +67,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.16 | 14% | 292k |
 | Third or later | (+0.02) | 11% | 22k |
 
+</details>
+
+![When to take it](charts/infernal-blade-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.24 | 22% | 2.4M |
 | Upgraded | +0.30 | 15% | 509k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -64,6 +99,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/infernal-blade-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/infernal-blade-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | +0.3 | (+0.06) | 41% | 408k |
@@ -78,11 +120,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.2 | -0.03 | 21% | 2.8M |
 | Act 4: The Heart | -0.4 | -0.13 | 21% | 2.7M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -96,5 +143,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 2,942 | 5 | 61k |
 | Shining Light | – | – | – | 2,909 | 9 | 31k |
 | Purifier | – | 756 | – | – | 1 | 59k |
+
+</details>
 
 Outside events: campfire upgrades 83k (11.0 per 100 runs that had it), shop removals 24k (3.2 per 100). n = 756k runs had it.

@@ -15,8 +15,13 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - Upgraded and plain copies count together unless a table says otherwise.
 
 ## Card rewards
+![Card rewards](charts/README-card-rewards.svg)
+
 
 ### Tier S
+
+<details>
+<summary>Table (8 rows)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -29,7 +34,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Second Wind](second-wind.md) | +0.54 | 79% | 3.7M | Dark Embrace |
 | [Corruption](corruption.md) | +0.48 | 62% | 2.7M | Dark Embrace |
 
+</details>
+
 ### Tier A
+
+<details>
+<summary>Table (3 rows)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -37,7 +47,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Burning Pact](burning-pact.md) | +0.35 | 74% | 3.8M | Dark Embrace |
 | [Pommel Strike](pommel-strike.md) | +0.23 | 52% | 9.2M | Dark Embrace |
 
+</details>
+
 ### Tier B
+
+<details>
+<summary>Table (8 rows)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -50,7 +65,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Fire Breathing](fire-breathing.md) | +0.07 | 26% | 3.0M | Power Through |
 | [Blood for Blood](blood-for-blood.md) | +0.06 | 42% | 3.1M | Dark Embrace |
 
+</details>
+
 ### Tier C
+
+<details>
+<summary>Table (23 rows)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -78,7 +98,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Sword Boomerang](sword-boomerang.md) | -0.11 | 1% | 7.3M | – |
 | [Clash](clash.md) | -0.11 | 0% | 7.3M | – |
 
+</details>
+
 ### Tier D
+
+<details>
+<summary>Table (29 rows)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -112,15 +137,27 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Berserk](berserk.md) | -0.32 | 5% | 2.4M | Body Slam |
 | [Bludgeon](bludgeon.md) | -0.33 | 8% | 2.4M | – |
 
+</details>
+
 ### Tier F
+
+<details>
+<summary>Table (1 row)</summary>
 
 | Card | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Double Tap](double-tap.md) | -0.35 | 2% | 2.4M | – |
 
+</details>
+
 ## Shop cards
+![Shop cards](charts/README-shop-cards.svg)
+
 
 ### Tier S
+
+<details>
+<summary>Table (6 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -131,7 +168,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Offering](offering.md) | +0.38 | 47% | 858k | Barricade |
 | [Second Wind](second-wind.md) | +0.35 | 54% | 1.1M | Dark Embrace |
 
+</details>
+
 ### Tier A
+
+<details>
+<summary>Table (3 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -139,7 +181,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Burning Pact](burning-pact.md) | +0.21 | 47% | 1.1M | Dark Embrace |
 | [Pommel Strike](pommel-strike.md) | +0.16 | 22% | 1.9M | Dark Embrace |
 
+</details>
+
 ### Tier B
+
+<details>
+<summary>Table (4 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -148,7 +195,12 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Shrug It Off](shrug-it-off.md) | +0.07 | 30% | 4.4M | Dark Embrace |
 | [Evolve](evolve.md) | +0.05 | 25% | 2.8M | Second Wind |
 
+</details>
+
 ### Tier C
+
+<details>
+<summary>Table (9 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -162,14 +214,24 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Seeing Red](seeing-red.md) | -0.05 | 13% | 1.1M | Dark Embrace |
 | [Exhume](exhume.md) | -0.08 | 12% | 857k | Dark Embrace |
 
+</details>
+
 ### Tier D
+
+<details>
+<summary>Table (2 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Barricade](barricade.md) | -0.17 | 12% | 354k | Impervious |
 | [Inflame](inflame.md) | -0.17 | 10% | 2.9M | Reaper |
 
+</details>
+
 ### Skip
+
+<details>
+<summary>Table (48 rows)</summary>
 
 | Card | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -221,6 +283,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Rupture](rupture.md) | -0.22 | 4% | 2.9M | Brutality |
 | [Combust](combust.md) | -0.24 | 0% | 2.9M | – |
 | [Juggernaut](juggernaut.md) | -0.26 | 3% | 353k | Dark Embrace |
+
+</details>
 
 ## Starting cards
 

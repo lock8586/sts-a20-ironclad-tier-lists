@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/entrench-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.14 | 13% | 2.8M |
@@ -17,9 +22,16 @@
 | Act 4 | A | +0.14 | 20% | 106k |
 | Shop (all acts) | Skip | -0.06 | 5% bought | 1.1M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/entrench-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.05 | 24% | 577k |
 | 30 or more | (-0.04) | 25% | 413k |
 
+</details>
+
+![When to take it](charts/entrench-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.41 | 7% | 147k |
 | 50-74% | -0.15 | 7% | 459k |
 | 75% or more | -0.12 | 15% | 2.2M |
+
+</details>
+
+![When to take it](charts/entrench-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,10 +67,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.12 | 31% | 111k |
 | Third or later | (-0.02) | 41% | 6,721 |
 
+</details>
+
+![When to take it](charts/entrench-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.25 | 10% | 2.3M |
 | Upgraded | +0.38 | 25% | 536k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -64,6 +99,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/entrench-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/entrench-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | – | – | 0% | 344k |
@@ -78,11 +120,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.6 | (-0.02) | 13% | 2.6M |
 | Act 4: The Heart | (+0.2) | -0.20 | 13% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -96,5 +143,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ancient Writing | – | 1,618 | – | – | 9 | 19k |
 | The Library | 1,336 | – | – | – | – | 18k |
 | Purifier | – | 1,267 | – | – | 6 | 20k |
+
+</details>
 
 Outside events: campfire upgrades 22k (3.9 per 100 runs that had it), shop removals 18k (3.2 per 100). n = 569k runs had it.

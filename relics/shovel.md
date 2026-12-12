@@ -10,6 +10,11 @@
 
 ## Rating
 
+![Rating](charts/shovel-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | F | -0.89 | 93% | 344k |
@@ -18,9 +23,16 @@
 | Elite or chest | Act 3 | F | -0.52 | 94% | 163k |
 | Shop | All | – | (+0.05) | 0% | 262k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/shovel-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,12 +43,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.58 | 99% | 99k |
 | 43-60 | -0.49 | 86% | 68k |
 
+</details>
+
+![When it is worth most](charts/shovel-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.14) | 0% | 62k |
 | 150-224 | (+0.10) | 0% | 62k |
 | 225-299 | (-0.06) | 0% | 59k |
 | 300 or more | (+0.01) | 0% | 79k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -48,6 +69,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/shovel-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Armaments](../cards/armaments.md) | card | -0.61 | -0.86 | +0.25 | -0.99 | 92% / 93% | 159k |
@@ -55,6 +81,8 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Body Slam](../cards/body-slam.md) | card | -0.34 | -0.53 | +0.18 | -1.05 | 91% / 93% | 117k |
 | [Fusion Hammer](fusion-hammer.md) | relic | +0.08 | -0.74 | +0.82 | -0.92 | 93% / 93% | 36k |
 | [Anchor](anchor.md) | relic | -0.25 | -0.65 | +0.40 | -0.87 | 92% / 93% | 31k |
+
+</details>
 
 **Worse with**
 
@@ -64,17 +92,31 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/shovel-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Battle Trance](../cards/battle-trance.md) | +0.29 | +0.68 | -0.39 | +0.83 | 98k |
 | [Shockwave](../cards/shockwave.md) | +0.44 | +0.70 | -0.25 | +0.85 | 105k |
 | [Pommel Strike](../cards/pommel-strike.md) | +0.03 | +0.18 | -0.16 | +0.23 | 242k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/shovel-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/shovel-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -90,9 +132,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.1 | -0.01 | 93% | 335k |
 | Act 4: The Heart | -0.1 | -0.12 | 93% | 335k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -106,6 +153,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | Dead Adventurer | 1,239 | 0.5 | – | – | 257k |
 | The Mausoleum | 535 | <0.1 | – | – | 653k |
 | N'loth | – | – | 108 | 3 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

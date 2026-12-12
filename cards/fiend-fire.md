@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/fiend-fire-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | -0.04 | 39% | 2.7M |
@@ -18,9 +23,16 @@
 | Act 4 | F | -0.31 | 21% | 47k |
 | Shop (all acts) | Skip | +0.04 | 8% bought | 840k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/fiend-fire-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.25 | 22% | 545k |
 | 30 or more | -0.18 | 23% | 195k |
 
+</details>
+
+![When to take it](charts/fiend-fire-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | (+0.08) | 50% | 442k |
 | 50-74% | (-0.01) | 47% | 686k |
 | 75% or more | -0.08 | 32% | 1.5M |
+
+</details>
+
+![When to take it](charts/fiend-fire-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.33 | 17% | 357k |
 | Third or later | -0.38 | 14% | 17k |
 
+</details>
+
+![When to take it](charts/fiend-fire-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.09 | 39% | 2.5M |
 | Upgraded | +0.26 | 40% | 179k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -56,6 +91,11 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 No card or relic passes the bar.
 
 ### Worse with
+
+![Worse with](charts/fiend-fire-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,11 +112,20 @@ No card or relic passes the bar.
 | Red Mask | relic | -0.36 | -0.03 | -0.33 | -0.05 | 22% / 40% | 173k |
 | Cursed Key | relic | -0.36 | -0.05 | -0.31 | -0.05 | 29% / 39% | 118k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/fiend-fire-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/fiend-fire-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -92,11 +141,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -1.0 | (-0.01) | 39% | 2.6M |
 | Act 4: The Heart | -0.8 | -0.30 | 39% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -110,5 +164,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 4,224 | – | – | 5 | 84k |
 | Ancient Writing | – | 2,048 | – | – | 2 | 122k |
 | The Library | 1,812 | – | – | – | – | 123k |
+
+</details>
 
 Outside events: campfire upgrades 215k (17.1 per 100 runs that had it), shop removals 86k (6.8 per 100). n = 1.3M runs had it.

@@ -7,6 +7,11 @@
 
 ## By act
 
+![By act](charts/bludgeon-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.33 | 8% | 2.4M |
@@ -16,9 +21,16 @@
 | Act 4 | D | -0.14 | 10% | 50k |
 | Shop (all acts) | Skip | (-0.02) | 2% bought | 839k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/bludgeon-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -28,21 +40,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.14 | 4% | 502k |
 | 30 or more | -0.11 | 9% | 179k |
 
+</details>
+
+![When to take it](charts/bludgeon-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.77 | 7% | 393k |
 | 50-74% | -0.50 | 8% | 602k |
 | 75% or more | -0.14 | 8% | 1.4M |
 
+</details>
+
+![When to take it](charts/bludgeon-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.33 | 8% | 2.3M |
 | Second copy | -0.29 | 4% | 114k |
 
+</details>
+
+![When to take it](charts/bludgeon-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.36 | 8% | 2.2M |
 | Upgraded | +0.11 | 9% | 162k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -62,6 +97,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/bludgeon-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/bludgeon-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -0.3 | (-0.08) | 43% | 107k |
@@ -76,11 +118,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -2.5 | -0.13 | 8% | 2.3M |
 | Act 4: The Heart | -3.4 | -1.28 | 8% | 2.3M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -94,5 +141,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 3,329 | – | – | 12 | 27k |
 | Upgrade Shrine | – | – | – | 2,707 | 10 | 27k |
 | Old Beggar | – | 2,287 | – | – | 7 | 31k |
+
+</details>
 
 Outside events: campfire upgrades 130k (31.8 per 100 runs that had it), shop removals 100k (24.3 per 100). n = 410k runs had it.

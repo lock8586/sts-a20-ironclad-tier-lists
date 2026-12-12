@@ -12,11 +12,18 @@
 
 ## Rating
 
+![Rating](charts/cursed-key-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | C | +0.09 | 46% | 1.4M |
 | Boss relic | Act 1 | B | +0.20 | 49% | 670k |
 | Boss relic | Act 2 | C | (-0.03) | 43% | 687k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -28,13 +35,25 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/cursed-key-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Omamori](omamori.md) | relic | +0.51 | +0.05 | +0.46 | +0.05 | 56% / 45% | 107k |
 | [Snecko Eye](snecko-eye.md) | relic | +0.42 | +0.05 | +0.37 | +0.07 | 66% / 45% | 52k |
 | [Dead Branch](dead-branch.md) | relic | +0.22 | +0.02 | +0.20 | +0.08 | 56% / 46% | 47k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/cursed-key-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -42,9 +61,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Offering](../cards/offering.md) | card | -0.03 | +0.08 | -0.11 | +0.15 | 40% / 49% | 489k |
 | [Tiny Chest](tiny-chest.md) | relic | -0.73 | +0.17 | -0.90 | +0.13 | 45% / 46% | 66k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/cursed-key-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (16 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -65,11 +91,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Corruption](../cards/corruption.md) | +0.18 | +0.43 | -0.25 | +0.48 | 122k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.23 | +0.01 | -0.24 | +0.02 | 605k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/cursed-key-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/cursed-key-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -81,6 +116,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | -0.2 | -0.05 | 46% | 892k |
 | Act 4: Shield and Spear | -0.2 | (+0.00) | 46% | 1.3M |
 | Act 4: The Heart | -0.1 | -0.09 | 46% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

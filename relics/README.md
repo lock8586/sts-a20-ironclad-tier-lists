@@ -12,15 +12,25 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 - **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.
 
 ## Boss relics
+![Boss relics](charts/README-boss-relics.svg)
+
 
 ### Tier S
+
+<details>
+<summary>Table (2 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Runic Pyramid](runic-pyramid.md) | +2.69 | 85% | 1.4M | Second Wind |
 | [Pandora's Box](pandora-s-box.md) | +1.44 | 67% | 1.4M | Clothesline |
 
+</details>
+
 ### Tier A
+
+<details>
+<summary>Table (3 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -28,14 +38,24 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Coffee Dripper](coffee-dripper.md) | +0.75 | 77% | 1.4M | Dark Embrace |
 | [Runic Cube](runic-cube.md) | +0.67 | 66% | 1.4M | Bloodletting |
 
+</details>
+
 ### Tier B
+
+<details>
+<summary>Table (2 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Astrolabe](astrolabe.md) | +0.51 | 51% | 1.4M | Dark Embrace |
 | [Fusion Hammer](fusion-hammer.md) | +0.44 | 58% | 1.4M | Dark Embrace |
 
+</details>
+
 ### Tier C
+
+<details>
+<summary>Table (4 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -44,7 +64,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Philosopher's Stone](philosopher-s-stone.md) | -0.23 | 34% | 1.4M | Dark Embrace |
 | [Slaver's Collar](slaver-s-collar.md) | -0.25 | 43% | 1.4M | Dark Embrace |
 
+</details>
+
 ### Tier D
+
+<details>
+<summary>Table (11 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -60,9 +85,16 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Sacred Bark](sacred-bark.md) | -0.72 | 3% | 1.4M | – |
 | [Ectoplasm](ectoplasm.md) | -0.89 | 10% | 670k | Dark Embrace |
 
+</details>
+
 ## Elite and chest relics
+![Elite and chest relics](charts/README-elite-and-chest-relics.svg)
+
 
 ### Tier S
+
+<details>
+<summary>Table (9 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -76,7 +108,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Nilry's Codex](nilry-s-codex.md) | +1.12 | 100% | 206k | Dark Embrace |
 | [Horn Cleat](horn-cleat.md) | +1.09 | 95% | 703k | Dark Embrace |
 
+</details>
+
 ### Tier A
+
+<details>
+<summary>Table (14 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -95,7 +132,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Ink Bottle](ink-bottle.md) | +0.51 | 94% | 703k | Feel No Pain |
 | [Fossilized Helix](fossilized-helix.md) | +0.48 | 95% | 400k | Dark Embrace |
 
+</details>
+
 ### Tier B
+
+<details>
+<summary>Table (17 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -117,7 +159,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Anchor](anchor.md) | +0.12 | 92% | 880k | Dark Embrace |
 | [Question Card](question-card.md) | +0.11 | 93% | 616k | Dark Embrace |
 
+</details>
+
 ### Tier C
+
+<details>
+<summary>Table (26 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -148,7 +195,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Eternal Feather](eternal-feather.md) | -0.25 | 72% | 703k | Dark Embrace |
 | [Letter Opener](letter-opener.md) | -0.26 | 92% | 702k | Dark Embrace |
 
+</details>
+
 ### Tier D
+
+<details>
+<summary>Table (20 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -173,7 +225,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Meal Ticket](meal-ticket.md) | -0.72 | 68% | 764k | Dark Embrace |
 | [Girya](girya.md) | -0.73 | 88% | 346k | Dark Embrace |
 
+</details>
+
 ### Tier F
+
+<details>
+<summary>Table (10 rows)</summary>
 
 | Relic | Wins per 100 | Taken | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -188,9 +245,16 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Darkstone Periapt](darkstone-periapt.md) | -1.27 | 47% | 614k | Dark Embrace |
 | [Tiny Chest](tiny-chest.md) | -1.70 | 48% | 504k | Dark Embrace |
 
+</details>
+
 ## Shop-only relics
+![Shop-only relics](charts/README-shop-only-relics.svg)
+
 
 ### Tier S
+
+<details>
+<summary>Table (3 rows)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -198,26 +262,46 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Toolbox](toolbox.md) | +0.36 | 59% | 1.4M | Dark Embrace |
 | [Membership Card](membership-card.md) | +0.34 | 57% | 1.4M | Iron Wave |
 
+</details>
+
 ### Tier A
+
+<details>
+<summary>Table (1 row)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [The Abacus](the-abacus.md) | +0.24 | 49% | 1.4M | Burning Pact |
 
+</details>
+
 ### Tier B
+
+<details>
+<summary>Table (1 row)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Medical Kit](medical-kit.md) | +0.05 | 23% | 1.4M | Dark Embrace |
 
+</details>
+
 ### Tier C
+
+<details>
+<summary>Table (2 rows)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
 | [Dolly's Mirror](dolly-s-mirror.md) | -0.05 | 30% | 1.4M | Iron Wave |
 | [Clockwork Souvenir](clockwork-souvenir.md) | -0.05 | 45% | 1.4M | Dark Embrace |
 
+</details>
+
 ### Situational
+
+<details>
+<summary>Table (3 rows)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -225,7 +309,12 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Lee's Waffle](lee-s-waffle.md) | -0.05 | 8% | 1.4M | – |
 | [Cauldron](cauldron.md) | -0.11 | 4% | 1.4M | – |
 
+</details>
+
 ### Skip
+
+<details>
+<summary>Table (7 rows)</summary>
 
 | Relic | Wins per 100 | Bought | n offered | Card it lifts most |
 |---|---:|---:|---:|---:|
@@ -236,6 +325,8 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 | [Strange Spoon](strange-spoon.md) | -0.16 | 0% | 1.4M | – |
 | [Chemical X](chemical-x.md) | -0.17 | 0% | 1.4M | – |
 | [Sling of Courage](sling-of-courage.md) | -0.17 | 3% | 1.4M | – |
+
+</details>
 
 ## Starting and event relics
 

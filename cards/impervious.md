@@ -11,6 +11,11 @@
 
 ## By act
 
+![By act](charts/impervious-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | B | +0.14 | 65% | 3.0M |
@@ -20,9 +25,16 @@
 | Act 4 | A | +0.26 | 66% | 76k |
 | Shop (all acts) | C | (-0.00) | 20% bought | 856k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/impervious-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -32,11 +44,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | (+0.02) | 65% | 642k |
 | 30 or more | (+0.03) | 76% | 237k |
 
+</details>
+
+![When to take it](charts/impervious-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | +0.33 | 58% | 454k |
 | 50-74% | +0.23 | 62% | 726k |
 | 75% or more | +0.06 | 67% | 1.8M |
+
+</details>
+
+![When to take it](charts/impervious-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -44,10 +70,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | (-0.04) | 62% | 469k |
 | Third or later | -0.14 | 64% | 63k |
 
+</details>
+
+![When to take it](charts/impervious-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | +0.03 | 65% | 2.8M |
 | Upgraded | +1.50 | 66% | 216k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -55,13 +90,25 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/impervious-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Corruption](corruption.md) | card | +0.31 | +0.05 | +0.25 | +0.10 | 76% / 62% | 586k |
 | [Barricade](barricade.md) | card | +0.27 | +0.08 | +0.18 | +0.12 | 76% / 63% | 275k |
 | Calipers | relic | +0.49 | +0.09 | +0.40 | +0.12 | 77% / 64% | 94k |
 
+</details>
+
 ### Worse with
+
+![Worse with](charts/impervious-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -75,11 +122,20 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Astrolabe | relic | -0.09 | +0.10 | -0.19 | +0.15 | 68% / 64% | 157k |
 | Anchor | relic | -0.04 | +0.11 | -0.16 | +0.15 | 63% / 65% | 260k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/impervious-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/impervious-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -95,11 +151,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | (-0.0) | +0.01 | 64% | 2.8M |
 | Act 4: The Heart | +0.4 | +0.03 | 64% | 2.8M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -113,5 +174,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Falling | – | 4,590 | – | – | 1 | 468k |
 | Upgrade Shrine | – | – | – | 3,249 | 3 | 108k |
 | Ominous Forge | – | – | – | 3,026 | 3 | 101k |
+
+</details>
 
 Outside events: campfire upgrades 130k (6.8 per 100 runs that had it), shop removals 4 (0.0 per 100). n = 1.9M runs had it.

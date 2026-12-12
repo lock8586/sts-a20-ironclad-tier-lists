@@ -10,6 +10,11 @@
 
 ## By act
 
+![By act](charts/feel-no-pain-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | S | +0.83 | 88% | 3.8M |
@@ -19,9 +24,16 @@
 | Act 4 | S | +0.78 | 90% | 136k |
 | Shop (all acts) | S | +0.60 | 74% bought | 2.8M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/feel-no-pain-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,11 +43,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | +0.59 | 90% | 783k |
 | 30 or more | +0.45 | 89% | 509k |
 
+</details>
+
+![When to take it](charts/feel-no-pain-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | +2.19 | 82% | 197k |
 | 50-74% | +1.41 | 85% | 638k |
 | 75% or more | +0.61 | 88% | 3.0M |
+
+</details>
+
+![When to take it](charts/feel-no-pain-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,16 +69,30 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | +0.35 | 85% | 1.1M |
 | Third or later | +0.07 | 74% | 457k |
 
+</details>
+
+![When to take it](charts/feel-no-pain-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | +0.80 | 86% | 3.1M |
 | Upgraded | +0.91 | 94% | 677k |
+
+</details>
 
 ## Synergies and anti-synergies
 
 Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ### Better with
+
+![Better with](charts/feel-no-pain-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -69,17 +109,33 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Mummified Hand | relic | +0.64 | +0.42 | +0.22 | +0.83 | 93% / 87% | 235k |
 | Calipers | relic | +0.72 | +0.52 | +0.20 | +0.82 | 90% / 88% | 116k |
 
+</details>
+
 ### Worse with
+
+![Worse with](charts/feel-no-pain-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | The Abacus | relic | +0.27 | +0.43 | -0.16 | +0.85 | 87% / 88% | 194k |
+
+</details>
 
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/feel-no-pain-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/feel-no-pain-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -95,11 +151,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | +0.2 | +0.01 | 88% | 3.6M |
 | Act 4: The Heart | +2.9 | +0.48 | 88% | 3.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -113,5 +174,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Transmogrifier | 7,423 | – | 4 | – | 0 | 212k |
 | Shining Light | – | – | – | 7,083 | 9 | 77k |
 | Living Wall | 6,593 | – | – | 484 | 1 | 79k |
+
+</details>
 
 Outside events: campfire upgrades 3.3M (90.6 per 100 runs that had it), shop removals 249 (0.0 per 100). n = 3.6M runs had it.

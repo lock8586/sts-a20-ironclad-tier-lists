@@ -11,6 +11,11 @@
 
 ## Rating
 
+![Rating](charts/ancient-tea-set-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | D | -0.68 | 81% | 764k |
@@ -19,9 +24,16 @@
 | Elite or chest | Act 3 | D | -0.21 | 68% | 258k |
 | Shop | All | – | (+0.00) | 0% | 627k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/ancient-tea-set-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -32,12 +44,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.33 | 83% | 94k |
 | 43-60 | -0.15 | 61% | 168k |
 
+</details>
+
+![When it is worth most](charts/ancient-tea-set-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.01) | 0% | 145k |
 | 150-224 | (-0.08) | 0% | 147k |
 | 225-299 | (+0.03) | 0% | 140k |
 | 300 or more | (+0.05) | 0% | 195k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -49,6 +70,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/ancient-tea-set-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (7 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Disarm](../cards/disarm.md) | card | -0.37 | -0.61 | +0.24 | -0.83 | 74% / 83% | 185k |
@@ -59,6 +85,8 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Runic Cube](runic-cube.md) | relic | -0.15 | -0.41 | +0.26 | -0.77 | 70% / 82% | 64k |
 | [Centennial Puzzle](centennial-puzzle.md) | relic | -0.20 | -0.40 | +0.21 | -0.79 | 71% / 82% | 89k |
 
+</details>
+
 **Worse with**
 
 No card or relic passes the bar.
@@ -66,6 +94,11 @@ No card or relic passes the bar.
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/ancient-tea-set-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (15 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -85,11 +118,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Pommel Strike](../cards/pommel-strike.md) | +0.01 | +0.20 | -0.19 | +0.24 | 556k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.15 | +0.01 | -0.16 | +0.01 | 625k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/ancient-tea-set-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/ancient-tea-set-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -105,9 +147,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.4 | (-0.01) | 80% | 743k |
 | Act 4: The Heart | -1.2 | -0.30 | 80% | 742k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -120,6 +167,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | Big Fish | 191 | <0.1 | – | – | 604k |
 | N'loth | – | – | 137 | 1 | 162k |
 | Wheel of Change | 39 | 0.2 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/sever-soul-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | -0.05 | 25% | 3.0M |
@@ -18,9 +23,16 @@
 | Act 4 | D | -0.16 | 13% | 87k |
 | Shop (all acts) | Skip | (+0.01) | 6% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/sever-soul-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | (-0.01) | 16% | 583k |
 | 30 or more | (-0.01) | 13% | 401k |
 
+</details>
+
+![When to take it](charts/sever-soul-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.28 | 22% | 156k |
 | 50-74% | -0.10 | 26% | 500k |
 | 75% or more | (-0.02) | 24% | 2.3M |
+
+</details>
+
+![When to take it](charts/sever-soul-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.07 | 5% | 309k |
 | Third or later | (+0.13) | 4% | 7,188 |
 
+</details>
+
+![When to take it](charts/sever-soul-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.05 | 25% | 2.5M |
 | Upgraded | +0.11 | 22% | 521k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -53,9 +88,16 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/sever-soul-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Disarm](disarm.md) | card | +0.06 | -0.03 | +0.09 | -0.05 | 19% / 26% | 666k |
+
+</details>
 
 ### Worse with
 
@@ -66,6 +108,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/sever-soul-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/sever-soul-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -81,11 +130,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.2 | (-0.00) | 25% | 2.8M |
 | Act 4: The Heart | -0.1 | (-0.00) | 25% | 2.8M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -99,5 +153,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 3,935 | – | – | 6 | 65k |
 | The Library | 3,569 | – | – | – | – | 85k |
 | Shining Light | – | – | – | 3,353 | 10 | 35k |
+
+</details>
 
 Outside events: campfire upgrades 120k (11.9 per 100 runs that had it), shop removals 116k (11.5 per 100). n = 1.0M runs had it.

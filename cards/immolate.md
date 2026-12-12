@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/immolate-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.27 | 16% | 2.5M |
@@ -18,9 +23,16 @@
 | Act 4 | C | (-0.06) | 1% | 46k |
 | Shop (all acts) | Skip | (-0.04) | 3% bought | 839k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/immolate-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.13 | 1% | 506k |
 | 30 or more | -0.07 | 1% | 177k |
 
+</details>
+
+![When to take it](charts/immolate-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.73 | 22% | 417k |
 | 50-74% | -0.39 | 22% | 635k |
 | 75% or more | -0.09 | 12% | 1.4M |
+
+</details>
+
+![When to take it](charts/immolate-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.26 | 2% | 202k |
 | Third or later | (+0.06) | 0% | 3,696 |
 
+</details>
+
+![When to take it](charts/immolate-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.31 | 16% | 2.3M |
 | Upgraded | +0.22 | 12% | 167k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -57,15 +92,29 @@ No card or relic passes the bar.
 
 ### Worse with
 
+![Worse with](charts/immolate-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Pommel Strike](pommel-strike.md) | card | -0.30 | -0.17 | -0.13 | -0.24 | 10% / 24% | 1.4M |
+
+</details>
 
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/immolate-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/immolate-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -81,11 +130,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -1.7 | -0.06 | 16% | 2.4M |
 | Act 4: The Heart | -1.8 | -0.76 | 16% | 2.4M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -99,5 +153,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 3,975 | 9 | 46k |
 | We Meet Again! | – | 2,002 | – | – | 5 | 43k |
 | Ancient Writing | – | 1,935 | – | – | 3 | 75k |
+
+</details>
 
 Outside events: campfire upgrades 189k (29.8 per 100 runs that had it), shop removals 260k (40.8 per 100). n = 636k runs had it.

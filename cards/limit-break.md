@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/limit-break-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.28 | 13% | 2.5M |
@@ -17,9 +22,16 @@
 | Act 4 | C | (+0.08) | 40% | 62k |
 | Shop (all acts) | Skip | -0.09 | 4% bought | 857k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/limit-break-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.14 | 19% | 540k |
 | 30 or more | -0.09 | 33% | 204k |
 
+</details>
+
+![When to take it](charts/limit-break-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.69 | 6% | 391k |
 | 50-74% | -0.37 | 7% | 607k |
 | 75% or more | -0.15 | 17% | 1.5M |
+
+</details>
+
+![When to take it](charts/limit-break-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,10 +67,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.27 | 31% | 89k |
 | Third or later | (+0.06) | 38% | 4,335 |
 
+</details>
+
+![When to take it](charts/limit-break-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.38 | 13% | 2.3M |
 | Upgraded | +1.27 | 15% | 185k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -64,6 +99,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/limit-break-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/limit-break-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | -6.6 | -1.88 | 8% | 96k |
@@ -78,11 +120,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -1.0 | -0.06 | 12% | 2.4M |
 | Act 4: The Heart | (+0.2) | -0.64 | 12% | 2.4M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -96,5 +143,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Old Beggar | – | 1,033 | – | – | 5 | 19k |
 | Wing Statue | – | 987 | – | – | 20 | 4,854 |
 | We Meet Again! | – | 848 | – | 57 | 4 | 22k |
+
+</details>
 
 Outside events: campfire upgrades 43k (8.8 per 100 runs that had it), shop removals 17k (3.4 per 100). n = 490k runs had it.

@@ -9,11 +9,18 @@
 
 ## Rating
 
+![Rating](charts/busted-crown-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | D | -0.64 | 8% | 1.4M |
 | Boss relic | Act 1 | D | -0.91 | 5% | 671k |
 | Boss relic | Act 2 | D | -0.37 | 10% | 688k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -25,9 +32,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/busted-crown-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Snecko Eye](snecko-eye.md) | relic | -0.07 | -0.44 | +0.37 | -0.66 | 16% / 7% | 51k |
+
+</details>
 
 **Worse with**
 
@@ -37,15 +51,29 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/busted-crown-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.72 | +0.00 | -0.72 | +0.00 | 29k |
+
+</details>
 
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/busted-crown-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/busted-crown-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -58,13 +86,20 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 4: Shield and Spear | -4.3 | -0.27 | 7% | 1.3M |
 | Act 4: The Heart | -8.8 | -3.64 | 7% | 1.3M |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | N'loth | – | – | 38 | 3 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

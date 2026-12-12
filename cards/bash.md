@@ -8,6 +8,9 @@ A starting card. It is never offered as a reward, so it has no tier, pick rate, 
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
 
+<details>
+<summary>Raw data (10 rows)</summary>
+
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
 | Falling | – | 131k | – | – | 10 | 1.3M |
@@ -20,5 +23,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Ancient Writing | – | 5,328 | – | – | 1 | 657k |
 | Upgrade Shrine | – | – | – | 4,662 | 1 | 525k |
 | Old Beggar | – | 3,472 | – | – | 1 | 517k |
+
+</details>
 
 Outside events: campfire upgrades 105k (2.1 per 100 runs that had it), shop removals 192k (3.8 per 100). n = 5.0M runs had it.

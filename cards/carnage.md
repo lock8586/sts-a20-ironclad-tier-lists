@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/carnage-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | (-0.01) | 25% | 2.9M |
@@ -18,9 +23,16 @@
 | Act 4 | D | -0.09 | 6% | 87k |
 | Shop (all acts) | Skip | (+0.01) | 5% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/carnage-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.04 | 4% | 539k |
 | 30 or more | (+0.02) | 4% | 380k |
 
+</details>
+
+![When to take it](charts/carnage-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.44 | 30% | 161k |
 | 50-74% | -0.16 | 32% | 505k |
 | 75% or more | +0.05 | 23% | 2.3M |
+
+</details>
+
+![When to take it](charts/carnage-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.14 | 11% | 389k |
 | Third or later | (-0.21) | 8% | 23k |
 
+</details>
+
+![When to take it](charts/carnage-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | (-0.02) | 27% | 2.4M |
 | Upgraded | (-0.00) | 16% | 498k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -57,6 +92,11 @@ No card or relic passes the bar.
 
 ### Worse with
 
+![Worse with](charts/carnage-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (7 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Hemokinesis](hemokinesis.md) | card | -0.21 | -0.00 | -0.21 | -0.00 | 17% / 26% | 174k |
@@ -67,11 +107,20 @@ No card or relic passes the bar.
 | [Headbutt](headbutt.md) | card | -0.12 | +0.04 | -0.16 | +0.04 | 15% / 31% | 1.0M |
 | Art of War | relic | -0.19 | -0.00 | -0.18 | -0.00 | 9% / 27% | 201k |
 
+</details>
+
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/carnage-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/carnage-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -87,11 +136,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | -0.2 | (+0.00) | 25% | 2.8M |
 | Act 4: The Heart | -0.4 | -0.07 | 25% | 2.8M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -105,5 +159,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 4,205 | 8 | 52k |
 | We Meet Again! | – | 3,892 | – | – | 5 | 75k |
 | Ominous Forge | – | – | – | 1,205 | 2 | 79k |
+
+</details>
 
 Outside events: campfire upgrades 343k (36.3 per 100 runs that had it), shop removals 20k (2.1 per 100). n = 945k runs had it.

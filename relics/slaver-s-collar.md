@@ -11,11 +11,18 @@
 
 ## Rating
 
+![Rating](charts/slaver-s-collar-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | C | -0.25 | 43% | 1.4M |
 | Boss relic | Act 1 | D | -0.56 | 29% | 671k |
 | Boss relic | Act 2 | C | +0.08 | 57% | 687k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -26,6 +33,11 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
 
 **Better with**
+
+![Better with](charts/slaver-s-collar-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -41,6 +53,8 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Runic Pyramid](runic-pyramid.md) | relic | +0.18 | -0.07 | +0.24 | -0.28 | 73% / 41% | 91k |
 | [Mercury Hourglass](mercury-hourglass.md) | relic | +0.05 | -0.19 | +0.24 | -0.27 | 51% / 43% | 90k |
 
+</details>
+
 **Worse with**
 
 No card or relic passes the bar.
@@ -48,6 +62,11 @@ No card or relic passes the bar.
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/slaver-s-collar-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (13 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -65,11 +84,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Uppercut](../cards/uppercut.md) | -0.14 | +0.05 | -0.18 | +0.09 | 142k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.12 | -0.13 | +0.23 | 419k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/slaver-s-collar-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/slaver-s-collar-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -81,6 +109,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | +0.3 | +0.02 | 43% | 889k |
 | Act 4: Shield and Spear | +0.3 | (+0.01) | 44% | 1.3M |
 | Act 4: The Heart | +0.5 | +0.05 | 44% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

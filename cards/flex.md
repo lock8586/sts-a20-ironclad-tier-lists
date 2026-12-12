@@ -8,6 +8,11 @@
 
 ## By act
 
+![By act](charts/flex-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | -0.11 | 1% | 7.3M |
@@ -17,9 +22,16 @@
 | Act 4 | C | (-0.04) | 2% | 190k |
 | Shop (all acts) | Skip | -0.10 | 0% bought | 4.4M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/flex-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -29,11 +41,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | +0.03 | 2% | 1.4M |
 | 30 or more | (+0.01) | 1% | 974k |
 
+</details>
+
+![When to take it](charts/flex-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.49 | 1% | 365k |
 | 50-74% | -0.21 | 1% | 1.2M |
 | 75% or more | -0.06 | 1% | 5.8M |
+
+</details>
+
+![When to take it](charts/flex-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -41,16 +67,30 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | (-0.01) | 2% | 193k |
 | Third or later | (+0.09) | 3% | 5,392 |
 
+</details>
+
+![When to take it](charts/flex-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.22 | 1% | 6.0M |
 | Upgraded | +0.44 | 5% | 1.3M |
+
+</details>
 
 ## Synergies and anti-synergies
 
 Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ### Better with
+
+![Better with](charts/flex-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (12 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -67,6 +107,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Astrolabe | relic | +0.04 | -0.07 | +0.11 | -0.11 | 2% / 1% | 454k |
 | Nunchaku | relic | +0.03 | -0.08 | +0.10 | -0.11 | 1% / 1% | 500k |
 
+</details>
+
 ### Worse with
 
 No card or relic passes the bar.
@@ -76,6 +118,9 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -91,11 +136,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | – | – | 1% | 6.9M |
 | Act 4: The Heart | – | – | 1% | 6.9M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -109,5 +159,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Old Beggar | – | 1,546 | – | – | 10 | 15k |
 | Purifier | – | 1,535 | – | – | 10 | 15k |
 | We Meet Again! | – | 946 | – | 34 | 7 | 14k |
+
+</details>
 
 Outside events: campfire upgrades 23k (8.1 per 100 runs that had it), shop removals 35k (12.5 per 100). n = 281k runs had it.

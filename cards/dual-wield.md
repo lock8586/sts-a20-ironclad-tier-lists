@@ -7,6 +7,11 @@
 
 ## By act
 
+![By act](charts/dual-wield-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.15 | 7% | 2.7M |
@@ -16,9 +21,16 @@
 | Act 4 | D | -0.10 | 7% | 89k |
 | Shop (all acts) | Skip | -0.07 | 2% bought | 1.1M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/dual-wield-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -28,21 +40,44 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | -0.06 | 12% | 553k |
 | 30 or more | -0.06 | 14% | 392k |
 
+</details>
+
+![When to take it](charts/dual-wield-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.47 | 3% | 143k |
 | 50-74% | -0.24 | 4% | 450k |
 | 75% or more | -0.11 | 8% | 2.1M |
 
+</details>
+
+![When to take it](charts/dual-wield-by-copies-held.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | First copy | -0.15 | 7% | 2.6M |
 | Second copy | (-0.11) | 9% | 88k |
 
+</details>
+
+![When to take it](charts/dual-wield-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.24 | 5% | 2.2M |
 | Upgraded | +0.33 | 14% | 516k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -62,6 +97,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
 
+![Against the bosses](charts/dual-wield-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/dual-wield-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
+
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | Act 1: Slime Boss | – | – | 0% | 339k |
@@ -76,11 +118,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | +1.0 | (-0.02) | 7% | 2.6M |
 | Act 4: The Heart | +1.2 | -0.41 | 7% | 2.6M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -94,5 +141,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Purifier | – | 1,051 | – | – | 6 | 17k |
 | We Meet Again! | – | 881 | – | 35 | 6 | 16k |
 | Old Beggar | – | 725 | – | – | 5 | 15k |
+
+</details>
 
 Outside events: campfire upgrades 3,242 (0.8 per 100 runs that had it), shop removals 18k (4.5 per 100). n = 387k runs had it.

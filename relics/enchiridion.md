@@ -9,19 +9,33 @@
 
 ## Rating
 
+![Rating](charts/enchiridion-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | (+0.04) | 100% | 207k |
 | Elite or chest | Act 2 | C | (+0.04) | 100% | 207k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/enchiridion-by-floor.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | 17-25 | +0.27 | 100% | 145k |
 | 26-33 | -0.45 | 100% | 62k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -41,6 +55,11 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/enchiridion-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Dark Embrace](../cards/dark-embrace.md) | +0.60 | +0.31 | +0.29 | +0.62 | 78k |
@@ -49,11 +68,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.15 | +0.00 | -0.16 | +0.00 | 199k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.05 | +0.11 | -0.15 | +0.23 | 179k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/enchiridion-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/enchiridion-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -66,13 +94,20 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.6 | (+0.01) | 100% | 202k |
 | Act 4: The Heart | +1.5 | +0.21 | 100% | 202k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | Cursed Tome | 207k | 31.4 | – | – | 658k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

@@ -10,6 +10,11 @@
 
 ## Rating
 
+![Rating](charts/lantern-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | -0.12 | 87% | 880k |
@@ -19,9 +24,16 @@
 | Elite or chest | Act 4 | C | -0.09 | 53% | 114k |
 | Shop | All | – | (+0.04) | 4% | 852k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/lantern-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -32,12 +44,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | (-0.00) | 97% | 93k |
 | 43-60 | -0.08 | 67% | 285k |
 
+</details>
+
+![When it is worth most](charts/lantern-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (+0.09) | 0% | 185k |
 | 150-224 | (+0.03) | 1% | 211k |
 | 225-299 | (+0.02) | 3% | 195k |
 | 300 or more | (+0.01) | 10% | 261k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -59,6 +80,11 @@ No card or relic passes the bar.
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
 
+![Cards, once you have it](charts/lantern-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (13 rows)</summary>
+
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
 | [Dark Embrace](../cards/dark-embrace.md) | +0.69 | +0.44 | +0.25 | +0.61 | 274k |
@@ -75,11 +101,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.14 | +0.01 | -0.15 | +0.01 | 702k |
 | [Havoc](../cards/havoc.md) | -0.31 | -0.17 | -0.14 | -0.25 | 552k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/lantern-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/lantern-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -95,9 +130,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | (+0.0) | -0.01 | 92% | 747k |
 | Act 4: The Heart | -0.1 | -0.10 | 86% | 861k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -109,6 +149,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | The Mausoleum | 1,350 | 0.2 | – | – | 653k |
 | Big Fish | 170 | <0.1 | – | – | 604k |
 | Wheel of Change | 55 | 0.3 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

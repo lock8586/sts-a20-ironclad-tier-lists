@@ -6,9 +6,14 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 ## Events
 
+<details>
+<summary>Raw data (1 row)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | Face Trader | 152 | <0.1 | – | – | 334k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

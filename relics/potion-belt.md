@@ -12,6 +12,11 @@
 
 ## Rating
 
+![Rating](charts/potion-belt-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | -0.08 | 86% | 763k |
@@ -20,9 +25,16 @@
 | Elite or chest | Act 3 | B | +0.18 | 80% | 257k |
 | Shop | All | – | -0.06 | 2% | 628k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/potion-belt-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -33,12 +45,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | +0.24 | 93% | 94k |
 | 43-60 | +0.17 | 73% | 168k |
 
+</details>
+
+![When it is worth most](charts/potion-belt-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.06) | 0% | 144k |
 | 150-224 | (-0.08) | 0% | 147k |
 | 225-299 | (-0.08) | 1% | 141k |
 | 300 or more | (-0.04) | 5% | 195k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -49,6 +70,11 @@ Offers count whether or not the run could pay, so a low-gold row mostly shows ho
 Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
 
 **Better with**
+
+![Better with](charts/potion-belt-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -63,15 +89,29 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Vajra](vajra.md) | relic | +0.16 | -0.11 | +0.27 | -0.15 | 81% / 86% | 69k |
 | [Horn Cleat](horn-cleat.md) | relic | +0.20 | -0.07 | +0.27 | -0.14 | 78% / 86% | 48k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/potion-belt-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (1 row)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Sozu](sozu.md) | relic | -0.87 | -0.09 | -0.78 | -0.09 | 71% / 86% | 29k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/potion-belt-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (7 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -83,11 +123,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Pommel Strike](../cards/pommel-strike.md) | -0.01 | +0.17 | -0.17 | +0.24 | 573k |
 | [Offering](../cards/offering.md) | +0.78 | +0.94 | -0.16 | +1.13 | 228k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/potion-belt-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/potion-belt-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -103,9 +152,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.4 | +0.01 | 85% | 743k |
 | Act 4: The Heart | +1.5 | +0.19 | 85% | 742k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -118,6 +172,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | N'loth | – | – | 845 | 7 | 162k |
 | Big Fish | 169 | <0.1 | – | – | 604k |
 | Wheel of Change | 38 | 0.2 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

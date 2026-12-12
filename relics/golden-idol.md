@@ -6,12 +6,17 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 ## Events
 
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
 | Golden Idol | 63k | 9.5 | – | – | 662k |
 | The Moai Head | – | – | 12k | 99 | 21k |
 | Forgotten Altar | – | – | 5,340 | 64 | 656k |
 | N'loth | – | – | 39 | 2 | 162k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 

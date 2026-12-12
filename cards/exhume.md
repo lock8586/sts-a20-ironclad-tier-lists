@@ -9,6 +9,11 @@
 
 ## By act
 
+![By act](charts/exhume-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | D | -0.21 | 50% | 2.9M |
@@ -18,9 +23,16 @@
 | Act 4 | C | (+0.02) | 55% | 66k |
 | Shop (all acts) | C | -0.08 | 12% bought | 857k |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/exhume-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -30,11 +42,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | (-0.03) | 63% | 633k |
 | 30 or more | (+0.04) | 75% | 231k |
 
+</details>
+
+![When to take it](charts/exhume-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | -0.51 | 32% | 434k |
 | 50-74% | -0.26 | 42% | 700k |
 | 75% or more | -0.11 | 58% | 1.7M |
+
+</details>
+
+![When to take it](charts/exhume-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -42,10 +68,19 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | -0.21 | 52% | 313k |
 | Third or later | -0.31 | 51% | 24k |
 
+</details>
+
+![When to take it](charts/exhume-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | -0.32 | 49% | 2.7M |
 | Upgraded | +1.37 | 61% | 212k |
+
+</details>
 
 ## Synergies and anti-synergies
 
@@ -53,12 +88,19 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 
 ### Better with
 
+![Better with](charts/exhume-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Corruption](corruption.md) | card | +0.04 | -0.14 | +0.18 | -0.25 | 68% / 46% | 582k |
 | [Feed](feed.md) | card | +0.02 | -0.12 | +0.14 | -0.26 | 67% / 45% | 690k |
 | [Feel No Pain](feel-no-pain.md) | card | -0.07 | -0.15 | +0.08 | -0.29 | 59% / 44% | 1.2M |
 | [Pommel Strike](pommel-strike.md) | card | -0.13 | -0.21 | +0.08 | -0.30 | 53% / 46% | 1.7M |
+
+</details>
 
 ### Worse with
 
@@ -69,6 +111,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/exhume-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/exhume-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -84,11 +133,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | +0.1 | (-0.00) | 50% | 2.7M |
 | Act 4: The Heart | -0.2 | -0.07 | 50% | 2.7M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -102,5 +156,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Upgrade Shrine | – | – | – | 1,264 | 2 | 77k |
 | We Meet Again! | – | 860 | – | 212 | 1 | 73k |
 | Ominous Forge | – | – | – | 963 | 1 | 72k |
+
+</details>
 
 Outside events: campfire upgrades 68k (4.4 per 100 runs that had it), shop removals 14 (0.0 per 100). n = 1.5M runs had it.

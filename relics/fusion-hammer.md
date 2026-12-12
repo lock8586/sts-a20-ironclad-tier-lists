@@ -12,11 +12,18 @@
 
 ## Rating
 
+![Rating](charts/fusion-hammer-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | B | +0.44 | 58% | 1.4M |
 | Boss relic | Act 1 | B | +0.71 | 59% | 670k |
 | Boss relic | Act 2 | B | +0.17 | 56% | 686k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -28,6 +35,11 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 
 **Better with**
 
+![Better with](charts/fusion-hammer-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Armaments](../cards/armaments.md) | card | +0.58 | +0.33 | +0.24 | +0.33 | 60% / 56% | 606k |
@@ -35,7 +47,14 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Peace Pipe](peace-pipe.md) | relic | +0.86 | +0.43 | +0.43 | +0.43 | 66% / 58% | 40k |
 | [Snecko Eye](snecko-eye.md) | relic | +0.63 | +0.29 | +0.34 | +0.43 | 77% / 57% | 52k |
 
+</details>
+
 **Worse with**
+
+![Worse with](charts/fusion-hammer-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (9 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -49,9 +68,16 @@ Value = extra Heart wins per 100 runs offered this relic, split by what the run 
 | [Eternal Feather](eternal-feather.md) | relic | -0.01 | +0.44 | -0.45 | +0.47 | 54% / 58% | 81k |
 | [Coffee Dripper](coffee-dripper.md) | relic | -0.05 | +0.23 | -0.28 | +0.47 | 47% / 58% | 74k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/fusion-hammer-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (16 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -72,11 +98,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Metallicize](../cards/metallicize.md) | -0.29 | -0.06 | -0.23 | -0.09 | 238k |
 | [Feed](../cards/feed.md) | +0.09 | +0.30 | -0.21 | +0.41 | 163k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/fusion-hammer-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/fusion-hammer-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -88,6 +123,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | -0.3 | +0.05 | 58% | 892k |
 | Act 4: Shield and Spear | -0.4 | +0.01 | 58% | 1.3M |
 | Act 4: The Heart | -0.5 | (+0.02) | 58% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

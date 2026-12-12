@@ -11,11 +11,18 @@
 
 ## Rating
 
+![Rating](charts/philosopher-s-stone-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Boss relic | All | C | -0.23 | 34% | 1.4M |
 | Boss relic | Act 1 | C | -0.27 | 34% | 670k |
 | Boss relic | Act 2 | C | -0.19 | 35% | 688k |
+
+</details>
 
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
@@ -31,6 +38,11 @@ No card or relic passes the bar.
 
 **Worse with**
 
+![Worse with](charts/philosopher-s-stone-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Corruption](../cards/corruption.md) | card | -0.34 | -0.13 | -0.22 | -0.19 | 30% / 36% | 384k |
@@ -38,9 +50,16 @@ No card or relic passes the bar.
 | [Mark of Pain](mark-of-pain.md) | relic | -0.65 | -0.18 | -0.47 | -0.22 | 22% / 35% | 34k |
 | [Fusion Hammer](fusion-hammer.md) | relic | -0.55 | -0.18 | -0.38 | -0.22 | 26% / 35% | 57k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/philosopher-s-stone-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (13 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -58,11 +77,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.23 | +0.01 | -0.24 | +0.01 | 422k |
 | [Uppercut](../cards/uppercut.md) | -0.14 | +0.06 | -0.21 | +0.09 | 126k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/philosopher-s-stone-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/philosopher-s-stone-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -74,6 +102,8 @@ What one taken copy is worth in that fight: runs offered it (boss relic) at any 
 | Act 3: Donu and Deca | -0.1 | (-0.02) | 34% | 889k |
 | Act 4: Shield and Spear | -0.3 | (-0.01) | 34% | 1.3M |
 | Act 4: The Heart | -0.8 | -0.31 | 34% | 1.3M |
+
+</details>
 
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 

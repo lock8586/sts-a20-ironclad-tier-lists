@@ -10,6 +10,11 @@
 
 ## By act
 
+![By act](charts/reckless-charge-by-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered in | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | All | C | +0.03 | 33% | 3.1M |
@@ -19,9 +24,16 @@
 | Act 4 | C | (+0.06) | 35% | 99k |
 | Shop (all acts) | Skip | (+0.00) | 10% bought | 1.7M |
 
+</details>
+
 Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
 
 ## When to take it
+
+![When to take it](charts/reckless-charge-by-deck-size.svg)
+
+<details>
+<summary>Raw data (5 rows)</summary>
 
 | Deck size | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -31,11 +43,25 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | 25-29 | +0.10 | 27% | 597k |
 | 30 or more | +0.04 | 26% | 410k |
 
+</details>
+
+![When to take it](charts/reckless-charge-by-hp.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
+
 | HP | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | under 50% | (+0.01) | 31% | 161k |
 | 50-74% | (+0.00) | 34% | 516k |
 | 75% or more | +0.04 | 32% | 2.4M |
+
+</details>
+
+![When to take it](charts/reckless-charge-by-copies-held.svg)
+
+<details>
+<summary>Raw data (3 rows)</summary>
 
 | Copies | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -43,16 +69,30 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Second copy | (-0.03) | 16% | 375k |
 | Third or later | (-0.06) | 6% | 17k |
 
+</details>
+
+![When to take it](charts/reckless-charge-plain-or-upgraded.svg)
+
+<details>
+<summary>Raw data (2 rows)</summary>
+
 | Offered as | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
 | Plain | (+0.01) | 33% | 2.5M |
 | Upgraded | +0.21 | 31% | 537k |
+
+</details>
 
 ## Synergies and anti-synergies
 
 Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ### Better with
+
+![Better with](charts/reckless-charge-better-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -65,6 +105,8 @@ Value = extra Heart wins per 100 runs offered this card, split by what the run a
 | Pandora's Box | relic | +0.12 | +0.01 | +0.11 | +0.03 | 33% / 33% | 269k |
 | Coffee Dripper | relic | +0.12 | +0.02 | +0.11 | +0.03 | 28% / 33% | 298k |
 
+</details>
+
 ### Worse with
 
 No card or relic passes the bar.
@@ -74,6 +116,13 @@ Potions are not covered: the tables these guides are built from do not record wh
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/reckless-charge-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/reckless-charge-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -89,11 +138,16 @@ What one taken copy is worth in that fight: runs offered the card earlier (in th
 | Act 4: Shield and Spear | (-0.0) | +0.01 | 32% | 2.9M |
 | Act 4: The Heart | +0.4 | +0.13 | 32% | 2.9M |
 
+</details>
+
 This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
 
 ## Events
 
 What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+<details>
+<summary>Raw data (10 rows)</summary>
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
@@ -107,5 +161,7 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 | Shining Light | – | – | – | 3,526 | 10 | 34k |
 | We Meet Again! | – | 2,632 | – | – | 4 | 74k |
 | Purifier | – | 773 | – | – | 1 | 78k |
+
+</details>
 
 Outside events: campfire upgrades 20k (1.6 per 100 runs that had it), shop removals 20k (1.6 per 100). n = 1.3M runs had it.

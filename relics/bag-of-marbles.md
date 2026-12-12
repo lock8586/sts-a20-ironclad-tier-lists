@@ -11,6 +11,11 @@
 
 ## Rating
 
+![Rating](charts/bag-of-marbles-rating-by-source-and-act.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
+
 | Offered as | Act | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|---:|
 | Elite or chest | All | C | +0.07 | 89% | 880k |
@@ -20,9 +25,16 @@
 | Elite or chest | Act 4 | D | -0.17 | 70% | 114k |
 | Shop | All | – | (+0.02) | 7% | 851k |
 
+</details>
+
 Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
 
 ## When it is worth most
+
+![When it is worth most](charts/bag-of-marbles-by-floor.svg)
+
+<details>
+<summary>Raw data (6 rows)</summary>
 
 | Floor | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -33,12 +45,21 @@ Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its ow
 | 34-42 | -0.14 | 96% | 94k |
 | 43-60 | -0.08 | 72% | 284k |
 
+</details>
+
+![When it is worth most](charts/bag-of-marbles-by-gold-on-entering-the-shop.svg)
+
+<details>
+<summary>Raw data (4 rows)</summary>
+
 | Gold on entering the shop | Wins per 100 | Bought | n offered |
 |---|---:|---:|---:|
 | under 150 | (-0.01) | 0% | 186k |
 | 150-224 | (+0.00) | 2% | 211k |
 | 225-299 | (+0.06) | 5% | 194k |
 | 300 or more | (+0.02) | 17% | 260k |
+
+</details>
 
 Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
 
@@ -54,6 +75,11 @@ No card or relic passes the bar.
 
 **Worse with**
 
+![Worse with](charts/bag-of-marbles-worse-with-what-you-already-hold.svg)
+
+<details>
+<summary>Raw data (8 rows)</summary>
+
 | Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Entrench](../cards/entrench.md) | card | -0.27 | +0.04 | -0.31 | +0.06 | 84% / 90% | 44k |
@@ -65,9 +91,16 @@ No card or relic passes the bar.
 | [The Boot](the-boot.md) | relic | -0.25 | +0.07 | -0.32 | +0.06 | 87% / 89% | 65k |
 | [Fusion Hammer](fusion-hammer.md) | relic | -0.21 | +0.05 | -0.27 | +0.07 | 84% / 90% | 85k |
 
+</details>
+
 ### Cards, once you have it
 
 The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+![Cards, once you have it](charts/bag-of-marbles-cards-value-once-this-relic-is-held.svg)
+
+<details>
+<summary>Raw data (13 rows)</summary>
 
 | Card | Value with it | Expected | Difference | Value without it | n with it |
 |---|---:|---:|---:|---:|---:|
@@ -85,11 +118,20 @@ The other direction: what being offered a card is worth to runs holding this rel
 | [Fiend Fire](../cards/fiend-fire.md) | -0.20 | -0.04 | -0.16 | -0.05 | 222k |
 | [Pommel Strike](../cards/pommel-strike.md) | +0.01 | +0.16 | -0.15 | +0.24 | 652k |
 
+</details>
+
 Runs holding something can also differ in other ways (a bigger deck, another plan).
 
 ## Against the bosses
 
 What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+![Against the bosses](charts/bag-of-marbles-hp-saved-in-the-boss-fight.svg)
+
+![Against the bosses](charts/bag-of-marbles-deaths-avoided-per-100-boss-fights.svg)
+
+<details>
+<summary>Raw data (11 rows)</summary>
 
 | Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -105,9 +147,14 @@ What one taken copy is worth in that fight: runs offered it (elite or chest) at 
 | Act 4: Shield and Spear | +0.4 | +0.02 | 92% | 749k |
 | Act 4: The Heart | -1.0 | -0.10 | 89% | 862k |
 
+</details>
+
 This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
 
 ## Events
+
+<details>
+<summary>Raw data (8 rows)</summary>
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
@@ -119,6 +166,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | The Mausoleum | 1,280 | 0.2 | – | – | 653k |
 | Big Fish | 194 | <0.1 | – | – | 604k |
 | Wheel of Change | 47 | 0.3 | – | – | 18k |
+
+</details>
 
 Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
 
