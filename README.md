@@ -28,6 +28,12 @@ How to value each potion.
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.
 
+## Database (planned)
+
+The tables behind these lists and guides are planned to be shared as a free download you can query with
+[DuckDB](https://duckdb.org/): every card reward, fight, shop and event choice from the same 5,000,000 games published by
+[StS-Apotheosis](https://sts-apotheosis.github.io/). It is not up yet. The link will be added here when it is.
+
 ## Credit
 
 Data: [StS-Apotheosis/Greedy5M-001](https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001),
