@@ -388,32 +388,43 @@ def starter_page(D: Data, card: str) -> str:
     return "\n".join(lines + event_section(D, card)).rstrip() + "\n"
 
 
+def lifts_most(D: Data, card: str) -> str:
+    """The card whose offer gains the most once this one is held: the synergy tables read the other way, same bar."""
+    S, y, names = D.syn, D.ci[card], D.work["cards"]
+    # (as for relics, a card the AI takes under 10% of the time either way cannot really be helped: such a hit is chance)
+    xs = [x for x, c in enumerate(names) if S["clear"][x, y] and S["d"][x, y] > 0 and c != card and c not in STARTERS
+          and max(S["take_y"][x, y], S["take_n"][x, y]) >= .10]
+    return names[max(xs, key=lambda x: S["d"][x, y])] if xs else "–"
+
+
 def index_page(D: Data) -> str:
-    lines = ["# Card guides: A20 Ironclad", "",
+    lines = ["# Card guides: A20 Ironclad", "", "[Main page](../README.md)", "",
              "How to value each card, from 5,000,000 games played by the Apotheosis AI (it wins 93.7% of them). "
              "These are that AI's results, not a human's.", "",
              "## How to read a guide", "",
              "- **Wins per 100** = extra Heart kills per 100 runs that were *offered* the card, against runs offered something "
              "else in the same spot. Offers are random, so this is close to an experiment. [Method](../METHOD.md).",
+             "- **Card rewards and shop cards have different baselines.** Do not compare numbers across these lists.",
              "- It answers \"should I care that I am offered it?\". A card the AI rarely takes scores near the cost of a wasted "
              "offer, whether or not taking it would be bad.",
              "- **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.",
+             "- **Card it lifts most** = the card reward whose value rises the most once you hold this card. – = no card "
+             "passes the bar used in the guides' synergy tables.",
              "- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).",
              "- Upgraded and plain copies count together unless a table says otherwise.", ""]
-    names = D.work["cards"] + D.work["relics"]
-    for t in TIER_ORDER:
-        group = [c for c in D.cards if D.reward[0][c]["tier"] == t]
-        if not group:
-            continue
-        rows = []
-        for c in group:
-            r = D.reward[0][c]
-            ys = partners(D, c, False, True, 1) + partners(D, c, True, True, 1)
-            ys.sort(key=lambda y: -D.syn["d"][D.ci[c], y])
-            rows.append([link(c, D), signed(r["extra"], r["se"]), f"{100 * r['take']:.0f}%", num(r["offered"]),
-                         names[ys[0]] if ys else "–"])
-        lines += [f"## Tier {t}", "", table(["Card", "Wins per 100", "Taken", "n offered", "Best partner"], rows), ""]
-    lines += ["## Starting cards", "", ", ".join(link(c, D) for c in STARTERS), ""]
+    for source, title, verb in ((D.reward[0], "Card rewards", "Taken"), (D.shop, "Shop cards", "Bought")):
+        lines += [f"## {title}", ""]
+        for t in TIER_ORDER + ["Skip"]:
+            group = sorted((c for c in D.cards if c in source and source[c]["tier"] == t), key=lambda c: -source[c]["extra"])
+            if not group:
+                continue
+            rows = [[link(c, D), signed(source[c]["extra"], source[c]["se"]), f"{100 * source[c]['take']:.0f}%",
+                     num(source[c]["offered"]), lifts_most(D, c)] for c in group]
+            label = f"Tier {t}" if t in TIER_ORDER else t
+            lines += [f"### {label}", "", table(["Card", "Wins per 100", verb, "n offered", "Card it lifts most"], rows), ""]
+    lines += ["## Starting cards", "",
+              "These are never offered as a reward, so they are not rated. Their pages show what events, campfires and shops "
+              "do to them.", "", ", ".join(link(c, D) for c in STARTERS), ""]
     return "\n".join(lines)
 
 
