@@ -8,6 +8,8 @@ published by [StS-Apotheosis](https://sts-apotheosis.github.io/).
 
 ## How the numbers are made
 
+Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.
+
 The game's random numbers decide what you are offered, not the player. So for each item X, compare the Heart-kill rate
 of **runs that were offered X** with runs **offered something else in the same spot**. That is close to a randomised
 experiment, and it needs no model, only counting.

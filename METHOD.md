@@ -1,0 +1,93 @@
+# How these tier lists are made
+
+## The question
+
+"I am offered X. Should I care?" Measured as: **how many more Heart kills per 100 runs does being offered X bring, compared
+with being offered something else in the same spot?**
+
+It is not "how strong is X in hand", and not "how often do winning decks have X".
+
+## Why offers, not picks
+
+Comparing runs that *took* X with runs that did not mostly measures the player: what they take, and when. What the game
+*offers* comes from its random numbers, so runs offered X and runs offered something else differ by luck alone. That is
+close to a randomised experiment. It needs no model, only counting.
+
+## The data
+
+[StS-Apotheosis/Greedy5M-001](https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001): 5,000,000 A20 Ironclad games
+played by the Apotheosis network without search. Win (Heart kill) rate 93.7%. That gives 114M card reward screens, 9.7M
+boss relic screens and 60M elite / chest relics, plus every shop.
+
+## The calculation
+
+1. Make one row per item offered (`code/build_offers.py`). Upgraded and plain copies count as the same item.
+2. Group screens into "the same spot":
+
+   | Source | Matched on |
+   |---|---|
+   | Card rewards (monster, elite, boss fights) | act, floor, room type, number of choices, HP quarter, deck size (bands of 5) |
+   | Boss, elite and chest relics | act, floor, room, plus the relic rule below |
+   | Shops | act, floor, gold on entry (bands of 75), plus the relic rule below for relics |
+
+3. In each spot *s*, with n1 runs offered X and n0 runs not offered it:
+   `d(s) = win rate(offered) - win rate(not offered)`, weight `w(s) = n1*n0 / (n1+n0)`.
+4. The number shown is `100 * sum(w*d) / sum(w)`, and its standard error is
+   `100 * sqrt(sum(w^2 * p(1-p) * (1/n1 + 1/n0))) / sum(w)`, with p the spot's overall win rate.
+5. Items offered fewer than 3,000 times are left out.
+6. Tiers are set within one list, in standard deviations of that list: S above 1.5, A above 0.7, B above 0.15, C above
+   -0.4, D above -1.1, F below. Items within 2 standard errors of 0 cannot be told from an average offer; the images put
+   them at the end of C (`--grey` greys them in place instead).
+
+## Relics never repeat
+
+A run that has already seen a relic cannot be offered it again. Comparing "offered X" with *all* other screens therefore
+also measures "had not been given X yet". In our first version this put Girya, a relic the AI never buys in shops, in S
+tier. The fix:
+
+- compare only with runs that could still be offered X, and
+- match on how many relics of X's rarity the run had already seen.
+
+After the fix there are no repeat offers among the screens compared. Drop and boss relics moved by 0.03-0.05 points
+typically (at most about 0.3). Shop relics moved much more, and relics that are never bought still range from -0.17 to
++0.14, so **shop relics bought less than 10% of the time are not rated**. Cards and potions can repeat and need no fix.
+
+## Other questions, same idea
+
+- **How many copies?** (`copies` in `build_offers.py`) Among runs already holding 0, 1, or 2+ copies of X, compare being
+  offered X with not being offered it.
+- **Events** (`code/events.py`) Which event you run into is random. Only screens where the event was still possible are
+  compared, matched on act, floor, HP, gold and the number of events already seen. A few events have entry requirements
+  that are not matched on; they are marked `*`.
+- **Card pairs** (`code/pairs.py`) How much more does offering X help runs that had been offered Y on an earlier floor,
+  beyond what each does alone? Matched on act and room type only. Shown only if at least 4 standard errors from zero and
+  the same sign in two halves of the games. Treat as leads.
+
+## Checks
+
+- **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within
+  0.8%, deck size within 0.1 cards and gold within 4. This check did not look at relics already seen, which is how the
+  relic problem got through.
+- **Repeatability:** rank agreement between two halves of the games was 0.98 for cards, 0.99 for boss relics and 1.00 for
+  other relics (relic figures from before the fix).
+- **Precision** (typical 95% margin): about 0.02 points for card rewards over all acts, 0.03-0.04 for acts 1 and 3, 0.08
+  for act 4, 0.04 for elite and chest relics. More games would shrink margins only with the square root of their number.
+
+## What we tried and did not use
+
+| Method | Rank agreement with this method: cards / relics | Why not |
+|---|---|---|
+| Win rate of runs holding it vs all runs on that floor | 0.74 / 0.94 | Carries the player's choices. Hand Drill topped one list at +1.0: only rich runs bought it. Offered vs not: -0.08 |
+| Regression on Heart kill (deck and relics at floor 17) | 0.55 / 0.87 | Also describes holding, and depends on which things are controlled for |
+| HP lost per fight, regression summed over fights | 0.49 / 0.77 | Answers "is it good in this fight", not "does it win the run" |
+| Take rate | 0.69 / 0.65 | What the AI prefers, not what it gains |
+
+(Relic agreement figures were computed before the repeat fix.) A low number means the two rank things differently. The
+reason to prefer offers is that they are random, not that the others disagree with them.
+
+## Limits
+
+- **An AI's results.** It takes items when *it* wants them. A human may get less from Runic Pyramid or Dead Branch.
+- **Rarely taken items sink toward the cost of a wasted offer slot**, whether taking them would be good or bad.
+- **Effects are small**, because the AI wins 94% of the time anyway.
+- **Lists do not mix.** Each source has its own baseline, so compare items only within one image.

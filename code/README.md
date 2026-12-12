@@ -1,0 +1,70 @@
+# Reproducing the tier lists
+
+The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://docs.astral.sh/uv/) and `git`.
+
+| File | What it does |
+|---|---|
+| `download.py` | fetches the dataset and verifies checksums |
+| `index_part.py`, `index_all.py` | replays each part (10,000 games) into small parquet tables |
+| `build_offers.py` | one row per item offered, plus saved totals in `offers.duckdb` |
+| `make_tiers.py` | card, relic, potion, colorless and copy-count images |
+| `events.py` | event images |
+| `pairs.py` | card pair image |
+| `tierdraw.py` | draws the images |
+
+## 1. Get the replay reader
+
+The recordings are replayed with the authors' own tool, [sts-trace](https://github.com/StS-Apotheosis/sts-trace):
+
+```
+git clone https://github.com/StS-Apotheosis/sts-trace.git
+cd sts-trace && uv sync          # includes the game engine as a prebuilt wheel
+```
+
+Run steps 2 and 3 with its Python (`sts-trace/.venv/bin/python`, or `.venv\Scripts\python` on Windows).
+
+## 2. Download
+
+```
+python -I download.py --root data --no-policy
+```
+
+`--no-policy` skips the per-decision probabilities, which nothing here uses: about 19 GB instead of about 110 GB.
+
+## 3. Index
+
+```
+python -I index_all.py --data data --out index --workers 3
+```
+
+This is the slow part: about 5 minutes per part on one thread of a desktop CPU, so roughly 40 core-hours for all 500
+parts. The result is about 5.5 GB. To try things out, index a few parts only (`index_part.py --part data/p00 --out index`).
+
+## 4. Offers and images
+
+In any Python environment:
+
+```
+pip install -r requirements.txt
+python build_offers.py build  --index index --out work --workers 4
+python build_offers.py pool   --index index --out work --workers 4     # relic lists
+python build_offers.py copies --index index --out work --workers 4     # copy-count lists
+python build_offers.py merge  --out work                              # -> work/offers.duckdb
+python make_tiers.py --db work/offers.duckdb --out images
+python events.py --index index --out images
+python pairs.py  --index index --db work/offers.duckdb --out images
+```
+
+Building offers takes about 2 seconds and 0.6 GB per part and worker. With fewer parts, pass `--parts FIRST END`. After
+`merge`, a list is a query that takes milliseconds:
+
+```
+python build_offers.py tiers --out work --source reward --kind card --act 2
+```
+
+## Differences from the images in this repo
+
+`make_tiers.py` gives the same numbers as the posted images (checked over 2,058 values; largest difference 0.0005). The
+posted card, shop card and potion images measured the margin of error by resampling; this code uses the formula in
+METHOD.md. So a few items close to zero sit at the end of C in one version and not the other (1 of 72 cards in the
+all-acts reward list, 9 of 107 in the all-acts shop list).
