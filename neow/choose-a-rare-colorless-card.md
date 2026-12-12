@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/choose-a-rare-colorless-card-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | -0.59 ±0.10 | 4% | 268k |  |
+| [Hexaghost](boss-hexaghost.md) | -0.69 ±0.11 | 12% | 269k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.46 ±0.10 | 12% | 268k |  |
+
+</details>
+
 ## Which card to take
 
 The cards on the screen are random. Wins per 100 = extra Heart kills per 100 runs shown this card, among runs that took this bonus.
@@ -27,27 +44,27 @@ The cards on the screen are random. Wins per 100 = extra Heart kills per 100 run
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Tier | Wins per 100 | Taken when shown | n |
-|---|---:|---:|---:|---:|
-| Apotheosis | S | +7.16 ±0.43 | 100% | 21k |
-| Hand of Greed | A | +3.18 ±0.56 | 79% | 11k |
-| Master of Strategy | A | +1.85 ±0.56 | 71% | 11k |
-| Metamorphosis | C | (-0.19 ±0.47) | 59% | 17k |
-| Thinking Ahead | C | -0.49 ±0.44 | 31% | 21k |
-| Magnetism | C | -0.77 ±0.41 | 38% | 27k |
-| Secret Technique | C | -0.84 ±0.47 | 21% | 17k |
-| Transmutation | D | -0.96 ±0.43 | never | 22k |
-| Sadistic Nature | D | -1.14 ±0.46 | 1% | 18k |
-| Violence | D | -1.33 ±0.74 | 45% | 5,623 |
-| Panache | D | -1.40 ±0.48 | never | 16k |
-| Secret Weapon | D | -1.52 ±0.47 | under 1% | 16k |
-| The Bomb | D | -1.63 ±0.75 | 59% | 5,569 |
-| Chrysalis | D | -1.87 ±0.56 | never | 11k |
-| Mayhem | D | -2.33 ±0.54 | under 1% | 11k |
+| Card | Tier | Wins per 100 | vs The Guardian | vs Hexaghost | vs Slime Boss | Taken when shown | n |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Apotheosis | S | +7.15 ±0.43 | +7.1 ±1.2 | +7.6 ±0.7 | +6.7 ±0.6 | 100% | 21k |
+| Hand of Greed | A | +3.33 ±0.56 | +3.4 ±1.9 | +3.7 ±0.8 | +2.8 ±0.8 | 79% | 11k |
+| Master of Strategy | A | +1.87 ±0.56 | +3.2 ±1.3 | +1.4 ±0.9 | +1.7 ±0.8 | 71% | 11k |
+| Metamorphosis | C | (-0.20 ±0.47) | (-0.9 ±1.3) | (0.0 ±0.7) | (-0.2 ±0.7) | 59% | 17k |
+| Thinking Ahead | C | (-0.44 ±0.44) | (-0.3 ±1.3) | (-0.2 ±0.7) | -0.7 ±0.6 | 31% | 21k |
+| Magnetism | C | -0.75 ±0.41 | (0.0 ±1.0) | -0.8 ±0.7 | -1.0 ±0.6 | 38% | 27k |
+| Secret Technique | C | -0.85 ±0.47 | (-0.2 ±1.3) | -1.1 ±0.7 | -0.8 ±0.7 | 21% | 17k |
+| Transmutation | C | -0.94 ±0.43 | (-0.8 ±1.0) | -1.1 ±0.7 | -0.9 ±0.7 | never | 22k |
+| Sadistic Nature | D | -1.12 ±0.46 | (-0.8 ±1.0) | -1.2 ±0.8 | -1.2 ±0.7 | 1% | 18k |
+| Violence | D | -1.32 ±0.74 | -2.2 ±1.9 | -1.7 ±1.2 | (-0.6 ±1.1) | 45% | 5,623 |
+| Panache | D | -1.33 ±0.48 | -1.4 ±1.3 | -1.4 ±0.7 | -1.3 ±0.7 | never | 16k |
+| Secret Weapon | D | -1.63 ±0.47 | -1.3 ±1.2 | -2.3 ±0.8 | -1.2 ±0.7 | under 1% | 16k |
+| The Bomb | D | -1.64 ±0.75 | (-1.5 ±1.9) | -1.9 ±1.2 | -1.4 ±1.1 | 59% | 5,569 |
+| Chrysalis | D | -1.87 ±0.56 | -2.9 ±1.3 | -1.8 ±0.9 | -1.4 ±0.8 | never | 11k |
+| Mayhem | D | -2.51 ±0.54 | (-1.6 ±1.6) | -2.4 ±0.9 | -2.8 ±0.8 | under 1% | 11k |
 
 </details>
 
-0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
+The "vs" columns use only runs with that Act 1 boss on the map, so they are about 1.7 times less certain ([tier lists by boss](README.md#by-act-1-boss)). 0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
 
 ## By drawback
 

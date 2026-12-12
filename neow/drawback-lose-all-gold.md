@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/drawback-lose-all-gold-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | (-0.06 ±0.09) | 42% | 416k |  |
+| [Hexaghost](boss-hexaghost.md) | -0.11 ±0.10 | 37% | 417k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.12 ±0.09 | 40% | 416k |  |
+
+</details>
+
 ## By bonus
 
 Each pair against all other trade options.

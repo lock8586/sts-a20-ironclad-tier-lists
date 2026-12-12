@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/100-gold-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | +0.17 ±0.09 | 54% | 333k |  |
+| [Hexaghost](boss-hexaghost.md) | +0.25 ±0.10 | 53% | 333k |  |
+| [Slime Boss](boss-slime-boss.md) | +0.15 ±0.09 | 58% | 334k |  |
+
+</details>
+
 ## With what else is on the screen
 
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.

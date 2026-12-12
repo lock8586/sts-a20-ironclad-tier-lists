@@ -125,6 +125,8 @@ from their seeds; the replayed choice matches the recorded one in every game.
 - **Inside a bonus:** the cards on a "choose" screen, and what a transform or random reward gives, are random. So among
   runs that took the bonus, those shown (or given) X are compared with the rest, within the same drawback. Which card to
   remove, transform or upgrade is the AI's choice, so only how often it picked each is shown.
+- **By Act 1 boss:** the map shows it while you choose. It is read off the Neow screen itself (so runs that die early
+  count too) and matches the boss fought in every run that got there. The lists are the same comparisons on one boss's games.
 - **The boss relic swap** is on every screen and the AI never took it, so it has no rating.
 
 ## Checks

@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/max-hp-plus-20-percent-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | -0.72 ±0.11 | 11% | 199k | yes |
+| [Hexaghost](boss-hexaghost.md) | -1.26 ±0.13 | 6% | 199k | yes |
+| [Slime Boss](boss-slime-boss.md) | -0.85 ±0.12 | 9% | 199k |  |
+
+</details>
+
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.

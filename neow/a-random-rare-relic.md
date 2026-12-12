@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/a-random-rare-relic-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | -0.35 ±0.10 | 35% | 267k |  |
+| [Hexaghost](boss-hexaghost.md) | -0.47 ±0.11 | 34% | 268k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.35 ±0.10 | 37% | 267k |  |
+
+</details>
+
 ## Best and worst relics to get
 
 What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this relic, against runs that got something else from this bonus.
@@ -27,40 +44,40 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Relic | Tier | Wins per 100 | n |
-|---|---:|---:|---:|
-| [Pocketwatch](../relics/pocketwatch.md) | S | +5.88 ±0.51 | 10k |
-| [Dead Branch](../relics/dead-branch.md) | S | +5.57 ±0.50 | 10k |
-| [Prayer Wheel](../relics/prayer-wheel.md) | A | +4.51 ±0.51 | 10k |
-| [Thread and Needle](../relics/thread-and-needle.md) | A | +3.44 ±0.51 | 10k |
-| [Charon's Ashes](../relics/charon-s-ashes.md) | A | +2.89 ±0.50 | 10k |
-| [Old Coin](../relics/old-coin.md) | A | +2.80 ±0.51 | 10k |
-| [Fossilized Helix](../relics/fossilized-helix.md) | A | +2.66 ±0.51 | 10k |
-| [Captain's Wheel](../relics/captain-s-wheel.md) | A | +2.64 ±0.50 | 10k |
-| [Ice Cream](../relics/ice-cream.md) | A | +2.51 ±0.51 | 10k |
-| [Gambling Chip](../relics/gambling-chip.md) | B | +1.82 ±0.51 | 10k |
-| [Tungsten Rod](../relics/tungsten-rod.md) | B | +1.64 ±0.51 | 10k |
-| [Lizard Tail](../relics/lizard-tail.md) | B | +1.51 ±0.51 | 10k |
-| [Incense Burner](../relics/incense-burner.md) | B | +1.51 ±0.51 | 10k |
-| [Du-Vu Doll](../relics/du-vu-doll.md) | B | +0.96 ±0.51 | 10k |
-| [Magic Flower](../relics/magic-flower.md) | C | (-0.02 ±0.50) | 10k |
-| [Torii](../relics/torii.md) | C | (-0.36 ±0.51) | 10k |
-| [Mango](../relics/mango.md) | C | -0.68 ±0.50 | 10k |
-| [Stone Calendar](../relics/stone-calendar.md) | C | -1.05 ±0.51 | 10k |
-| [Bird-Faced Urn](../relics/bird-faced-urn.md) | C | -1.05 ±0.51 | 10k |
-| [Champion Belt](../relics/champion-belt.md) | D | -1.56 ±0.51 | 10k |
-| [Girya](../relics/girya.md) | D | -1.93 ±0.51 | 10k |
-| [Wing Boots](../relics/wing-boots.md) | D | -2.47 ±0.51 | 10k |
-| [Calipers](../relics/calipers.md) | D | -3.15 ±0.50 | 10k |
-| [Ginger](../relics/ginger.md) | F | -4.96 ±0.51 | 10k |
-| [Shovel](../relics/shovel.md) | F | -5.22 ±0.50 | 10k |
-| [Unceasing Top](../relics/unceasing-top.md) | F | -5.86 ±0.51 | 10k |
-| [Peace Pipe](../relics/peace-pipe.md) | F | -5.88 ±0.51 | 10k |
-| [Turnip](../relics/turnip.md) | F | -6.12 ±0.51 | 10k |
+| Relic | Tier | Wins per 100 | vs The Guardian | vs Hexaghost | vs Slime Boss | n |
+|---|---:|---:|---:|---:|---:|---:|
+| [Pocketwatch](../relics/pocketwatch.md) | S | +5.88 ±0.51 | +5.0 ±0.8 | +7.1 ±0.9 | +5.6 ±0.8 | 10k |
+| [Dead Branch](../relics/dead-branch.md) | S | +5.57 ±0.50 | +4.8 ±0.8 | +6.5 ±0.9 | +5.4 ±0.8 | 10k |
+| [Prayer Wheel](../relics/prayer-wheel.md) | A | +4.50 ±0.51 | +3.8 ±0.8 | +5.5 ±1.0 | +4.2 ±0.8 | 10k |
+| [Thread and Needle](../relics/thread-and-needle.md) | A | +3.45 ±0.51 | +3.2 ±0.8 | +3.8 ±0.9 | +3.3 ±0.8 | 10k |
+| [Charon's Ashes](../relics/charon-s-ashes.md) | A | +2.88 ±0.50 | +2.5 ±0.8 | +3.3 ±1.0 | +2.9 ±0.8 | 10k |
+| [Old Coin](../relics/old-coin.md) | A | +2.80 ±0.51 | +3.0 ±0.8 | +3.1 ±1.0 | +2.4 ±0.8 | 10k |
+| [Fossilized Helix](../relics/fossilized-helix.md) | A | +2.66 ±0.51 | +2.3 ±0.8 | +3.0 ±1.0 | +2.8 ±0.8 | 10k |
+| [Captain's Wheel](../relics/captain-s-wheel.md) | A | +2.64 ±0.50 | +2.6 ±0.8 | +2.4 ±1.0 | +2.9 ±0.8 | 10k |
+| [Ice Cream](../relics/ice-cream.md) | A | +2.50 ±0.51 | +2.3 ±0.8 | +3.2 ±1.0 | +2.1 ±0.8 | 10k |
+| [Gambling Chip](../relics/gambling-chip.md) | B | +1.82 ±0.51 | +1.3 ±0.8 | +2.0 ±1.0 | +2.1 ±0.8 | 10k |
+| [Tungsten Rod](../relics/tungsten-rod.md) | B | +1.64 ±0.51 | +1.2 ±0.8 | +2.4 ±0.9 | +1.4 ±0.9 | 10k |
+| [Lizard Tail](../relics/lizard-tail.md) | B | +1.51 ±0.51 | +1.3 ±0.8 | +1.5 ±1.0 | +1.7 ±0.8 | 10k |
+| [Incense Burner](../relics/incense-burner.md) | B | +1.50 ±0.51 | +1.3 ±0.8 | +1.4 ±1.0 | +1.8 ±0.8 | 10k |
+| [Du-Vu Doll](../relics/du-vu-doll.md) | B | +0.95 ±0.51 | +1.0 ±0.8 | (+0.8 ±1.0) | +1.0 ±0.8 | 10k |
+| [Magic Flower](../relics/magic-flower.md) | C | (-0.02 ±0.50) | (0.0 ±0.8) | (0.0 ±0.9) | (0.0 ±0.8) | 10k |
+| [Torii](../relics/torii.md) | C | (-0.35 ±0.51) | -1.1 ±0.8 | (+0.5 ±0.9) | (-0.4 ±0.8) | 10k |
+| [Mango](../relics/mango.md) | C | -0.69 ±0.50 | (-0.7 ±0.8) | (-0.1 ±1.0) | -1.2 ±0.8 | 10k |
+| [Stone Calendar](../relics/stone-calendar.md) | C | -1.05 ±0.51 | -1.7 ±0.8 | (-0.9 ±0.9) | (-0.5 ±0.8) | 10k |
+| [Bird-Faced Urn](../relics/bird-faced-urn.md) | C | -1.05 ±0.51 | -1.2 ±0.8 | (-0.7 ±1.0) | -1.3 ±0.8 | 10k |
+| [Champion Belt](../relics/champion-belt.md) | D | -1.56 ±0.51 | (-0.6 ±0.8) | -1.5 ±1.0 | -2.6 ±0.8 | 10k |
+| [Girya](../relics/girya.md) | D | -1.93 ±0.51 | -2.4 ±0.8 | -2.1 ±1.0 | -1.3 ±0.8 | 10k |
+| [Wing Boots](../relics/wing-boots.md) | D | -2.45 ±0.51 | -2.3 ±0.8 | -2.3 ±0.9 | -2.7 ±0.8 | 10k |
+| [Calipers](../relics/calipers.md) | D | -3.15 ±0.50 | -2.3 ±0.8 | -4.2 ±0.9 | -3.0 ±0.8 | 10k |
+| [Ginger](../relics/ginger.md) | F | -4.96 ±0.50 | -3.8 ±0.8 | -5.9 ±0.9 | -5.2 ±0.8 | 10k |
+| [Shovel](../relics/shovel.md) | F | -5.24 ±0.50 | -4.6 ±0.8 | -6.8 ±1.0 | -4.5 ±0.8 | 10k |
+| [Unceasing Top](../relics/unceasing-top.md) | F | -5.86 ±0.51 | -5.3 ±0.8 | -7.0 ±1.0 | -5.3 ±0.8 | 10k |
+| [Peace Pipe](../relics/peace-pipe.md) | F | -5.87 ±0.51 | -4.6 ±0.8 | -7.6 ±0.9 | -5.4 ±0.8 | 10k |
+| [Turnip](../relics/turnip.md) | F | -6.12 ±0.51 | -4.9 ±0.8 | -7.3 ±1.0 | -6.2 ±0.8 | 10k |
 
 </details>
 
-0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
+The "vs" columns use only runs with that Act 1 boss on the map, so they are about 1.7 times less certain ([tier lists by boss](README.md#by-act-1-boss)). 0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
 
 ## By drawback
 

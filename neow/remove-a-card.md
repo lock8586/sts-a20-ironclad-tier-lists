@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/remove-a-card-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | +0.19 ±0.10 | 27% | 278k |  |
+| [Hexaghost](boss-hexaghost.md) | (+0.03 ±0.11) | 29% | 279k |  |
+| [Slime Boss](boss-slime-boss.md) | +0.11 ±0.10 | 23% | 277k |  |
+
+</details>
+
 ## Which card to give up
 
 Every time, the AI removes a Strike.

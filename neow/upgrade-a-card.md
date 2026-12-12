@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/upgrade-a-card-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | -0.14 ±0.10 | 11% | 279k |  |
+| [Hexaghost](boss-hexaghost.md) | -0.20 ±0.11 | 5% | 278k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.13 ±0.10 | 5% | 278k |  |
+
+</details>
+
 ## Which card to upgrade
 
 What the AI picked. This is its own choice, so it shows a habit and not which pick wins more.

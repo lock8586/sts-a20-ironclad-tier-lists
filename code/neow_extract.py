@@ -10,7 +10,8 @@ The stored index only has the option that was TAKEN. The other three come back b
 --data is the folder of the raw parts (p00, p01, ...), --index the folder from index_part.py, --offers the per-part
 files from `build_offers.py build`.
 
-options/pNN.parquet: gid, a, b, c (the first three options), d (the fourth), drawback (of c), taken (0-3)
+options/pNN.parquet: gid, a, b, c (the first three options), d (the fourth), drawback (of c), taken (0-3),
+boss (the Act 1 boss, which the map shows while you choose)
 """
 from __future__ import annotations
 
@@ -56,6 +57,10 @@ def options_part(path: Path, out: Path, threads: int) -> None:
     draw = {i: N.NEOW_DRAWBACK.get(N.raw_name("neow_drawback", int(i)), "") if i > 0 else "" for i in np.unique(p0)}
     assert all(not draw[i] for i in np.unique(p0[:, [0, 1, 3]]))
     cols = {name: pl.Series([bonus[i] for i in cid[:, k]], dtype=pl.String) for k, name in enumerate("abcd")}
+    ids = tables["scalars"][:, s.col("scalars", "act_boss_id")].astype(np.int64)
+    assert (ids > 0).all()
+    names = {i: N.display("encounter", N.raw_name("encounter", int(i))) for i in np.unique(ids)}
+    cols["boss"] = pl.Series([names[i] for i in ids], dtype=pl.String)
     pnum = int(path.name[1:])
     df = pl.DataFrame({"gid": pl.Series(pnum * 10000 + np.arange(n), dtype=pl.Int32), **cols,
                        "drawback": pl.Series([draw[i] for i in p0[:, 2]], dtype=pl.String),
@@ -110,10 +115,13 @@ def sums(a) -> None:
         assert not bad and rows, f"{p}: {bad} of {rows} games do not match the index"
         con.execute(f"""CREATE OR REPLACE TEMP TABLE f AS SELECT gid, fid, floor, act, room, encounter,
             (CASE WHEN died THEN hp_in ELSE damage END)::BIGINT AS lost, died FROM read_parquet('{a.index}/fights/{p}.parquet')""")
-        add(games, con.execute("""SELECT a, b, c, drawback, taken, count(*), count(*) FILTER (win) FROM n
-            GROUP BY ALL""").fetchall(), 5)
+        add(games, con.execute("""SELECT a, b, c, drawback, taken, boss, count(*), count(*) FILTER (win) FROM n
+            GROUP BY ALL""").fetchall(), 6)
         add(fights, con.execute("""SELECT a, b, c, drawback, taken, f.act, encounter, count(*), sum(lost), sum(lost * lost),
             count(*) FILTER (died) FROM f JOIN n USING (gid) WHERE room = 'BOSS' GROUP BY ALL""").fetchall(), 7)
+        # the boss read off the Neow screen must be the one a run fights at the end of Act 1
+        bad = con.execute("SELECT count(*) FROM f JOIN n USING (gid) WHERE act = 1 AND room = 'BOSS' AND encounter <> boss").fetchone()[0]
+        assert not bad, f"{p}: {bad} Act 1 boss fights against another boss than the screen showed"
         # balance: the first fight's encounter cannot depend on the choice, so any link to the options is the seed's doing
         add(check, con.execute("""SELECT a, b, c, drawback, encounter, count(*), count(*) FILTER (win)
             FROM (SELECT gid, arg_min(encounter, fid) AS encounter FROM f GROUP BY gid) JOIN n USING (gid)
@@ -149,7 +157,7 @@ def quoted(names: tuple) -> str:
 
 def subs(a) -> None:
     """For the runs that TOOK a bonus: what was offered / received / picked next, with Heart kills.
-    runs[kind, bonus, drawback] = [runs, wins]; items[kind, bonus, drawback, item] = [runs, wins, times taken]."""
+    runs[kind, bonus, drawback, boss] = [runs, wins]; items[kind, bonus, drawback, boss, item] = [runs, wins, times taken]."""
     import duckdb
 
     runs, items, missing = {}, {}, {}
@@ -162,7 +170,7 @@ def subs(a) -> None:
     for i, p in enumerate(parts, 1):
         index = lambda t: f"read_parquet('{a.index}/{t}/{p}.parquet')"
         con.execute(f"""CREATE OR REPLACE TEMP TABLE n AS SELECT n.gid, {TOOK} AS took,
-            CASE WHEN n.taken = 2 THEN n.drawback ELSE '' END AS dr, g.heart_killed AS win
+            CASE WHEN n.taken = 2 THEN n.drawback ELSE '' END AS dr, n.boss, g.heart_killed AS win
             FROM read_parquet('{a.options}/{p}.parquet') n JOIN {index("games")} g USING (gid)""")
         # (kind, gid, item, taken): the cards on the "choose" screen, and the cards / relics that appeared by floor 1
         con.execute(f"""CREATE OR REPLACE TEMP TABLE got AS
@@ -179,10 +187,10 @@ def subs(a) -> None:
             UNION ALL
             SELECT 'picked', gid, {BASE.format("card")}, true FROM {index("card_selects")} JOIN n USING (gid)
                 WHERE source = 'NEOW' GROUP BY ALL""")
-        add(items, con.execute("""SELECT kind, took, dr, item, count(*), count(*) FILTER (win), count(*) FILTER (taken)
-            FROM got JOIN n USING (gid) GROUP BY ALL""").fetchall(), 4)
-        add(runs, con.execute("""SELECT kind, took, dr, count(*), count(*) FILTER (win)
-            FROM (SELECT DISTINCT kind, gid FROM got) JOIN n USING (gid) GROUP BY ALL""").fetchall(), 3)
+        add(items, con.execute("""SELECT kind, took, dr, boss, item, count(*), count(*) FILTER (win), count(*) FILTER (taken)
+            FROM got JOIN n USING (gid) GROUP BY ALL""").fetchall(), 5)
+        add(runs, con.execute("""SELECT kind, took, dr, boss, count(*), count(*) FILTER (win)
+            FROM (SELECT DISTINCT kind, gid FROM got) JOIN n USING (gid) GROUP BY ALL""").fetchall(), 4)
         add(missing, con.execute(f"""SELECT took, count(*) FROM n WHERE took IN ({quoted(CHOOSE + CARDS_GOT + RELICS_GOT)})
             AND gid NOT IN (SELECT gid FROM got) GROUP BY ALL""").fetchall(), 1)
         if not i % 50 or i == len(parts):

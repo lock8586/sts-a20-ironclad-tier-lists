@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/drawback-lose-10-percent-max-hp-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | +0.19 ±0.08 | 64% | 417k |  |
+| [Hexaghost](boss-hexaghost.md) | +0.29 ±0.09 | 70% | 417k |  |
+| [Slime Boss](boss-slime-boss.md) | +0.17 ±0.09 | 70% | 416k |  |
+
+</details>
+
 ## By bonus
 
 Each pair against all other trade options.

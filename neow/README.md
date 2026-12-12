@@ -17,6 +17,14 @@ Every Neow screen has four options: a **card option**, a **small gift**, a **bon
 
 **Where the AI's pick comes from:** bonus with a drawback 46%, small gift 28%, card option 27%, boss swap 0%.
 
+## By Act 1 boss
+
+You can see the boss while you choose, so each has its own page of tier lists:
+
+- [The Guardian](boss-the-guardian.md)
+- [Hexaghost](boss-hexaghost.md)
+- [Slime Boss](boss-slime-boss.md)
+
 ## What to take, and what you want to get
 
 These pages also have a tier list for what happens after you take the bonus:

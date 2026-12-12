@@ -64,6 +64,8 @@ class Data:
         keys = np.array(list(d["games"]), dtype=object)  # a, b, c, drawback, taken
         v = np.array(list(d["games"].values()), float)
         self.a, self.b, self.c, self.dr = (keys[:, i] for i in range(4))
+        self.boss1 = keys[:, 5]  # the Act 1 boss on the map
+        assert set(self.boss1) == set(BOSSES[1])
         self.taken = keys[:, 4].astype(int)
         self.n, self.w = v[:, 0], v[:, 1]
         self.games = self.n.sum()
@@ -105,30 +107,33 @@ class Data:
         x = on & mine & (self.dr == drawback if drawback else True)
         return dict(item=name, extra=100 * e, se=100 * se, offered=n, take=self.n[x & (self.taken == k)].sum() / self.n[x].sum())
 
-    def pair(self, bonus: str, drawback: str) -> dict:
+    def pair(self, bonus: str, drawback: str, on: np.ndarray | None = None) -> dict:
         """One trade option, bonus and drawback together, against the other trade options."""
-        x = (self.c == bonus) & (self.dr == drawback)
-        n1, n0 = self.n[x].sum(), self.n[~x].sum()
-        s1, s0 = self.w[x].sum(), self.w[~x].sum()
-        e, se, _ = effect([(n1, s1, n0, s0, self.rate * (1 - self.rate))])
+        on = np.ones(len(self.n), bool) if on is None else on
+        x, y = on & (self.c == bonus) & (self.dr == drawback), on & ~((self.c == bonus) & (self.dr == drawback))
+        n1, n0 = self.n[x].sum(), self.n[y].sum()
+        s1, s0 = self.w[x].sum(), self.w[y].sum()
+        p = (s1 + s0) / (n1 + n0)
+        e, se, _ = effect([(n1, s1, n0, s0, p * (1 - p))])
         return dict(item=(bonus, drawback), extra=100 * e, se=100 * se, offered=n1, take=self.n[x & (self.taken == 2)].sum() / n1)
 
-    def pairs(self) -> list[dict]:
-        return [self.pair(b, d) for b in GROUPS["trade"][1] for d in DRAWBACKS if ((self.c == b) & (self.dr == d)).any()]
+    def pairs(self, on: np.ndarray | None = None) -> list[dict]:
+        return [self.pair(b, d, on) for b in GROUPS["trade"][1] for d in DRAWBACKS if ((self.c == b) & (self.dr == d)).any()]
 
     def taken_share(self) -> list[float]:
         return [self.n[self.taken == k].sum() / self.games for k in range(4)]
 
     # ---- what a bonus led to ----
 
-    def inside(self, kind: str, bonus: str) -> list[dict]:
+    def inside(self, kind: str, bonus: str, boss: str | None = None) -> list[dict]:
         """For runs that took `bonus`: each card / relic it then showed or gave, with the extra Heart wins per 100 of those
-        runs that got it against those that got something else (compared within the same drawback). All of it is random."""
-        runs = {dr: v for (k, t, dr), v in self.sub["runs"].items() if (k, t) == (kind, bonus)}
+        runs that got it against those that got something else (compared within the same drawback and Act 1 boss). All of it
+        is random. boss: only runs that saw that boss."""
+        runs = {(dr, b): v for (k, t, dr, b), v in self.sub["runs"].items() if (k, t) == (kind, bonus) and boss in (None, b)}
         by = defaultdict(dict)
-        for (k, t, dr, item), v in self.sub["items"].items():
-            if (k, t) == (kind, bonus):
-                by[item][dr] = v
+        for (k, t, dr, b, item), v in self.sub["items"].items():
+            if (k, t) == (kind, bonus) and boss in (None, b):
+                by[item][dr, b] = v
         total = sum(v[0] for v in runs.values())
         out = []
         for item, got in by.items():
@@ -227,6 +232,85 @@ class Data:
         out = [(c, d[i], y[0][i], n[0][i], y[3][i], (2 * v[i] ** .5, 2 * y[1][i] ** .5, 2 * n[1][i] ** .5))
                for i, c in enumerate(self.items) if clear[i] and c not in STARTERS]
         return sorted(out, key=lambda r: -abs(r[1]))
+
+
+# ---- by the Act 1 boss, which the map shows while you choose ----
+
+def boss_file(boss: str) -> str:
+    return "boss-" + slug(boss)
+
+
+def moved(sub_row: dict, whole: dict) -> bool:
+    """Is a figure for one boss further from the all-boss figure than luck would usually explain (3 standard errors)?
+    (The subset is part of the whole, hence the factor.)"""
+    frac = min(sub_row["offered"] / whole["offered"], 1)
+    return abs(sub_row["extra"] - whole["extra"]) > 3 * sub_row["se"] * (1 - frac) ** .5
+
+
+def boss_lists(D: Data, boss: str) -> dict[str, tuple]:
+    on = D.boss1 == boss
+    out = {}
+    for g, (label, names) in [*GROUPS.items(), ("drawback", ("Drawbacks", DRAWBACKS))]:
+        rows = [D.rating(n, on=on) for n in names]
+        out[g] = (label, rows, tiers(rows))
+    return out
+
+
+def by_boss_section(D: Data, name: str) -> list[str]:
+    """One bonus or drawback against each Act 1 boss."""
+    whole = D.rating(name)
+    rows = []
+    for b in BOSSES[1]:
+        r = D.rating(name, on=D.boss1 == b)
+        rows.append([f"[{b}]({boss_file(b)}.md)", *stat(r), "yes" if moved(r, whole) else ""])
+    return ["## By Act 1 boss", "",
+            "You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would "
+            "usually explain.", "",
+            table(["Boss on the map", "Wins per 100", "Taken", "n offered", "Differs"], rows), ""]
+
+
+def boss_guide(D: Data, L: dict, boss: str) -> str:
+    on = D.boss1 == boss
+    B = boss_lists(D, boss)
+    lines = [f"# Neow when the boss is {boss}", "", HEAD, "",
+             f"What to take at Neow when the map shows {boss}: the same comparisons, using only the "
+             f"{num(D.n[on].sum())} games with that boss. Wins per 100 are still Heart kills at the end of the run.", "",
+             "Other bosses: " + ", ".join(f"[{b}]({boss_file(b)}.md)" for b in BOSSES[1] if b != boss) + ".", ""]
+    changes = []
+    for g, (label, rows, _) in B.items():
+        for r in rows:
+            whole = next(x for x in L[g][1] if x["item"] == r["item"])
+            if moved(r, whole):
+                changes.append((abs(r["extra"] - whole["extra"]),
+                                f"- {link(r['item'])}: {plus(r['extra'])} here, {plus(whole['extra'])} over all bosses."))
+    lines += ["## What changes against this boss", "",
+              *([c for _, c in sorted(changes, reverse=True)] or ["Nothing moves by more than luck would explain."]), ""]
+    for g, (label, rows, T) in B.items():
+        lines += [f"## {label}", "", f"![{label}](../images/neow-{g}-{slug(boss)}.jpg)", "",
+                  table([("Drawback" if g == "drawback" else "Option"), "Tier", "Wins per 100", "Taken", "n offered"],
+                        [[link(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]), ""]
+    rows = D.pairs(on)
+    T = tiers(rows)
+    lines += ["## Every bonus and drawback pair", "",
+              table(["Option", "Tier", "Wins per 100", "Taken", "n offered"],
+                    [[pair_name(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]), "",
+              "## Inside each bonus", "",
+              "What to take, or what you want to get, against this boss. Full numbers are on each bonus page.", ""]
+    for name, (kind, _, what) in INSIDE.items():
+        rows = D.inside(kind, name, boss)
+        clear = [r for r in rows if abs(r["extra"]) >= 2 * r["se"]]
+        best = [r["item"] for r in clear if r["extra"] > 0][:5]
+        worst = [r["item"] for r in clear[::-1] if r["extra"] < 0][:5]
+        whole = {r["item"]: r for r in D.inside(kind, name)}
+        shifted = sorted((r for r in rows if moved(r, whole[r["item"]])),
+                         key=lambda r: -abs(r["extra"] - whole[r["item"]]["extra"]))[:6]
+        lines += [f"### {title(name)}: {what}", "", f"- **Best:** {', '.join(best) if best else 'none stands out'}.",
+                  f"- **Worst:** {', '.join(worst) if worst else 'none stands out'}.",
+                  *([f"- **Different against this boss** (here, then all bosses): " +
+                     ", ".join(f"{r['item']} {plus(r['extra'], 1)} ({plus(whole[r['item']]['extra'], 1)})" for r in shifted) + "."]
+                    if shifted else []), "",
+                  f"![{title(name)}](../images/{inside_image(name, boss)})", "", f"[Full table]({file_of(name)}.md)", ""]
+    return "\n".join(lines).rstrip() + "\n"
 
 
 # ---- tiers ----
@@ -392,8 +476,8 @@ GIVES_UP = {"remove a card": "removes", "remove two cards": "removes", "transfor
             "transform two cards": "transforms"}
 
 
-def inside_image(name: str) -> str:
-    return f"neow-sub-{file_of(name)}.jpg"
+def inside_image(name: str, boss: str | None = None) -> str:
+    return f"neow-sub-{file_of(name)}{'-' + slug(boss) if boss else ''}.jpg"
 
 
 def thing(D: Data, item: str, relic: bool) -> str:
@@ -431,12 +515,16 @@ def inside_section(D: Data, name: str) -> list[str]:
              "runs that took this bonus." if kind == "offered" else
              f"What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this {noun}, against runs that "
              "got something else from this bonus.")
-    notes = [f"0 is an average {noun} from this bonus, so a minus means worse than the other {noun}s, not worse than nothing. "
+    notes = [f"The \"vs\" columns use only runs with that Act 1 boss on the map, so they are about 1.7 times less certain "
+             "([tier lists by boss](README.md#by-act-1-boss)).",
+             f"0 is an average {noun} from this bonus, so a minus means worse than the other {noun}s, not worse than nothing. "
              "(Brackets) = cannot be told from average. With this many rows, a few small differences can be luck."]
     if kind == "offered":
         notes.append("A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.")
-    columns = ["Tier", "Wins per 100", *(["Taken when shown"] if kind == "offered" else []), "n"]
+    bosses = {b: {r["item"]: r for r in D.inside(kind, name, b)} for b in BOSSES[1]}
+    columns = ["Tier", "Wins per 100", *[f"vs {b}" for b in bosses], *(["Taken when shown"] if kind == "offered" else []), "n"]
     body = [[thing(D, r["item"], relic), T[r["item"]], signed(r["extra"], r["se"]),
+             *[signed(x[r["item"]]["extra"], x[r["item"]]["se"], 1) if r["item"] in x else "–" for x in bosses.values()],
              *([took(r["take"])] if kind == "offered" else []), num(r["offered"])]
             for r in sorted(rows, key=lambda r: (TIER_ORDER.index(T[r["item"]]), -r["extra"]))]
     return [f"## {heading}", "", intro, "",
@@ -447,20 +535,33 @@ def inside_section(D: Data, name: str) -> list[str]:
 
 
 def inside_images(D: Data, out: Path) -> None:
-    for name, (kind, _, what) in INSIDE.items():
-        def chip(r, kind=kind):
-            return r["item"], f"{plus(r['extra'])} ±{2 * r['se']:.2f}" + (f" · {took(r['take'])}" if kind == "offered" else "")
-        notes = ["Extra Heart kills per 100 runs that took the bonus" + (", then how often the AI took the card." if kind == "offered" else "."),
-                 f"0 = an average {'relic' if name in RELIC_BONUSES else 'card'} from this bonus. Tier C is close to average.",
-                 tierdraw.CREDIT]
-        tierdraw.draw(str(out / inside_image(name)), f"Neow, {name}: {what}", "A20 Ironclad.",
-                      tierdraw.tiers(D.inside(kind, name), chip), notes, chip_w=206)
+    for boss in (None, *BOSSES[1]):
+        for name, (kind, _, what) in INSIDE.items():
+            def chip(r, kind=kind):
+                return r["item"], f"{plus(r['extra'])} ±{2 * r['se']:.2f}" + (f" · {took(r['take'])}" if kind == "offered" else "")
+            noun = "relic" if name in RELIC_BONUSES else "card"
+            notes = ["Extra Heart kills per 100 runs that took the bonus" + (", then how often the AI took the card." if kind == "offered" else "."),
+                     f"0 = an average {noun} from this bonus. Tier C is close to average.", tierdraw.CREDIT]
+            tierdraw.draw(str(out / inside_image(name, boss)), f"Neow, {name}: {what}",
+                          f"Act 1 boss: {boss}. A20 Ironclad." if boss else "A20 Ironclad.",
+                          tierdraw.tiers(D.inside(kind, name, boss), chip), notes, chip_w=206)
+
+
+def boss_images(D: Data, out: Path) -> None:
+    short = lambda n: SHORT.get(n, n)
+    for boss in BOSSES[1]:
+        for g, (label, rows, _) in boss_lists(D, boss).items():
+            chip = lambda r: (short(r["item"]), f"{plus(r['extra'])} ±{2 * r['se']:.2f} · {took(r['take'])}")
+            tierdraw.draw(str(out / f"neow-{g}-{slug(boss)}.jpg"), f"Neow vs {boss}: {label.lower()}",
+                          "Compared within the same place on the screen. A20 Ironclad.", tierdraw.tiers(rows, chip),
+                          ["Number = extra Heart kills per 100 runs offered it, then how often the AI took it.",
+                           "Compare only within one image. Tiers are relative to this list.", tierdraw.CREDIT], chip_w=206)
 
 
 def page(D: Data, L: dict, name: str) -> str:
     what = "Drawback: " + name if name in DRAWBACKS else title(name)
     lines = [f"# Neow: {what}", "", HEAD, ""]
-    lines += lead(D, L, name) + inside_section(D, name) + given_up(D, name) + drawback_section(D, name) + others_section(D, name) + card_section(D, name) + boss_section(D, name)
+    lines += lead(D, L, name) + by_boss_section(D, name) + inside_section(D, name) + given_up(D, name) + drawback_section(D, name) + others_section(D, name) + card_section(D, name) + boss_section(D, name)
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -491,6 +592,9 @@ def index_page(D: Data, L: dict) -> str:
              "includes zero.", "",
              f"**Where the AI's pick comes from:** bonus with a drawback {100 * share[2]:.0f}%, small gift {100 * share[1]:.0f}%, "
              f"card option {100 * share[0]:.0f}%, boss swap {100 * share[3]:.0f}%.", "",
+             "## By Act 1 boss", "",
+             "You can see the boss while you choose, so each has its own page of tier lists:", "",
+             *[f"- [{b}]({boss_file(b)}.md)" for b in BOSSES[1]], "",
              "## What to take, and what you want to get", "",
              "These pages also have a tier list for what happens after you take the bonus:", "",
              *[f"- {link(n)}: {what}" for n, (_, _, what) in INSIDE.items()], ""]
@@ -522,13 +626,15 @@ def main() -> None:
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     pages = {"README": index_page(D, L), file_of(SWAP): swap_page(D),
-             **{file_of(n): page(D, L, n) for n in [*GROUP_OF, *DRAWBACKS]}}
-    assert len(pages) == len(GROUP_OF) + len(DRAWBACKS) + 2, "two options share a file name"
+             **{file_of(n): page(D, L, n) for n in [*GROUP_OF, *DRAWBACKS]},
+             **{boss_file(b): boss_guide(D, L, b) for b in BOSSES[1]}}
+    assert len(pages) == len(GROUP_OF) + len(DRAWBACKS) + 2 + len(BOSSES[1]), "two options share a file name"
     for name, text in pages.items():
         (out / f"{name}.md").write_text(text, encoding="utf-8", newline="\n")
     images(D, L, Path(a.images))
     inside_images(D, Path(a.images))
-    print(f"{len(pages) - 1} Neow guides + index, {len(L) + len(INSIDE)} images from {D.parts} parts, {num(D.games)} games -> {out}")
+    boss_images(D, Path(a.images))
+    print(f"{len(pages) - 1} Neow pages + index, {len(list(Path(a.images).glob('neow-*.jpg')))} images from {D.parts} parts, {num(D.games)} games -> {out}")
 
 
 if __name__ == "__main__":

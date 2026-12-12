@@ -15,6 +15,23 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/a-random-rare-card-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | -0.22 ±0.10 | 4% | 278k |  |
+| [Hexaghost](boss-hexaghost.md) | -0.24 ±0.11 | 5% | 278k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.20 ±0.10 | 7% | 278k |  |
+
+</details>
+
 ## Best and worst cards to get
 
 What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this card, against runs that got something else from this bonus.
@@ -27,28 +44,28 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Tier | Wins per 100 | n |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | A | +4.40 ±1.05 | 2,822 |
-| [Offering](../cards/offering.md) | A | +4.06 ±1.06 | 2,798 |
-| [Fiend Fire](../cards/fiend-fire.md) | A | +3.76 ±1.08 | 2,692 |
-| [Reaper](../cards/reaper.md) | A | +3.37 ±1.06 | 2,798 |
-| [Bludgeon](../cards/bludgeon.md) | A | +2.28 ±1.06 | 2,788 |
-| [Immolate](../cards/immolate.md) | B | +2.19 ±1.08 | 2,682 |
-| [Impervious](../cards/impervious.md) | B | +1.96 ±1.07 | 2,734 |
-| [Corruption](../cards/corruption.md) | C | (+1.04 ±1.07) | 2,755 |
-| [Demon Form](../cards/demon-form.md) | C | (+0.11 ±1.06) | 2,779 |
-| [Juggernaut](../cards/juggernaut.md) | D | -1.49 ±1.08 | 2,708 |
-| [Brutality](../cards/brutality.md) | D | -2.16 ±1.07 | 2,727 |
-| [Barricade](../cards/barricade.md) | D | -3.31 ±1.10 | 2,605 |
-| [Berserk](../cards/berserk.md) | F | -3.58 ±1.08 | 2,707 |
-| [Exhume](../cards/exhume.md) | F | -3.87 ±1.08 | 2,703 |
-| [Double Tap](../cards/double-tap.md) | F | -4.22 ±1.08 | 2,706 |
-| [Limit Break](../cards/limit-break.md) | F | -5.10 ±1.08 | 2,710 |
+| Card | Tier | Wins per 100 | vs The Guardian | vs Hexaghost | vs Slime Boss | n |
+|---|---:|---:|---:|---:|---:|---:|
+| [Feed](../cards/feed.md) | A | +4.39 ±1.05 | +3.9 ±2.0 | +5.0 ±2.1 | +4.2 ±1.5 | 2,822 |
+| [Offering](../cards/offering.md) | A | +4.03 ±1.06 | +3.1 ±2.1 | +5.6 ±2.1 | +3.5 ±1.5 | 2,798 |
+| [Fiend Fire](../cards/fiend-fire.md) | A | +3.77 ±1.08 | +3.2 ±2.2 | +4.1 ±2.1 | +3.8 ±1.5 | 2,692 |
+| [Reaper](../cards/reaper.md) | A | +3.36 ±1.06 | +3.2 ±2.1 | +4.2 ±2.1 | +2.9 ±1.5 | 2,798 |
+| [Bludgeon](../cards/bludgeon.md) | A | +2.30 ±1.06 | +2.6 ±2.1 | (+1.8 ±2.0) | +2.5 ±1.5 | 2,788 |
+| [Immolate](../cards/immolate.md) | B | +2.19 ±1.08 | (+2.0 ±2.1) | (+1.6 ±2.1) | +2.7 ±1.6 | 2,682 |
+| [Impervious](../cards/impervious.md) | B | +1.97 ±1.07 | (+0.5 ±2.2) | +3.1 ±2.1 | +2.0 ±1.5 | 2,734 |
+| [Corruption](../cards/corruption.md) | C | (+1.05 ±1.07) | (+0.6 ±2.1) | (+1.1 ±2.1) | (+1.2 ±1.5) | 2,755 |
+| [Demon Form](../cards/demon-form.md) | C | (+0.10 ±1.06) | (-0.8 ±2.1) | (+0.4 ±2.1) | (+0.4 ±1.5) | 2,779 |
+| [Juggernaut](../cards/juggernaut.md) | D | -1.47 ±1.08 | (-1.1 ±2.2) | (-1.2 ±2.1) | -1.8 ±1.5 | 2,708 |
+| [Brutality](../cards/brutality.md) | D | -2.14 ±1.07 | -3.5 ±2.1 | -2.6 ±2.0 | (-1.0 ±1.6) | 2,727 |
+| [Barricade](../cards/barricade.md) | D | -3.30 ±1.10 | (-1.5 ±2.2) | -3.6 ±2.1 | -4.0 ±1.6 | 2,605 |
+| [Berserk](../cards/berserk.md) | F | -3.57 ±1.08 | -3.2 ±2.1 | -4.4 ±2.1 | -3.2 ±1.6 | 2,707 |
+| [Exhume](../cards/exhume.md) | F | -3.91 ±1.07 | -2.7 ±2.1 | -6.2 ±2.2 | -3.2 ±1.5 | 2,703 |
+| [Double Tap](../cards/double-tap.md) | F | -4.22 ±1.08 | -3.9 ±2.1 | -3.8 ±2.1 | -4.6 ±1.5 | 2,706 |
+| [Limit Break](../cards/limit-break.md) | F | -5.10 ±1.07 | -2.9 ±2.1 | -5.5 ±2.1 | -6.0 ±1.5 | 2,710 |
 
 </details>
 
-0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
+The "vs" columns use only runs with that Act 1 boss on the map, so they are about 1.7 times less certain ([tier lists by boss](README.md#by-act-1-boss)). 0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
 
 ## With what else is on the screen
 

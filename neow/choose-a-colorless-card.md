@@ -15,44 +15,61 @@
 
 </details>
 
+## By Act 1 boss
+
+You can see the boss while you choose. **Differs: yes** means this boss changes the number by more than luck would usually explain.
+
+![By Act 1 boss](charts/choose-a-colorless-card-by-boss-on-the-map.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss on the map | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [The Guardian](boss-the-guardian.md) | (-0.09 ±0.10) | 37% | 278k |  |
+| [Hexaghost](boss-hexaghost.md) | (-0.02 ±0.11) | 41% | 277k |  |
+| [Slime Boss](boss-slime-boss.md) | -0.10 ±0.10 | 37% | 278k |  |
+
+</details>
+
 ## Which card to take
 
 The cards on the screen are random. Wins per 100 = extra Heart kills per 100 runs shown this card, among runs that took this bonus.
 
 - **Best:** Discovery, Dramatic Entrance, Panic Button, Flash of Steel, Dark Shackles.
-- **Worst:** Jack of All Trades, Forethought, Purity, Enlightenment, Deep Breath.
+- **Worst:** Jack of All Trades, Purity, Forethought, Enlightenment, Deep Breath.
 
 ![Which card to take](../images/neow-sub-choose-a-colorless-card.jpg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Tier | Wins per 100 | Taken when shown | n |
-|---|---:|---:|---:|---:|
-| Discovery | S | +1.99 ±0.43 | 100% | 15k |
-| Dramatic Entrance | S | +1.85 ±0.22 | 94% | 73k |
-| Panic Button | A | +1.25 ±0.50 | 86% | 11k |
-| Flash of Steel | A | +1.22 ±0.30 | 83% | 33k |
-| Dark Shackles | A | +1.09 ±0.25 | 74% | 48k |
-| Swift Strike | B | +0.44 ±0.26 | 63% | 45k |
-| Bandage Up | B | +0.40 ±0.29 | 68% | 34k |
-| Finesse | C | (+0.16 ±0.22) | 45% | 71k |
-| Blind | C | (+0.07 ±0.24) | 38% | 53k |
-| Good Instincts | C | (+0.04 ±0.26) | 31% | 47k |
-| Trip | C | (-0.13 ±0.24) | 28% | 53k |
-| Mind Blast | D | -0.45 ±0.32 | never | 28k |
-| Madness | D | -0.55 ±0.22 | never | 72k |
-| Impatience | D | -0.61 ±0.25 | never | 49k |
-| Panacea | D | -0.65 ±0.22 | never | 70k |
-| Deep Breath | D | -0.67 ±0.22 | never | 68k |
-| Enlightenment | D | -0.68 ±0.34 | never | 25k |
-| Purity | D | -0.77 ±0.22 | 12% | 74k |
-| Forethought | D | -0.77 ±0.24 | never | 56k |
-| Jack of All Trades | D | -0.97 ±0.29 | under 1% | 36k |
+| Card | Tier | Wins per 100 | vs The Guardian | vs Hexaghost | vs Slime Boss | Taken when shown | n |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Discovery | S | +2.03 ±0.43 | +1.8 ±0.7 | +2.3 ±0.7 | +1.9 ±0.8 | 100% | 15k |
+| Dramatic Entrance | S | +1.85 ±0.22 | +1.9 ±0.4 | +1.8 ±0.4 | +1.9 ±0.4 | 94% | 73k |
+| Panic Button | A | +1.22 ±0.49 | +1.1 ±0.8 | +0.9 ±0.9 | +1.8 ±0.9 | 86% | 11k |
+| Flash of Steel | A | +1.20 ±0.30 | +1.0 ±0.5 | +1.1 ±0.5 | +1.4 ±0.5 | 83% | 33k |
+| Dark Shackles | A | +1.06 ±0.25 | +0.8 ±0.4 | +1.2 ±0.5 | +1.1 ±0.4 | 74% | 48k |
+| Swift Strike | B | +0.44 ±0.26 | (+0.2 ±0.4) | +1.0 ±0.5 | (+0.1 ±0.4) | 63% | 45k |
+| Bandage Up | B | +0.39 ±0.29 | (0.0 ±0.5) | (+0.4 ±0.5) | +0.7 ±0.5 | 68% | 34k |
+| Finesse | C | (+0.15 ±0.22) | (+0.3 ±0.4) | (+0.1 ±0.4) | (0.0 ±0.4) | 45% | 71k |
+| Blind | C | (+0.07 ±0.24) | (+0.3 ±0.4) | (0.0 ±0.4) | (0.0 ±0.4) | 38% | 53k |
+| Good Instincts | C | (+0.05 ±0.26) | (-0.1 ±0.4) | (+0.2 ±0.5) | (+0.1 ±0.5) | 31% | 47k |
+| Trip | C | (-0.10 ±0.25) | (0.0 ±0.4) | (-0.1 ±0.4) | (-0.1 ±0.4) | 28% | 53k |
+| Mind Blast | D | -0.40 ±0.32 | -0.6 ±0.6 | (-0.2 ±0.5) | (-0.5 ±0.6) | never | 28k |
+| Madness | D | -0.55 ±0.22 | (-0.3 ±0.4) | -0.7 ±0.4 | -0.6 ±0.4 | never | 72k |
+| Impatience | D | -0.59 ±0.25 | -0.7 ±0.4 | -0.6 ±0.4 | (-0.4 ±0.4) | never | 49k |
+| Panacea | D | -0.63 ±0.22 | -0.5 ±0.4 | -0.9 ±0.4 | -0.5 ±0.4 | never | 70k |
+| Deep Breath | D | -0.65 ±0.22 | (-0.3 ±0.4) | -0.8 ±0.4 | -0.8 ±0.4 | never | 68k |
+| Enlightenment | D | -0.67 ±0.34 | -1.2 ±0.6 | -0.8 ±0.6 | (0.0 ±0.6) | never | 25k |
+| Forethought | D | -0.75 ±0.24 | -0.9 ±0.4 | -0.7 ±0.4 | -0.6 ±0.4 | never | 56k |
+| Purity | D | -0.79 ±0.22 | -0.6 ±0.4 | -0.8 ±0.4 | -1.0 ±0.4 | 12% | 74k |
+| Jack of All Trades | F | -1.02 ±0.29 | -0.9 ±0.5 | -0.8 ±0.5 | -1.4 ±0.5 | under 1% | 36k |
 
 </details>
 
-0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
+The "vs" columns use only runs with that Act 1 boss on the map, so they are about 1.7 times less certain ([tier lists by boss](README.md#by-act-1-boss)). 0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
 
 ## With what else is on the screen
 
