@@ -163,31 +163,33 @@ Cards offered after a fight.
 
 </details>
 
-## Shop relics
+## Shop-only relics
 
-![Shop relics, all acts](images/shop-relics-all.jpg)
+The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to rate.
 
-<details><summary>Shop relics: Act 1</summary>
+![Shop-only relics, all acts](images/shop-relics-all.jpg)
 
-![Shop relics, act 1](images/shop-relics-act1.jpg)
+<details><summary>Shop-only relics: Act 1</summary>
 
-</details>
-
-<details><summary>Shop relics: Act 2</summary>
-
-![Shop relics, act 2](images/shop-relics-act2.jpg)
+![Shop-only relics, act 1](images/shop-relics-act1.jpg)
 
 </details>
 
-<details><summary>Shop relics: Act 3</summary>
+<details><summary>Shop-only relics: Act 2</summary>
 
-![Shop relics, act 3](images/shop-relics-act3.jpg)
+![Shop-only relics, act 2](images/shop-relics-act2.jpg)
 
 </details>
 
-<details><summary>Shop relics: Act 4</summary>
+<details><summary>Shop-only relics: Act 3</summary>
 
-![Shop relics, act 4](images/shop-relics-act4.jpg)
+![Shop-only relics, act 3](images/shop-relics-act3.jpg)
+
+</details>
+
+<details><summary>Shop-only relics: Act 4</summary>
+
+![Shop-only relics, act 4](images/shop-relics-act4.jpg)
 
 </details>
 
