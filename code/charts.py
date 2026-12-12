@@ -659,9 +659,18 @@ def main() -> None:
         write(site / f"{name}.html", to_html(page, href, text.split("\n")[0].lstrip("# ")))
     if not a.out:
         write(site / ".nojekyll", "")
-        start = ["# A20 Ironclad guides", "", "- [Card guides](cards/README.html)", "- [Relic guides](relics/README.html)",
-                 *(["- [Neow guides](neow/README.html)"] if (repo / "neow").is_dir() else []),
-                 f"- [Tier lists and method]({REPO}README.md)"]
+        neow = (["- **[Neow guides](neow/README.html)**: what to take at the start of the run, and how that changes with the Act 1 boss."]
+                if (repo / "neow").is_dir() else [])
+        start = ["# Slay the Spire: A20 Ironclad guides", "",
+                 "For **Ascension 20 Ironclad, through the Heart**, counted from 5,000,000 games published by "
+                 "[StS-Apotheosis](https://sts-apotheosis.github.io/).", "",
+                 "**These are an AI's results, not a human's.** The AI wins 93.7% of these runs, so \"good\" here means good "
+                 "for how it plays.", "",
+                 f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
+                 "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
+                 "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
+                 *neow, "",
+                 f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))
     print(f"{len(pages)} pages -> {md_root} and {site}")
 
