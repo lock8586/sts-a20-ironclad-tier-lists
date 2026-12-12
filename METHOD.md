@@ -60,8 +60,8 @@ empty slot, and
 
 `adds = (offered X - empty slot) / share of offers that were bought`
 
-A relic is **Situational** if the top of that fraction is more than 2 standard errors above 0; otherwise it is **Rarely
-bought**. The number is what buying adds **in the cases where the AI chose to buy**, not what it would add if you always
+A relic is **Situational** if the top of that fraction is more than 2 standard errors above 0; otherwise it goes in
+**Skip**: the AI almost never buys it. That is the AI's judgment, not a measured win rate. The number is what buying adds **in the cases where the AI chose to buy**, not what it would add if you always
 bought it. It also assumes that seeing a relic without buying it changes nothing.
 
 ## Other questions, same idea

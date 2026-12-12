@@ -2,7 +2,7 @@
 
 S to F: extra Heart wins per 100 runs OFFERED the relic, as in the other lists. A relic bought under 10% of the time is not
 given a tier. It is "Situational" if one purchase clearly adds wins: (offered X - empty slot) / buy rate, counting only
-shops where the run could afford it. The relics the AI never buys stand in for the empty slot. Otherwise: "Rarely bought".
+shops where the run could afford it. The relics the AI never buys stand in for the empty slot. Otherwise: "Skip".
 
     python shop_relics.py --index index --db work/offers.duckdb --out images
 """
@@ -74,11 +74,11 @@ for act in range(5):
     if situ:
         drawn.append(("Situ-\national", [(x["item"], f"{bought(x)}  ·  {adds[x['item']]:+.1f} if bought", False) for x in situ]))
     if rest:
-        drawn.append(("Rarely\nbought", [(x["item"], bought(x), True) for x in rest]))
+        drawn.append(("Skip", [(x["item"], bought(x), True) for x in rest]))
     tag, lab = (f"act{act}", f"Act {act}") if act else ("all", "All acts")
     draw(f"{a.out}/shop-only-relics-{tag}.jpg", f"Shop-only relics tier list: {lab}",
          "Extra Heart wins per 100 runs that were OFFERED it (0 = an average offer).", drawn,
          ["Situational: bought under 10% of the time, but clearly adds wins when the AI does buy it (\"if bought\": compared with an empty shop slot).",
-          "Rarely bought: the AI buys these under 10% of the time and there is not enough to rate them.",
+          "Skip: the AI buys these under 10% of the time. That is its judgment, not a measured win rate.",
           f"Tiers are relative within this list. {unclear_note(a.grey)}", CREDIT], chip_w=196)
     print(f"{tag}: situational {[(n, round(float(v), 2)) for n, v in adds.items()]} | empty slot {never} {base:+.3f}")
