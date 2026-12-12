@@ -24,6 +24,11 @@ and which events give it or take it.
 
 How to value each potion.
 
+## [Neow Guides](neow/README.md)
+
+One page per Neow bonus and drawback with its tier, how it depends on the drawback and the other options on screen, and how
+it does against each boss.
+
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.

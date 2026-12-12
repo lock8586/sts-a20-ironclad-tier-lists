@@ -30,7 +30,7 @@ experiment, and it needs no model, only counting.
 - **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
   and per-act lists are noisier than all-acts lists.
 - **Shop relics bought less than 10% of the time get no tier.**
-- Each list only compares items within its own source. Event and Neow items are not covered.
+- Each list only compares items within its own source. Event items are not covered; [Neow's options](#neow) have their own lists.
 
 ## Card rewards
 
@@ -262,3 +262,17 @@ cards taken at least 40% of the time, and only pairs that are clearly non-zero a
 games. The matching is coarser than above (act and room only), so treat these as leads.
 
 ![Card pairs](../images/pairs-card-card.jpg)
+
+## Neow
+
+The starting bonus. Each image has its own baseline. [One page per bonus](../neow/README.md).
+
+![Neow: card options](../images/neow-card.jpg)
+
+![Neow: small gifts](../images/neow-small.jpg)
+
+![Neow: bonuses with a drawback](../images/neow-trade.jpg)
+
+![Neow: drawbacks](../images/neow-drawback.jpg)
+
+![Neow: every bonus and drawback pair](../images/neow-pair.jpg)

@@ -1,0 +1,78 @@
+# Neow: Remove two cards
+
+[All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** among bonuses with a drawback, ranked 3 of 7. Being offered it makes no measurable difference. The AI takes it 60% of the time.
+
+| Wins per 100 | Taken | n offered |
+|---|---:|---:|
+| (+0.00 ±0.07) | 60% | 595k |
+
+## By drawback
+
+First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
+
+| Drawback | Against same drawback | Against all | Taken | n offered |
+|---|---:|---:|---:|---:|
+| [Lose 10% max HP](drawback-lose-10-percent-max-hp.md) | (-0.06 ±0.11) | +0.29 ±0.11 | 71% | 208k |
+| [Take 30% damage](drawback-take-30-percent-damage.md) | -0.26 ±0.12 | (-0.10 ±0.12) | 57% | 178k |
+| [Lose all gold](drawback-lose-all-gold.md) | +0.30 ±0.12 | (-0.03 ±0.11) | 52% | 208k |
+
+It is never paired with: a curse.
+
+## With what else is on the screen
+
+The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+
+### Card options
+
+| Also offered | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [Transform a card](transform-a-card.md) | (-0.14 ±0.16) | never | 99k |  |
+| [Remove a card](remove-a-card.md) | (-0.08 ±0.17) | 72% | 99k |  |
+| [Upgrade a card](upgrade-a-card.md) | +0.18 ±0.17 | 77% | 99k |  |
+| [Choose a card](choose-a-card.md) | (+0.11 ±0.17) | 74% | 99k |  |
+| [Choose a colorless card](choose-a-colorless-card.md) | (-0.15 ±0.17) | 62% | 99k |  |
+| [A random rare card](a-random-rare-card.md) | (+0.10 ±0.17) | 75% | 99k |  |
+
+### Small gifts
+
+| Also offered | Wins per 100 | Taken | n offered | Differs |
+|---|---:|---:|---:|---:|
+| [100 gold](100-gold.md) | (-0.12 ±0.15) | 32% | 120k |  |
+| [A random common relic](a-random-common-relic.md) | -0.18 ±0.15 | 38% | 119k |  |
+| [Max HP +10%](max-hp-plus-10-percent.md) | (+0.02 ±0.15) | 75% | 119k |  |
+| [Three potions](three-potions.md) | +0.19 ±0.15 | 76% | 119k |  |
+| [Neow's Lament](neow-s-lament.md) | (+0.11 ±0.16) | 78% | 119k |  |
+
+## Cards that change after taking it
+
+What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+
+**Worth more**
+
+| Card | Value after taking it | Expected | Difference | Value in other runs | n |
+|---|---:|---:|---:|---:|---:|
+| [Battle Trance](../cards/battle-trance.md) | +1.03 ±0.08 | +0.79 | +0.23 ±0.08 | +0.80 ±0.02 | 266k |
+| [Second Wind](../cards/second-wind.md) | +0.66 ±0.07 | +0.50 | +0.16 ±0.08 | +0.53 ±0.02 | 264k |
+
+**Worth less**
+
+No card passes the bar.
+
+## Against the bosses
+
+Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+| Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
+|---|---:|---:|---:|
+| Act 1: The Guardian | +1.1 ±0.1 | (+0.02 ±0.04) | 197k |
+| Act 1: Hexaghost | +0.8 ±0.1 | (-0.02 ±0.06) | 196k |
+| Act 1: Slime Boss | -0.1 ±0.1 | -0.10 ±0.04 | 197k |
+| Act 2: The Champ | +0.5 ±0.1 | (-0.02 ±0.04) | 192k |
+| Act 2: The Collector | +0.9 ±0.1 | +0.07 ±0.05 | 193k |
+| Act 2: Bronze Automaton | +0.7 ±0.1 | (+0.02 ±0.05) | 192k |
+| Act 3: Awakened One | +1.0 ±0.1 | (+0.02 ±0.02) | 379k |
+| Act 3: Time Eater | +0.6 ±0.1 | +0.03 ±0.02 | 380k |
+| Act 3: Donu and Deca | +0.8 ±0.1 | (+0.00 ±0.01) | 379k |
+| Act 4: The Heart | +1.1 ±0.1 | (+0.03 ±0.03) | 565k |

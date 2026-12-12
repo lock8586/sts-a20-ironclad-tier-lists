@@ -15,6 +15,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
+| `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -100,6 +101,19 @@ python code/charts.py . --pages-url https://lock8586.github.io/sts-a20-ironclad-
 ```
 
 Run from the top of this repo. Standard library only, a few seconds. It rewrites the guide pages and rebuilds `docs/`.
+
+## 7. Neow guides
+
+Needs the raw parts as well as `index` (step 2) and `work/offers` (step 3). `neow_extract.py options` runs in sts-trace's
+environment (the one `index_part.py` uses):
+
+```
+python neow_extract.py options --data data --out work/neow
+python neow_extract.py sums --options work/neow --index index --offers work/offers --out work/neow_sums.pkl
+python neow_guides.py --sums work/neow_sums.pkl --cards ../cards --out ../neow --images ../images
+```
+
+About 10 minutes for all 500 parts.
 
 ## Differences from the images in this repo
 

@@ -107,6 +107,22 @@ more ways. Boss relics, elite and chest relics and shop relics are separate list
 - **Events:** plain counts of relics that appeared after an event floor, or were last held on it.
 - **Starting and event relics** are never offered at random, so they are not rated.
 
+## Neow guides
+
+The pages in [neow/](neow/README.md) use the same comparison. Every Neow screen has four options, one from each of four
+groups (card option, small gift, bonus with a drawback, boss relic swap), and the first three are drawn at random. The data
+set records only the option taken, so the others were rebuilt by replaying the first two decisions of all 5,000,000 games
+from their seeds; the replayed choice matches the recorded one in every game.
+
+- **Offered X vs another option in the same group.** No matching is needed: every run sees the screen in the same state.
+  Bonuses with a drawback are compared within the same drawback, drawbacks within the same bonus.
+- **Balance:** the first fight of a run, which no choice can affect, is split the same way whatever was on screen.
+- **Other options:** the groups are drawn separately, so the value of X can be measured among screens that also showed Y.
+- **Cards:** the value of a later card reward among runs that took the bonus, against runs that took something else (same
+  bar as the card synergies). Which bonus a run takes is the AI's choice.
+- **Bosses:** HP lost and deaths per fight, offered X against another option, whether or not it was taken.
+- **The boss relic swap** is on every screen and the AI never took it, so it has no rating.
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within
