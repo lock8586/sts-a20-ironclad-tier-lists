@@ -40,6 +40,8 @@ These pages also have a tier list for what happens after you take the bonus:
 - [A random rare relic](a-random-rare-relic.md): the relic you get
 
 ## Every bonus and drawback pair
+![Every bonus and drawback pair](charts/README-every-bonus-and-drawback-pair.svg)
+
 
 Against all other trade options.
 

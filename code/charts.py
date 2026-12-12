@@ -322,7 +322,8 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
                 if v:
                     tip = f"{plain(r[0])}: {v[0].full} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
                     points = out.setdefault(section, ([], "buys" if take == "Bought" else "takes"))[0]
-                    points.append((plain(r[0]), float(share.rstrip("%")), v[0], v[1], tip, href(m[1]) if m else ""))
+                    points.append((plain(r[0]), {"never": 0, "under 1%": .5}.get(share, None) if "%" not in share or "<" in share
+                                   or share.startswith("under") else float(share.rstrip("%")), v[0], v[1], tip, href(m[1]) if m else ""))
     return out
 
 
@@ -482,7 +483,8 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     heading = section = ""
     is_index = page.startswith("# Card guides") or page.startswith("# Relic guides")
     domains = index_domains(page) if is_index else {}
-    spread = index_points(page, (lambda t: "") if static else href) if is_index else {}
+    is_neow = page.startswith("# Neow guides")  # its tier lists are pictures already; it only gets the scatter
+    spread = index_points(page, (lambda t: "") if static else href) if is_index or is_neow else {}
     pictured = False  # a tier-list image already draws this section's table
     used: set[str] = set()
     for kind, lines in blocks(page):
