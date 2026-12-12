@@ -5,9 +5,20 @@
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
 
-**Jump to:** [Card rewards](#card-rewards) · [Elite and chest relics](#elite-and-chest-relics) · [Boss relics](#boss-relics) · [Shop cards](#shop-cards) · [Shop potions](#shop-potions) · [Shop-only relics](#shop-only-relics) · [Colorless cards](#colorless-cards) · [How many copies of a card?](#how-many-copies-of-a-card) · [Card pairs](#card-pairs) · [Neow](#neow)
+## Contents
 
-**Before arguing with a placement:** [how to read these lists](#read-this-before-arguing-with-a-placement).
+- [Card rewards](#card-rewards)
+- [Elite and chest relics](#elite-and-chest-relics)
+- [Boss relics](#boss-relics)
+- [Shop cards](#shop-cards)
+- [Shop potions](#shop-potions)
+- [Shop-only relics](#shop-only-relics)
+- [Colorless cards](#colorless-cards)
+- [How many copies of a card?](#how-many-copies-of-a-card)
+- [Card pairs](#card-pairs)
+- [Neow](#neow)
+- [How to read these lists](#read-this-before-arguing-with-a-placement)
+- [How the numbers are made](#how-the-numbers-are-made)
 
 ## Card rewards
 
