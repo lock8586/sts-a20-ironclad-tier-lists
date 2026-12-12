@@ -4,7 +4,7 @@ import os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-COL = {"S": "#ff7f7f", "A": "#ffbf7f", "B": "#ffdf7f", "C": "#ffff7f", "D": "#bfff7f", "F": "#7fbfff", "BAD": "#b9a2ff",
+COL = {"S": "#ff7f7f", "A": "#ffbf7f", "B": "#ffdf7f", "C": "#ffff7f", "D": "#bfff7f", "F": "#7fbfff", "BAD": "#b9a2ff", "Situ-\national": "#b9a2ff", "Rarely\nbought": "#cccccc",
        "3+": "#ff7f7f", "2": "#ffbf7f", "1": "#ffdf7f", "0": "#7fbfff", "?": "#cccccc"}
 CREDIT = "A20 Ironclad played by the Apotheosis AI, 5M games. Data: StS-Apotheosis (CC BY 4.0)."
 CUTS = [("S", 1.5), ("A", .7), ("B", .15), ("C", -.4), ("D", -1.1), ("F", -1e9)]  # in standard deviations of the list
@@ -55,7 +55,7 @@ def draw(path, title, subtitle, rows, notes, chip_w=176):
     y = top
     for (label, items), h in zip(rows, heights):
         d.rectangle([0, y, TW - 1, y + h - 1], fill=COL.get(label, "#cccccc"))
-        d.text((TW / 2, y + h / 2), label, font=F(30 if label == "BAD" else 38, True), fill="#111111", anchor="mm")
+        d.text((TW / 2, y + h / 2), label, font=F(38 if len(label) < 3 else 24, True), fill="#111111", anchor="mm", align="center")
         d.rectangle([TW, y, W, y + h - 1], fill="#222126")
         for k, (text, num, faded) in enumerate(items):
             x, cy = TW + G + (k % per) * (chip_w + G), y + G + (k // per) * (CH + G)

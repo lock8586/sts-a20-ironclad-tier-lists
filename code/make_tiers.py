@@ -19,7 +19,6 @@ LISTS = [("cards", "Card rewards", "reward", "card", (0, 1, 2, 3, 4)),
          ("boss-relics", "Boss relics", "boss", "relic", (0, 1, 2)),  # (no relic choice after the last boss)
          ("relic-drops", "Elite and chest relics", "drop", "relic", (0, 1, 2, 3, 4)),
          ("shop-cards", "Shop cards", "shop", "card", (0, 1, 2, 3, 4)),
-         ("shop-only-relics", "Shop-only relics", "shop", "relic", (0, 1, 2, 3, 4)),
          ("shop-potions", "Shop potions", "shop", "potion", (0, 1, 2, 3, 4))]
 
 
@@ -32,18 +31,12 @@ def offer_list(con, a, name, title, source, kind, act, only=None):
     items = [{"item": r[0], "extra": r[1], "take": r[2], "se": r[4]} for r in rows if only is None or r[0] in only]
     if len(items) < 3:
         return
-    rare = []
-    if source == "shop" and kind == "relic":  # relics do not repeat: a rarely bought one's number is mostly leftover bias
-        rare = sorted((x for x in items if x["take"] < .10), key=lambda x: x["item"])
-        items = [x for x in items if x["take"] >= .10]
     word = "bought" if source == "shop" else "taken"
     drawn = tiers(items, lambda x: (x["item"], f"{x['extra']:+.2f}  ·  {word} {100 * x['take']:.0f}%"), a.grey)
-    if rare:
-        drawn.append(("?", [(x["item"], f"bought {100 * x['take']:.0f}%", True) for x in rare]))
     tag, lab = label(act)
     extra = " (after Shield and Spear: only the Heart left)" if act == 4 and source != "shop" else ""
     draw(f"{a.out}/{name}-{tag}.jpg", f"{title} tier list: {lab}{extra}",
-         "Extra Heart wins per 100 runs that were OFFERED it (0 = an average offer)." + ("  ? = bought too rarely to rate." if rare else ""),
+         "Extra Heart wins per 100 runs that were OFFERED it (0 = an average offer).",
          drawn, [f"Tiers are relative within this list. {unclear_note(a.grey)} Rarely taken items bunch at the bottom.", CREDIT])
     print(f"{name}-{tag}: {len(items)} items")
 
@@ -79,11 +72,9 @@ if __name__ == "__main__":
     ap.add_argument("--grey", action="store_true", help="grey out unclear items in place instead of moving them to C")
     a = ap.parse_args()
     con = duckdb.connect(a.db, read_only=True)
-    # relics sold nowhere but in shops (Membership Card, Orrery, ...): the shop relic lists cover only these
-    shop_only = {r[0] for r in con.execute("SELECT DISTINCT item FROM relic_offers WHERE tier = 'shop'").fetchall()}
     for name, title, source, kind, acts in LISTS:
         for act in acts:
-            offer_list(con, a, name, title, source, kind, act, only=shop_only if name == "shop-only-relics" else None)
+            offer_list(con, a, name, title, source, kind, act)
     for act in range(5):
         offer_list(con, a, "colorless", "Colorless cards (shop)", "shop", "card", act, only=COLORLESS)
     if con.execute("SELECT count(*) FROM duckdb_tables() WHERE table_name = 'copy_offers'").fetchone()[0]:

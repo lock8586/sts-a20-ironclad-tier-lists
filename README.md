@@ -30,7 +30,7 @@ experiment, and it needs no model, only counting.
   does not tell you how bad taking one would be.
 - **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
   and per-act lists are noisier than all-acts lists.
-- **Shop relics bought less than 10% of the time are not rated** (the "?" row).
+- **Shop relics bought less than 10% of the time get no tier.**
 - Each list only compares items within its own source. Event and Neow items are not covered.
 
 ## Card rewards
@@ -165,7 +165,7 @@ Cards offered after a fight.
 
 ## Shop-only relics
 
-The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to rate.
+The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](METHOD.md#shop-only-relics-the-situational-row)); that is not the same as "always buy".
 
 ![Shop-only relics, all acts](images/shop-only-relics-all.jpg)
 
