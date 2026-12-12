@@ -20,7 +20,7 @@ from pathlib import Path
 W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
 TWIN = "**[Interactive version of this page]("
-OPEN = "Open a guide: "
+OPEN = "<sub>Open a guide: "
 # blue / red diverging pair on a neutral surface
 # blue / red diverging pair plus grey for noise, on a neutral surface
 CSS = """.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
@@ -261,7 +261,7 @@ def index_domains(page: str) -> dict[str, list[float]]:
     return out
 
 
-def tier_chart(table: list[str], domain: list[float], href) -> tuple[str, list[str]]:
+def tier_chart(table: list[str], domain: list[float], href, clickable: bool) -> tuple[str, list[str]]:
     """One tier of an index page -> (chart, [markdown links to its guides])."""
     head = [plain(h) for h in cells(table[0])]
     take = "Bought" if "Bought" in head else "Taken"
@@ -275,7 +275,7 @@ def tier_chart(table: list[str], domain: list[float], href) -> tuple[str, list[s
         if v:
             share = plain(r[head.index(take)])
             tip = f"{plain(r[0])}: {v[0].text} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
-            data.append((plain(r[0]), v[0], v[1], share, tip, href(m[1]) if m else "", False))
+            data.append((plain(r[0]), v[0], v[1], share, tip, href(m[1]) if m and clickable else "", False))
     return bars(head[0], data, take, domain), links
 
 
@@ -315,10 +315,10 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
             out.append(line)
             continue
         if is_index:
-            pic, links = tier_chart(lines, domains[section], href)
+            pic, links = tier_chart(lines, domains[section], href, not static)
             out += [pic if inline else f"![{section}, {heading}]({save(slugify(section + ' ' + heading), pic)})", ""]
             if static and links:  # a picture cannot be clicked
-                out += [OPEN + ", ".join(links), ""]
+                out += [OPEN + ", ".join(links) + "</sub>", ""]
         else:
             for suffix, pic in charts_for(cells(lines[0]), [cells(x) for x in lines[2:]]):
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]

@@ -15,9 +15,11 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier S
 
+Open a guide: [Runic Pyramid](runic-pyramid.md), [Pandora's Box](pandora-s-box.md)
+
 ![Boss relics, Tier S](charts/README-boss-relics-tier-s.svg)
 
-Open a guide: [Runic Pyramid](runic-pyramid.md), [Pandora's Box](pandora-s-box.md)
+<sub>Open a guide: [Runic Pyramid](runic-pyramid.md), [Pandora's Box](pandora-s-box.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -31,9 +33,11 @@ Open a guide: [Runic Pyramid](runic-pyramid.md), [Pandora's Box](pandora-s-box.m
 
 ### Tier A
 
+Open a guide: [Snecko Eye](snecko-eye.md), [Coffee Dripper](coffee-dripper.md), [Runic Cube](runic-cube.md)
+
 ![Boss relics, Tier A](charts/README-boss-relics-tier-a.svg)
 
-Open a guide: [Snecko Eye](snecko-eye.md), [Coffee Dripper](coffee-dripper.md), [Runic Cube](runic-cube.md)
+<sub>Open a guide: [Snecko Eye](snecko-eye.md), [Coffee Dripper](coffee-dripper.md), [Runic Cube](runic-cube.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -48,9 +52,11 @@ Open a guide: [Snecko Eye](snecko-eye.md), [Coffee Dripper](coffee-dripper.md), 
 
 ### Tier B
 
+Open a guide: [Astrolabe](astrolabe.md), [Fusion Hammer](fusion-hammer.md)
+
 ![Boss relics, Tier B](charts/README-boss-relics-tier-b.svg)
 
-Open a guide: [Astrolabe](astrolabe.md), [Fusion Hammer](fusion-hammer.md)
+<sub>Open a guide: [Astrolabe](astrolabe.md), [Fusion Hammer](fusion-hammer.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -64,9 +70,11 @@ Open a guide: [Astrolabe](astrolabe.md), [Fusion Hammer](fusion-hammer.md)
 
 ### Tier C
 
+Open a guide: [Cursed Key](cursed-key.md), [Mark of Pain](mark-of-pain.md), [Philosopher's Stone](philosopher-s-stone.md), [Slaver's Collar](slaver-s-collar.md)
+
 ![Boss relics, Tier C](charts/README-boss-relics-tier-c.svg)
 
-Open a guide: [Cursed Key](cursed-key.md), [Mark of Pain](mark-of-pain.md), [Philosopher's Stone](philosopher-s-stone.md), [Slaver's Collar](slaver-s-collar.md)
+<sub>Open a guide: [Cursed Key](cursed-key.md), [Mark of Pain](mark-of-pain.md), [Philosopher's Stone](philosopher-s-stone.md), [Slaver's Collar](slaver-s-collar.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -82,9 +90,11 @@ Open a guide: [Cursed Key](cursed-key.md), [Mark of Pain](mark-of-pain.md), [Phi
 
 ### Tier D
 
+Open a guide: [Velvet Choker](velvet-choker.md), [Calling Bell](calling-bell.md), [Empty Cage](empty-cage.md), [Sozu](sozu.md), [Busted Crown](busted-crown.md), [Tiny House](tiny-house.md), [Runic Dome](runic-dome.md), [Black Star](black-star.md), [Black Blood](black-blood.md), [Sacred Bark](sacred-bark.md), [Ectoplasm](ectoplasm.md)
+
 ![Boss relics, Tier D](charts/README-boss-relics-tier-d.svg)
 
-Open a guide: [Velvet Choker](velvet-choker.md), [Calling Bell](calling-bell.md), [Empty Cage](empty-cage.md), [Sozu](sozu.md), [Busted Crown](busted-crown.md), [Tiny House](tiny-house.md), [Runic Dome](runic-dome.md), [Black Star](black-star.md), [Black Blood](black-blood.md), [Sacred Bark](sacred-bark.md), [Ectoplasm](ectoplasm.md)
+<sub>Open a guide: [Velvet Choker](velvet-choker.md), [Calling Bell](calling-bell.md), [Empty Cage](empty-cage.md), [Sozu](sozu.md), [Busted Crown](busted-crown.md), [Tiny House](tiny-house.md), [Runic Dome](runic-dome.md), [Black Star](black-star.md), [Black Blood](black-blood.md), [Sacred Bark](sacred-bark.md), [Ectoplasm](ectoplasm.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -109,9 +119,11 @@ Open a guide: [Velvet Choker](velvet-choker.md), [Calling Bell](calling-bell.md)
 
 ### Tier S
 
+Open a guide: [Dead Branch](dead-branch.md), [Pocketwatch](pocketwatch.md), [Lizard Tail](lizard-tail.md), [Ice Cream](ice-cream.md), [Self-Forming Clay](self-forming-clay.md), [Centennial Puzzle](centennial-puzzle.md), [Toxic Egg](toxic-egg.md), [Nilry's Codex](nilry-s-codex.md), [Horn Cleat](horn-cleat.md)
+
 ![Elite and chest relics, Tier S](charts/README-elite-and-chest-relics-tier-s.svg)
 
-Open a guide: [Dead Branch](dead-branch.md), [Pocketwatch](pocketwatch.md), [Lizard Tail](lizard-tail.md), [Ice Cream](ice-cream.md), [Self-Forming Clay](self-forming-clay.md), [Centennial Puzzle](centennial-puzzle.md), [Toxic Egg](toxic-egg.md), [Nilry's Codex](nilry-s-codex.md), [Horn Cleat](horn-cleat.md)
+<sub>Open a guide: [Dead Branch](dead-branch.md), [Pocketwatch](pocketwatch.md), [Lizard Tail](lizard-tail.md), [Ice Cream](ice-cream.md), [Self-Forming Clay](self-forming-clay.md), [Centennial Puzzle](centennial-puzzle.md), [Toxic Egg](toxic-egg.md), [Nilry's Codex](nilry-s-codex.md), [Horn Cleat](horn-cleat.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -132,9 +144,11 @@ Open a guide: [Dead Branch](dead-branch.md), [Pocketwatch](pocketwatch.md), [Liz
 
 ### Tier A
 
+Open a guide: [Bag of Preparation](bag-of-preparation.md), [Gambling Chip](gambling-chip.md), [Incense Burner](incense-burner.md), [Tungsten Rod](tungsten-rod.md), [Charon's Ashes](charon-s-ashes.md), [Captain's Wheel](captain-s-wheel.md), [Thread and Needle](thread-and-needle.md), [Mummified Hand](mummified-hand.md), [Prayer Wheel](prayer-wheel.md), [Red Skull](red-skull.md), [Old Coin](old-coin.md), [Mercury Hourglass](mercury-hourglass.md), [Ink Bottle](ink-bottle.md), [Fossilized Helix](fossilized-helix.md)
+
 ![Elite and chest relics, Tier A](charts/README-elite-and-chest-relics-tier-a.svg)
 
-Open a guide: [Bag of Preparation](bag-of-preparation.md), [Gambling Chip](gambling-chip.md), [Incense Burner](incense-burner.md), [Tungsten Rod](tungsten-rod.md), [Charon's Ashes](charon-s-ashes.md), [Captain's Wheel](captain-s-wheel.md), [Thread and Needle](thread-and-needle.md), [Mummified Hand](mummified-hand.md), [Prayer Wheel](prayer-wheel.md), [Red Skull](red-skull.md), [Old Coin](old-coin.md), [Mercury Hourglass](mercury-hourglass.md), [Ink Bottle](ink-bottle.md), [Fossilized Helix](fossilized-helix.md)
+<sub>Open a guide: [Bag of Preparation](bag-of-preparation.md), [Gambling Chip](gambling-chip.md), [Incense Burner](incense-burner.md), [Tungsten Rod](tungsten-rod.md), [Charon's Ashes](charon-s-ashes.md), [Captain's Wheel](captain-s-wheel.md), [Thread and Needle](thread-and-needle.md), [Mummified Hand](mummified-hand.md), [Prayer Wheel](prayer-wheel.md), [Red Skull](red-skull.md), [Old Coin](old-coin.md), [Mercury Hourglass](mercury-hourglass.md), [Ink Bottle](ink-bottle.md), [Fossilized Helix](fossilized-helix.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -160,9 +174,11 @@ Open a guide: [Bag of Preparation](bag-of-preparation.md), [Gambling Chip](gambl
 
 ### Tier B
 
+Open a guide: [Happy Flower](happy-flower.md), [Bronze Scales](bronze-scales.md), [Mango](mango.md), [Meat on the Bone](meat-on-the-bone.md), [Bird-Faced Urn](bird-faced-urn.md), [Magic Flower](magic-flower.md), [Bottled Tornado](bottled-tornado.md), [Torii](torii.md), [Pen Nib](pen-nib.md), [White Beast Statue](white-beast-statue.md), [Du-Vu Doll](du-vu-doll.md), [Calipers](calipers.md), [Vajra](vajra.md), [Oddly Smooth Stone](oddly-smooth-stone.md), [Orichalcum](orichalcum.md), [Anchor](anchor.md), [Question Card](question-card.md)
+
 ![Elite and chest relics, Tier B](charts/README-elite-and-chest-relics-tier-b.svg)
 
-Open a guide: [Happy Flower](happy-flower.md), [Bronze Scales](bronze-scales.md), [Mango](mango.md), [Meat on the Bone](meat-on-the-bone.md), [Bird-Faced Urn](bird-faced-urn.md), [Magic Flower](magic-flower.md), [Bottled Tornado](bottled-tornado.md), [Torii](torii.md), [Pen Nib](pen-nib.md), [White Beast Statue](white-beast-statue.md), [Du-Vu Doll](du-vu-doll.md), [Calipers](calipers.md), [Vajra](vajra.md), [Oddly Smooth Stone](oddly-smooth-stone.md), [Orichalcum](orichalcum.md), [Anchor](anchor.md), [Question Card](question-card.md)
+<sub>Open a guide: [Happy Flower](happy-flower.md), [Bronze Scales](bronze-scales.md), [Mango](mango.md), [Meat on the Bone](meat-on-the-bone.md), [Bird-Faced Urn](bird-faced-urn.md), [Magic Flower](magic-flower.md), [Bottled Tornado](bottled-tornado.md), [Torii](torii.md), [Pen Nib](pen-nib.md), [White Beast Statue](white-beast-statue.md), [Du-Vu Doll](du-vu-doll.md), [Calipers](calipers.md), [Vajra](vajra.md), [Oddly Smooth Stone](oddly-smooth-stone.md), [Orichalcum](orichalcum.md), [Anchor](anchor.md), [Question Card](question-card.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -191,9 +207,11 @@ Open a guide: [Happy Flower](happy-flower.md), [Bronze Scales](bronze-scales.md)
 
 ### Tier C
 
+Open a guide: [Strike Dummy](strike-dummy.md), [Sundial](sundial.md), [Pear](pear.md), [Pantograph](pantograph.md), [Akabeko](akabeko.md), [Bag of Marbles](bag-of-marbles.md), [Enchiridion](enchiridion.md), [Preserved Insect](preserved-insect.md), [Molten Egg](molten-egg.md), [Shuriken](shuriken.md), [Potion Belt](potion-belt.md), [Gremlin Horn](gremlin-horn.md), [Lantern](lantern.md), [War Paint](war-paint.md), [Ornamental Fan](ornamental-fan.md), [Wing Boots](wing-boots.md), [Kunai](kunai.md), [Champion Belt](champion-belt.md), [Toy Ornithopter](toy-ornithopter.md), [Art of War](art-of-war.md), [Frozen Egg](frozen-egg.md), [Paper Phrog](paper-phrog.md), [Strawberry](strawberry.md), [Nunchaku](nunchaku.md), [Eternal Feather](eternal-feather.md), [Letter Opener](letter-opener.md)
+
 ![Elite and chest relics, Tier C](charts/README-elite-and-chest-relics-tier-c.svg)
 
-Open a guide: [Strike Dummy](strike-dummy.md), [Sundial](sundial.md), [Pear](pear.md), [Pantograph](pantograph.md), [Akabeko](akabeko.md), [Bag of Marbles](bag-of-marbles.md), [Enchiridion](enchiridion.md), [Preserved Insect](preserved-insect.md), [Molten Egg](molten-egg.md), [Shuriken](shuriken.md), [Potion Belt](potion-belt.md), [Gremlin Horn](gremlin-horn.md), [Lantern](lantern.md), [War Paint](war-paint.md), [Ornamental Fan](ornamental-fan.md), [Wing Boots](wing-boots.md), [Kunai](kunai.md), [Champion Belt](champion-belt.md), [Toy Ornithopter](toy-ornithopter.md), [Art of War](art-of-war.md), [Frozen Egg](frozen-egg.md), [Paper Phrog](paper-phrog.md), [Strawberry](strawberry.md), [Nunchaku](nunchaku.md), [Eternal Feather](eternal-feather.md), [Letter Opener](letter-opener.md)
+<sub>Open a guide: [Strike Dummy](strike-dummy.md), [Sundial](sundial.md), [Pear](pear.md), [Pantograph](pantograph.md), [Akabeko](akabeko.md), [Bag of Marbles](bag-of-marbles.md), [Enchiridion](enchiridion.md), [Preserved Insect](preserved-insect.md), [Molten Egg](molten-egg.md), [Shuriken](shuriken.md), [Potion Belt](potion-belt.md), [Gremlin Horn](gremlin-horn.md), [Lantern](lantern.md), [War Paint](war-paint.md), [Ornamental Fan](ornamental-fan.md), [Wing Boots](wing-boots.md), [Kunai](kunai.md), [Champion Belt](champion-belt.md), [Toy Ornithopter](toy-ornithopter.md), [Art of War](art-of-war.md), [Frozen Egg](frozen-egg.md), [Paper Phrog](paper-phrog.md), [Strawberry](strawberry.md), [Nunchaku](nunchaku.md), [Eternal Feather](eternal-feather.md), [Letter Opener](letter-opener.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -231,9 +249,11 @@ Open a guide: [Strike Dummy](strike-dummy.md), [Sundial](sundial.md), [Pear](pea
 
 ### Tier D
 
+Open a guide: [Singing Bowl](singing-bowl.md), [Odd Mushroom](odd-mushroom.md), [Stone Calendar](stone-calendar.md), [The Courier](the-courier.md), [Whetstone](whetstone.md), [Blood Vial](blood-vial.md), [Matryoshka](matryoshka.md), [Peace Pipe](peace-pipe.md), [Turnip](turnip.md), [Ceramic Fish](ceramic-fish.md), [Maw Bank](maw-bank.md), [Dream Catcher](dream-catcher.md), [Smiling Mask](smiling-mask.md), [Red Mask](red-mask.md), [Omamori](omamori.md), [Bottled Lightning](bottled-lightning.md), [Unceasing Top](unceasing-top.md), [Ancient Tea Set](ancient-tea-set.md), [Meal Ticket](meal-ticket.md), [Girya](girya.md)
+
 ![Elite and chest relics, Tier D](charts/README-elite-and-chest-relics-tier-d.svg)
 
-Open a guide: [Singing Bowl](singing-bowl.md), [Odd Mushroom](odd-mushroom.md), [Stone Calendar](stone-calendar.md), [The Courier](the-courier.md), [Whetstone](whetstone.md), [Blood Vial](blood-vial.md), [Matryoshka](matryoshka.md), [Peace Pipe](peace-pipe.md), [Turnip](turnip.md), [Ceramic Fish](ceramic-fish.md), [Maw Bank](maw-bank.md), [Dream Catcher](dream-catcher.md), [Smiling Mask](smiling-mask.md), [Red Mask](red-mask.md), [Omamori](omamori.md), [Bottled Lightning](bottled-lightning.md), [Unceasing Top](unceasing-top.md), [Ancient Tea Set](ancient-tea-set.md), [Meal Ticket](meal-ticket.md), [Girya](girya.md)
+<sub>Open a guide: [Singing Bowl](singing-bowl.md), [Odd Mushroom](odd-mushroom.md), [Stone Calendar](stone-calendar.md), [The Courier](the-courier.md), [Whetstone](whetstone.md), [Blood Vial](blood-vial.md), [Matryoshka](matryoshka.md), [Peace Pipe](peace-pipe.md), [Turnip](turnip.md), [Ceramic Fish](ceramic-fish.md), [Maw Bank](maw-bank.md), [Dream Catcher](dream-catcher.md), [Smiling Mask](smiling-mask.md), [Red Mask](red-mask.md), [Omamori](omamori.md), [Bottled Lightning](bottled-lightning.md), [Unceasing Top](unceasing-top.md), [Ancient Tea Set](ancient-tea-set.md), [Meal Ticket](meal-ticket.md), [Girya](girya.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -265,9 +285,11 @@ Open a guide: [Singing Bowl](singing-bowl.md), [Odd Mushroom](odd-mushroom.md), 
 
 ### Tier F
 
+Open a guide: [Ginger](ginger.md), [Regal Pillow](regal-pillow.md), [Blue Candle](blue-candle.md), [Shovel](shovel.md), [The Boot](the-boot.md), [Necronomicon](necronomicon.md), [Bottled Flame](bottled-flame.md), [Juzu Bracelet](juzu-bracelet.md), [Darkstone Periapt](darkstone-periapt.md), [Tiny Chest](tiny-chest.md)
+
 ![Elite and chest relics, Tier F](charts/README-elite-and-chest-relics-tier-f.svg)
 
-Open a guide: [Ginger](ginger.md), [Regal Pillow](regal-pillow.md), [Blue Candle](blue-candle.md), [Shovel](shovel.md), [The Boot](the-boot.md), [Necronomicon](necronomicon.md), [Bottled Flame](bottled-flame.md), [Juzu Bracelet](juzu-bracelet.md), [Darkstone Periapt](darkstone-periapt.md), [Tiny Chest](tiny-chest.md)
+<sub>Open a guide: [Ginger](ginger.md), [Regal Pillow](regal-pillow.md), [Blue Candle](blue-candle.md), [Shovel](shovel.md), [The Boot](the-boot.md), [Necronomicon](necronomicon.md), [Bottled Flame](bottled-flame.md), [Juzu Bracelet](juzu-bracelet.md), [Darkstone Periapt](darkstone-periapt.md), [Tiny Chest](tiny-chest.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -291,9 +313,11 @@ Open a guide: [Ginger](ginger.md), [Regal Pillow](regal-pillow.md), [Blue Candle
 
 ### Tier S
 
+Open a guide: [Orrery](orrery.md), [Toolbox](toolbox.md), [Membership Card](membership-card.md)
+
 ![Shop-only relics, Tier S](charts/README-shop-only-relics-tier-s.svg)
 
-Open a guide: [Orrery](orrery.md), [Toolbox](toolbox.md), [Membership Card](membership-card.md)
+<sub>Open a guide: [Orrery](orrery.md), [Toolbox](toolbox.md), [Membership Card](membership-card.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -308,9 +332,11 @@ Open a guide: [Orrery](orrery.md), [Toolbox](toolbox.md), [Membership Card](memb
 
 ### Tier A
 
+Open a guide: [The Abacus](the-abacus.md)
+
 ![Shop-only relics, Tier A](charts/README-shop-only-relics-tier-a.svg)
 
-Open a guide: [The Abacus](the-abacus.md)
+<sub>Open a guide: [The Abacus](the-abacus.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -323,9 +349,11 @@ Open a guide: [The Abacus](the-abacus.md)
 
 ### Tier B
 
+Open a guide: [Medical Kit](medical-kit.md)
+
 ![Shop-only relics, Tier B](charts/README-shop-only-relics-tier-b.svg)
 
-Open a guide: [Medical Kit](medical-kit.md)
+<sub>Open a guide: [Medical Kit](medical-kit.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -338,9 +366,11 @@ Open a guide: [Medical Kit](medical-kit.md)
 
 ### Tier C
 
+Open a guide: [Dolly's Mirror](dolly-s-mirror.md), [Clockwork Souvenir](clockwork-souvenir.md)
+
 ![Shop-only relics, Tier C](charts/README-shop-only-relics-tier-c.svg)
 
-Open a guide: [Dolly's Mirror](dolly-s-mirror.md), [Clockwork Souvenir](clockwork-souvenir.md)
+<sub>Open a guide: [Dolly's Mirror](dolly-s-mirror.md), [Clockwork Souvenir](clockwork-souvenir.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -354,9 +384,11 @@ Open a guide: [Dolly's Mirror](dolly-s-mirror.md), [Clockwork Souvenir](clockwor
 
 ### Situational
 
+Open a guide: [Brimstone](brimstone.md), [Lee's Waffle](lee-s-waffle.md), [Cauldron](cauldron.md)
+
 ![Shop-only relics, Situational](charts/README-shop-only-relics-situational.svg)
 
-Open a guide: [Brimstone](brimstone.md), [Lee's Waffle](lee-s-waffle.md), [Cauldron](cauldron.md)
+<sub>Open a guide: [Brimstone](brimstone.md), [Lee's Waffle](lee-s-waffle.md), [Cauldron](cauldron.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
@@ -371,9 +403,11 @@ Open a guide: [Brimstone](brimstone.md), [Lee's Waffle](lee-s-waffle.md), [Cauld
 
 ### Skip
 
+Open a guide: [Orange Pellets](orange-pellets.md), [Frozen Eye](frozen-eye.md), [Prismatic Shard](prismatic-shard.md), [Hand Drill](hand-drill.md), [Strange Spoon](strange-spoon.md), [Chemical X](chemical-x.md), [Sling of Courage](sling-of-courage.md)
+
 ![Shop-only relics, Skip](charts/README-shop-only-relics-skip.svg)
 
-Open a guide: [Orange Pellets](orange-pellets.md), [Frozen Eye](frozen-eye.md), [Prismatic Shard](prismatic-shard.md), [Hand Drill](hand-drill.md), [Strange Spoon](strange-spoon.md), [Chemical X](chemical-x.md), [Sling of Courage](sling-of-courage.md)
+<sub>Open a guide: [Orange Pellets](orange-pellets.md), [Frozen Eye](frozen-eye.md), [Prismatic Shard](prismatic-shard.md), [Hand Drill](hand-drill.md), [Strange Spoon](strange-spoon.md), [Chemical X](chemical-x.md), [Sling of Courage](sling-of-courage.md)</sub>
 
 <details>
 <summary title="Show the table">▦</summary>
