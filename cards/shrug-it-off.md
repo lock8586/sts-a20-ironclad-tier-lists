@@ -90,11 +90,13 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 **Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
 
-- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **With it:** what being offered this card is worth to runs already holding that card, relic or potion.
 - **Without:** what it is worth to runs not holding it.
 - **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
 
 "Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
+
+A potion counts as held if it was in a slot when the card was offered. Potions get used up and replaced, and which ones a run still has depends on how the AI has been playing, so read potion rows with more caution.
 
 ### Better with
 
@@ -130,6 +132,9 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | [Brimstone](../relics/brimstone.md) | relic | -0.39 ±0.12 | +0.01 | -0.40 ±0.12 | +0.01 ±0.01 | 54% / 60% | 129k |
 | [Medical Kit](../relics/medical-kit.md) | relic | -0.33 ±0.09 | 0.00 | -0.34 ±0.09 | 0.00 ±0.01 | 50% / 60% | 123k |
 | [Tiny House](../relics/tiny-house.md) | relic | -0.31 ±0.11 | 0.00 | -0.32 ±0.11 | 0.00 ±0.01 | 53% / 60% | 150k |
+| Distilled Chaos | potion | -0.13 ±0.05 | +0.01 | -0.14 ±0.05 | +0.01 ±0.01 | 57% / 60% | 605k |
+| Swift Potion | potion | -0.11 ±0.05 | +0.01 | -0.12 ±0.05 | +0.01 ±0.01 | 58% / 60% | 652k |
+| Fairy in a Bottle | potion | -0.10 ±0.03 | +0.01 | -0.11 ±0.03 | +0.02 ±0.01 | 55% / 61% | 1.3M |
 
 </details>
 

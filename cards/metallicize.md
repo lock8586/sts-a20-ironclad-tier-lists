@@ -88,15 +88,17 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 **Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered this card.
 
-- **With it:** what being offered this card is worth to runs already holding that card or relic.
+- **With it:** what being offered this card is worth to runs already holding that card, relic or potion.
 - **Without:** what it is worth to runs not holding it.
 - **Better or worse than expected** ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.
 
 "Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof ([how they are picked](../METHOD.md#card-guides)).
 
+A potion counts as held if it was in a slot when the card was offered. Potions get used up and replaced, and which ones a run still has depends on how the AI has been playing, so read potion rows with more caution.
+
 ### Better with
 
-No card or relic passes the bar.
+No card, relic or potion passes the bar.
 
 ### Worse with
 
@@ -119,6 +121,7 @@ No card or relic passes the bar.
 | [Pear](../relics/pear.md) | relic | -0.35 ±0.08 | -0.06 | -0.28 ±0.08 | -0.09 ±0.02 | 19% / 33% | 165k |
 | [Blue Candle](../relics/blue-candle.md) | relic | -0.35 ±0.11 | -0.09 | -0.26 ±0.11 | -0.10 ±0.02 | 20% / 33% | 125k |
 | [Frozen Egg](../relics/frozen-egg.md) | relic | -0.31 ±0.08 | -0.06 | -0.25 ±0.08 | -0.10 ±0.02 | 32% / 32% | 173k |
+| Fairy in a Bottle | potion | -0.16 ±0.04 | -0.04 | -0.11 ±0.04 | -0.10 ±0.02 | 20% / 34% | 406k |
 
 </details>
 

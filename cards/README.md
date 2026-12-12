@@ -85,7 +85,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ![Card rewards, Tier C](charts/README-card-rewards-tier-c.svg)
 
-<sub>Open a guide: [Reckless Charge](reckless-charge.md), [Shrug It Off](shrug-it-off.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Perfected Strike](perfected-strike.md), [Sword Boomerang](sword-boomerang.md), [Clash](clash.md)</sub>
+<sub>Open a guide: [Reckless Charge](reckless-charge.md), [Shrug It Off](shrug-it-off.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Sword Boomerang](sword-boomerang.md), [Perfected Strike](perfected-strike.md), [Clash](clash.md)</sub>
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -112,8 +112,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Heavy Blade](heavy-blade.md) | -0.10 ±0.01 | 2% | 7.4M | Corruption |
 | [Rage](rage.md) | -0.11 ±0.02 | 25% | 3.0M | Dark Embrace |
 | [Flex](flex.md) | -0.11 ±0.01 | 1% | 7.3M | – |
-| [Perfected Strike](perfected-strike.md) | -0.11 ±0.01 | 1% | 7.4M | – |
 | [Sword Boomerang](sword-boomerang.md) | -0.11 ±0.01 | 1% | 7.3M | – |
+| [Perfected Strike](perfected-strike.md) | -0.11 ±0.01 | 1% | 7.4M | – |
 | [Clash](clash.md) | -0.11 ±0.01 | 0% | 7.3M | – |
 
 </details>
@@ -122,7 +122,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ![Card rewards, Tier D](charts/README-card-rewards-tier-d.svg)
 
-<sub>Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Infernal Blade](infernal-blade.md), [Entrench](entrench.md), [Thunderclap](thunderclap.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Warcry](warcry.md), [Pummel](pummel.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)</sub>
+<sub>Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Thunderclap](thunderclap.md), [Infernal Blade](infernal-blade.md), [Entrench](entrench.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Warcry](warcry.md), [Pummel](pummel.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)</sub>
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -137,9 +137,9 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 | [Cleave](cleave.md) | -0.13 ±0.01 | 2% | 7.4M | – |
 | [Demon Form](demon-form.md) | -0.13 ±0.02 | 27% | 2.6M | Reaper |
 | [Rampage](rampage.md) | -0.14 ±0.02 | 9% | 2.7M | – |
+| [Thunderclap](thunderclap.md) | -0.14 ±0.01 | 2% | 7.3M | – |
 | [Infernal Blade](infernal-blade.md) | -0.14 ±0.02 | 21% | 2.9M | Dark Embrace |
 | [Entrench](entrench.md) | -0.14 ±0.02 | 13% | 2.8M | – |
-| [Thunderclap](thunderclap.md) | -0.14 ±0.01 | 2% | 7.3M | – |
 | [Iron Wave](iron-wave.md) | -0.14 ±0.01 | 11% | 7.7M | – |
 | [Flame Barrier](flame-barrier.md) | -0.15 ±0.02 | 34% | 3.1M | Dark Embrace |
 | [Whirlwind](whirlwind.md) | -0.15 ±0.02 | 9% | 2.7M | Dark Embrace |

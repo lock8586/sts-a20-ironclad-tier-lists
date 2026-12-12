@@ -80,7 +80,7 @@ def load_work(folder: str) -> dict:
                 rows[k][key] += n
     if not files:
         raise SystemExit(f"no extract.py output in {folder}")
-    return dict(cards=d["cards"], relics=d["relics"], syn=syn, boss=boss, did=did, files=len(files), **rows, **pairs)
+    return dict(cards=d["cards"], relics=d["relics"], potions=d.get("potions", []), syn=syn, boss=boss, did=did, files=len(files), **rows, **pairs)
 
 
 # ---- synergies ----
@@ -218,26 +218,38 @@ def link(name: str, D: Data) -> str:
     return f"[{name}]({slug(name)}.md)" if name in D.reward[0] or name in STARTERS else name
 
 
+def held_names(D: Data) -> list[str]:
+    """The Y axis of the synergy arrays, in extract.py's order."""
+    return D.work["cards"] + D.work["relics"] + D.work["potions"]
+
+
 def held_link(D: Data, y: int) -> str:
-    """y: index into cards + relics (what a run holds) -> a link to its guide."""
-    names, cards = D.work["cards"] + D.work["relics"], len(D.work["cards"])
-    return link(names[y], D) if y < cards else f"[{names[y]}](../relics/{slug(names[y])}.md)"
+    """y: index into held_names (what a run holds) -> a link to its guide (potions have none yet)."""
+    name, cards = held_names(D)[y], len(D.work["cards"])
+    if y < cards:
+        return link(name, D)
+    return f"[{name}](../relics/{slug(name)}.md)" if y < cards + len(D.work["relics"]) else name
 
 
-def partners(D: Data, card: str, relic: bool, good: bool, most: int) -> list[int]:
+def partners(D: Data, card: str, kind: str, good: bool, most: int) -> list[int]:
     S, x = D.syn, D.ci[card]
-    names = D.work["cards"] + D.work["relics"]
-    nc = len(D.work["cards"])
-    ys = [y for y in (range(nc, len(names)) if relic else range(nc))
+    names = held_names(D)
+    start = 0
+    for k in ("card", "relic", "potion"):
+        n = len(D.work[k + "s"])
+        if k == kind:
+            break
+        start += n
+    ys = [y for y in range(start, start + n)
           if S["clear"][x, y] and (S["d"][x, y] > 0) == good and names[y] != card and names[y] not in STARTERS]
     return sorted(ys, key=lambda y: -abs(S["d"][x, y]))[:most]
 
 
-def explain(item: str, anchor: str) -> list[str]:
+def explain(item: str, anchor: str, held: str = "card or relic") -> list[str]:
     """How to read the "Better with" / "Worse with" tables. The bar a case has to pass is in METHOD.md."""
     return [f"**Does it get better or worse with what you already hold?** Numbers are extra Heart wins per 100 runs offered "
             f"this {item}.", "",
-            f"- **With it:** what being offered this {item} is worth to runs already holding that card or relic.",
+            f"- **With it:** what being offered this {item} is worth to runs already holding that {held}.",
             "- **Without:** what it is worth to runs not holding it.",
             "- **Better or worse than expected** (\"Difference\" in the table): how far \"With it\" is from what you would "
             "expect if the two did not interact. Plus is a synergy, minus is a clash.", "",
@@ -248,18 +260,20 @@ def explain(item: str, anchor: str) -> list[str]:
 def synergy_section(D: Data, card: str) -> list[str]:
     S, x = D.syn, D.ci[card]
     out = ["## Synergies and anti-synergies", "",
-           *explain("card", "card-guides")]
+           *explain("card", "card-guides", "card, relic or potion"),
+           "A potion counts as held if it was in a slot when the card was offered. Potions get used up and replaced, and which "
+           "ones a run still has depends on how the AI has been playing, so read potion rows with more caution.", ""]
     for good, title in ((True, "Better with"), (False, "Worse with")):
         rows = []
-        for relic, kind in ((False, "card"), (True, "relic")):
-            for y in partners(D, card, relic, good, 6):
+        for kind in ("card", "relic", "potion"):
+            for y in partners(D, card, kind, good, 6):
                 rows.append([held_link(D, y), kind, f"{plus(S['y']['extra'][x, y])} ±{2 * S['y']['var'][x, y] ** .5:.2f}",
                              f"{plus(S['y']['extra'][x, y] - S['d'][x, y])}", f"{plus(S['d'][x, y])} ±{2 * S['dv'][x, y] ** .5:.2f}",
                              f"{plus(S['n']['extra'][x, y])} ±{2 * S['n']['var'][x, y] ** .5:.2f}",
                              f"{100 * S['take_y'][x, y]:.0f}% / {100 * S['take_n'][x, y]:.0f}%", num(S["y"]["n"][x, y])])
         out += [f"### {title}", ""]
         out += [table(["Already held", "", "Value with it", "Expected", "Difference", "Value without it", "Taken with / without", "n with it"], rows)
-                if rows else "No card or relic passes the bar.", ""]
+                if rows else "No card, relic or potion passes the bar.", ""]
     out += ["Potions are not covered: the tables these guides are built from do not record which potions a run was holding.", ""]
     return out
 
@@ -381,7 +395,7 @@ def summary(D: Data, card: str) -> list[str]:
         elif first["extra"] > 2 * first["se"]:
             bullets.append("**Copies:** one is the sweet spot; a second is not clearly better than an average offer.")
     for good, lab in ((True, "Pairs well with"), (False, "Loses value with")):
-        ys = partners(D, card, False, good, 3) + partners(D, card, True, good, 2)
+        ys = partners(D, card, "card", good, 3) + partners(D, card, "relic", good, 2) + partners(D, card, "potion", good, 1)
         ys.sort(key=lambda y: -abs(D.syn["d"][D.ci[card], y]))
         if ys:
             bullets.append(f"**{lab}:** " + ", ".join(held_link(D, y) for y in ys[:4]) + ".")

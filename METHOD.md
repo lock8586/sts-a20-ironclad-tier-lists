@@ -86,7 +86,9 @@ The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
   runs lose, so less is left to gain: the value without Y is scaled by the ratio of the two groups' loss rates before
   comparing. Listed only with 20,000+ offers while holding Y, at least 4 standard errors from zero and the same sign in two
   halves of the games. With thousands of pairs tested, a few could still be chance. Holding Y is not random, so runs with
-  and without it can differ in other ways too.
+  and without it can differ in other ways too. Y can also be a potion in a slot when the card was offered (read by replaying
+  the games). Potions come and go, and which one a run still holds depends on how it has been played, so those rows are
+  weaker evidence.
 - **Bosses:** HP lost in the fight (dying counts as all of it) and deaths, for runs offered X earlier in that act against
   runs offered something else, divided by the take rate to give the value of one taken copy. That step assumes seeing a card
   without taking it changes nothing. Which boss a run meets is random. Cards that raise max HP or heal make HP lost harder

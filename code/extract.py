@@ -1,8 +1,8 @@
 """Sums the guides need that offers.duckdb does not hold, over the parquet index (needs duckdb + numpy, about 1 GB per
 worker):
 
-  syn    per reward-screen stratum: offers / Heart wins / takes of card X, split by what the run already HELD (Y = a card
-         or relic). The offer of X is random whatever the run holds, so 'X among holders of Y' is still a random comparison.
+  syn    per reward-screen stratum: offers / Heart wins / takes of card X, split by what the run already HELD (Y = a card,
+         relic or potion; potions from index/potions_held, scripts/sts_data/index_potions.py). The offer of X is random whatever the run holds, so 'X among holders of Y' is still a random comparison.
   boss   per act boss: HP lost and deaths in that boss fight, for runs offered X earlier vs offered something else
          (which boss a run meets is random too)
   events per event: cards it added, removed, transformed or upgraded, and how often the run held the card at the time
@@ -28,15 +28,18 @@ CHUNK, BATCH = 20, 2  # parts per output file, parts read at once (memory)
 ACT4 = ("Shield and Spear", "The Heart")
 
 
-def vocab(db: str, index: str) -> tuple[list[str], list[str]]:
-    """(cards offered as rewards, relics)."""
+def vocab(db: str, index: str) -> tuple[list[str], list[str], list[str]]:
+    """(cards offered as rewards, relics, potions)."""
     con = duckdb.connect(db, read_only=True)
     cards = [r[0] for r in con.execute("""SELECT item FROM offer_totals WHERE source = 'reward' AND kind = 'card'
         AND room IN ('MONSTER', 'ELITE', 'BOSS') GROUP BY item HAVING sum(offers) >= 3000 ORDER BY item""").fetchall()]
     con.close()
     files = ",".join(f"'{index}/relics/p{p:02d}.parquet'" for p in range(5))
     relics = [r[0] for r in duckdb.connect().execute(f"SELECT DISTINCT relic FROM read_parquet([{files}]) ORDER BY 1").fetchall()]
-    return cards, relics
+    files = ",".join(f"'{index}/potions_held/p{p:02d}.parquet'" for p in range(5))
+    potions = [r[0] for r in duckdb.connect().execute(f"""SELECT DISTINCT potion FROM (SELECT unnest(potions) AS potion
+        FROM read_parquet([{files}])) WHERE potion IS NOT NULL ORDER BY 1""").fetchall()]
+    return cards, relics, potions
 
 
 def add(tot: dict, key, **vals) -> None:
@@ -49,7 +52,7 @@ def add(tot: dict, key, **vals) -> None:
 
 
 def chunk(job: tuple) -> int:
-    index, out, c, parts, cards, relics = job
+    index, out, c, parts, cards, relics, potions = job
     done = Path(out) / f"c{c:03d}.pkl"
     if done.exists():
         return c
@@ -57,9 +60,9 @@ def chunk(job: tuple) -> int:
     boss: dict = {}
     rows: dict = {k: {} for k in ("did", "trans", "held", "visits", "picks", "had")}
     for i in range(0, len(parts), BATCH):
-        batch(index, out, c, parts[i:i + BATCH], cards, relics, syn, boss, rows)
+        batch(index, out, c, parts[i:i + BATCH], cards, relics, potions, syn, boss, rows)
     with open(f"{done}.tmp", "wb") as fh:
-        pickle.dump(dict(cards=cards, relics=relics, syn=syn, boss=boss,
+        pickle.dump(dict(cards=cards, relics=relics, potions=potions, syn=syn, boss=boss,
                          **{k: [(*key, *v) for key, v in d.items()] for k, d in rows.items()}), fh, protocol=4)
     os.replace(f"{done}.tmp", done)
     return c
@@ -73,16 +76,17 @@ def tally(d: dict, found: list, keys: int) -> None:
         d[k] = [a + b for a, b in zip(d[k], v)] if k in d else v
 
 
-def batch(index, out, c, parts, cards, relics, syn: dict, boss: dict, rows: dict) -> None:
+def batch(index, out, c, parts, cards, relics, potions, syn: dict, boss: dict, rows: dict) -> None:
     con = duckdb.connect()
     con.execute("SET threads TO 2")
     con.execute("SET memory_limit = '900MB'")
     con.execute(f"SET temp_directory = '{out}/tmp{c}'")
     files = lambda t: "[" + ",".join(f"'{index}/{t}/p{p:02d}.parquet'" for p in parts) + "]"
-    for t in ("games", "card_rewards", "deck_changes", "relics", "fights", "events", "card_selects"):
+    for t in ("games", "card_rewards", "deck_changes", "relics", "fights", "events", "card_selects", "potions_held"):
         con.execute(f"CREATE VIEW {t} AS SELECT * FROM read_parquet({files(t)})")
-    con.execute("CREATE TEMP TABLE v (y INTEGER, item VARCHAR, relic BOOLEAN)")
-    names = [(i, n, False) for i, n in enumerate(cards)] + [(len(cards) + i, n, True) for i, n in enumerate(relics)]
+    con.execute("CREATE TEMP TABLE v (y INTEGER, item VARCHAR, kind VARCHAR)")
+    names = [(y, n, k) for y, (n, k) in enumerate([(n, "card") for n in cards] + [(n, "relic") for n in relics]
+                                                  + [(n, "potion") for n in potions])]
     con.executemany("INSERT INTO v VALUES (?, ?, ?)", names)
     NX, NY = len(cards), len(names)
 
@@ -96,17 +100,22 @@ def batch(index, out, c, parts, cards, relics, syn: dict, boss: dict, rows: dict
     S = {k: np.asarray(v, dtype=np.int64) for k, v in S.items()}
     f = con.execute(f"""SELECT sid, v.y AS x, bool_or(raw <> card) AS up, bool_or(card = {BASE.format("choice")}) AS taken
         FROM (SELECT sid, choice, raw, {BASE.format("raw")} AS card FROM (SELECT sid, choice, unnest(offered) AS raw FROM sc))
-        JOIN v ON v.item = card AND NOT v.relic GROUP BY sid, v.y ORDER BY sid""").fetchnumpy()
+        JOIN v ON v.item = card AND v.kind = 'card' GROUP BY sid, v.y ORDER BY sid""").fetchnumpy()
     of_sid, of_x = np.asarray(f["sid"], np.int64), np.asarray(f["x"], np.int64)
     of_up, of_take = np.asarray(f["up"], bool), np.asarray(f["taken"], bool)
-    # held before this screen: cards gained up to this floor (a floor's own reward lands on the next), relics from earlier
+    # held before this screen: cards gained up to this floor (a floor's own reward lands on the next), relics from earlier,
+    # potions in the slots when the floor's first card reward screen was up
     h = con.execute(f"""SELECT sc.sid, v.y FROM sc
         JOIN (SELECT gid, {BASE.format("card")} AS item, floor, sum(delta) AS delta FROM deck_changes GROUP BY ALL) d
           ON d.gid = sc.gid AND d.floor <= sc.floor
-        JOIN v ON v.item = d.item AND NOT v.relic GROUP BY sc.sid, v.y HAVING sum(d.delta) > 0
+        JOIN v ON v.item = d.item AND v.kind = 'card' GROUP BY sc.sid, v.y HAVING sum(d.delta) > 0
         UNION ALL
         SELECT sc.sid, v.y FROM sc JOIN relics r ON r.gid = sc.gid AND r.first_floor < sc.floor
-        JOIN v ON v.item = r.relic AND v.relic""").fetchnumpy()
+        JOIN v ON v.item = r.relic AND v.kind = 'relic'
+        UNION ALL
+        SELECT sc.sid, v.y FROM sc JOIN (SELECT gid, floor, unnest(potions) AS potion FROM potions_held
+            WHERE screen = 'reward') p ON p.gid = sc.gid AND p.floor = sc.floor
+        JOIN v ON v.item = p.potion AND v.kind = 'potion'""").fetchnumpy()
     H = np.zeros((n, NY), dtype=np.float32)
     H[np.asarray(h["sid"], np.int64), np.asarray(h["y"], np.int64)] = 1
     del h
@@ -199,9 +208,9 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=2)
     a = ap.parse_args()
     Path(a.out).mkdir(parents=True, exist_ok=True)
-    cards, relics = vocab(a.db, a.index)
+    cards, relics, potions = vocab(a.db, a.index)
     parts = list(range(*a.parts))
-    jobs = [(a.index, a.out, parts[i] // CHUNK, parts[i:i + CHUNK], cards, relics) for i in range(0, len(parts), CHUNK)]
+    jobs = [(a.index, a.out, parts[i] // CHUNK, parts[i:i + CHUNK], cards, relics, potions) for i in range(0, len(parts), CHUNK)]
     t0 = time.time()
     with ProcessPoolExecutor(a.workers) as pool:
         for i, c in enumerate(pool.map(chunk, jobs), 1):
