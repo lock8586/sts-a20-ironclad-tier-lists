@@ -7,8 +7,9 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `download.py` | fetches the dataset and verifies checksums |
 | `index_part.py`, `index_all.py` | replays each part (10,000 games) into small parquet tables |
 | `build_offers.py` | one row per item offered, plus saved totals in `offers.duckdb` |
-| `make_tiers.py` | card, relic, potion, colorless and copy-count images |
+| `make_tiers.py` | card, relic, potion and copy-count images |
 | `shop_relics.py` | shop-only relic images, with the Situational row |
+| `colorless.py` | colorless card images, with the Situational and Skip rows |
 | `events.py` | event images |
 | `pairs.py` | card pair image |
 | `tierdraw.py` | draws the images |
@@ -53,6 +54,7 @@ python build_offers.py copies --index index --out work --workers 4     # copy-co
 python build_offers.py merge  --out work                              # -> work/offers.duckdb
 python make_tiers.py --db work/offers.duckdb --out images
 python shop_relics.py --index index --db work/offers.duckdb --out images
+python colorless.py --index index --db work/offers.duckdb --out images
 python events.py --index index --out images
 python pairs.py  --index index --db work/offers.duckdb --out images
 ```

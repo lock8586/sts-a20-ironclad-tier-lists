@@ -52,15 +52,16 @@ After the fix there are no repeat offers among the screens compared. Drop and bo
 typically (at most about 0.3). Shop relics moved much more, and relics that are never bought still range from -0.17 to
 +0.14, so **shop relics bought less than 10% of the time are not rated**. Cards and potions can repeat and need no fix.
 
-## Shop-only relics: the Situational row
+## Shop-only relics and colorless cards: the Situational and Skip rows
 
-A relic the AI rarely buys scores near zero on "offered", good or not. For relics bought under 10% of the time we also ask
-what one purchase adds. Count only shops where the run could afford the relic. The relics the AI never buys then act as an
-empty slot, and
+Something the AI rarely buys scores near zero on "offered", good or not. For items bought under 10% of the time we also ask
+what one purchase adds. Count only shops where the run could afford the item. The items the AI never buys then act as an
+empty slot (for colorless cards, within the same uncommon or rare slot), and
 
 `adds = (offered X - empty slot) / share of offers that were bought`
 
-A relic is **Situational** if the top of that fraction is more than 2 standard errors above 0; otherwise it goes in
+An item is **Situational** if the top of that fraction is more than 2 standard errors above 0 and at least 3% of the
+affordable offers were bought (below that, noise gets multiplied too much); otherwise it goes in
 **Skip**: the AI almost never buys it. That is the AI's judgment, not a measured win rate. The number is what buying adds **in the cases where the AI chose to buy**, not what it would add if you always
 bought it. It also assumes that seeing a relic without buying it changes nothing.
 

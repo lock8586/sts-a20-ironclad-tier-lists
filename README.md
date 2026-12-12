@@ -165,7 +165,7 @@ Cards offered after a fight.
 
 ## Shop-only relics
 
-The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](METHOD.md#shop-only-relics-the-situational-row)); that is not the same as "always buy". **Skip** ones the AI almost never buys; that is its judgment, not a measured result.
+The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](METHOD.md#shop-only-relics-and-colorless-cards-the-situational-and-skip-rows)); that is not the same as "always buy". **Skip** ones the AI almost never buys; that is its judgment, not a measured result.
 
 ![Shop-only relics, all acts](images/shop-only-relics-all.jpg)
 
@@ -195,7 +195,7 @@ The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Re
 
 ## Colorless cards
 
-The colorless cards from the shop cards lists, ranked among themselves. Most are bought so rarely that they can barely be told apart.
+The colorless cards from the shop, ranked among themselves. Most are bought so rarely that they get no tier: they are **Situational** (rarely bought, but clearly add wins when the AI does buy them) or **Skip** (the AI almost never buys them).
 
 ![Colorless cards, all acts](images/colorless-all.jpg)
 

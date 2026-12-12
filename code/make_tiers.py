@@ -9,11 +9,6 @@ import duckdb
 from build_offers import copies_sql, tiers_sql
 from tierdraw import CREDIT, draw, tiers, unclear_note
 
-COLORLESS = {"Apotheosis", "Bandage Up", "Blind", "Chrysalis", "Dark Shackles", "Deep Breath", "Discovery", "Dramatic Entrance",
-             "Enlightenment", "Finesse", "Flash of Steel", "Forethought", "Good Instincts", "Hand of Greed", "Impatience",
-             "Jack of All Trades", "Madness", "Magnetism", "Master of Strategy", "Mayhem", "Metamorphosis", "Mind Blast",
-             "Panacea", "Panache", "Panic Button", "Purity", "Sadistic Nature", "Secret Technique", "Secret Weapon",
-             "Swift Strike", "The Bomb", "Thinking Ahead", "Transmutation", "Trip", "Violence"}
 # file name, title, source, kind, acts (0 = all)
 LISTS = [("cards", "Card rewards", "reward", "card", (0, 1, 2, 3, 4)),
          ("boss-relics", "Boss relics", "boss", "relic", (0, 1, 2)),  # (no relic choice after the last boss)
@@ -26,9 +21,9 @@ def label(act):
     return (f"act{act}", f"Act {act}") if act else ("all", "All acts")
 
 
-def offer_list(con, a, name, title, source, kind, act, only=None):
+def offer_list(con, a, name, title, source, kind, act):
     rows = con.execute(tiers_sql(source, kind, act)).fetchall()
-    items = [{"item": r[0], "extra": r[1], "take": r[2], "se": r[4]} for r in rows if only is None or r[0] in only]
+    items = [{"item": r[0], "extra": r[1], "take": r[2], "se": r[4]} for r in rows]
     if len(items) < 3:
         return
     word = "bought" if source == "shop" else "taken"
@@ -75,8 +70,6 @@ if __name__ == "__main__":
     for name, title, source, kind, acts in LISTS:
         for act in acts:
             offer_list(con, a, name, title, source, kind, act)
-    for act in range(5):
-        offer_list(con, a, "colorless", "Colorless cards (shop)", "shop", "card", act, only=COLORLESS)
     if con.execute("SELECT count(*) FROM duckdb_tables() WHERE table_name = 'copy_offers'").fetchone()[0]:
         for act in range(5):
             copies_list(con, a, act)

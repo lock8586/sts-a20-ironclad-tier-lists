@@ -2,7 +2,7 @@
 
 S to F: extra Heart wins per 100 runs OFFERED the relic, as in the other lists. A relic bought under 10% of the time is not
 given a tier. It is "Situational" if one purchase clearly adds wins: (offered X - empty slot) / buy rate, counting only
-shops where the run could afford it. The relics the AI never buys stand in for the empty slot. Otherwise: "Skip".
+shops where the run could afford it, and only if at least 3% of those were bought. The relics the AI never buys stand in for the empty slot. Otherwise: "Skip".
 
     python shop_relics.py --index index --db work/offers.duckdb --out images
 """
@@ -65,7 +65,7 @@ for act in range(5):
     adds = {}
     for x in rare:
         e, se, rate = aff[x["item"]]
-        if rate >= .001 and (e - base) > 2 * np.hypot(se, bse):
+        if rate >= .03 and (e - base) > 2 * np.hypot(se, bse):
             adds[x["item"]] = (e - base) / rate
     bought = lambda x: f"bought {100 * x['take']:.0f}%"
     drawn = tiers([x for x in items if x["take"] >= .10], lambda x: (x["item"], f"{x['extra']:+.2f}  ·  {bought(x)}"), a.grey)
