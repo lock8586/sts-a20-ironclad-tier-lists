@@ -18,8 +18,6 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 
 ### Tier S
 
-Open a guide: [Offering](offering.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Feel No Pain](feel-no-pain.md), [Reaper](reaper.md), [Dark Embrace](dark-embrace.md), [Second Wind](second-wind.md), [Corruption](corruption.md)
-
 ![Card rewards, Tier S](charts/README-card-rewards-tier-s.svg)
 
 <sub>Open a guide: [Offering](offering.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Feel No Pain](feel-no-pain.md), [Reaper](reaper.md), [Dark Embrace](dark-embrace.md), [Second Wind](second-wind.md), [Corruption](corruption.md)</sub>
@@ -42,8 +40,6 @@ Open a guide: [Offering](offering.md), [Shockwave](shockwave.md), [Battle Trance
 
 ### Tier A
 
-Open a guide: [Feed](feed.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)
-
 ![Card rewards, Tier A](charts/README-card-rewards-tier-a.svg)
 
 <sub>Open a guide: [Feed](feed.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)</sub>
@@ -60,8 +56,6 @@ Open a guide: [Feed](feed.md), [Burning Pact](burning-pact.md), [Pommel Strike](
 </details>
 
 ### Tier B
-
-Open a guide: [Power Through](power-through.md), [Evolve](evolve.md), [Impervious](impervious.md), [Spot Weakness](spot-weakness.md), [Bloodletting](bloodletting.md), [Uppercut](uppercut.md), [Fire Breathing](fire-breathing.md), [Blood for Blood](blood-for-blood.md)
 
 ![Card rewards, Tier B](charts/README-card-rewards-tier-b.svg)
 
@@ -84,8 +78,6 @@ Open a guide: [Power Through](power-through.md), [Evolve](evolve.md), [Imperviou
 </details>
 
 ### Tier C
-
-Open a guide: [Shrug It Off](shrug-it-off.md), [Reckless Charge](reckless-charge.md), [Inflame](inflame.md), [Headbutt](headbutt.md), [Body Slam](body-slam.md), [Anger](anger.md), [Disarm](disarm.md), [Carnage](carnage.md), [Armaments](armaments.md), [Fiend Fire](fiend-fire.md), [Sever Soul](sever-soul.md), [Sentinel](sentinel.md), [Rupture](rupture.md), [Seeing Red](seeing-red.md), [Hemokinesis](hemokinesis.md), [Metallicize](metallicize.md), [Barricade](barricade.md), [Heavy Blade](heavy-blade.md), [Rage](rage.md), [Flex](flex.md), [Perfected Strike](perfected-strike.md), [Sword Boomerang](sword-boomerang.md), [Clash](clash.md)
 
 ![Card rewards, Tier C](charts/README-card-rewards-tier-c.svg)
 
@@ -123,8 +115,6 @@ Open a guide: [Shrug It Off](shrug-it-off.md), [Reckless Charge](reckless-charge
 </details>
 
 ### Tier D
-
-Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [Wild Strike](wild-strike.md), [True Grit](true-grit.md), [Combust](combust.md), [Cleave](cleave.md), [Demon Form](demon-form.md), [Rampage](rampage.md), [Entrench](entrench.md), [Thunderclap](thunderclap.md), [Infernal Blade](infernal-blade.md), [Iron Wave](iron-wave.md), [Flame Barrier](flame-barrier.md), [Whirlwind](whirlwind.md), [Dual Wield](dual-wield.md), [Pummel](pummel.md), [Warcry](warcry.md), [Dropkick](dropkick.md), [Brutality](brutality.md), [Clothesline](clothesline.md), [Intimidate](intimidate.md), [Exhume](exhume.md), [Havoc](havoc.md), [Juggernaut](juggernaut.md), [Immolate](immolate.md), [Limit Break](limit-break.md), [Ghostly Armor](ghostly-armor.md), [Berserk](berserk.md), [Bludgeon](bludgeon.md)
 
 ![Card rewards, Tier D](charts/README-card-rewards-tier-d.svg)
 
@@ -169,8 +159,6 @@ Open a guide: [Searing Blow](searing-blow.md), [Twin Strike](twin-strike.md), [W
 
 ### Tier F
 
-Open a guide: [Double Tap](double-tap.md)
-
 ![Card rewards, Tier F](charts/README-card-rewards-tier-f.svg)
 
 <sub>Open a guide: [Double Tap](double-tap.md)</sub>
@@ -187,8 +175,6 @@ Open a guide: [Double Tap](double-tap.md)
 ## Shop cards
 
 ### Tier S
-
-Open a guide: [Feel No Pain](feel-no-pain.md), [Dark Embrace](dark-embrace.md), [Shockwave](shockwave.md), [Battle Trance](battle-trance.md), [Offering](offering.md), [Second Wind](second-wind.md)
 
 ![Shop cards, Tier S](charts/README-shop-cards-tier-s.svg)
 
@@ -210,8 +196,6 @@ Open a guide: [Feel No Pain](feel-no-pain.md), [Dark Embrace](dark-embrace.md), 
 
 ### Tier A
 
-Open a guide: [Reaper](reaper.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)
-
 ![Shop cards, Tier A](charts/README-shop-cards-tier-a.svg)
 
 <sub>Open a guide: [Reaper](reaper.md), [Burning Pact](burning-pact.md), [Pommel Strike](pommel-strike.md)</sub>
@@ -228,8 +212,6 @@ Open a guide: [Reaper](reaper.md), [Burning Pact](burning-pact.md), [Pommel Stri
 </details>
 
 ### Tier B
-
-Open a guide: [Feed](feed.md), [Power Through](power-through.md), [Shrug It Off](shrug-it-off.md), [Evolve](evolve.md)
 
 ![Shop cards, Tier B](charts/README-shop-cards-tier-b.svg)
 
@@ -248,8 +230,6 @@ Open a guide: [Feed](feed.md), [Power Through](power-through.md), [Shrug It Off]
 </details>
 
 ### Tier C
-
-Open a guide: [Bloodletting](bloodletting.md), [Corruption](corruption.md), [Body Slam](body-slam.md), [Spot Weakness](spot-weakness.md), [Impervious](impervious.md), [Disarm](disarm.md), [Armaments](armaments.md), [Seeing Red](seeing-red.md), [Exhume](exhume.md)
 
 ![Shop cards, Tier C](charts/README-shop-cards-tier-c.svg)
 
@@ -274,8 +254,6 @@ Open a guide: [Bloodletting](bloodletting.md), [Corruption](corruption.md), [Bod
 
 ### Tier D
 
-Open a guide: [Barricade](barricade.md), [Inflame](inflame.md)
-
 ![Shop cards, Tier D](charts/README-shop-cards-tier-d.svg)
 
 <sub>Open a guide: [Barricade](barricade.md), [Inflame](inflame.md)</sub>
@@ -291,8 +269,6 @@ Open a guide: [Barricade](barricade.md), [Inflame](inflame.md)
 </details>
 
 ### Skip
-
-Open a guide: [Anger](anger.md), [Headbutt](headbutt.md), [Fiend Fire](fiend-fire.md), [Uppercut](uppercut.md), [Blood for Blood](blood-for-blood.md), [Carnage](carnage.md), [Sever Soul](sever-soul.md), [Reckless Charge](reckless-charge.md), [Searing Blow](searing-blow.md), [Hemokinesis](hemokinesis.md), [Whirlwind](whirlwind.md), [Bludgeon](bludgeon.md), [Iron Wave](iron-wave.md), [Heavy Blade](heavy-blade.md), [Dropkick](dropkick.md), [Clash](clash.md), [Rampage](rampage.md), [Pummel](pummel.md), [Cleave](cleave.md), [Sword Boomerang](sword-boomerang.md), [Immolate](immolate.md), [Wild Strike](wild-strike.md), [Perfected Strike](perfected-strike.md), [Sentinel](sentinel.md), [Infernal Blade](infernal-blade.md), [Clothesline](clothesline.md), [Thunderclap](thunderclap.md), [Twin Strike](twin-strike.md), [Flame Barrier](flame-barrier.md), [Entrench](entrench.md), [Dual Wield](dual-wield.md), [Rage](rage.md), [Havoc](havoc.md), [Intimidate](intimidate.md), [True Grit](true-grit.md), [Warcry](warcry.md), [Limit Break](limit-break.md), [Flex](flex.md), [Ghostly Armor](ghostly-armor.md), [Double Tap](double-tap.md), [Demon Form](demon-form.md), [Brutality](brutality.md), [Fire Breathing](fire-breathing.md), [Metallicize](metallicize.md), [Berserk](berserk.md), [Rupture](rupture.md), [Combust](combust.md), [Juggernaut](juggernaut.md)
 
 ![Shop cards, Skip](charts/README-shop-cards-skip.svg)
 
