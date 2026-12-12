@@ -2,11 +2,18 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/a-random-rare-card.html)** · hover for exact numbers, sortable tables
+
 **Tier D** among card options, ranked 6 of 6. Being offered it is worth -0.22 Heart wins per 100 runs compared with the other options in that place. The AI takes it 5% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | -0.22 ±0.06 | 5% | 833k |
+
+</details>
 
 ## Best and worst cards to get
 
@@ -16,6 +23,9 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 - **Worst:** Limit Break, Double Tap, Exhume, Berserk, Barricade.
 
 ![Best and worst cards to get](../images/neow-sub-a-random-rare-card.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Tier | Wins per 100 | n |
 |---|---:|---:|---:|
@@ -36,6 +46,8 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 | [Double Tap](../cards/double-tap.md) | F | -4.22 ±1.08 | 2,706 |
 | [Limit Break](../cards/limit-break.md) | F | -5.10 ±1.08 | 2,710 |
 
+</details>
+
 0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
 
 ## With what else is on the screen
@@ -43,6 +55,11 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Small gifts
+
+![Small gifts](charts/a-random-rare-card-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -52,7 +69,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Three potions](three-potions.md) | -0.36 ±0.13 | under 1% | 167k |  |
 | [Neow's Lament](neow-s-lament.md) | -0.46 ±0.13 | 23% | 166k | yes |
 
+</details>
+
 ### Bonuses with a drawback
+
+![Bonuses with a drawback](charts/a-random-rare-card-by-also-offered-bonuses-with-a-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -64,6 +88,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | -0.62 ±0.15 | 11% | 134k | yes |
 | [Max HP +20%](max-hp-plus-20-percent.md) | -0.33 ±0.18 | 14% | 99k |  |
 
+</details>
+
 ## Cards that change after taking it
 
 Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
@@ -73,6 +99,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/a-random-rare-card-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -86,3 +117,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | -0.2 ±0.0 | -0.02 ±0.02 | 530k |
 | Act 3: Donu and Deca | -0.2 ±0.0 | (-0.01 ±0.01) | 530k |
 | Act 4: The Heart | -0.4 ±0.1 | -0.03 ±0.03 | 790k |
+
+</details>

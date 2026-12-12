@@ -2,21 +2,35 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/250-gold.html)** · hover for exact numbers, sortable tables
+
 **Tier S** among bonuses with a drawback, ranked 1 of 7. Being offered it is worth +1.56 Heart wins per 100 runs compared with the other options in that place. The AI takes it 95% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | +1.56 ±0.07 | 95% | 596k |
 
+</details>
+
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
+
+![By drawback](charts/250-gold-by-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Drawback | Against same drawback | Against all | Taken | n offered |
 |---|---:|---:|---:|---:|
 | [Lose 10% max HP](drawback-lose-10-percent-max-hp.md) | +1.59 ±0.11 | +1.73 ±0.11 | 100% | 209k |
 | [Take 30% damage](drawback-take-30-percent-damage.md) | +1.72 ±0.12 | +1.65 ±0.12 | 99% | 179k |
 | [A curse](drawback-a-curse.md) | +1.39 ±0.12 | +1.03 ±0.11 | 88% | 208k |
+
+</details>
 
 It is never paired with: lose all gold.
 
@@ -25,6 +39,11 @@ It is never paired with: lose all gold.
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
+
+![Card options](charts/250-gold-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -35,7 +54,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a colorless card](choose-a-colorless-card.md) | +1.59 ±0.17 | 95% | 99k |  |
 | [A random rare card](a-random-rare-card.md) | +1.84 ±0.17 | 98% | 100k | yes |
 
+</details>
+
 ### Small gifts
+
+![Small gifts](charts/250-gold-by-also-offered-small-gifts.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -44,6 +70,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Max HP +10%](max-hp-plus-10-percent.md) | +1.66 ±0.15 | 96% | 119k |  |
 | [Three potions](three-potions.md) | +1.59 ±0.15 | 96% | 120k |  |
 | [Neow's Lament](neow-s-lament.md) | +1.88 ±0.16 | 96% | 119k | yes |
+
+</details>
 
 ## Cards that change after taking it
 
@@ -54,6 +82,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/250-gold-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -67,3 +100,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | +0.7 ±0.1 | +0.09 ±0.02 | 384k |
 | Act 3: Donu and Deca | +0.5 ±0.1 | +0.05 ±0.01 | 384k |
 | Act 4: The Heart | +1.1 ±0.1 | +0.30 ±0.03 | 573k |
+
+</details>

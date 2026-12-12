@@ -2,11 +2,18 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/a-random-common-relic.html)** · hover for exact numbers, sortable tables
+
 **Tier A** among small gifts, ranked 1 of 5. Being offered it is worth +0.27 Heart wins per 100 runs compared with the other options in that place. The AI takes it 55% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | +0.27 ±0.05 | 55% | 999k |
+
+</details>
 
 ## Best and worst relics to get
 
@@ -16,6 +23,9 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 - **Worst:** Juzu Bracelet, Tiny Chest, The Boot, Regal Pillow, Smiling Mask.
 
 ![Best and worst relics to get](../images/neow-sub-a-random-common-relic.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Relic | Tier | Wins per 100 | n |
 |---|---:|---:|---:|
@@ -53,6 +63,8 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 | [Tiny Chest](../relics/tiny-chest.md) | F | -2.92 ±0.39 | 16k |
 | [Juzu Bracelet](../relics/juzu-bracelet.md) | F | -3.72 ±0.38 | 17k |
 
+</details>
+
 0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
 
 ## With what else is on the screen
@@ -60,6 +72,11 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
+
+![Card options](charts/a-random-common-relic-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -70,7 +87,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a colorless card](choose-a-colorless-card.md) | +0.33 ±0.13 | 60% | 167k |  |
 | [A random rare card](a-random-rare-card.md) | +0.49 ±0.13 | 63% | 167k | yes |
 
+</details>
+
 ### Bonuses with a drawback
+
+![Bonuses with a drawback](charts/a-random-common-relic-by-also-offered-bonuses-with-a-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -82,6 +106,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | +0.54 ±0.14 | 83% | 160k | yes |
 | [Max HP +20%](max-hp-plus-20-percent.md) | +0.52 ±0.17 | 83% | 119k | yes |
 
+</details>
+
 ## Cards that change after taking it
 
 Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
@@ -91,6 +117,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/a-random-common-relic-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -104,3 +135,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | +0.1 ±0.0 | (+0.01 ±0.02) | 637k |
 | Act 3: Donu and Deca | +0.1 ±0.0 | (0.00 ±0.01) | 638k |
 | Act 4: The Heart | +0.3 ±0.1 | +0.04 ±0.03 | 951k |
+
+</details>

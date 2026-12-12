@@ -2,11 +2,18 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/choose-a-rare-colorless-card.html)** · hover for exact numbers, sortable tables
+
 **Tier D** among bonuses with a drawback, ranked 6 of 7. Being offered it is worth -0.58 Heart wins per 100 runs compared with the other options in that place. The AI takes it 10% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | -0.58 ±0.06 | 10% | 805k |
+
+</details>
 
 ## Which card to take
 
@@ -16,6 +23,9 @@ The cards on the screen are random. Wins per 100 = extra Heart kills per 100 run
 - **Worst:** Mayhem, Chrysalis, The Bomb, Secret Weapon, Panache.
 
 ![Which card to take](../images/neow-sub-choose-a-rare-colorless-card.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Tier | Wins per 100 | Taken when shown | n |
 |---|---:|---:|---:|---:|
@@ -35,11 +45,18 @@ The cards on the screen are random. Wins per 100 = extra Heart kills per 100 run
 | Chrysalis | D | -1.87 ±0.56 | never | 11k |
 | Mayhem | D | -2.33 ±0.54 | under 1% | 11k |
 
+</details>
+
 0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
 
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
+
+![By drawback](charts/choose-a-rare-colorless-card-by-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Drawback | Against same drawback | Against all | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -48,11 +65,18 @@ First number: this bonus against the other bonuses carrying the same drawback. S
 | [Lose all gold](drawback-lose-all-gold.md) | -0.35 ±0.12 | -0.60 ±0.11 | 6% | 208k |
 | [A curse](drawback-a-curse.md) | -0.21 ±0.12 | -0.36 ±0.11 | never | 209k |
 
+</details>
+
 ## With what else is on the screen
 
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
+
+![Card options](charts/choose-a-rare-colorless-card-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -63,7 +87,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a colorless card](choose-a-colorless-card.md) | -0.47 ±0.15 | never | 134k |  |
 | [A random rare card](a-random-rare-card.md) | -0.98 ±0.15 | 20% | 134k | yes |
 
+</details>
+
 ### Small gifts
+
+![Small gifts](charts/choose-a-rare-colorless-card-by-also-offered-small-gifts.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -72,6 +103,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Max HP +10%](max-hp-plus-10-percent.md) | -0.60 ±0.13 | 11% | 161k |  |
 | [Three potions](three-potions.md) | -0.81 ±0.13 | 12% | 161k | yes |
 | [Neow's Lament](neow-s-lament.md) | -0.84 ±0.14 | 25% | 161k | yes |
+
+</details>
 
 ## Cards that change after taking it
 
@@ -82,6 +115,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/choose-a-rare-colorless-card-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -95,3 +133,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | -0.4 ±0.0 | -0.05 ±0.02 | 512k |
 | Act 3: Donu and Deca | -0.3 ±0.0 | -0.02 ±0.01 | 511k |
 | Act 4: The Heart | -0.6 ±0.1 | -0.17 ±0.03 | 762k |
+
+</details>

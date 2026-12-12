@@ -2,6 +2,8 @@
 
 [Main page](../README.md)
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/README.html)** · hover for exact numbers, sortable tables
+
 Which of Neow's bonuses is worth seeing, from 5.0M games played by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
 
 ## How to read this
@@ -33,6 +35,9 @@ These pages also have a tier list for what happens after you take the bonus:
 
 ![Card options](../images/neow-card.jpg)
 
+<details>
+<summary title="Show the table">▦ Table</summary>
+
 | Option | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
 | [Transform a card](transform-a-card.md) | S | +0.50 ±0.06 | 78% | 832k |
@@ -42,9 +47,14 @@ These pages also have a tier list for what happens after you take the bonus:
 | [Choose a card](choose-a-card.md) | D | -0.17 ±0.06 | 4% | 833k |
 | [A random rare card](a-random-rare-card.md) | D | -0.22 ±0.06 | 5% | 833k |
 
+</details>
+
 ## Small gifts
 
 ![Small gifts](../images/neow-small.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Option | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -54,9 +64,14 @@ These pages also have a tier list for what happens after you take the bonus:
 | [Max HP +10%](max-hp-plus-10-percent.md) | D | -0.20 ±0.05 | 15% | 1.0M |
 | [Neow's Lament](neow-s-lament.md) | F | -0.42 ±0.05 | under 1% | 1000k |
 
+</details>
+
 ## Bonuses with a drawback
 
 ![Bonuses with a drawback](../images/neow-trade.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Option | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -68,9 +83,14 @@ These pages also have a tier list for what happens after you take the bonus:
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | D | -0.58 ±0.06 | 10% | 805k |
 | [Max HP +20%](max-hp-plus-20-percent.md) | F | -0.94 ±0.07 | 8% | 597k |
 
+</details>
+
 ## Drawbacks
 
 ![Drawbacks](../images/neow-drawback.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Drawback | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -79,11 +99,16 @@ These pages also have a tier list for what happens after you take the bonus:
 | [Lose all gold](drawback-lose-all-gold.md) | D | -0.10 ±0.05 | 40% | 1.2M |
 | [A curse](drawback-a-curse.md) | F | -0.26 ±0.05 | 22% | 1.3M |
 
+</details>
+
 ## Every bonus and drawback pair
 
 Against all other trade options.
 
 ![Every bonus and drawback pair](../images/neow-pair.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Option | Tier | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -112,6 +137,8 @@ Against all other trade options.
 | Choose a rare colorless card (take 30% damage) | D | -0.70 ±0.12 | 11% | 179k |
 | Max HP +20% (a curse) | F | -0.98 ±0.11 | never | 209k |
 | Max HP +20% (lose all gold) | F | -1.21 ±0.11 | 2% | 209k |
+
+</details>
 
 ## Boss relic swap
 

@@ -2,15 +2,27 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/drawback-lose-10-percent-max-hp.html)** · hover for exact numbers, sortable tables
+
 **Tier A** among drawbacks, ranked 1 of 4. Being offered it is worth +0.22 Heart wins per 100 runs compared with the other drawbacks. The AI takes an option with this drawback 68% of the time it sees one.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | +0.22 ±0.05 | 68% | 1.2M |
 
+</details>
+
 ## By bonus
 
 Each pair against all other trade options.
+
+![By bonus](charts/drawback-lose-10-percent-max-hp-by-bonus.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Bonus | Wins per 100 | Taken | n offered |
 |---|---:|---:|---:|
@@ -21,11 +33,18 @@ Each pair against all other trade options.
 | [Choose a rare card](choose-a-rare-card.md) | -0.14 ±0.11 | 54% | 208k |
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | -0.43 ±0.11 | 22% | 209k |
 
+</details>
+
 ## With what else is on the screen
 
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
+
+![Card options](charts/drawback-lose-10-percent-max-hp-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -36,7 +55,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a colorless card](choose-a-colorless-card.md) | +0.46 ±0.13 | 67% | 209k | yes |
 | [A random rare card](a-random-rare-card.md) | +0.20 ±0.13 | 81% | 208k |  |
 
+</details>
+
 ### Small gifts
+
+![Small gifts](charts/drawback-lose-10-percent-max-hp-by-also-offered-small-gifts.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -46,9 +72,16 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Three potions](three-potions.md) | +0.41 ±0.11 | 78% | 250k | yes |
 | [Neow's Lament](neow-s-lament.md) | +0.23 ±0.12 | 82% | 250k |  |
 
+</details>
+
 ## Against the bosses
 
 Runs offered it against runs offered another drawback, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/drawback-lose-10-percent-max-hp-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -62,3 +95,5 @@ Runs offered it against runs offered another drawback, whether or not they took 
 | Act 3: Time Eater | +0.6 ±0.0 | (+0.01 ±0.01) | 798k |
 | Act 3: Donu and Deca | +0.5 ±0.0 | (+0.01 ±0.01) | 799k |
 | Act 4: The Heart | +1.2 ±0.1 | +0.05 ±0.02 | 1.2M |
+
+</details>

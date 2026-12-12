@@ -2,15 +2,27 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/upgrade-a-card.html)** · hover for exact numbers, sortable tables
+
 **Tier D** among card options, ranked 4 of 6. Being offered it is worth -0.16 Heart wins per 100 runs compared with the other options in that place. The AI takes it 7% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | -0.16 ±0.06 | 7% | 835k |
 
+</details>
+
 ## Which card to upgrade
 
 What the AI picked. This is its own choice, so it shows a habit and not which pick wins more.
+
+![Which card to upgrade](charts/upgrade-a-card-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Card | Picked | n |
 |---|---:|---:|
@@ -18,11 +30,18 @@ What the AI picked. This is its own choice, so it shows a habit and not which pi
 | [Bash](../cards/bash.md) | 25% | 14k |
 | [Strike](../cards/strike.md) | 22% | 13k |
 
+</details>
+
 ## With what else is on the screen
 
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Small gifts
+
+![Small gifts](charts/upgrade-a-card-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -32,7 +51,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Three potions](three-potions.md) | -0.36 ±0.13 | 7% | 168k | yes |
 | [Neow's Lament](neow-s-lament.md) | -0.17 ±0.13 | 27% | 168k |  |
 
+</details>
+
 ### Bonuses with a drawback
+
+![Bonuses with a drawback](charts/upgrade-a-card-by-also-offered-bonuses-with-a-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -44,6 +70,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | -0.25 ±0.15 | 17% | 134k |  |
 | [Max HP +20%](max-hp-plus-20-percent.md) | -0.33 ±0.18 | 18% | 100k |  |
 
+</details>
+
 ## Cards that change after taking it
 
 Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
@@ -53,6 +81,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/upgrade-a-card-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -66,3 +99,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | -0.1 ±0.0 | -0.02 ±0.02 | 532k |
 | Act 3: Donu and Deca | -0.1 ±0.0 | -0.02 ±0.01 | 531k |
 | Act 4: The Heart | -0.2 ±0.1 | -0.03 ±0.03 | 792k |
+
+</details>

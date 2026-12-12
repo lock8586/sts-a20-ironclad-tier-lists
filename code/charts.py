@@ -19,6 +19,8 @@ from pathlib import Path
 
 W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
+RAW = "https://raw.githubusercontent.com/lock8586/sts-a20-ironclad-tier-lists/main/"  # docs/ cannot see images/
+FOLDERS = ("cards", "relics", "neow")
 TWIN = "**[Interactive version of this page]("
 OPEN = "<sub>Open a guide: "
 # blue / red diverging pair on a neutral surface
@@ -153,7 +155,8 @@ def footnote(y: float, unsure: bool) -> list[str]:
 
 def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = None, what: str = "Extra wins per 100 runs") -> str:
     """rows: (label, value, sure, extra column, tooltip, href, gap above)."""
-    x = axis(domain or reach(r[1] for r in rows), 190, 556)
+    left = max([190] + [int(16 + 7.6 * len(r[0])) for r in rows])
+    x = axis(domain or reach(r[1] for r in rows), left, 556)
     top = 44
     body = header([(16, name, "start"), (min(x(0), 470), what, "start" if x(0) < 330 else "middle"), (W - 16, extra, "end")])
     marks, y = [], top
@@ -165,16 +168,17 @@ def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = 
                          + text(W - 16, y + 20, col, "dim num", "end"), href))
         y += ROW
     unsure = not all(r[2] for r in rows)
-    body += [zero(x, top, y)] + marks + footnote(y + 6, unsure)
-    return svg(y + 30, body, f"{name}: {what.lower()}")
+    ranged = any(r[1].err for r in rows)
+    body += [zero(x, top, y)] + marks + (footnote(y + 6, unsure) if ranged else [])
+    return svg(y + (30 if ranged else 8), body, f"{name}: {what.lower()}")
 
 
-def versus(name: str, rows: list[tuple]) -> str:
+def versus(name: str, rows: list[tuple], columns: tuple = ("With it", "Without")) -> str:
     """rows: (label, note, difference from expected, value with, value without, tooltip, href)."""
     x = axis(reach(r[2] for r in rows), 196, 470)
     top = 44
-    body = header([(16, name, "start"), (333, "Better or worse than expected", "middle"), (546, "With it", "end"),
-                   (W - 16, "Without", "end")])
+    body = header([(16, name, "start"), (333, "Better or worse than expected", "middle"), (546, columns[0], "end"),
+                   (W - 16, columns[1], "end")])
     marks, y = [], top
     for label, note, diff, with_, without, tip, href in rows:
         cls = ' class="link"' if href else ""
@@ -185,15 +189,17 @@ def versus(name: str, rows: list[tuple]) -> str:
     return svg(y + 30, body + [zero(x, top, y)] + marks + footnote(y + 6, False), f"{name}: better or worse than expected")
 
 
-def bosses(acts: list[tuple]) -> str:
-    """acts: (heading, [(boss, hp or None, deaths or None, tooltip)])."""
+def bosses(acts: list[tuple], columns: tuple = ("Boss", "HP saved in the fight", "Deaths avoided per 100"),
+           title: str = "Against the bosses") -> str:
+    """Two bar columns side by side. acts: (heading or "", [(label, left or None, right or None, tooltip)])."""
     every = [b for _, rows in acts for b in rows]
     xs = [axis(reach(b[i][0] for b in every if b[i]) or [0], left, right) for i, left, right in ((1, 190, 400), (2, 420, 632))]
-    body = header([(16, "Boss", "start"), (295, "HP saved in the fight", "middle"), (526, "Deaths avoided per 100", "middle")])
+    body = header([(16, columns[0], "start"), (295, columns[1], "middle"), (526, columns[2], "middle")])
     y, marks, spans, unsure = 40, [], [], False
     for heading, rows in acts:
-        marks.append(text(16, y + 22, heading, "head"))
-        y += 30
+        if heading:
+            marks.append(text(16, y + 22, heading, "head"))
+        y += 30 if heading else 4
         first = y
         for boss, hp, deaths, tip in rows:
             inner = text(16, y + 20, boss)
@@ -204,7 +210,7 @@ def bosses(acts: list[tuple]) -> str:
             y += ROW
         spans.append((first, y))
     body += [zero(x, a, b) for x in xs for a, b in spans] + marks + footnote(y + 6, unsure)
-    return svg(y + 30, body, "Against the bosses")
+    return svg(y + 30, body, title)
 
 
 def leader(x0: float, y0: float, x: float, y: float) -> str:
@@ -326,6 +332,38 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
     """-> [(file suffix, svg)] for one table of an item page; [] leaves it as a table only."""
     head = [plain(h) for h in head]
     col = {h: i for i, h in enumerate(head)}
+
+    def target(cell: str) -> str:
+        m = re.search(r"\]\(([^)]+)\)", cell)
+        return href(m[1]) if m and href else ""
+
+    if head == ["Wins per 100", "Taken", "n offered"]:  # one row, already said in the first line of the page
+        return []
+    if "Value after taking it" in col:
+        out = []
+        for r in rows:
+            d, with_, without = (value(r[col[k]]) for k in ("Difference", "Value after taking it", "Value in other runs"))
+            if d and with_ and without:
+                tip = (f"{plain(r[0])}: {with_[0].full} after taking it, {without[0].full} in other runs. "
+                       f"{d[0].full} against expected. n {plain(r[col['n']])}")
+                out.append((plain(r[0]), "", d[0], with_[0], without[0], tip, target(r[0])))
+        out.sort(key=lambda r: -r[2])
+        return [("cards-after", versus(head[0], out, ("After", "Others")))] if out else []
+    if head[1:2] == ["Picked"]:
+        data = []
+        for r in rows:
+            share = plain(r[1])
+            v = Num(share.strip("<%") if "%" in share else 0)
+            v.text = v.full = share
+            data.append((plain(r[0]), v, True, plain(r[col["n"]]), f"{plain(r[0])}: picked {share}, n {plain(r[col['n']])}",
+                         target(r[0]), False))
+        return [("picked", bars(head[0], data, "n", what="How often it was picked"))] if data else []
+    if "Against same drawback" in col:
+        pairs = [(plain(r[0]), value(r[col["Against same drawback"]]), value(r[col["Against all"]]),
+                  f"{plain(r[0])}: {plain(r[col['Against same drawback']])} against the same drawback, "
+                  f"{plain(r[col['Against all']])} against all, n {plain(r[col['n offered']])}") for r in rows]
+        return [("by-drawback", bosses([("", pairs)], (head[0], "Against same drawback", "Against all"),
+                                       "Extra wins per 100 runs, by drawback"))]
     if "Value with it" in col:
         out = []
         for r in rows:
@@ -346,14 +384,15 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
         takes: dict[str, list[int]] = {}
         for r in rows:
             act, boss = plain(r[0]).split(": ", 1)
-            hp, deaths = value(r[col["HP saved"]]), value(r[col["Deaths avoided per 100"]])
-            taken = plain(r[col["Taken"]])
-            tip = (f"{boss}: HP saved {plain(r[col['HP saved']])}, deaths avoided per 100 "
-                   f"{plain(r[col['Deaths avoided per 100']])}, n {plain(r[col['n offered']])}")
+            hp, deaths = value(r[1]), value(r[2])
+            taken = plain(r[col["Taken"]]) if "Taken" in col else ""
+            tip = f"{boss}: HP saved {plain(r[1])}, deaths avoided per 100 {plain(r[2])}, n {plain(r[-1])}"
             acts.setdefault(act, []).append((boss, hp, deaths, tip))
-            takes.setdefault(act, []).append(int(taken.rstrip("%")))
+            if taken:
+                takes.setdefault(act, []).append(int(taken.rstrip("%")))
         span = lambda t: f"{min(t)}%" if min(t) == max(t) else f"{min(t)}-{max(t)}%"  # it differs a little by boss
-        return [("bosses", bosses([(f"{act}, taken {span(takes[act])}", r) for act, r in acts.items()]))] if acts else []
+        return [("bosses", bosses([(f"{act}, taken {span(takes[act])}" if act in takes else act, r)
+                                   for act, r in acts.items()]))] if acts else []
     if "Wins per 100" in col:
         take = "Bought" if "Bought" in col else "Taken"
         data = []
@@ -367,11 +406,13 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             share = share.replace(" bought", "")
             tip = f"{label}: {plain(r[col['Wins per 100']])} wins per 100, {verb} {share}, n {plain(r[col['n offered']])}"
             shop = label.startswith("Shop (")  # its own baseline: keep it apart
-            data.append((label, v[0], v[1], f"{share} bought" if verb == "bought" and take != "Bought" else share, tip, "", shop))
+            data.append((label, v[0], v[1], f"{share} bought" if verb == "bought" and take != "Bought" else share, tip,
+                         target(r[0]), shop))
         names = {"Offered in": "Offered in", "Deck size": "Deck size", "HP": "HP", "Copies": "Copy", "Floor": "Floor",
                  "Gold on entering the shop": "Shop gold"}
         name = ("Offered as" if head[1] == "Act" else "Version") if head[0] == "Offered as" else names.get(head[0], head[0])
         suffix = "rating" if head[:2] == ["Offered as", "Act"] else slugify("by " + head[0])
+        name = "Also on the screen" if name == "Also offered" else name
         return [(suffix, bars(name, data, take))] if data else []
     return []
 
@@ -442,9 +483,15 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     is_index = page.startswith("# Card guides") or page.startswith("# Relic guides")
     domains = index_domains(page) if is_index else {}
     spread = index_points(page, (lambda t: "") if static else href) if is_index else {}
+    pictured = False  # a tier-list image already draws this section's table
+    used: set[str] = set()
     for kind, lines in blocks(page):
         if kind == "line":
             line = lines[0]
+            if line.startswith("#"):
+                pictured = False
+            elif line.startswith("![") and "](../images/" in line:
+                pictured = True
             if line.startswith("## "):
                 section = line[3:]
             if line.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", line):
@@ -460,9 +507,12 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
             out += [pic if inline else f"![{section}, {heading}]({save(slugify(section + ' ' + heading), pic)})", ""]
             if static and links:  # a picture cannot be clicked
                 out += [OPEN + ", ".join(links) + "</sub>", ""]
-        else:
+        elif not pictured:
             for suffix, pic in charts_for(cells(lines[0]), [cells(x) for x in lines[2:]],
                                           None if static else href):
+                if suffix in used:
+                    suffix += "-" + slugify(heading)
+                used.add(suffix)
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
         out += details(lines)
     return out
@@ -472,7 +522,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
 
 def inline_md(s: str, href) -> str:
     s = html.escape(s, quote=False)
-    s = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img alt="\1" src="\2">', s)
+    s = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: f'<img alt="{m[1]}" src="{m[2].replace("../", RAW, 1)}">', s)
     s = re.sub(r"(?<![*\w])\*([^*]+)\*(?![*\w])", r"<em>\1</em>", s)
     s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: f'<a href="{href(m[2])}">{m[1]}</a>', s)
     return re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
@@ -573,12 +623,12 @@ def main() -> None:
     a = ap.parse_args()
     repo = Path(a.repo)
     md_root, site = (Path(a.out) / "md", Path(a.out) / "site") if a.out else (repo, repo / "docs")
-    every = [f"{d}/{p.stem}" for d in ("cards", "relics") for p in sorted((repo / d).glob("*.md"))]
+    every = [f"{d}/{p.stem}" for d in FOLDERS for p in sorted((repo / d).glob("*.md"))]
     pages = a.pages or every
     built = set(pages)
     if not a.out:
         assert not a.pages, "rewriting the clone does every page; give an out folder to preview some"
-        for d in (repo / "cards" / "charts", repo / "relics" / "charts", site):
+        for d in (*(repo / f / "charts" for f in FOLDERS), site):
             shutil.rmtree(d, ignore_errors=True)  # all of it is made here
     for name in pages:
         folder, stem = name.split("/")
@@ -610,6 +660,7 @@ def main() -> None:
     if not a.out:
         write(site / ".nojekyll", "")
         start = ["# A20 Ironclad guides", "", "- [Card guides](cards/README.html)", "- [Relic guides](relics/README.html)",
+                 *(["- [Neow guides](neow/README.html)"] if (repo / "neow").is_dir() else []),
                  f"- [Tier lists and method]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))
     print(f"{len(pages)} pages -> {md_root} and {site}")

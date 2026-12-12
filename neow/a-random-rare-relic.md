@@ -2,11 +2,18 @@
 
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
+**[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/a-random-rare-relic.html)** · hover for exact numbers, sortable tables
+
 **Tier D** among bonuses with a drawback, ranked 5 of 7. Being offered it is worth -0.39 Heart wins per 100 runs compared with the other options in that place. The AI takes it 36% of the time.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
 | -0.39 ±0.06 | 36% | 801k |
+
+</details>
 
 ## Best and worst relics to get
 
@@ -16,6 +23,9 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 - **Worst:** Turnip, Peace Pipe, Unceasing Top, Shovel, Ginger.
 
 ![Best and worst relics to get](../images/neow-sub-a-random-rare-relic.jpg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Relic | Tier | Wins per 100 | n |
 |---|---:|---:|---:|
@@ -48,11 +58,18 @@ What you get is random. Wins per 100 = extra Heart kills per 100 runs that got t
 | [Peace Pipe](../relics/peace-pipe.md) | F | -5.88 ±0.51 | 10k |
 | [Turnip](../relics/turnip.md) | F | -6.12 ±0.51 | 10k |
 
+</details>
+
 0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
 
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
+
+![By drawback](charts/a-random-rare-relic-by-drawback.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Drawback | Against same drawback | Against all | Taken | n offered |
 |---|---:|---:|---:|---:|
@@ -61,11 +78,18 @@ First number: this bonus against the other bonuses carrying the same drawback. S
 | [Lose all gold](drawback-lose-all-gold.md) | -0.25 ±0.12 | -0.51 ±0.11 | 39% | 207k |
 | [A curse](drawback-a-curse.md) | (0.00 ±0.12) | -0.18 ±0.11 | never | 207k |
 
+</details>
+
 ## With what else is on the screen
 
 Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
+
+![Card options](charts/a-random-rare-relic-by-also-offered.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -76,7 +100,14 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Choose a colorless card](choose-a-colorless-card.md) | -0.46 ±0.15 | 24% | 133k |  |
 | [A random rare card](a-random-rare-card.md) | -0.32 ±0.15 | 54% | 133k |  |
 
+</details>
+
 ### Small gifts
+
+![Small gifts](charts/a-random-rare-relic-by-also-offered-small-gifts.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
@@ -85,6 +116,8 @@ Does it matter what it sits next to? **Differs: yes** means this row is further 
 | [Max HP +10%](max-hp-plus-10-percent.md) | -0.46 ±0.13 | 50% | 161k |  |
 | [Three potions](three-potions.md) | -0.30 ±0.13 | 53% | 160k |  |
 | [Neow's Lament](neow-s-lament.md) | -0.41 ±0.14 | 55% | 160k |  |
+
+</details>
 
 ## Cards that change after taking it
 
@@ -95,6 +128,11 @@ No card's value changes by enough to tell.
 ## Against the bosses
 
 Runs offered it against runs offered something else in that place, whether or not they took it. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. Only runs that reached the fight. Max HP changes and healing make HP lost harder to read; look at deaths too.
+
+![Against the bosses](charts/a-random-rare-relic-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
@@ -108,3 +146,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 3: Time Eater | +0.2 ±0.0 | (0.00 ±0.02) | 509k |
 | Act 3: Donu and Deca | (0.0 ±0.0) | (-0.01 ±0.01) | 510k |
 | Act 4: The Heart | +0.2 ±0.1 | -0.07 ±0.03 | 759k |
+
+</details>
