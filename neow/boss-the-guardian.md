@@ -14,76 +14,6 @@ Other bosses: [Hexaghost](boss-hexaghost.md), [Slime Boss](boss-slime-boss.md).
 - [Max HP +20%](max-hp-plus-20-percent.md): -0.72 here, -0.94 over all bosses.
 - [Transform two cards](transform-two-cards.md): +0.75 here, +0.88 over all bosses.
 
-## Card options
-
-![Card options](../images/neow-card-the-guardian.jpg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Option | Tier | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|---:|
-| [Transform a card](transform-a-card.md) | S | +0.44 ±0.10 | 77% | 277k |
-| [Remove a card](remove-a-card.md) | A | +0.19 ±0.10 | 27% | 278k |
-| [Choose a colorless card](choose-a-colorless-card.md) | C | (-0.09 ±0.10) | 37% | 278k |
-| [Upgrade a card](upgrade-a-card.md) | D | -0.14 ±0.10 | 11% | 279k |
-| [Choose a card](choose-a-card.md) | D | -0.18 ±0.10 | 4% | 278k |
-| [A random rare card](a-random-rare-card.md) | D | -0.22 ±0.10 | 4% | 278k |
-
-</details>
-
-## Small gifts
-
-![Small gifts](../images/neow-small-the-guardian.jpg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Option | Tier | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|---:|
-| [A random common relic](a-random-common-relic.md) | A | +0.23 ±0.09 | 55% | 333k |
-| [100 gold](100-gold.md) | A | +0.17 ±0.09 | 54% | 333k |
-| [Three potions](three-potions.md) | C | (+0.06 ±0.09) | 13% | 334k |
-| [Max HP +10%](max-hp-plus-10-percent.md) | D | -0.12 ±0.09 | 17% | 334k |
-| [Neow's Lament](neow-s-lament.md) | F | -0.34 ±0.09 | under 1% | 333k |
-
-</details>
-
-## Bonuses with a drawback
-
-![Bonuses with a drawback](../images/neow-trade-the-guardian.jpg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Option | Tier | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|---:|
-| [250 gold](250-gold.md) | S | +1.32 ±0.11 | 96% | 198k |
-| [Transform two cards](transform-two-cards.md) | A | +0.75 ±0.10 | 84% | 268k |
-| [Remove two cards](remove-two-cards.md) | B | +0.14 ±0.11 | 71% | 199k |
-| [A random rare relic](a-random-rare-relic.md) | D | -0.35 ±0.10 | 35% | 267k |
-| [Choose a rare card](choose-a-rare-card.md) | D | -0.37 ±0.10 | 28% | 268k |
-| [Choose a rare colorless card](choose-a-rare-colorless-card.md) | D | -0.59 ±0.10 | 4% | 268k |
-| [Max HP +20%](max-hp-plus-20-percent.md) | D | -0.72 ±0.11 | 11% | 199k |
-
-</details>
-
-## Drawbacks
-
-![Drawbacks](../images/neow-drawback-the-guardian.jpg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Drawback | Tier | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|---:|
-| [Lose 10% max HP](drawback-lose-10-percent-max-hp.md) | A | +0.19 ±0.08 | 64% | 417k |
-| [Take 30% damage](drawback-take-30-percent-damage.md) | A | +0.15 ±0.08 | 56% | 418k |
-| [Lose all gold](drawback-lose-all-gold.md) | C | (-0.06 ±0.09) | 42% | 416k |
-| [A curse](drawback-a-curse.md) | F | -0.29 ±0.08 | 21% | 416k |
-
-</details>
-
 ## Every bonus and drawback pair
 
 ![Every bonus and drawback pair](charts/boss-the-guardian-by-option.svg)
@@ -209,3 +139,11 @@ What to take, or what you want to get, against this boss. Full numbers are on ea
 ![A random rare relic](../images/neow-sub-a-random-rare-relic-the-guardian.jpg)
 
 [Full table](a-random-rare-relic.md)
+
+## All pages
+
+- **Card options:** [Transform a card](transform-a-card.md) · [Remove a card](remove-a-card.md) · [Choose a colorless card](choose-a-colorless-card.md) · [Upgrade a card](upgrade-a-card.md) · [Choose a card](choose-a-card.md) · [A random rare card](a-random-rare-card.md)
+- **Small gifts:** [A random common relic](a-random-common-relic.md) · [100 gold](100-gold.md) · [Three potions](three-potions.md) · [Max HP +10%](max-hp-plus-10-percent.md) · [Neow's Lament](neow-s-lament.md)
+- **Bonuses with a drawback:** [250 gold](250-gold.md) · [Transform two cards](transform-two-cards.md) · [Remove two cards](remove-two-cards.md) · [Choose a rare card](choose-a-rare-card.md) · [A random rare relic](a-random-rare-relic.md) · [Choose a rare colorless card](choose-a-rare-colorless-card.md) · [Max HP +20%](max-hp-plus-20-percent.md)
+- **Drawbacks:** [Lose 10% max HP](drawback-lose-10-percent-max-hp.md) · [Take 30% damage](drawback-take-30-percent-damage.md) · [Lose all gold](drawback-lose-all-gold.md) · [A curse](drawback-a-curse.md)
+- **Boss relic swap:** [never taken by this AI](swap-the-starter-relic-for-a-boss-relic.md), so it has no rating.

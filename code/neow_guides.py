@@ -285,10 +285,6 @@ def boss_guide(D: Data, L: dict, boss: str) -> str:
                                 f"- {link(r['item'])}: {plus(r['extra'])} here, {plus(whole['extra'])} over all bosses."))
     lines += ["## What changes against this boss", "",
               *([c for _, c in sorted(changes, reverse=True)] or ["Nothing moves by more than luck would explain."]), ""]
-    for g, (label, rows, T) in B.items():
-        lines += [f"## {label}", "", f"![{label}](../images/neow-{g}-{slug(boss)}.jpg)", "",
-                  table([("Drawback" if g == "drawback" else "Option"), "Tier", "Wins per 100", "Taken", "n offered"],
-                        [[link(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]), ""]
     rows = D.pairs(on)
     T = tiers(rows)
     lines += ["## Every bonus and drawback pair", "",
@@ -310,6 +306,7 @@ def boss_guide(D: Data, L: dict, boss: str) -> str:
                      ", ".join(f"{r['item']} {plus(r['extra'], 1)} ({plus(whole[r['item']]['extra'], 1)})" for r in shifted) + "."]
                     if shifted else []), "",
                   f"![{title(name)}](../images/{inside_image(name, boss)})", "", f"[Full table]({file_of(name)}.md)", ""]
+    lines += all_pages(L)
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -575,6 +572,14 @@ def swap_page(D: Data) -> str:
         "This is a statement about this AI, not proof that the swap is bad.", ""])
 
 
+def all_pages(L: dict) -> list[str]:
+    """A link to every bonus and drawback page, best first."""
+    return ["## All pages", "",
+            *[f"- **{lab}:** " + " · ".join(link(r["item"]) for r in sorted(group, key=lambda r: -r["extra"]))
+              for key, (lab, group, _) in L.items() if key != "pair"],
+            f"- **Boss relic swap:** [never taken by this AI]({file_of(SWAP)}.md), so it has no rating.", ""]
+
+
 def index_page(D: Data, L: dict) -> str:
     share = D.taken_share()
     lines = ["# Neow guides: A20 Ironclad", "", "[Main page](../README.md)", "",
@@ -601,11 +606,8 @@ def index_page(D: Data, L: dict) -> str:
     label, rows, T = L["pair"]
     lines += [f"## {label}", "", "Against all other trade options.", "", f"![{label}](../images/neow-pair.jpg)", "",
               table(["Option", "Tier", "Wins per 100", "Taken", "n offered"],
-                    [[pair_name(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]), "",
-              "## All pages", "",
-              *[f"- **{lab}:** " + " · ".join(link(r["item"]) for r in sorted(group, key=lambda r: -r["extra"]))
-                for key, (lab, group, _) in L.items() if key != "pair"],
-              f"- **Boss relic swap:** [never taken by this AI]({file_of(SWAP)}.md), so it has no rating.", ""]
+                    [[pair_name(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]),
+              "", *all_pages(L)]
     return "\n".join(lines)
 
 
