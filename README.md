@@ -191,6 +191,66 @@ Cards offered after a fight.
 
 </details>
 
+## Colorless cards
+
+The colorless cards from the shop cards lists, ranked among themselves. Most are bought so rarely that they can barely be told apart.
+
+![Colorless cards, all acts](images/colorless-all.jpg)
+
+<details><summary>Colorless cards: Act 1</summary>
+
+![Colorless cards, act 1](images/colorless-act1.jpg)
+
+</details>
+
+<details><summary>Colorless cards: Act 2</summary>
+
+![Colorless cards, act 2](images/colorless-act2.jpg)
+
+</details>
+
+<details><summary>Colorless cards: Act 3</summary>
+
+![Colorless cards, act 3](images/colorless-act3.jpg)
+
+</details>
+
+<details><summary>Colorless cards: Act 4</summary>
+
+![Colorless cards, act 4](images/colorless-act4.jpg)
+
+</details>
+
+## How many copies of a card?
+
+Among runs already holding 0, 1, or 2 or more copies of a card, being offered one more compared with not being offered it (card rewards). The row says how many copies are clearly better than an average offer. A minus on a later copy does not mean that taking it loses games.
+
+![Copies, all acts](images/copies-all.jpg)
+
+<details><summary>Copies: Act 1</summary>
+
+![Copies, act 1](images/copies-act1.jpg)
+
+</details>
+
+<details><summary>Copies: Act 2</summary>
+
+![Copies, act 2](images/copies-act2.jpg)
+
+</details>
+
+<details><summary>Copies: Act 3</summary>
+
+![Copies, act 3](images/copies-act3.jpg)
+
+</details>
+
+<details><summary>Copies: Act 4</summary>
+
+![Copies, act 4](images/copies-act4.jpg)
+
+</details>
+
 ## Card pairs
 
 A different question from the lists above: how much do two cards add **together**, beyond what each does alone? It is
@@ -205,3 +265,7 @@ games. The matching is coarser than above (act and room only), so treat these as
 Data: [StS-Apotheosis/Greedy5M-001](https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001),
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The tier lists are a derived analysis and are not endorsed by
 the dataset's authors. Slay the Spire is by Mega Crit; this is an unofficial fan project.
+
+## License
+
+The code is under the [MIT license](LICENSE). The data it is counted from is CC BY 4.0, so keep the credit above if you reuse the lists.
