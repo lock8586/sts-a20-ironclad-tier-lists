@@ -109,6 +109,8 @@ Cards offered after a fight.
 
 ## Shop cards
 
+Ironclad cards bought in shops (colorless cards have their own lists below). Cards bought under 10% of the time are in **Skip**: that is about paying gold for them, not about taking them as a free reward. There is no Situational row here: in half of the card types the AI buys every card at least now and then, so there is nothing sound to compare "one purchase" with.
+
 ![Shop cards, all acts](images/shop-cards-all.jpg)
 
 <details><summary>Shop cards: Act 1</summary>

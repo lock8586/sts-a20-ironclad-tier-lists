@@ -9,6 +9,12 @@ import duckdb
 from build_offers import copies_sql, tiers_sql
 from tierdraw import CREDIT, draw, tiers, unclear_note
 
+UNCOMMON = ["Bandage Up", "Blind", "Dark Shackles", "Deep Breath", "Discovery", "Dramatic Entrance", "Enlightenment", "Finesse",
+            "Flash of Steel", "Forethought", "Good Instincts", "Impatience", "Jack of All Trades", "Madness", "Mind Blast",
+            "Panacea", "Panic Button", "Purity", "Swift Strike", "Trip"]
+RARE = ["Apotheosis", "Chrysalis", "Hand of Greed", "Magnetism", "Master of Strategy", "Mayhem", "Metamorphosis", "Panache",
+        "Sadistic Nature", "Secret Technique", "Secret Weapon", "The Bomb", "Thinking Ahead", "Transmutation", "Violence"]
+COLORLESS = set(UNCOMMON + RARE)  # (they have their own list: colorless.py)
 # file name, title, source, kind, acts (0 = all)
 LISTS = [("cards", "Card rewards", "reward", "card", (0, 1, 2, 3, 4)),
          ("boss-relics", "Boss relics", "boss", "relic", (0, 1, 2)),  # (no relic choice after the last boss)
@@ -27,12 +33,22 @@ def offer_list(con, a, name, title, source, kind, act):
     if len(items) < 3:
         return
     word = "bought" if source == "shop" else "taken"
+    skip = []
+    if source == "shop" and kind == "card":  # class cards only; those bought under 10% of the time are not tiered
+        items = [x for x in items if x["item"] not in COLORLESS]
+        skip = sorted((x for x in items if x["take"] < .10), key=lambda x: x["item"])
+        items = [x for x in items if x["take"] >= .10]
     drawn = tiers(items, lambda x: (x["item"], f"{x['extra']:+.2f}  ·  {word} {100 * x['take']:.0f}%"), a.grey)
+    notes = [f"Tiers are relative within this list. {unclear_note(a.grey)} Rarely taken items bunch at the bottom.", CREDIT]
+    if skip:
+        drawn.append(("Skip", [(x["item"], f"bought {100 * x['take']:.0f}%", True) for x in skip]))
+        notes = ["Skip: the AI buys these in shops under 10% of the time. That is its judgment, not a measured win rate.",
+                 f"Tiers are relative within this list. {unclear_note(a.grey)} Colorless cards have their own list.", CREDIT]
     tag, lab = label(act)
     extra = " (after Shield and Spear: only the Heart left)" if act == 4 and source != "shop" else ""
     draw(f"{a.out}/{name}-{tag}.jpg", f"{title} tier list: {lab}{extra}",
-         "Extra Heart wins per 100 runs that were OFFERED it (0 = an average offer).",
-         drawn, [f"Tiers are relative within this list. {unclear_note(a.grey)} Rarely taken items bunch at the bottom.", CREDIT])
+         "Extra Heart wins per 100 runs that were OFFERED it (0 = an average " + ("shop card" if skip else "offer") + ").",
+         drawn, notes)
     print(f"{name}-{tag}: {len(items)} items")
 
 
