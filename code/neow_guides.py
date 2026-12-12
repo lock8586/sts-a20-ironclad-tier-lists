@@ -598,18 +598,14 @@ def index_page(D: Data, L: dict) -> str:
              "## What to take, and what you want to get", "",
              "These pages also have a tier list for what happens after you take the bonus:", "",
              *[f"- {link(n)}: {what}" for n, (_, _, what) in INSIDE.items()], ""]
-    for key, (label, rows, T) in L.items():
-        if key == "pair":
-            continue
-        rows = sorted(rows, key=lambda r: -r["extra"])
-        lines += [f"## {label}", "", f"![{label}](../images/neow-{key}.jpg)", "",
-                  table([("Drawback" if key == "drawback" else "Option"), "Tier", "Wins per 100", "Taken", "n offered"],
-                        [[link(r["item"]), T[r["item"]], *stat(r)] for r in rows]), ""]
     label, rows, T = L["pair"]
     lines += [f"## {label}", "", "Against all other trade options.", "", f"![{label}](../images/neow-pair.jpg)", "",
               table(["Option", "Tier", "Wins per 100", "Taken", "n offered"],
                     [[pair_name(r["item"]), T[r["item"]], *stat(r)] for r in sorted(rows, key=lambda r: -r["extra"])]), "",
-              "## Boss relic swap", "", f"[Never taken by this AI]({file_of(SWAP)}.md), so it has no rating.", ""]
+              "## All pages", "",
+              *[f"- **{lab}:** " + " · ".join(link(r["item"]) for r in sorted(group, key=lambda r: -r["extra"]))
+                for key, (lab, group, _) in L.items() if key != "pair"],
+              f"- **Boss relic swap:** [never taken by this AI]({file_of(SWAP)}.md), so it has no rating.", ""]
     return "\n".join(lines)
 
 
