@@ -1,0 +1,115 @@
+# Bloodletting
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier B** card reward, ranked 16 of 72. Being offered it is worth +0.09 Heart wins per 100 runs (better than an average offer). The AI takes it 46% of the time.
+
+- **Timing:** picked most in Act 2 (55%), least in Act 1 (33%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Pairs well with:** Runic Cube, Darkstone Periapt, Hemokinesis, Fiend Fire.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | B | +0.09 | 46% | 3.2M |
+| Act 1 | C | -0.13 | 33% | 1.2M |
+| Act 2 | A | +0.31 | 55% | 952k |
+| Act 3 | A | +0.11 | 51% | 1.0M |
+| Act 4 | A | +0.20 | 55% | 109k |
+| Shop (all acts) | C | (+0.03) | 23% bought | 1.1M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.25 | 25% | 603k |
+| 15-19 | +0.15 | 47% | 771k |
+| 20-24 | +0.26 | 54% | 781k |
+| 25-29 | +0.14 | 52% | 642k |
+| 30 or more | +0.05 | 49% | 433k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +0.45 | 39% | 168k |
+| 50-74% | +0.18 | 42% | 540k |
+| 75% or more | +0.04 | 47% | 2.5M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.11 | 48% | 2.8M |
+| Second copy | (+0.02) | 33% | 445k |
+| Third or later | (-0.05) | 33% | 34k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | (-0.01) | 43% | 2.6M |
+| Upgraded | +0.60 | 57% | 603k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Hemokinesis](hemokinesis.md) | card | +0.29 | +0.10 | +0.19 | +0.09 | 51% / 46% | 199k |
+| [Fiend Fire](fiend-fire.md) | card | +0.24 | +0.06 | +0.19 | +0.08 | 54% / 44% | 492k |
+| [Rupture](rupture.md) | card | +0.25 | +0.06 | +0.18 | +0.10 | 63% / 45% | 124k |
+| [Pommel Strike](pommel-strike.md) | card | +0.17 | -0.00 | +0.18 | -0.01 | 55% / 36% | 1.7M |
+| [Brutality](brutality.md) | card | +0.23 | +0.06 | +0.17 | +0.09 | 55% / 45% | 341k |
+| [Anger](anger.md) | card | +0.23 | +0.06 | +0.16 | +0.06 | 51% / 44% | 805k |
+| Runic Cube | relic | +0.52 | +0.03 | +0.49 | +0.05 | 85% / 42% | 301k |
+| Darkstone Periapt | relic | +0.38 | +0.10 | +0.28 | +0.09 | 52% / 46% | 99k |
+| Whetstone | relic | +0.27 | +0.07 | +0.20 | +0.09 | 53% / 46% | 207k |
+| Smiling Mask | relic | +0.27 | +0.07 | +0.20 | +0.09 | 52% / 46% | 214k |
+| Meal Ticket | relic | +0.27 | +0.08 | +0.19 | +0.09 | 52% / 46% | 193k |
+| Eternal Feather | relic | +0.26 | +0.07 | +0.19 | +0.09 | 53% / 46% | 161k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | (-0.1) | -0.17 | 34% | 392k |
+| Act 1: The Guardian | -2.0 | -0.10 | 34% | 378k |
+| Act 1: Hexaghost | -1.3 | -0.15 | 32% | 388k |
+| Act 2: Bronze Automaton | +0.8 | +0.28 | 55% | 317k |
+| Act 2: The Champ | -0.4 | +0.08 | 53% | 311k |
+| Act 2: The Collector | +1.1 | +0.33 | 55% | 317k |
+| Act 3: Awakened One | +0.2 | +0.04 | 51% | 670k |
+| Act 3: Time Eater | -0.6 | -0.03 | 51% | 669k |
+| Act 3: Donu and Deca | -0.2 | (+0.01) | 51% | 668k |
+| Act 4: Shield and Spear | +0.4 | +0.01 | 46% | 3.0M |
+| Act 4: The Heart | +0.5 | +0.20 | 46% | 3.0M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| The Library | 28k | – | – | – | – | 107k |
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 18k | – | 121 | – | 0 | 108k |
+| Upgrade Shrine | – | – | – | 9,005 | 10 | 92k |
+| Transmogrifier | 7,247 | – | 41 | – | 0 | 92k |
+| Ominous Forge | – | – | – | 6,778 | 8 | 87k |
+| Living Wall | 6,690 | – | 8 | 13 | 0 | 20k |
+| Designer In-Spire | 3,092 | 35 | – | 2,033 | 3 | 71k |
+| Falling | – | 4,150 | – | – | 1 | 400k |
+| Duplicator | 3,865 | – | – | – | – | 84k |
+
+Outside events: campfire upgrades 541k (30.3 per 100 runs that had it), shop removals 937 (0.1 per 100). n = 1.8M runs had it.

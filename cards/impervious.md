@@ -1,0 +1,117 @@
+# Impervious
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier B** card reward, ranked 14 of 72. Being offered it is worth +0.14 Heart wins per 100 runs (better than an average offer). The AI takes it 65% of the time.
+
+- **Timing:** picked most in Act 3 (86%), least in Act 1 (61%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Pairs well with:** Calipers, Corruption, Barricade.
+- **Loses value with:** Brimstone, Astrolabe, Havoc, Blood for Blood.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | B | +0.14 | 65% | 3.0M |
+| Act 1 | B | +0.22 | 61% | 1.3M |
+| Act 2 | B | +0.10 | 63% | 1.2M |
+| Act 3 | C | (-0.05) | 86% | 340k |
+| Act 4 | A | +0.26 | 66% | 76k |
+| Shop (all acts) | C | (-0.00) | 20% bought | 856k |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.52 | 81% | 142k |
+| 15-19 | +0.22 | 62% | 1.0M |
+| 20-24 | +0.09 | 62% | 934k |
+| 25-29 | (+0.02) | 65% | 642k |
+| 30 or more | (+0.03) | 76% | 237k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +0.33 | 58% | 454k |
+| 50-74% | +0.23 | 62% | 726k |
+| 75% or more | +0.06 | 67% | 1.8M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.18 | 65% | 2.4M |
+| Second copy | (-0.04) | 62% | 469k |
+| Third or later | -0.14 | 64% | 63k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.03 | 65% | 2.8M |
+| Upgraded | +1.50 | 66% | 216k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Corruption](corruption.md) | card | +0.31 | +0.05 | +0.25 | +0.10 | 76% / 62% | 586k |
+| [Barricade](barricade.md) | card | +0.27 | +0.08 | +0.18 | +0.12 | 76% / 63% | 275k |
+| Calipers | relic | +0.49 | +0.09 | +0.40 | +0.12 | 77% / 64% | 94k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Havoc](havoc.md) | card | -0.01 | +0.14 | -0.16 | +0.16 | 64% / 65% | 478k |
+| [Blood for Blood](blood-for-blood.md) | card | +0.01 | +0.14 | -0.13 | +0.17 | 64% / 65% | 633k |
+| [Intimidate](intimidate.md) | card | +0.01 | +0.13 | -0.12 | +0.16 | 64% / 65% | 550k |
+| [Reaper](reaper.md) | card | -0.02 | +0.09 | -0.11 | +0.19 | 64% / 65% | 653k |
+| [Offering](offering.md) | card | -0.02 | +0.09 | -0.11 | +0.20 | 63% / 65% | 751k |
+| [Feel No Pain](feel-no-pain.md) | card | +0.02 | +0.12 | -0.09 | +0.23 | 61% / 67% | 1.3M |
+| Brimstone | relic | -0.39 | +0.17 | -0.56 | +0.14 | 63% / 65% | 46k |
+| Astrolabe | relic | -0.09 | +0.10 | -0.19 | +0.15 | 68% / 64% | 157k |
+| Anchor | relic | -0.04 | +0.11 | -0.16 | +0.15 | 63% / 65% | 260k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +1.1 | (+0.02) | 87% | 124k |
+| Act 1: The Guardian | +1.2 | +0.10 | 89% | 121k |
+| Act 1: Hexaghost | +0.7 | -0.37 | 84% | 124k |
+| Act 2: Bronze Automaton | +0.4 | +0.09 | 85% | 107k |
+| Act 2: The Champ | -0.1 | (+0.00) | 85% | 107k |
+| Act 2: The Collector | -0.2 | (+0.02) | 85% | 107k |
+| Act 3: Awakened One | +0.1 | (-0.00) | 86% | 227k |
+| Act 3: Time Eater | +0.1 | (-0.01) | 86% | 227k |
+| Act 3: Donu and Deca | +0.1 | (+0.01) | 86% | 225k |
+| Act 4: Shield and Spear | (-0.0) | +0.01 | 64% | 2.8M |
+| Act 4: The Heart | +0.4 | +0.03 | 64% | 2.8M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 47k | – | – | – | – | – |
+| Duplicator | 23k | – | – | – | – | 101k |
+| Augmenter | 17k | – | – | – | – | 132k |
+| Transmogrifier | 7,365 | – | – | – | – | 108k |
+| The Library | 6,753 | – | – | – | – | 132k |
+| Living Wall | 6,435 | – | – | 1 | 0 | 17k |
+| Designer In-Spire | 3,213 | – | – | 2,435 | 3 | 83k |
+| Falling | – | 4,590 | – | – | 1 | 468k |
+| Upgrade Shrine | – | – | – | 3,249 | 3 | 108k |
+| Ominous Forge | – | – | – | 3,026 | 3 | 101k |
+
+Outside events: campfire upgrades 130k (6.8 per 100 runs that had it), shop removals 4 (0.0 per 100). n = 1.9M runs had it.

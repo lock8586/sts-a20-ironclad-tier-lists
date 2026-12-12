@@ -1,0 +1,101 @@
+# Berserk
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 70 of 72. Being offered it is worth -0.32 Heart wins per 100 runs (worse than an average offer). The AI takes it only 5% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+
+- **Pairs well with:** Battle Trance.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.32 | 5% | 2.4M |
+| Act 1 | D | -0.49 | 3% | 1.1M |
+| Act 2 | D | -0.21 | 5% | 987k |
+| Act 3 | D | -0.12 | 10% | 254k |
+| Act 4 | C | (-0.11) | 32% | 54k |
+| Shop (all acts) | Skip | -0.22 | 1% bought | 354k |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.75 | 9% | 115k |
+| 15-19 | -0.48 | 4% | 849k |
+| 20-24 | -0.24 | 5% | 751k |
+| 25-29 | -0.17 | 6% | 514k |
+| 30 or more | -0.11 | 10% | 184k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.66 | 3% | 389k |
+| 50-74% | -0.51 | 4% | 600k |
+| 75% or more | -0.16 | 6% | 1.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.32 | 5% | 2.3M |
+| Second copy | -0.35 | 4% | 62k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.33 | 5% | 2.2M |
+| Upgraded | -0.13 | 13% | 164k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Battle Trance](battle-trance.md) | card | -0.15 | -0.23 | +0.08 | -0.42 | 6% / 5% | 868k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -6.6 | -0.85 | 11% | 97k |
+| Act 1: The Guardian | -2.0 | -0.83 | 6% | 90k |
+| Act 1: Hexaghost | (-0.5) | (-0.26) | 17% | 97k |
+| Act 2: Bronze Automaton | -3.3 | -0.66 | 15% | 75k |
+| Act 2: The Champ | -1.5 | (-0.23) | 16% | 72k |
+| Act 2: The Collector | -3.6 | -0.83 | 15% | 74k |
+| Act 3: Awakened One | -2.7 | (-0.22) | 10% | 169k |
+| Act 3: Time Eater | -2.2 | (-0.20) | 10% | 169k |
+| Act 3: Donu and Deca | -1.5 | (-0.08) | 10% | 168k |
+| Act 4: Shield and Spear | – | – | 4% | 2.3M |
+| Act 4: The Heart | – | – | 4% | 2.3M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 31k | – | – | – | – | – |
+| Augmenter | 18k | – | 3,078 | 1 | 13 | 23k |
+| Transmogrifier | 7,258 | – | 925 | – | 6 | 16k |
+| Living Wall | 6,601 | 3 | 65 | 4 | 1 | 5,751 |
+| Falling | – | 6,116 | – | – | 10 | 64k |
+| Designer In-Spire | 3,215 | 675 | – | 279 | 8 | 12k |
+| Ancient Writing | – | 1,533 | – | – | 7 | 21k |
+| Purifier | – | 1,067 | – | – | 7 | 16k |
+| Old Beggar | – | 1,032 | – | – | 6 | 16k |
+| We Meet Again! | – | 940 | – | – | 6 | 15k |
+
+Outside events: campfire upgrades 29k (10.0 per 100 runs that had it), shop removals 20k (6.7 per 100). n = 291k runs had it.

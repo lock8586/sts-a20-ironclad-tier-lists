@@ -1,0 +1,114 @@
+# Iron Wave
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 54 of 72. Being offered it is worth -0.14 Heart wins per 100 runs (worse than an average offer). The AI takes it 11% of the time.
+
+- **Timing:** picked most in Act 1 (19%), least in Act 2 (5%).
+- **Pairs well with:** Calling Bell, Champion Belt, Havoc, True Grit.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.14 | 11% | 7.7M |
+| Act 1 | D | -0.30 | 19% | 3.1M |
+| Act 2 | D | -0.12 | 5% | 2.1M |
+| Act 3 | B | +0.04 | 6% | 2.4M |
+| Act 4 | D | -0.09 | 17% | 186k |
+| Shop (all acts) | Skip | (-0.02) | 2% bought | 1.9M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.36 | 27% | 1.8M |
+| 15-19 | -0.22 | 7% | 1.7M |
+| 20-24 | -0.06 | 5% | 1.7M |
+| 25-29 | (+0.01) | 6% | 1.5M |
+| 30 or more | (+0.02) | 8% | 995k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.55 | 10% | 379k |
+| 50-74% | -0.27 | 12% | 1.2M |
+| 75% or more | -0.09 | 11% | 6.1M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.15 | 12% | 6.7M |
+| Second copy | -0.09 | 5% | 948k |
+| Third or later | (-0.13) | 4% | 48k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.18 | 10% | 6.3M |
+| Upgraded | +0.04 | 17% | 1.3M |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Havoc](havoc.md) | card | -0.01 | -0.13 | +0.12 | -0.17 | 6% / 12% | 1.1M |
+| [True Grit](true-grit.md) | card | +0.01 | -0.10 | +0.11 | -0.17 | 7% / 12% | 1.1M |
+| [Warcry](warcry.md) | card | +0.01 | -0.09 | +0.10 | -0.17 | 6% / 12% | 1.4M |
+| [Dropkick](dropkick.md) | card | -0.02 | -0.12 | +0.10 | -0.16 | 7% / 12% | 718k |
+| [Impervious](impervious.md) | card | +0.00 | -0.10 | +0.10 | -0.17 | 6% / 13% | 1.4M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.05 | -0.15 | +0.10 | -0.24 | 6% / 16% | 3.9M |
+| Calling Bell | relic | +0.06 | -0.15 | +0.22 | -0.15 | 5% / 11% | 169k |
+| Champion Belt | relic | +0.07 | -0.10 | +0.17 | -0.15 | 7% / 11% | 216k |
+| Astrolabe | relic | +0.06 | -0.10 | +0.16 | -0.16 | 6% / 12% | 463k |
+| Dolly's Mirror | relic | +0.10 | -0.06 | +0.15 | -0.15 | 6% / 11% | 136k |
+| The Boot | relic | -0.02 | -0.14 | +0.12 | -0.15 | 6% / 12% | 423k |
+| Slaver's Collar | relic | +0.04 | -0.08 | +0.12 | -0.15 | 7% / 11% | 355k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -2.0 | -0.40 | 16% | 1.0M |
+| Act 1: The Guardian | -1.5 | -0.22 | 21% | 994k |
+| Act 1: Hexaghost | -0.9 | -0.61 | 20% | 1.0M |
+| Act 2: Bronze Automaton | -2.5 | -0.67 | 5% | 691k |
+| Act 2: The Champ | -2.3 | -0.59 | 5% | 675k |
+| Act 2: The Collector | – | – | 5% | 684k |
+| Act 3: Awakened One | +0.8 | (+0.11) | 6% | 1.6M |
+| Act 3: Time Eater | +0.6 | +0.20 | 6% | 1.6M |
+| Act 3: Donu and Deca | +1.1 | +0.13 | 6% | 1.6M |
+| Act 4: Shield and Spear | (+0.0) | (-0.01) | 11% | 7.3M |
+| Act 4: The Heart | -0.7 | (+0.02) | 11% | 7.3M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 30k | – | – | – | – | – |
+| Augmenter | 18k | – | 4,153 | 1 | 4 | 102k |
+| Falling | – | 21k | – | – | 9 | 229k |
+| Transmogrifier | 7,269 | – | 1,333 | – | 2 | 72k |
+| Living Wall | 6,627 | – | – | 1,213 | 2 | 53k |
+| Upgrade Shrine | – | – | – | 6,864 | 9 | 74k |
+| We Meet Again! | – | 6,439 | – | – | 9 | 69k |
+| Designer In-Spire | 3,151 | 1,319 | – | 776 | 4 | 47k |
+| Shining Light | – | – | – | 4,754 | 9 | 51k |
+| Ominous Forge | – | – | – | 1,979 | 3 | 69k |
+
+Outside events: campfire upgrades 277k (27.7 per 100 runs that had it), shop removals 40k (4.1 per 100). n = 997k runs had it.

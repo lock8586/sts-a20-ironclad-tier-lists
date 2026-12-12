@@ -1,0 +1,118 @@
+# Dark Embrace
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** card reward, ranked 6 of 72. Being offered it is worth +0.63 Heart wins per 100 runs (better than an average offer). The AI takes it 75% of the time.
+
+- **Timing:** picked most in Act 2 (85%), least in Act 1 (65%).
+- **Copies:** a second copy still helps.
+- **Pairs well with:** Ectoplasm, Calling Bell, Corruption, Armaments.
+- **Loses value with:** Dead Branch.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | S | +0.63 | 75% | 3.7M |
+| Act 1 | A | +0.43 | 65% | 1.3M |
+| Act 2 | S | +0.96 | 85% | 1.1M |
+| Act 3 | S | +0.54 | 76% | 1.2M |
+| Act 4 | S | +0.54 | 63% | 112k |
+| Shop (all acts) | S | +0.54 | 54% bought | 2.8M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.21 | 56% | 661k |
+| 15-19 | +0.83 | 77% | 888k |
+| 20-24 | +0.86 | 84% | 935k |
+| 25-29 | +0.62 | 79% | 754k |
+| 30 or more | +0.41 | 71% | 484k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +1.99 | 71% | 194k |
+| 50-74% | +1.08 | 74% | 629k |
+| 75% or more | +0.44 | 75% | 2.9M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.94 | 81% | 2.5M |
+| Second copy | +0.13 | 68% | 1.0M |
+| Third or later | -0.07 | 42% | 255k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.57 | 72% | 3.1M |
+| Upgraded | +0.85 | 84% | 662k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Corruption](corruption.md) | card | +0.78 | +0.30 | +0.48 | +0.59 | 78% / 74% | 829k |
+| [Armaments](armaments.md) | card | +0.74 | +0.41 | +0.32 | +0.54 | 78% / 72% | 1.5M |
+| [Second Wind](second-wind.md) | card | +0.60 | +0.28 | +0.32 | +0.61 | 81% / 72% | 1.2M |
+| [Infernal Blade](infernal-blade.md) | card | +0.83 | +0.53 | +0.30 | +0.59 | 79% / 74% | 416k |
+| [Shrug It Off](shrug-it-off.md) | card | +0.66 | +0.36 | +0.29 | +0.57 | 78% / 70% | 2.0M |
+| [Intimidate](intimidate.md) | card | +0.71 | +0.42 | +0.29 | +0.60 | 79% / 74% | 667k |
+| Ectoplasm | relic | +2.27 | +1.18 | +1.09 | +0.61 | 85% / 74% | 35k |
+| Calling Bell | relic | +1.27 | +0.67 | +0.61 | +0.60 | 79% / 74% | 87k |
+| Medical Kit | relic | +0.93 | +0.39 | +0.54 | +0.62 | 81% / 74% | 50k |
+| Tiny House | relic | +1.16 | +0.63 | +0.53 | +0.61 | 78% / 75% | 60k |
+| Bottled Flame | relic | +1.27 | +0.78 | +0.50 | +0.61 | 81% / 74% | 68k |
+| Cursed Key | relic | +0.92 | +0.48 | +0.43 | +0.60 | 81% / 74% | 236k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Dead Branch | relic | +0.03 | +0.14 | -0.11 | +0.64 | 61% / 75% | 117k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.7 | (-0.02) | 70% | 432k |
+| Act 1: The Guardian | -1.8 | -0.11 | 67% | 423k |
+| Act 1: Hexaghost | -1.3 | -0.33 | 56% | 429k |
+| Act 2: Bronze Automaton | +1.4 | +0.21 | 85% | 378k |
+| Act 2: The Champ | +0.9 | +0.18 | 86% | 378k |
+| Act 2: The Collector | +1.6 | +0.33 | 85% | 377k |
+| Act 3: Awakened One | +0.1 | +0.03 | 76% | 786k |
+| Act 3: Time Eater | +0.9 | +0.13 | 76% | 784k |
+| Act 3: Donu and Deca | +0.4 | +0.07 | 76% | 785k |
+| Act 4: Shield and Spear | +0.6 | +0.02 | 75% | 3.5M |
+| Act 4: The Heart | +1.7 | +0.47 | 75% | 3.5M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| The Library | 73k | – | – | – | – | 223k |
+| Upgrade Shrine | – | – | – | 32k | 17 | 188k |
+| Duplicator | 30k | – | – | – | – | 169k |
+| Neow | 28k | – | – | – | – | – |
+| Ominous Forge | – | – | – | 24k | 13 | 180k |
+| Augmenter | 18k | – | 12 | – | 0 | 228k |
+| Transmogrifier | 7,296 | – | 3 | – | 0 | 188k |
+| Designer In-Spire | 3,138 | – | – | 4,102 | 3 | 137k |
+| Living Wall | 6,610 | – | – | 233 | 0 | 51k |
+| Shining Light | – | – | – | 4,559 | 9 | 50k |
+
+Outside events: campfire upgrades 1.9M (53.9 per 100 runs that had it), shop removals 65 (0.0 per 100). n = 3.4M runs had it.

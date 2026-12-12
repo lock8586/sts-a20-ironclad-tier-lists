@@ -1,0 +1,119 @@
+# Second Wind
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** card reward, ranked 7 of 72. Being offered it is worth +0.54 Heart wins per 100 runs (better than an average offer). The AI takes it 79% of the time.
+
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Pairs well with:** Velvet Choker, Power Through, Calipers, Dark Embrace.
+- **Loses value with:** Corruption, Sever Soul, Pandora's Box.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | S | +0.54 | 79% | 3.7M |
+| Act 1 | A | +0.67 | 78% | 1.3M |
+| Act 2 | S | +0.65 | 81% | 1.1M |
+| Act 3 | S | +0.31 | 82% | 1.2M |
+| Act 4 | S | +0.41 | 56% | 129k |
+| Shop (all acts) | S | +0.35 | 54% bought | 1.1M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.73 | 77% | 650k |
+| 15-19 | +0.73 | 80% | 884k |
+| 20-24 | +0.57 | 80% | 931k |
+| 25-29 | +0.35 | 81% | 765k |
+| 30 or more | +0.18 | 78% | 501k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +1.66 | 75% | 193k |
+| 50-74% | +0.98 | 78% | 624k |
+| 75% or more | +0.37 | 80% | 2.9M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.80 | 87% | 2.6M |
+| Second copy | (-0.02) | 65% | 972k |
+| Third or later | (-0.03) | 52% | 179k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.47 | 78% | 3.0M |
+| Upgraded | +0.84 | 85% | 696k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Power Through](power-through.md) | card | +0.63 | +0.33 | +0.29 | +0.51 | 84% / 78% | 912k |
+| [Dark Embrace](dark-embrace.md) | card | +0.45 | +0.26 | +0.19 | +0.60 | 83% / 77% | 1.3M |
+| [Barricade](barricade.md) | card | +0.51 | +0.34 | +0.18 | +0.54 | 82% / 79% | 402k |
+| [Evolve](evolve.md) | card | +0.49 | +0.32 | +0.17 | +0.55 | 81% / 79% | 910k |
+| [Brutality](brutality.md) | card | +0.51 | +0.36 | +0.15 | +0.54 | 81% / 79% | 401k |
+| [Fire Breathing](fire-breathing.md) | card | +0.55 | +0.40 | +0.15 | +0.54 | 81% / 79% | 520k |
+| Velvet Choker | relic | +1.28 | +0.76 | +0.52 | +0.53 | 86% / 79% | 67k |
+| Calipers | relic | +0.59 | +0.34 | +0.25 | +0.54 | 83% / 79% | 115k |
+| Singing Bowl | relic | +0.59 | +0.40 | +0.18 | +0.53 | 73% / 80% | 214k |
+| Mark of Pain | relic | +0.57 | +0.39 | +0.18 | +0.54 | 82% / 79% | 160k |
+| Runic Pyramid | relic | +0.28 | +0.13 | +0.15 | +0.57 | 83% / 79% | 421k |
+| Pocketwatch | relic | +0.29 | +0.14 | +0.15 | +0.55 | 87% / 79% | 137k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Corruption](corruption.md) | card | +0.10 | +0.34 | -0.24 | +0.68 | 74% / 81% | 832k |
+| [Sever Soul](sever-soul.md) | card | +0.32 | +0.44 | -0.12 | +0.57 | 79% / 79% | 443k |
+| Pandora's Box | relic | +0.10 | +0.22 | -0.12 | +0.58 | 76% / 80% | 328k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +0.2 | (+0.02) | 81% | 430k |
+| Act 1: The Guardian | -1.4 | -0.11 | 77% | 416k |
+| Act 1: Hexaghost | +0.6 | (+0.04) | 77% | 428k |
+| Act 2: Bronze Automaton | +0.9 | +0.13 | 81% | 375k |
+| Act 2: The Champ | +0.3 | +0.06 | 81% | 374k |
+| Act 2: The Collector | +0.6 | +0.10 | 80% | 373k |
+| Act 3: Awakened One | +0.3 | +0.05 | 82% | 794k |
+| Act 3: Time Eater | +0.5 | +0.04 | 82% | 794k |
+| Act 3: Donu and Deca | (+0.0) | +0.02 | 82% | 792k |
+| Act 4: Shield and Spear | +0.5 | +0.01 | 80% | 3.5M |
+| Act 4: The Heart | +1.5 | +0.37 | 80% | 3.5M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| The Library | 65k | – | – | – | – | 211k |
+| Neow | 29k | – | – | – | – | – |
+| Upgrade Shrine | – | – | – | 22k | 12 | 176k |
+| Duplicator | 19k | – | – | – | – | 155k |
+| Augmenter | 18k | – | 3 | – | 0 | 217k |
+| Ominous Forge | – | – | – | 16k | 10 | 165k |
+| Transmogrifier | 7,374 | – | 5 | – | 0 | 176k |
+| Designer In-Spire | 3,235 | 1 | – | 3,793 | 3 | 127k |
+| Living Wall | 6,534 | – | – | 31 | 0 | 61k |
+| Shining Light | – | – | – | 5,870 | 10 | 61k |
+
+Outside events: campfire upgrades 1.2M (39.4 per 100 runs that had it), shop removals 210 (0.0 per 100). n = 3.0M runs had it.

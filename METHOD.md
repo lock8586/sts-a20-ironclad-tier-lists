@@ -76,6 +76,23 @@ bought it. It also assumes that seeing a relic without buying it changes nothing
   beyond what each does alone? Matched on act and room type only. Shown only if at least 4 standard errors from zero and
   the same sign in two halves of the games. Treat as leads.
 
+## Card guides
+
+The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
+
+- **By act, deck size, HP, copies, upgraded:** the calculation above on just those offers.
+- **Synergies:** the offer of X is random whatever the run already holds, so X's value can be measured among runs holding Y
+  and among runs without Y. Matched on act, room, floor (bands of 8) and number of choices. A strong Y lowers how often
+  runs lose, so less is left to gain: the value without Y is scaled by the ratio of the two groups' loss rates before
+  comparing. Listed only with 20,000+ offers while holding Y, at least 4 standard errors from zero and the same sign in two
+  halves of the games. With thousands of pairs tested, a few could still be chance. Holding Y is not random, so runs with
+  and without it can differ in other ways too.
+- **Bosses:** HP lost in the fight (dying counts as all of it) and deaths, for runs offered X earlier in that act against
+  runs offered something else, divided by the take rate to give the value of one taken copy. That step assumes seeing a card
+  without taking it changes nothing. Which boss a run meets is random. Cards that raise max HP or heal make HP lost harder
+  to read; look at deaths too.
+- **Events:** plain counts of the cards added, removed, transformed and upgraded on event floors. Not a comparison.
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

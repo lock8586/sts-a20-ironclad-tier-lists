@@ -1,0 +1,116 @@
+# Barricade
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 36 of 72. Being offered it is worth -0.10 Heart wins per 100 runs (worse than an average offer). The AI takes it 35% of the time.
+
+- **Timing:** picked most in Act 3 (50%), least in Act 1 (25%).
+- **Pairs well with:** Velvet Choker, Snecko Eye, Impervious, Body Slam.
+- **Loses value with:** Calipers.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | -0.10 | 35% | 2.6M |
+| Act 1 | D | -0.35 | 25% | 1.2M |
+| Act 2 | B | +0.11 | 42% | 1.1M |
+| Act 3 | C | (+0.04) | 50% | 285k |
+| Act 4 | A | +0.27 | 43% | 55k |
+| Shop (all acts) | D | -0.17 | 12% bought | 354k |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.60 | 27% | 125k |
+| 15-19 | -0.27 | 28% | 927k |
+| 20-24 | (+0.01) | 38% | 826k |
+| 25-29 | +0.05 | 40% | 559k |
+| 30 or more | +0.11 | 44% | 200k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.30 | 26% | 416k |
+| 50-74% | -0.16 | 32% | 658k |
+| 75% or more | -0.03 | 39% | 1.6M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.09 | 38% | 2.4M |
+| Second copy | -0.18 | 1% | 193k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.13 | 34% | 2.5M |
+| Upgraded | +0.18 | 42% | 174k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Impervious](impervious.md) | card | +0.12 | -0.11 | +0.23 | -0.16 | 48% / 32% | 475k |
+| [Body Slam](body-slam.md) | card | +0.09 | -0.11 | +0.20 | -0.20 | 46% / 31% | 757k |
+| [Offering](offering.md) | card | +0.12 | -0.08 | +0.20 | -0.18 | 46% / 31% | 668k |
+| [Metallicize](metallicize.md) | card | +0.03 | -0.14 | +0.17 | -0.13 | 39% / 34% | 486k |
+| [Sever Soul](sever-soul.md) | card | +0.05 | -0.11 | +0.17 | -0.13 | 40% / 34% | 328k |
+| [Second Wind](second-wind.md) | card | +0.03 | -0.10 | +0.14 | -0.19 | 44% / 30% | 888k |
+| Velvet Choker | relic | +0.83 | -0.18 | +1.01 | -0.12 | 62% / 34% | 40k |
+| Snecko Eye | relic | +0.52 | -0.09 | +0.61 | -0.14 | 64% / 33% | 136k |
+| Philosopher's Stone | relic | +0.19 | -0.10 | +0.29 | -0.11 | 47% / 34% | 85k |
+| Coffee Dripper | relic | +0.13 | -0.06 | +0.20 | -0.13 | 48% / 34% | 191k |
+| Lantern | relic | +0.07 | -0.10 | +0.18 | -0.12 | 40% / 34% | 219k |
+| Art of War | relic | +0.06 | -0.11 | +0.17 | -0.12 | 40% / 34% | 217k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Calipers | relic | -0.35 | -0.07 | -0.28 | -0.10 | 11% / 36% | 71k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +0.7 | (-0.06) | 43% | 114k |
+| Act 1: The Guardian | +2.6 | +0.19 | 49% | 111k |
+| Act 1: Hexaghost | +2.7 | -0.24 | 30% | 106k |
+| Act 2: Bronze Automaton | +3.0 | +0.30 | 65% | 94k |
+| Act 2: The Champ | +3.2 | +0.37 | 68% | 94k |
+| Act 2: The Collector | +1.9 | +0.18 | 63% | 92k |
+| Act 3: Awakened One | -0.5 | (-0.02) | 50% | 190k |
+| Act 3: Time Eater | +1.5 | +0.14 | 51% | 190k |
+| Act 3: Donu and Deca | -0.6 | (+0.01) | 50% | 189k |
+| Act 4: Shield and Spear | -1.4 | -0.05 | 35% | 2.5M |
+| Act 4: The Heart | +1.5 | (+0.04) | 35% | 2.5M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 31k | – | – | – | – | – |
+| Augmenter | 17k | – | 654 | – | 1 | 63k |
+| Transmogrifier | 7,435 | – | 252 | – | 0 | 59k |
+| Living Wall | 6,449 | – | 20 | 4 | 0 | 8,632 |
+| Falling | – | 5,435 | – | – | 2 | 273k |
+| Designer In-Spire | 3,270 | 168 | – | 1,185 | 3 | 46k |
+| The Library | 3,823 | – | – | – | – | 64k |
+| Upgrade Shrine | – | – | – | 2,196 | 4 | 59k |
+| Ominous Forge | – | – | – | 1,265 | 2 | 55k |
+| We Meet Again! | – | 914 | – | – | 2 | 56k |
+
+Outside events: campfire upgrades 157k (13.7 per 100 runs that had it), shop removals 7,898 (0.7 per 100). n = 1.1M runs had it.

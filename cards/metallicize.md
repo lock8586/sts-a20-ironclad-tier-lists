@@ -1,0 +1,114 @@
+# Metallicize
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 35 of 72. Being offered it is worth -0.09 Heart wins per 100 runs (worse than an average offer). The AI takes it 32% of the time.
+
+- **Timing:** picked most in Act 1 (55%), least in Act 3 (10%).
+- **Loses value with:** Regal Pillow, Juzu Bracelet, Demon Form, Shrug It Off.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | -0.09 | 32% | 3.1M |
+| Act 1 | B | +0.17 | 55% | 1.3M |
+| Act 2 | F | -0.39 | 23% | 857k |
+| Act 3 | F | -0.18 | 10% | 905k |
+| Act 4 | C | (-0.02) | 22% | 96k |
+| Shop (all acts) | Skip | -0.18 | 5% bought | 2.9M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.29 | 60% | 649k |
+| 15-19 | -0.11 | 42% | 787k |
+| 20-24 | -0.33 | 21% | 702k |
+| 25-29 | -0.20 | 14% | 577k |
+| 30 or more | -0.12 | 13% | 399k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | (+0.13) | 48% | 178k |
+| 50-74% | -0.12 | 44% | 554k |
+| 75% or more | -0.10 | 28% | 2.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.06 | 33% | 2.6M |
+| Second copy | -0.22 | 26% | 452k |
+| Third or later | -0.41 | 26% | 53k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.08 | 32% | 2.6M |
+| Upgraded | -0.23 | 31% | 543k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Demon Form](demon-form.md) | card | -0.29 | -0.06 | -0.23 | -0.09 | 22% / 33% | 263k |
+| [Shrug It Off](shrug-it-off.md) | card | -0.21 | +0.00 | -0.21 | +0.00 | 22% / 43% | 1.6M |
+| [Fiend Fire](fiend-fire.md) | card | -0.27 | -0.06 | -0.21 | -0.08 | 19% / 34% | 444k |
+| [Flame Barrier](flame-barrier.md) | card | -0.27 | -0.06 | -0.20 | -0.08 | 23% / 34% | 395k |
+| [Entrench](entrench.md) | card | -0.27 | -0.07 | -0.20 | -0.10 | 17% / 33% | 114k |
+| [Impervious](impervious.md) | card | -0.23 | -0.05 | -0.18 | -0.08 | 17% / 35% | 577k |
+| Regal Pillow | relic | -0.47 | -0.10 | -0.37 | -0.09 | 22% / 33% | 147k |
+| Juzu Bracelet | relic | -0.41 | -0.10 | -0.31 | -0.09 | 22% / 33% | 122k |
+| Tiny Chest | relic | -0.40 | -0.11 | -0.29 | -0.10 | 23% / 32% | 109k |
+| Pear | relic | -0.35 | -0.06 | -0.28 | -0.09 | 19% / 33% | 165k |
+| Blue Candle | relic | -0.35 | -0.09 | -0.26 | -0.10 | 20% / 33% | 125k |
+| Frozen Egg | relic | -0.31 | -0.06 | -0.25 | -0.10 | 32% / 32% | 173k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.7 | +0.10 | 52% | 417k |
+| Act 1: The Guardian | +2.6 | +0.29 | 55% | 411k |
+| Act 1: Hexaghost | +1.9 | +0.46 | 57% | 423k |
+| Act 2: Bronze Automaton | -2.2 | -0.22 | 22% | 287k |
+| Act 2: The Champ | -0.4 | (-0.08) | 24% | 282k |
+| Act 2: The Collector | -2.7 | -0.45 | 22% | 282k |
+| Act 3: Awakened One | -2.7 | -0.40 | 10% | 602k |
+| Act 3: Time Eater | (+0.1) | (-0.03) | 11% | 601k |
+| Act 3: Donu and Deca | -0.3 | -0.17 | 10% | 602k |
+| Act 4: Shield and Spear | -0.7 | -0.02 | 32% | 2.9M |
+| Act 4: The Heart | -1.3 | -0.29 | 32% | 2.9M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 29k | – | – | – | – | – |
+| Falling | – | 27k | – | – | 9 | 291k |
+| Augmenter | 18k | – | 2,771 | 3 | 2 | 122k |
+| Transmogrifier | 7,125 | – | 1,878 | – | 2 | 87k |
+| Living Wall | 6,628 | – | – | 32 | 0 | 49k |
+| Designer In-Spire | 3,173 | 884 | – | 1,370 | 4 | 59k |
+| Shining Light | – | – | – | 4,930 | 10 | 48k |
+| We Meet Again! | – | 4,592 | – | – | 6 | 83k |
+| Upgrade Shrine | – | – | – | 1,886 | 2 | 87k |
+| Purifier | – | 1,801 | – | – | 2 | 87k |
+
+Outside events: campfire upgrades 92k (7.9 per 100 runs that had it), shop removals 19k (1.6 per 100). n = 1.2M runs had it.

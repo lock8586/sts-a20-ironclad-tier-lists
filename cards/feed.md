@@ -1,0 +1,115 @@
+# Feed
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier A** card reward, ranked 9 of 72. Being offered it is worth +0.38 Heart wins per 100 runs (better than an average offer). The AI takes it 69% of the time.
+
+- **Timing:** picked most in Act 1 (77%), least in Act 3 (50%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Loses value with:** Lee's Waffle, Calling Bell, Limit Break, Fiend Fire.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | A | +0.38 | 69% | 2.8M |
+| Act 1 | A | +0.76 | 77% | 1.3M |
+| Act 2 | B | +0.14 | 67% | 1.2M |
+| Act 3 | D | -0.10 | 50% | 305k |
+| Act 4 | C | (-0.08) | 1% | 51k |
+| Shop (all acts) | B | +0.14 | 30% bought | 839k |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +1.73 | 92% | 142k |
+| 15-19 | +0.63 | 76% | 1.0M |
+| 20-24 | +0.21 | 68% | 892k |
+| 25-29 | +0.04 | 59% | 594k |
+| 30 or more | (-0.04) | 42% | 208k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +0.58 | 65% | 448k |
+| 50-74% | +0.49 | 70% | 706k |
+| 75% or more | +0.29 | 69% | 1.7M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.59 | 83% | 2.2M |
+| Second copy | -0.21 | 15% | 563k |
+| Third or later | (-0.05) | 6% | 28k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.37 | 69% | 2.6M |
+| Upgraded | +0.67 | 70% | 190k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Limit Break](limit-break.md) | card | +0.07 | +0.33 | -0.27 | +0.40 | 60% / 69% | 98k |
+| [Fiend Fire](fiend-fire.md) | card | +0.12 | +0.35 | -0.24 | +0.44 | 66% / 69% | 423k |
+| [Havoc](havoc.md) | card | +0.15 | +0.39 | -0.24 | +0.44 | 63% / 70% | 451k |
+| [True Grit](true-grit.md) | card | +0.11 | +0.32 | -0.20 | +0.44 | 61% / 70% | 411k |
+| [Pommel Strike](pommel-strike.md) | card | +0.23 | +0.41 | -0.19 | +0.60 | 66% / 72% | 1.7M |
+| [Fire Breathing](fire-breathing.md) | card | +0.18 | +0.36 | -0.19 | +0.43 | 64% / 69% | 419k |
+| Lee's Waffle | relic | -0.03 | +0.49 | -0.52 | +0.40 | 60% / 69% | 30k |
+| Calling Bell | relic | +0.04 | +0.45 | -0.42 | +0.40 | 57% / 69% | 49k |
+| Darkstone Periapt | relic | +0.14 | +0.49 | -0.35 | +0.40 | 64% / 69% | 102k |
+| Tiny Chest | relic | +0.20 | +0.54 | -0.34 | +0.40 | 65% / 69% | 126k |
+| Potion Belt | relic | +0.01 | +0.35 | -0.34 | +0.42 | 63% / 69% | 215k |
+| Mango | relic | -0.03 | +0.28 | -0.31 | +0.40 | 61% / 69% | 89k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.3 | +0.12 | 96% | 124k |
+| Act 1: The Guardian | -1.0 | +0.10 | 97% | 120k |
+| Act 1: Hexaghost | -3.8 | (-0.02) | 93% | 124k |
+| Act 2: Bronze Automaton | -0.4 | -0.09 | 81% | 102k |
+| Act 2: The Champ | +0.4 | -0.06 | 81% | 102k |
+| Act 2: The Collector | -1.0 | -0.19 | 80% | 102k |
+| Act 3: Awakened One | +3.1 | (+0.01) | 50% | 203k |
+| Act 3: Time Eater | +1.6 | -0.07 | 50% | 202k |
+| Act 3: Donu and Deca | +3.4 | (-0.03) | 50% | 202k |
+| Act 4: Shield and Spear | +0.5 | +0.05 | 70% | 2.7M |
+| Act 4: The Heart | -6.6 | +0.38 | 70% | 2.7M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 80k | – | – | – | – | – |
+| Augmenter | 18k | – | 1 | – | 0 | 154k |
+| Upgrade Shrine | – | – | – | 16k | 13 | 127k |
+| Falling | – | 16k | – | – | 3 | 553k |
+| Ominous Forge | – | – | – | 11k | 10 | 118k |
+| The Library | 11k | – | – | – | – | 155k |
+| Transmogrifier | 7,293 | – | 61 | – | 0 | 126k |
+| Living Wall | 6,540 | – | – | 779 | 4 | 21k |
+| Designer In-Spire | 3,223 | 1 | – | 3,195 | 3 | 97k |
+| Shining Light | – | – | – | 1,516 | 7 | 20k |
+
+Outside events: campfire upgrades 806k (34.0 per 100 runs that had it), shop removals 13k (0.5 per 100). n = 2.4M runs had it.

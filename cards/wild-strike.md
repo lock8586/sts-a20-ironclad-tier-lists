@@ -1,0 +1,113 @@
+# Wild Strike
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 45 of 72. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it only 3% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+
+- **Pairs well with:** Sozu, Astrolabe, Immolate, Fiend Fire.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.12 | 3% | 7.4M |
+| Act 1 | D | -0.27 | 7% | 2.9M |
+| Act 2 | C | -0.08 | 2% | 2.0M |
+| Act 3 | B | +0.03 | 1% | 2.3M |
+| Act 4 | D | -0.13 | 3% | 176k |
+| Shop (all acts) | Skip | -0.04 | 1% bought | 1.9M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.30 | 10% | 1.7M |
+| 15-19 | -0.20 | 2% | 1.7M |
+| 20-24 | -0.06 | 1% | 1.7M |
+| 25-29 | (+0.01) | 1% | 1.4M |
+| 30 or more | (+0.00) | 1% | 966k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.56 | 3% | 363k |
+| 50-74% | -0.24 | 4% | 1.2M |
+| 75% or more | -0.07 | 3% | 5.8M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.12 | 4% | 7.0M |
+| Second copy | -0.15 | 1% | 328k |
+| Third or later | (+0.32) | 0% | 4,797 |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.15 | 4% | 6.1M |
+| Upgraded | +0.07 | 2% | 1.2M |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Immolate](immolate.md) | card | +0.01 | -0.11 | +0.12 | -0.12 | 1% / 4% | 575k |
+| [Fiend Fire](fiend-fire.md) | card | +0.01 | -0.10 | +0.11 | -0.14 | 2% / 4% | 1.1M |
+| [Barricade](barricade.md) | card | +0.02 | -0.08 | +0.10 | -0.13 | 1% / 4% | 728k |
+| [Spot Weakness](spot-weakness.md) | card | -0.01 | -0.09 | +0.08 | -0.14 | 1% / 4% | 1.5M |
+| [Offering](offering.md) | card | +0.02 | -0.07 | +0.08 | -0.16 | 1% / 4% | 2.0M |
+| [True Grit](true-grit.md) | card | +0.00 | -0.08 | +0.08 | -0.13 | 1% / 4% | 1.1M |
+| Sozu | relic | +0.07 | -0.10 | +0.17 | -0.12 | 1% / 3% | 241k |
+| Astrolabe | relic | +0.06 | -0.08 | +0.14 | -0.13 | 1% / 4% | 450k |
+| Ancient Tea Set | relic | +0.02 | -0.10 | +0.12 | -0.12 | 1% / 4% | 448k |
+| Toy Ornithopter | relic | +0.03 | -0.09 | +0.12 | -0.12 | 1% / 4% | 477k |
+| Nunchaku | relic | +0.02 | -0.09 | +0.11 | -0.12 | 1% / 4% | 496k |
+| Red Skull | relic | +0.03 | -0.07 | +0.11 | -0.13 | 1% / 4% | 545k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.9 | -0.30 | 9% | 980k |
+| Act 1: The Guardian | – | – | 5% | 918k |
+| Act 1: Hexaghost | -4.5 | -1.91 | 7% | 959k |
+| Act 2: Bronze Automaton | – | – | 2% | 675k |
+| Act 2: The Champ | – | – | 2% | 659k |
+| Act 2: The Collector | – | – | 2% | 667k |
+| Act 3: Awakened One | – | – | 1% | 1.5M |
+| Act 3: Time Eater | – | – | 1% | 1.5M |
+| Act 3: Donu and Deca | – | – | 1% | 1.5M |
+| Act 4: Shield and Spear | – | – | 3% | 7.0M |
+| Act 4: The Heart | – | – | 3% | 7.0M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Augmenter | 18k | – | 11k | 3 | 26 | 44k |
+| Neow | 29k | – | – | – | – | – |
+| Transmogrifier | 7,210 | – | 5,988 | – | 22 | 27k |
+| Designer In-Spire | 3,165 | 4,820 | – | 235 | 30 | 17k |
+| Falling | – | 8,088 | – | – | 11 | 74k |
+| Living Wall | 6,634 | 143 | 67 | 1,006 | 5 | 25k |
+| Old Beggar | – | 5,579 | – | – | 17 | 32k |
+| Ancient Writing | – | 5,523 | – | – | 14 | 40k |
+| Purifier | – | 5,292 | – | – | 19 | 27k |
+| We Meet Again! | – | 2,467 | – | – | 9 | 26k |
+
+Outside events: campfire upgrades 63k (14.4 per 100 runs that had it), shop removals 171k (39.4 per 100). n = 433k runs had it.

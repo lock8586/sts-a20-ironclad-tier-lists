@@ -1,0 +1,117 @@
+# Havoc
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 65 of 72. Being offered it is worth -0.22 Heart wins per 100 runs (worse than an average offer). The AI takes it 16% of the time.
+
+- **Timing:** picked most in Act 2 (24%), least in Act 1 (13%).
+- **Pairs well with:** Singing Bowl.
+- **Loses value with:** Tiny House, Sozu, Bludgeon, Rage.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.22 | 16% | 7.9M |
+| Act 1 | C | -0.20 | 13% | 3.0M |
+| Act 2 | D | -0.24 | 24% | 2.3M |
+| Act 3 | F | -0.22 | 13% | 2.5M |
+| Act 4 | F | -0.23 | 7% | 179k |
+| Shop (all acts) | Skip | -0.07 | 4% bought | 4.4M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.24 | 6% | 1.7M |
+| 15-19 | -0.19 | 21% | 1.8M |
+| 20-24 | -0.25 | 22% | 1.9M |
+| 25-29 | -0.24 | 16% | 1.5M |
+| 30 or more | -0.16 | 12% | 1.0M |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.41 | 25% | 410k |
+| 50-74% | -0.29 | 21% | 1.3M |
+| 75% or more | -0.19 | 14% | 6.2M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.21 | 15% | 6.7M |
+| Second copy | -0.27 | 18% | 1.0M |
+| Third or later | -0.32 | 23% | 156k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.35 | 12% | 6.4M |
+| Upgraded | +0.17 | 32% | 1.5M |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Singing Bowl | relic | -0.04 | -0.19 | +0.15 | -0.27 | 9% / 16% | 570k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Bludgeon](bludgeon.md) | card | -0.37 | -0.22 | -0.15 | -0.24 | 21% / 16% | 374k |
+| [Rage](rage.md) | card | -0.32 | -0.18 | -0.14 | -0.24 | 16% / 16% | 709k |
+| [Armaments](armaments.md) | card | -0.30 | -0.16 | -0.14 | -0.21 | 18% / 14% | 3.2M |
+| [Body Slam](body-slam.md) | card | -0.25 | -0.11 | -0.14 | -0.24 | 13% / 17% | 2.0M |
+| [Warcry](warcry.md) | card | -0.27 | -0.13 | -0.14 | -0.25 | 20% / 15% | 1.5M |
+| [Immolate](immolate.md) | card | -0.35 | -0.22 | -0.13 | -0.24 | 21% / 15% | 645k |
+| Tiny House | relic | -0.48 | -0.24 | -0.24 | -0.24 | 20% / 16% | 124k |
+| Sozu | relic | -0.44 | -0.20 | -0.24 | -0.24 | 18% / 16% | 258k |
+| Astrolabe | relic | -0.35 | -0.15 | -0.20 | -0.24 | 17% / 16% | 492k |
+| Pandora's Box | relic | -0.27 | -0.09 | -0.18 | -0.25 | 14% / 16% | 640k |
+| Letter Opener | relic | -0.33 | -0.17 | -0.16 | -0.24 | 21% / 16% | 435k |
+| Red Mask | relic | -0.28 | -0.13 | -0.15 | -0.25 | 15% / 16% | 505k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.6 | -0.30 | 12% | 1.0M |
+| Act 1: The Guardian | -0.6 | -0.30 | 12% | 968k |
+| Act 1: Hexaghost | -0.7 | -0.69 | 14% | 1.0M |
+| Act 2: Bronze Automaton | -0.3 | -0.17 | 24% | 759k |
+| Act 2: The Champ | -0.6 | -0.24 | 22% | 740k |
+| Act 2: The Collector | -0.6 | -0.34 | 26% | 758k |
+| Act 3: Awakened One | -1.2 | -0.26 | 13% | 1.6M |
+| Act 3: Time Eater | -1.9 | -0.38 | 13% | 1.6M |
+| Act 3: Donu and Deca | -0.6 | -0.14 | 13% | 1.6M |
+| Act 4: Shield and Spear | -0.5 | -0.03 | 16% | 7.5M |
+| Act 4: The Heart | -1.0 | -0.47 | 16% | 7.5M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 18k | – | 1,356 | – | 1 | 104k |
+| Living Wall | 6,631 | – | 1 | 1,874 | 11 | 17k |
+| Falling | – | 8,422 | – | – | 3 | 335k |
+| Transmogrifier | 7,102 | – | 702 | – | 1 | 81k |
+| Upgrade Shrine | – | – | – | 6,374 | 8 | 81k |
+| Designer In-Spire | 3,237 | 352 | – | 726 | 2 | 60k |
+| Ominous Forge | – | – | – | 3,909 | 5 | 76k |
+| We Meet Again! | – | 3,330 | – | 111 | 4 | 77k |
+| The Library | 2,039 | – | – | – | – | 106k |
+
+Outside events: campfire upgrades 465k (33.5 per 100 runs that had it), shop removals 18k (1.3 per 100). n = 1.4M runs had it.

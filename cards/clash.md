@@ -1,0 +1,112 @@
+# Clash
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 42 of 72. Being offered it is worth -0.11 Heart wins per 100 runs (worse than an average offer). The AI takes it only 0% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+
+- **Pairs well with:** Sozu, Limit Break, Philosopher's Stone, Havoc.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | -0.11 | 0% | 7.3M |
+| Act 1 | D | -0.29 | 0% | 2.8M |
+| Act 2 | C | -0.06 | 0% | 2.0M |
+| Act 3 | B | +0.04 | 0% | 2.3M |
+| Act 4 | C | (-0.02) | 0% | 194k |
+| Shop (all acts) | Skip | (-0.03) | 0% bought | 1.9M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.36 | 1% | 1.6M |
+| 15-19 | -0.16 | 0% | 1.7M |
+| 20-24 | (-0.02) | 0% | 1.7M |
+| 25-29 | (+0.02) | 0% | 1.4M |
+| 30 or more | (+0.02) | 0% | 980k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.45 | 0% | 360k |
+| 50-74% | -0.23 | 0% | 1.2M |
+| 75% or more | -0.07 | 0% | 5.7M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.11 | 0% | 7.2M |
+| Second copy | (-0.07) | 0% | 66k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.15 | 0% | 6.0M |
+| Upgraded | +0.13 | 0% | 1.2M |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Limit Break](limit-break.md) | card | +0.06 | -0.08 | +0.14 | -0.11 | 0% / 0% | 294k |
+| [Havoc](havoc.md) | card | +0.04 | -0.10 | +0.14 | -0.13 | 0% / 0% | 1.1M |
+| [Shrug It Off](shrug-it-off.md) | card | -0.01 | -0.12 | +0.11 | -0.20 | 0% / 0% | 3.8M |
+| [Immolate](immolate.md) | card | +0.01 | -0.10 | +0.11 | -0.11 | 0% / 0% | 578k |
+| [Fiend Fire](fiend-fire.md) | card | +0.01 | -0.09 | +0.10 | -0.12 | 0% / 0% | 1.1M |
+| [Dropkick](dropkick.md) | card | +0.01 | -0.09 | +0.10 | -0.11 | 0% / 0% | 696k |
+| Sozu | relic | +0.13 | -0.09 | +0.22 | -0.11 | 0% / 0% | 242k |
+| Philosopher's Stone | relic | +0.06 | -0.08 | +0.14 | -0.11 | 0% / 0% | 306k |
+| The Boot | relic | +0.03 | -0.10 | +0.14 | -0.11 | 0% / 0% | 411k |
+| Cursed Key | relic | +0.05 | -0.08 | +0.13 | -0.11 | 0% / 0% | 432k |
+| Ancient Tea Set | relic | +0.04 | -0.09 | +0.13 | -0.11 | 0% / 0% | 450k |
+| Meal Ticket | relic | +0.03 | -0.10 | +0.13 | -0.11 | 0% / 0% | 412k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | – | – | 0% | 938k |
+| Act 1: The Guardian | – | – | 0% | 894k |
+| Act 1: Hexaghost | – | – | 0% | 925k |
+| Act 2: Bronze Automaton | – | – | 0% | 671k |
+| Act 2: The Champ | – | – | 0% | 657k |
+| Act 2: The Collector | – | – | 0% | 666k |
+| Act 3: Awakened One | – | – | 0% | 1.5M |
+| Act 3: Time Eater | – | – | 0% | 1.5M |
+| Act 3: Donu and Deca | – | – | 0% | 1.5M |
+| Act 4: Shield and Spear | – | – | 0% | 6.9M |
+| Act 4: The Heart | – | – | 0% | 6.9M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 18k | – | 7,679 | 1 | 77 | 10k |
+| Transmogrifier | 7,270 | – | 3,430 | – | 61 | 5,611 |
+| Living Wall | 6,454 | 341 | 410 | 1 | 17 | 4,492 |
+| Designer In-Spire | 3,111 | 2,945 | – | 34 | 77 | 3,890 |
+| Old Beggar | – | 5,217 | – | – | 61 | 8,514 |
+| Ancient Writing | – | 5,142 | – | – | 50 | 10k |
+| Purifier | – | 3,504 | – | – | 61 | 5,748 |
+| Falling | – | 1,519 | – | – | 11 | 13k |
+| Wing Statue | – | 752 | – | – | 18 | 4,297 |
+
+Outside events: campfire upgrades 26 (0.0 per 100 runs that had it), shop removals 133k (71.7 per 100). n = 186k runs had it.

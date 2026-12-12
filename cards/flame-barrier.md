@@ -1,0 +1,103 @@
+# Flame Barrier
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 55 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 34% of the time.
+
+- **Pairs well with:** Snecko Eye, Dark Embrace.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.15 | 34% | 3.1M |
+| Act 1 | D | -0.24 | 35% | 1.2M |
+| Act 2 | C | -0.10 | 32% | 863k |
+| Act 3 | D | -0.10 | 34% | 964k |
+| Act 4 | B | +0.11 | 42% | 101k |
+| Shop (all acts) | Skip | -0.06 | 8% bought | 1.1M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.20 | 38% | 633k |
+| 15-19 | -0.26 | 31% | 736k |
+| 20-24 | -0.10 | 29% | 708k |
+| 25-29 | -0.09 | 33% | 610k |
+| 30 or more | (-0.03) | 43% | 429k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.22 | 36% | 170k |
+| 50-74% | -0.28 | 34% | 530k |
+| 75% or more | -0.11 | 34% | 2.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.14 | 33% | 2.7M |
+| Second copy | -0.17 | 40% | 368k |
+| Third or later | -0.22 | 55% | 45k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.26 | 32% | 2.5M |
+| Upgraded | +0.35 | 44% | 584k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Dark Embrace](dark-embrace.md) | card | -0.03 | -0.09 | +0.06 | -0.21 | 35% / 34% | 1.1M |
+| Snecko Eye | relic | +0.03 | -0.09 | +0.13 | -0.17 | 78% / 31% | 234k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -1.9 | -0.20 | 29% | 393k |
+| Act 1: The Guardian | +0.8 | (+0.04) | 43% | 394k |
+| Act 1: Hexaghost | -0.5 | -0.44 | 32% | 394k |
+| Act 2: Bronze Automaton | -0.3 | -0.19 | 32% | 288k |
+| Act 2: The Champ | -0.4 | -0.12 | 32% | 285k |
+| Act 2: The Collector | (-0.1) | (-0.01) | 31% | 285k |
+| Act 3: Awakened One | -0.2 | (-0.03) | 34% | 642k |
+| Act 3: Time Eater | +0.2 | (-0.02) | 35% | 642k |
+| Act 3: Donu and Deca | (+0.0) | (-0.01) | 34% | 640k |
+| Act 4: Shield and Spear | -0.3 | (-0.00) | 34% | 2.9M |
+| Act 4: The Heart | -0.3 | -0.14 | 34% | 2.9M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 29k | – | – | – | – | – |
+| Augmenter | 18k | – | 1,061 | 2 | 1 | 84k |
+| Transmogrifier | 7,317 | – | 470 | – | 1 | 66k |
+| Living Wall | 6,541 | – | – | 272 | 1 | 29k |
+| Falling | – | 6,356 | – | – | 3 | 250k |
+| Designer In-Spire | 3,241 | 208 | – | 943 | 2 | 47k |
+| Upgrade Shrine | – | – | – | 4,356 | 7 | 67k |
+| We Meet Again! | – | 3,450 | – | 157 | 6 | 63k |
+| The Library | 3,110 | – | – | – | – | 89k |
+| Shining Light | – | – | – | 2,575 | 9 | 27k |
+
+Outside events: campfire upgrades 231k (20.2 per 100 runs that had it), shop removals 4,861 (0.4 per 100). n = 1.1M runs had it.

@@ -1,0 +1,100 @@
+# Dropkick
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 60 of 72. Being offered it is worth -0.17 Heart wins per 100 runs (worse than an average offer). The AI takes it 21% of the time.
+
+- **Timing:** picked most in Act 1 (30%), least in Act 3 (9%).
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.17 | 21% | 2.9M |
+| Act 1 | D | -0.26 | 30% | 1.2M |
+| Act 2 | D | -0.17 | 24% | 831k |
+| Act 3 | D | -0.06 | 9% | 870k |
+| Act 4 | D | -0.14 | 11% | 84k |
+| Shop (all acts) | Skip | (-0.03) | 2% bought | 1.7M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.32 | 32% | 621k |
+| 15-19 | -0.18 | 28% | 715k |
+| 20-24 | -0.17 | 21% | 676k |
+| 25-29 | -0.12 | 11% | 548k |
+| 30 or more | (+0.01) | 8% | 376k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.43 | 27% | 162k |
+| 50-74% | -0.26 | 27% | 508k |
+| 75% or more | -0.13 | 20% | 2.3M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.17 | 22% | 2.7M |
+| Second copy | -0.15 | 19% | 264k |
+| Third or later | (-0.20) | 12% | 19k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.22 | 22% | 2.4M |
+| Upgraded | (-0.01) | 20% | 504k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.9 | -0.30 | 25% | 380k |
+| Act 1: The Guardian | -1.4 | -0.17 | 24% | 365k |
+| Act 1: Hexaghost | +0.6 | (+0.03) | 39% | 401k |
+| Act 2: Bronze Automaton | -1.7 | -0.26 | 23% | 277k |
+| Act 2: The Champ | -0.7 | -0.18 | 24% | 274k |
+| Act 2: The Collector | -0.5 | (-0.12) | 24% | 275k |
+| Act 3: Awakened One | (-0.0) | (-0.03) | 9% | 579k |
+| Act 3: Time Eater | -0.7 | -0.17 | 9% | 578k |
+| Act 3: Donu and Deca | (-0.1) | (-0.09) | 9% | 578k |
+| Act 4: Shield and Spear | -0.4 | (-0.01) | 21% | 2.8M |
+| Act 4: The Heart | -1.1 | -0.19 | 21% | 2.8M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 17k | – | 612 | – | 1 | 71k |
+| Falling | – | 18k | – | – | 9 | 197k |
+| Transmogrifier | 7,337 | – | 851 | – | 2 | 54k |
+| Living Wall | 6,547 | – | – | 5 | 0 | 25k |
+| Designer In-Spire | 3,204 | 386 | – | 918 | 3 | 39k |
+| We Meet Again! | – | 3,562 | – | – | 7 | 52k |
+| Shining Light | – | – | – | 2,917 | 12 | 25k |
+| The Library | 1,019 | – | – | – | – | 73k |
+| Purifier | – | 695 | – | – | 1 | 54k |
+
+Outside events: campfire upgrades 9,984 (1.3 per 100 runs that had it), shop removals 29k (3.7 per 100). n = 790k runs had it.

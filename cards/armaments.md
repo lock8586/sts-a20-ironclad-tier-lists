@@ -1,0 +1,113 @@
+# Armaments
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 28 of 72. Being offered it is worth -0.04 Heart wins per 100 runs (worse than an average offer). The AI takes it 31% of the time.
+
+- **Timing:** picked most in Act 1 (47%), least in Act 3 (18%).
+- **Loses value with:** Frozen Egg, Omamori, Immolate, Fire Breathing.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | -0.04 | 31% | 8.3M |
+| Act 1 | C | (+0.02) | 47% | 3.3M |
+| Act 2 | C | -0.10 | 24% | 2.3M |
+| Act 3 | D | -0.06 | 18% | 2.5M |
+| Act 4 | C | (-0.03) | 20% | 200k |
+| Shop (all acts) | C | -0.04 | 10% bought | 4.4M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.14 | 55% | 1.8M |
+| 15-19 | -0.12 | 34% | 2.0M |
+| 20-24 | -0.09 | 23% | 1.9M |
+| 25-29 | -0.05 | 19% | 1.6M |
+| 30 or more | -0.07 | 18% | 1.0M |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.12 | 38% | 427k |
+| 50-74% | -0.07 | 37% | 1.4M |
+| 75% or more | -0.02 | 30% | 6.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | (-0.00) | 45% | 5.3M |
+| Second copy | -0.11 | 8% | 2.8M |
+| Third or later | -0.13 | 10% | 173k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.13 | 30% | 6.7M |
+| Upgraded | +0.34 | 37% | 1.5M |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Immolate](immolate.md) | card | -0.14 | -0.04 | -0.10 | -0.04 | 26% / 32% | 660k |
+| [Fire Breathing](fire-breathing.md) | card | -0.13 | -0.03 | -0.10 | -0.03 | 25% / 32% | 1.1M |
+| [Evolve](evolve.md) | card | -0.10 | -0.02 | -0.09 | -0.03 | 22% / 34% | 1.8M |
+| [Spot Weakness](spot-weakness.md) | card | -0.09 | -0.02 | -0.07 | -0.03 | 22% / 34% | 1.6M |
+| [Havoc](havoc.md) | card | -0.10 | -0.03 | -0.07 | -0.04 | 21% / 33% | 1.2M |
+| [Uppercut](uppercut.md) | card | -0.10 | -0.03 | -0.07 | -0.04 | 25% / 33% | 1.5M |
+| Frozen Egg | relic | -0.14 | -0.03 | -0.11 | -0.04 | 17% / 32% | 417k |
+| Omamori | relic | -0.14 | -0.03 | -0.11 | -0.04 | 22% / 32% | 522k |
+| Runic Cube | relic | -0.11 | -0.02 | -0.09 | -0.04 | 19% / 32% | 612k |
+| Orichalcum | relic | -0.12 | -0.03 | -0.09 | -0.04 | 21% / 32% | 599k |
+| Membership Card | relic | -0.10 | -0.02 | -0.08 | -0.04 | 19% / 32% | 482k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -1.0 | -0.06 | 43% | 1.1M |
+| Act 1: The Guardian | +1.9 | +0.27 | 54% | 1.1M |
+| Act 1: Hexaghost | (-0.1) | (+0.02) | 44% | 1.1M |
+| Act 2: Bronze Automaton | -0.3 | -0.14 | 24% | 768k |
+| Act 2: The Champ | (-0.0) | (-0.05) | 25% | 762k |
+| Act 2: The Collector | -0.5 | -0.15 | 23% | 759k |
+| Act 3: Awakened One | +0.3 | (-0.00) | 18% | 1.7M |
+| Act 3: Time Eater | +0.1 | -0.05 | 18% | 1.7M |
+| Act 3: Donu and Deca | +0.1 | (-0.00) | 18% | 1.7M |
+| Act 4: Shield and Spear | -0.1 | (-0.00) | 31% | 7.9M |
+| Act 4: The Heart | -0.6 | -0.05 | 31% | 7.8M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 30k | – | – | – | – | – |
+| Upgrade Shrine | – | – | – | 28k | 13 | 219k |
+| Augmenter | 18k | – | 1,689 | 2 | 1 | 293k |
+| Ominous Forge | – | – | – | 18k | 9 | 208k |
+| Living Wall | 6,514 | – | 8 | 7,168 | 6 | 126k |
+| Falling | – | 12k | – | – | 2 | 727k |
+| Transmogrifier | 7,280 | – | 685 | – | 0 | 217k |
+| Shining Light | – | – | – | 6,423 | 5 | 122k |
+| Designer In-Spire | 3,159 | 418 | – | 1,326 | 1 | 147k |
+| We Meet Again! | – | 4,543 | – | 174 | 2 | 205k |
+
+Outside events: campfire upgrades 2.2M (73.6 per 100 runs that had it), shop removals 14k (0.5 per 100). n = 3.0M runs had it.

@@ -1,0 +1,111 @@
+# Reckless Charge
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 20 of 72. Being offered it is worth +0.03 Heart wins per 100 runs (better than an average offer). The AI takes it 33% of the time.
+
+- **Timing:** picked most in Act 1 (39%), least in Act 3 (25%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Pairs well with:** Intimidate, Fire Breathing, Pandora's Box, Second Wind.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | +0.03 | 33% | 3.1M |
+| Act 1 | C | -0.09 | 39% | 1.2M |
+| Act 2 | B | +0.10 | 32% | 864k |
+| Act 3 | A | +0.10 | 25% | 942k |
+| Act 4 | C | (+0.06) | 35% | 99k |
+| Shop (all acts) | Skip | (+0.00) | 10% bought | 1.7M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.08 | 43% | 628k |
+| 15-19 | (-0.03) | 33% | 725k |
+| 20-24 | +0.12 | 31% | 712k |
+| 25-29 | +0.10 | 27% | 597k |
+| 30 or more | +0.04 | 26% | 410k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | (+0.01) | 31% | 161k |
+| 50-74% | (+0.00) | 34% | 516k |
+| 75% or more | +0.04 | 32% | 2.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.04 | 35% | 2.7M |
+| Second copy | (-0.03) | 16% | 375k |
+| Third or later | (-0.06) | 6% | 17k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | (+0.01) | 33% | 2.5M |
+| Upgraded | +0.21 | 31% | 537k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Intimidate](intimidate.md) | card | +0.15 | +0.01 | +0.13 | +0.02 | 31% / 33% | 540k |
+| [Fire Breathing](fire-breathing.md) | card | +0.14 | +0.02 | +0.12 | +0.03 | 38% / 32% | 419k |
+| [Second Wind](second-wind.md) | card | +0.11 | +0.00 | +0.11 | +0.00 | 33% / 33% | 942k |
+| [Evolve](evolve.md) | card | +0.11 | +0.00 | +0.10 | +0.01 | 44% / 29% | 759k |
+| [Exhume](exhume.md) | card | +0.12 | +0.02 | +0.10 | +0.03 | 28% / 33% | 421k |
+| [Pommel Strike](pommel-strike.md) | card | +0.09 | -0.01 | +0.10 | -0.02 | 31% / 34% | 1.6M |
+| Pandora's Box | relic | +0.12 | +0.01 | +0.11 | +0.03 | 33% / 33% | 269k |
+| Coffee Dripper | relic | +0.12 | +0.02 | +0.11 | +0.03 | 28% / 33% | 298k |
+
+### Worse with
+
+No card or relic passes the bar.
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +1.0 | +0.10 | 42% | 397k |
+| Act 1: The Guardian | -0.4 | (-0.04) | 35% | 374k |
+| Act 1: Hexaghost | (-0.1) | (+0.00) | 38% | 390k |
+| Act 2: Bronze Automaton | +1.0 | (+0.09) | 32% | 289k |
+| Act 2: The Champ | +0.6 | +0.09 | 32% | 283k |
+| Act 2: The Collector | +0.7 | +0.14 | 33% | 287k |
+| Act 3: Awakened One | +0.5 | +0.08 | 25% | 627k |
+| Act 3: Time Eater | (-0.0) | (+0.05) | 25% | 625k |
+| Act 3: Donu and Deca | +0.1 | +0.05 | 25% | 626k |
+| Act 4: Shield and Spear | (-0.0) | +0.01 | 32% | 2.9M |
+| Act 4: The Heart | +0.4 | +0.13 | 32% | 2.9M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 29k | – | – | – | – | – |
+| Augmenter | 18k | – | 1,244 | – | 1 | 98k |
+| Falling | – | 14k | – | – | 5 | 296k |
+| Transmogrifier | 7,438 | – | 1,066 | – | 1 | 78k |
+| Living Wall | 6,608 | – | – | 9 | 0 | 35k |
+| The Library | 5,857 | – | – | – | – | 98k |
+| Designer In-Spire | 3,244 | 759 | – | 1,411 | 4 | 55k |
+| Shining Light | – | – | – | 3,526 | 10 | 34k |
+| We Meet Again! | – | 2,632 | – | – | 4 | 74k |
+| Purifier | – | 773 | – | – | 1 | 78k |
+
+Outside events: campfire upgrades 20k (1.6 per 100 runs that had it), shop removals 20k (1.6 per 100). n = 1.3M runs had it.

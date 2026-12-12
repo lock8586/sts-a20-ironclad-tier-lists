@@ -1,0 +1,117 @@
+# Feel No Pain
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** card reward, ranked 4 of 72. Being offered it is worth +0.83 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
+
+- **Copies:** a second copy still helps.
+- **Pairs well with:** Velvet Choker, Medical Kit, Corruption, Sever Soul.
+- **Loses value with:** The Abacus.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | S | +0.83 | 88% | 3.8M |
+| Act 1 | S | +1.07 | 84% | 1.3M |
+| Act 2 | S | +0.87 | 89% | 1.2M |
+| Act 3 | S | +0.53 | 89% | 1.2M |
+| Act 4 | S | +0.78 | 90% | 136k |
+| Shop (all acts) | S | +0.60 | 74% bought | 2.8M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +1.16 | 84% | 652k |
+| 15-19 | +1.00 | 86% | 901k |
+| 20-24 | +0.82 | 89% | 960k |
+| 25-29 | +0.59 | 90% | 783k |
+| 30 or more | +0.45 | 89% | 509k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +2.19 | 82% | 197k |
+| 50-74% | +1.41 | 85% | 638k |
+| 75% or more | +0.61 | 88% | 3.0M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +1.23 | 91% | 2.3M |
+| Second copy | +0.35 | 85% | 1.1M |
+| Third or later | +0.07 | 74% | 457k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.80 | 86% | 3.1M |
+| Upgraded | +0.91 | 94% | 677k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Corruption](corruption.md) | card | +0.73 | +0.44 | +0.28 | +0.86 | 91% / 87% | 856k |
+| [Sever Soul](sever-soul.md) | card | +0.89 | +0.64 | +0.26 | +0.81 | 91% / 87% | 453k |
+| [Fiend Fire](fiend-fire.md) | card | +0.85 | +0.63 | +0.22 | +0.81 | 91% / 87% | 597k |
+| [Infernal Blade](infernal-blade.md) | card | +0.91 | +0.72 | +0.18 | +0.81 | 90% / 87% | 430k |
+| [Burning Pact](burning-pact.md) | card | +0.64 | +0.46 | +0.18 | +0.89 | 90% / 86% | 1.1M |
+| [Pummel](pummel.md) | card | +0.96 | +0.78 | +0.18 | +0.81 | 89% / 87% | 240k |
+| Velvet Choker | relic | +1.63 | +1.16 | +0.47 | +0.81 | 91% / 88% | 68k |
+| Medical Kit | relic | +0.90 | +0.53 | +0.37 | +0.82 | 91% / 88% | 54k |
+| Frozen Egg | relic | +0.85 | +0.56 | +0.30 | +0.82 | 92% / 87% | 212k |
+| Bird-Faced Urn | relic | +0.72 | +0.46 | +0.26 | +0.83 | 92% / 87% | 120k |
+| Mummified Hand | relic | +0.64 | +0.42 | +0.22 | +0.83 | 93% / 87% | 235k |
+| Calipers | relic | +0.72 | +0.52 | +0.20 | +0.82 | 90% / 88% | 116k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| The Abacus | relic | +0.27 | +0.43 | -0.16 | +0.85 | 87% / 88% | 194k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | (+0.0) | +0.22 | 89% | 430k |
+| Act 1: The Guardian | -0.2 | +0.07 | 86% | 420k |
+| Act 1: Hexaghost | -0.6 | -0.12 | 78% | 432k |
+| Act 2: Bronze Automaton | +1.3 | +0.21 | 89% | 387k |
+| Act 2: The Champ | +0.8 | +0.13 | 89% | 386k |
+| Act 2: The Collector | +1.0 | +0.24 | 89% | 386k |
+| Act 3: Awakened One | -0.4 | (-0.01) | 89% | 810k |
+| Act 3: Time Eater | +1.1 | +0.11 | 89% | 808k |
+| Act 3: Donu and Deca | +0.4 | +0.06 | 89% | 807k |
+| Act 4: Shield and Spear | +0.2 | +0.01 | 88% | 3.6M |
+| Act 4: The Heart | +2.9 | +0.48 | 88% | 3.6M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Duplicator | 96k | – | – | – | – | 187k |
+| The Library | 76k | – | – | – | – | 267k |
+| Upgrade Shrine | – | – | – | 53k | 25 | 214k |
+| Ominous Forge | – | – | – | 40k | 20 | 202k |
+| Neow | 29k | – | – | – | – | – |
+| Augmenter | 18k | – | 9 | – | 0 | 263k |
+| Designer In-Spire | 3,228 | 7 | – | 6,669 | 4 | 152k |
+| Transmogrifier | 7,423 | – | 4 | – | 0 | 212k |
+| Shining Light | – | – | – | 7,083 | 9 | 77k |
+| Living Wall | 6,593 | – | – | 484 | 1 | 79k |
+
+Outside events: campfire upgrades 3.3M (90.6 per 100 runs that had it), shop removals 249 (0.0 per 100). n = 3.6M runs had it.

@@ -1,0 +1,119 @@
+# Disarm
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 26 of 72. Being offered it makes no measurable difference. The AI takes it 65% of the time.
+
+- **Timing:** picked most in Act 3 (76%), least in Act 1 (56%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Pairs well with:** Brimstone, Singing Bowl.
+- **Loses value with:** Rupture, Astrolabe, Body Slam, Orrery.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | (-0.01) | 65% | 3.7M |
+| Act 1 | B | +0.14 | 56% | 1.3M |
+| Act 2 | C | -0.09 | 65% | 1.1M |
+| Act 3 | D | -0.11 | 76% | 1.2M |
+| Act 4 | A | +0.23 | 66% | 121k |
+| Shop (all acts) | C | -0.04 | 22% bought | 1.1M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | (-0.05) | 45% | 650k |
+| 15-19 | +0.18 | 65% | 867k |
+| 20-24 | -0.09 | 67% | 899k |
+| 25-29 | -0.07 | 73% | 743k |
+| 30 or more | (-0.01) | 78% | 495k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +0.55 | 64% | 192k |
+| 50-74% | +0.18 | 62% | 616k |
+| 75% or more | -0.08 | 66% | 2.8M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.04 | 66% | 2.8M |
+| Second copy | -0.17 | 64% | 692k |
+| Third or later | -0.16 | 63% | 121k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.12 | 62% | 3.0M |
+| Upgraded | +0.47 | 79% | 683k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Brimstone | relic | +0.48 | -0.01 | +0.50 | -0.01 | 84% / 65% | 52k |
+| Singing Bowl | relic | +0.20 | -0.02 | +0.22 | -0.02 | 62% / 65% | 213k |
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Rupture](rupture.md) | card | -0.18 | -0.00 | -0.18 | -0.00 | 70% / 65% | 133k |
+| [Body Slam](body-slam.md) | card | -0.13 | +0.02 | -0.14 | +0.04 | 70% / 63% | 1.0M |
+| [Rage](rage.md) | card | -0.12 | +0.00 | -0.13 | +0.01 | 68% / 65% | 342k |
+| [Bloodletting](bloodletting.md) | card | -0.12 | +0.01 | -0.12 | +0.02 | 69% / 65% | 597k |
+| [Brutality](brutality.md) | card | -0.11 | +0.00 | -0.12 | +0.01 | 70% / 65% | 383k |
+| [Impervious](impervious.md) | card | -0.10 | +0.01 | -0.11 | +0.02 | 71% / 64% | 726k |
+| Astrolabe | relic | -0.17 | +0.00 | -0.17 | +0.01 | 70% / 65% | 242k |
+| Orrery | relic | -0.14 | +0.00 | -0.14 | +0.00 | 73% / 65% | 229k |
+| Pandora's Box | relic | -0.14 | +0.00 | -0.14 | +0.01 | 70% / 65% | 312k |
+| Fusion Hammer | relic | -0.13 | +0.00 | -0.14 | +0.01 | 75% / 64% | 299k |
+| Red Mask | relic | -0.13 | +0.00 | -0.14 | +0.00 | 72% / 65% | 248k |
+| Coffee Dripper | relic | -0.11 | +0.00 | -0.11 | +0.01 | 74% / 64% | 366k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -2.3 | -0.22 | 35% | 416k |
+| Act 1: The Guardian | +4.7 | +0.35 | 61% | 422k |
+| Act 1: Hexaghost | +6.0 | +0.80 | 71% | 433k |
+| Act 2: Bronze Automaton | -1.0 | -0.07 | 64% | 364k |
+| Act 2: The Champ | +0.2 | +0.07 | 67% | 366k |
+| Act 2: The Collector | -1.1 | -0.10 | 63% | 359k |
+| Act 3: Awakened One | +0.2 | +0.04 | 76% | 772k |
+| Act 3: Time Eater | +0.5 | +0.02 | 76% | 771k |
+| Act 3: Donu and Deca | -0.7 | -0.03 | 76% | 769k |
+| Act 4: Shield and Spear | -0.5 | -0.01 | 65% | 3.4M |
+| Act 4: The Heart | +0.3 | -0.05 | 65% | 3.4M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 18k | – | 11 | – | 0 | 145k |
+| Falling | – | 9,428 | – | – | 2 | 488k |
+| The Library | 7,862 | – | – | – | – | 146k |
+| Transmogrifier | 7,302 | – | 2 | – | 0 | 120k |
+| Living Wall | 6,520 | – | – | 194 | 1 | 37k |
+| Designer In-Spire | 3,227 | – | – | 1,859 | 2 | 88k |
+| We Meet Again! | – | 3,484 | – | 353 | 3 | 113k |
+| Shining Light | – | – | – | 3,471 | 10 | 36k |
+| Upgrade Shrine | – | – | – | 2,404 | 2 | 119k |
+
+Outside events: campfire upgrades 143k (6.3 per 100 runs that had it), shop removals 31 (0.0 per 100). n = 2.3M runs had it.

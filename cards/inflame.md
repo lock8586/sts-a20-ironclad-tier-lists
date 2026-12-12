@@ -1,0 +1,106 @@
+# Inflame
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** card reward, ranked 22 of 72. Being offered it makes no measurable difference. The AI takes it 36% of the time.
+
+- **Timing:** picked most in Act 1 (49%), least in Act 3 (24%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Loses value with:** Fusion Hammer, Carnage, Spot Weakness.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | C | (+0.02) | 36% | 3.1M |
+| Act 1 | B | +0.15 | 49% | 1.2M |
+| Act 2 | C | -0.09 | 32% | 859k |
+| Act 3 | C | -0.04 | 24% | 899k |
+| Act 4 | C | (+0.06) | 33% | 94k |
+| Shop (all acts) | D | -0.17 | 10% bought | 2.9M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +0.22 | 55% | 639k |
+| 15-19 | (+0.03) | 39% | 745k |
+| 20-24 | -0.09 | 29% | 697k |
+| 25-29 | -0.04 | 26% | 577k |
+| 30 or more | (-0.01) | 29% | 397k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | (+0.12) | 38% | 164k |
+| 50-74% | (-0.01) | 38% | 522k |
+| 75% or more | +0.02 | 36% | 2.4M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +0.04 | 38% | 2.5M |
+| Second copy | -0.10 | 28% | 468k |
+| Third or later | (+0.08) | 30% | 43k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.05 | 35% | 2.5M |
+| Upgraded | +0.04 | 42% | 537k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Carnage](carnage.md) | card | -0.08 | +0.06 | -0.14 | +0.07 | 31% / 37% | 441k |
+| [Spot Weakness](spot-weakness.md) | card | -0.09 | +0.05 | -0.14 | +0.09 | 21% / 40% | 594k |
+| Fusion Hammer | relic | -0.11 | +0.04 | -0.15 | +0.06 | 25% / 37% | 233k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +1.7 | +0.32 | 51% | 404k |
+| Act 1: The Guardian | +0.5 | +0.14 | 41% | 385k |
+| Act 1: Hexaghost | +0.8 | +0.64 | 54% | 408k |
+| Act 2: Bronze Automaton | -0.2 | +0.15 | 31% | 285k |
+| Act 2: The Champ | +0.1 | +0.18 | 33% | 284k |
+| Act 2: The Collector | (+0.1) | +0.18 | 31% | 285k |
+| Act 3: Awakened One | (-0.1) | (-0.03) | 24% | 598k |
+| Act 3: Time Eater | +0.6 | (-0.01) | 24% | 598k |
+| Act 3: Donu and Deca | +0.8 | (-0.01) | 24% | 597k |
+| Act 4: Shield and Spear | +0.3 | -0.01 | 36% | 2.9M |
+| Act 4: The Heart | +0.3 | -0.06 | 36% | 2.9M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Falling | – | 27k | – | – | 8 | 324k |
+| Augmenter | 18k | – | 2,667 | 3 | 2 | 121k |
+| Transmogrifier | 7,187 | – | 1,008 | – | 1 | 92k |
+| Living Wall | 6,560 | – | – | 1,629 | 3 | 49k |
+| Upgrade Shrine | – | – | – | 7,134 | 8 | 92k |
+| Designer In-Spire | 3,164 | 665 | – | 1,121 | 3 | 63k |
+| Shining Light | – | – | – | 4,229 | 9 | 47k |
+| We Meet Again! | – | 4,103 | – | – | 5 | 88k |
+| Ominous Forge | – | – | – | 3,185 | 4 | 88k |
+
+Outside events: campfire upgrades 420k (30.2 per 100 runs that had it), shop removals 20k (1.4 per 100). n = 1.4M runs had it.

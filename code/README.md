@@ -12,6 +12,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `colorless.py` | colorless card images, with the Situational and Skip rows |
 | `events.py` | event images |
 | `pairs.py` | card pair image |
+| `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -65,6 +66,17 @@ Building offers takes about 2 seconds and 0.6 GB per part and worker. With fewer
 ```
 python build_offers.py tiers --out work --source reward --kind card --act 2
 ```
+
+## 5. Card guides
+
+After `merge` (with `copies`):
+
+```
+python extract.py --index index --db work/offers.duckdb --out work/guides --workers 2
+python card_guides.py --db work/offers.duckdb --work work/guides --out cards
+```
+
+About 15 minutes and 1 GB per worker for all 500 parts.
 
 ## Differences from the images in this repo
 

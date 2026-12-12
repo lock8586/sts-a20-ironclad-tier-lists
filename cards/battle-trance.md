@@ -1,0 +1,115 @@
+# Battle Trance
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** card reward, ranked 3 of 72. Being offered it is worth +0.84 Heart wins per 100 runs (better than an average offer). The AI takes it 69% of the time.
+
+- **Timing:** picked most in Act 1 (90%), least in Act 3 (50%).
+- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **Loses value with:** Ectoplasm, Velvet Choker, Havoc, Entrench.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | S | +0.84 | 69% | 3.6M |
+| Act 1 | S | +1.87 | 90% | 1.3M |
+| Act 2 | S | +0.54 | 69% | 1.1M |
+| Act 3 | C | (+0.01) | 50% | 1.1M |
+| Act 4 | D | -0.10 | 27% | 88k |
+| Shop (all acts) | S | +0.44 | 36% bought | 1.1M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | +2.29 | 93% | 660k |
+| 15-19 | +1.26 | 81% | 866k |
+| 20-24 | +0.41 | 65% | 880k |
+| 25-29 | +0.08 | 54% | 714k |
+| 30 or more | -0.07 | 44% | 457k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | +2.65 | 84% | 193k |
+| 50-74% | +1.48 | 81% | 614k |
+| 75% or more | +0.57 | 66% | 2.8M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | +1.29 | 84% | 2.5M |
+| Second copy | -0.13 | 39% | 986k |
+| Third or later | (+0.02) | 18% | 126k |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | +0.85 | 70% | 2.9M |
+| Upgraded | +0.65 | 65% | 658k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Havoc](havoc.md) | card | +0.24 | +0.72 | -0.48 | +0.92 | 61% / 71% | 542k |
+| [Entrench](entrench.md) | card | +0.12 | +0.57 | -0.45 | +0.85 | 54% / 70% | 137k |
+| [Shrug It Off](shrug-it-off.md) | card | +0.39 | +0.83 | -0.44 | +1.32 | 62% / 78% | 1.9M |
+| [Immolate](immolate.md) | card | +0.37 | +0.80 | -0.44 | +0.86 | 65% / 70% | 294k |
+| [Double Tap](double-tap.md) | card | +0.31 | +0.74 | -0.43 | +0.83 | 61% / 70% | 86k |
+| [Pommel Strike](pommel-strike.md) | card | +0.36 | +0.78 | -0.42 | +1.32 | 62% / 78% | 1.9M |
+| Ectoplasm | relic | +0.37 | +1.56 | -1.19 | +0.82 | 62% / 69% | 33k |
+| Velvet Choker | relic | +0.24 | +1.17 | -0.93 | +0.83 | 62% / 69% | 61k |
+| Calling Bell | relic | +0.13 | +0.90 | -0.78 | +0.83 | 56% / 70% | 82k |
+| Tiny House | relic | +0.07 | +0.83 | -0.76 | +0.83 | 54% / 70% | 57k |
+| Brimstone | relic | +0.17 | +0.88 | -0.70 | +0.83 | 62% / 69% | 49k |
+| Necronomicon | relic | +0.12 | +0.76 | -0.64 | +0.83 | 58% / 69% | 43k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +2.2 | +0.28 | 89% | 432k |
+| Act 1: The Guardian | +3.6 | +0.29 | 90% | 421k |
+| Act 1: Hexaghost | +2.2 | +0.65 | 90% | 432k |
+| Act 2: Bronze Automaton | +1.1 | +0.29 | 69% | 358k |
+| Act 2: The Champ | +0.8 | +0.19 | 68% | 356k |
+| Act 2: The Collector | +1.2 | +0.39 | 69% | 356k |
+| Act 3: Awakened One | +0.3 | +0.03 | 50% | 747k |
+| Act 3: Time Eater | -0.1 | (+0.01) | 50% | 747k |
+| Act 3: Donu and Deca | +0.0 | +0.02 | 50% | 747k |
+| Act 4: Shield and Spear | +0.2 | +0.02 | 70% | 3.4M |
+| Act 4: The Heart | +0.1 | +0.13 | 70% | 3.4M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| The Library | 41k | – | – | – | – | 228k |
+| Neow | 29k | – | – | – | – | – |
+| Augmenter | 18k | – | 84 | – | 0 | 229k |
+| Upgrade Shrine | – | – | – | 12k | 7 | 179k |
+| Falling | – | 10k | – | – | 1 | 669k |
+| Shining Light | – | – | – | 7,543 | 10 | 76k |
+| Transmogrifier | 7,135 | – | 117 | – | 0 | 178k |
+| Ominous Forge | – | – | – | 7,059 | 4 | 170k |
+| Living Wall | 6,512 | – | – | 421 | 1 | 78k |
+| Designer In-Spire | 3,316 | 46 | – | 2,428 | 2 | 128k |
+
+Outside events: campfire upgrades 693k (25.4 per 100 runs that had it), shop removals 5,399 (0.2 per 100). n = 2.7M runs had it.

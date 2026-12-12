@@ -6,6 +6,11 @@ published by [StS-Apotheosis](https://sts-apotheosis.github.io/).
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
 
+## Card guides
+
+**[How to value each Ironclad card](cards/README.md)**: one page per card with its tier, when the AI takes it, what it
+works with and against, how it does against each boss, and which events touch it.
+
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.

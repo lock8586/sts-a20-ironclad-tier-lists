@@ -1,0 +1,102 @@
+# Pummel
+
+[All card guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** card reward, ranked 58 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it only 10% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
+
+- **Loses value with:** Runic Cube.
+
+## By act
+
+| Offered in | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| All | D | -0.15 | 10% | 2.8M |
+| Act 1 | C | -0.19 | 19% | 1.1M |
+| Act 2 | D | -0.24 | 7% | 756k |
+| Act 3 | C | (-0.02) | 1% | 837k |
+| Act 4 | F | -0.26 | 3% | 78k |
+| Shop (all acts) | Skip | (-0.03) | 1% bought | 1.7M |
+
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+
+## When to take it
+
+| Deck size | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 14 cards or fewer | -0.22 | 19% | 594k |
+| 15-19 | -0.19 | 17% | 678k |
+| 20-24 | -0.22 | 6% | 624k |
+| 25-29 | -0.05 | 1% | 521k |
+| 30 or more | (-0.02) | 1% | 364k |
+
+| HP | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| under 50% | -0.57 | 20% | 155k |
+| 50-74% | -0.26 | 16% | 478k |
+| 75% or more | -0.10 | 8% | 2.1M |
+
+| Copies | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| First copy | -0.15 | 10% | 2.6M |
+| Second copy | -0.22 | 10% | 159k |
+| Third or later | -0.55 | 9% | 9,464 |
+
+| Offered as | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| Plain | -0.19 | 11% | 2.3M |
+| Upgraded | (-0.03) | 5% | 466k |
+
+## Synergies and anti-synergies
+
+Value = extra Heart wins per 100 runs offered this card, split by what the run already held. "Expected" is what it would be if holding that thing made no difference: the value without it, scaled by how often each group loses anyway (runs that lose more have more to gain). "Difference" is value minus expected. Only clear cases are listed (4 standard errors, same direction in both halves of the games, 20k+ offers); treat them as strong leads, not proof. Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+### Better with
+
+No card or relic passes the bar.
+
+### Worse with
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Runic Cube | relic | -0.21 | -0.07 | -0.13 | -0.16 | 3% / 10% | 211k |
+
+Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | (-0.2) | -0.19 | 20% | 377k |
+| Act 1: The Guardian | -1.4 | -0.26 | 17% | 356k |
+| Act 1: Hexaghost | -1.8 | -0.44 | 21% | 373k |
+| Act 2: Bronze Automaton | -4.7 | -0.98 | 7% | 253k |
+| Act 2: The Champ | -3.9 | -0.65 | 6% | 245k |
+| Act 2: The Collector | -3.8 | -1.13 | 8% | 252k |
+| Act 3: Awakened One | – | – | 1% | 557k |
+| Act 3: Time Eater | – | – | 1% | 556k |
+| Act 3: Donu and Deca | – | – | 1% | 556k |
+| Act 4: Shield and Spear | -0.3 | (-0.02) | 10% | 2.6M |
+| Act 4: The Heart | -1.3 | -0.44 | 10% | 2.6M |
+
+This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+
+## Events
+
+What events (Neow included) did to copies of this card across all 5M games (Neow includes what the relic it gave did, such as Pandora's Box). Normal card rewards after an event's fight are not counted. "Changed" = removed, transformed or upgraded; over 100 means more than one copy per visit.
+
+| Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
+|---|---:|---:|---:|---:|---:|---:|
+| Neow | 28k | – | – | – | – | – |
+| Augmenter | 17k | – | 1,450 | 2 | 3 | 47k |
+| Falling | – | 11k | – | – | 10 | 115k |
+| Transmogrifier | 7,358 | – | 800 | – | 2 | 34k |
+| Living Wall | 6,592 | – | – | 1 | 0 | 16k |
+| Designer In-Spire | 3,231 | 539 | – | 522 | 5 | 23k |
+| We Meet Again! | – | 2,542 | – | – | 8 | 33k |
+| Shining Light | – | – | – | 1,663 | 11 | 16k |
+| Purifier | – | 907 | – | – | 3 | 33k |
+| Old Beggar | – | 405 | – | – | 1 | 39k |
+
+Outside events: campfire upgrades 732 (0.2 per 100 runs that had it), shop removals 18k (4.1 per 100). n = 448k runs had it.
