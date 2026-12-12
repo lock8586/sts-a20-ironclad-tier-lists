@@ -23,7 +23,7 @@ Each pair against all other trade options.
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 

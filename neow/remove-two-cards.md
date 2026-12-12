@@ -6,7 +6,11 @@
 
 | Wins per 100 | Taken | n offered |
 |---|---:|---:|
-| (+0.00 ±0.07) | 60% | 595k |
+| (0.00 ±0.07) | 60% | 595k |
+
+## Which card to give up
+
+Every time, the AI removes a Strike.
 
 ## By drawback
 
@@ -22,7 +26,7 @@ It is never paired with: a curse.
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -47,7 +51,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 **Worth more**
 
@@ -74,5 +78,5 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 2: Bronze Automaton | +0.7 ±0.1 | (+0.02 ±0.05) | 192k |
 | Act 3: Awakened One | +1.0 ±0.1 | (+0.02 ±0.02) | 379k |
 | Act 3: Time Eater | +0.6 ±0.1 | +0.03 ±0.02 | 380k |
-| Act 3: Donu and Deca | +0.8 ±0.1 | (+0.00 ±0.01) | 379k |
+| Act 3: Donu and Deca | +0.8 ±0.1 | (0.00 ±0.01) | 379k |
 | Act 4: The Heart | +1.1 ±0.1 | (+0.03 ±0.03) | 565k |

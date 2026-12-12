@@ -8,6 +8,36 @@
 |---|---:|---:|
 | -0.37 ±0.06 | 33% | 803k |
 
+## Which card to take
+
+The cards on the screen are random. Wins per 100 = extra Heart kills per 100 runs shown this card, among runs that took this bonus.
+
+- **Best:** Feed, Offering, Fiend Fire, Reaper, Immolate.
+- **Worst:** Double Tap, Exhume, Brutality, Juggernaut, Limit Break.
+
+![Which card to take](../images/neow-sub-choose-a-rare-card.jpg)
+
+| Card | Tier | Wins per 100 | Taken when shown | n |
+|---|---:|---:|---:|---:|
+| [Feed](../cards/feed.md) | S | +3.32 ±0.25 | 100% | 49k |
+| [Offering](../cards/offering.md) | S | +2.28 ±0.25 | 86% | 49k |
+| [Fiend Fire](../cards/fiend-fire.md) | A | +1.23 ±0.25 | 63% | 49k |
+| [Reaper](../cards/reaper.md) | A | +0.98 ±0.25 | 58% | 49k |
+| [Immolate](../cards/immolate.md) | A | +0.96 ±0.25 | 68% | 49k |
+| [Bludgeon](../cards/bludgeon.md) | C | (+0.18 ±0.25) | 42% | 49k |
+| [Impervious](../cards/impervious.md) | C | -0.28 ±0.25 | 32% | 49k |
+| [Corruption](../cards/corruption.md) | D | -0.56 ±0.25 | 29% | 49k |
+| [Demon Form](../cards/demon-form.md) | D | -0.66 ±0.25 | 21% | 49k |
+| [Berserk](../cards/berserk.md) | D | -0.87 ±0.25 | never | 49k |
+| [Barricade](../cards/barricade.md) | D | -1.02 ±0.25 | never | 49k |
+| [Limit Break](../cards/limit-break.md) | D | -1.03 ±0.25 | never | 49k |
+| [Juggernaut](../cards/juggernaut.md) | D | -1.04 ±0.25 | 13% | 49k |
+| [Brutality](../cards/brutality.md) | D | -1.04 ±0.25 | never | 49k |
+| [Exhume](../cards/exhume.md) | D | -1.16 ±0.25 | never | 49k |
+| [Double Tap](../cards/double-tap.md) | D | -1.28 ±0.25 | under 1% | 49k |
+
+0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
+
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
@@ -21,7 +51,7 @@ First number: this bonus against the other bonuses carrying the same drawback. S
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -46,7 +76,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 No card's value changes by enough to tell.
 

@@ -122,6 +122,9 @@ from their seeds; the replayed choice matches the recorded one in every game.
 - **Cards:** the value of a later card reward among runs that took the bonus, against runs that took something else (same
   bar as the card synergies). Which bonus a run takes is the AI's choice.
 - **Bosses:** HP lost and deaths per fight, offered X against another option, whether or not it was taken.
+- **Inside a bonus:** the cards on a "choose" screen, and what a transform or random reward gives, are random. So among
+  runs that took the bonus, those shown (or given) X are compared with the rest, within the same drawback. Which card to
+  remove, transform or upgrade is the AI's choice, so only how often it picked each is shown.
 - **The boss relic swap** is on every screen and the AI never took it, so it has no rating.
 
 ## Checks

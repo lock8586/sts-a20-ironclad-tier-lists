@@ -23,7 +23,7 @@ Each pair against all other trade options.
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -55,7 +55,7 @@ Runs offered it against runs offered another drawback, whether or not they took 
 | Act 1: The Guardian | +0.8 ±0.0 | (+0.02 ±0.03) | 414k |
 | Act 1: Hexaghost | +1.6 ±0.1 | +0.14 ±0.04 | 413k |
 | Act 1: Slime Boss | +0.9 ±0.1 | (+0.01 ±0.03) | 413k |
-| Act 2: The Champ | +0.5 ±0.0 | (+0.00 ±0.03) | 405k |
+| Act 2: The Champ | +0.5 ±0.0 | (0.00 ±0.03) | 405k |
 | Act 2: The Collector | +1.0 ±0.1 | +0.08 ±0.04 | 405k |
 | Act 2: Bronze Automaton | +0.9 ±0.1 | +0.05 ±0.03 | 405k |
 | Act 3: Awakened One | +0.7 ±0.0 | +0.03 ±0.01 | 799k |

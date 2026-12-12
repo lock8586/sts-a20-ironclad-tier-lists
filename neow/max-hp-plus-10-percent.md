@@ -10,7 +10,7 @@
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -37,7 +37,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 **Worth more**
 

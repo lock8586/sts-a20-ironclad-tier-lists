@@ -110,7 +110,8 @@ environment (the one `index_part.py` uses):
 ```
 python neow_extract.py options --data data --out work/neow
 python neow_extract.py sums --options work/neow --index index --offers work/offers --out work/neow_sums.pkl
-python neow_guides.py --sums work/neow_sums.pkl --cards ../cards --out ../neow --images ../images
+python neow_extract.py subs --options work/neow --index index --out work/neow_subs.pkl
+python neow_guides.py --sums work/neow_sums.pkl --subs work/neow_subs.pkl --cards ../cards --out ../neow --images ../images
 ```
 
 About 10 minutes for all 500 parts.

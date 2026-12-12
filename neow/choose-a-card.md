@@ -8,9 +8,79 @@
 |---|---:|---:|
 | -0.17 ±0.06 | 4% | 833k |
 
+## Which card to take
+
+The cards on the screen are random. Wins per 100 = extra Heart kills per 100 runs shown this card, among runs that took this bonus.
+
+- **Best:** Battle Trance, Feel No Pain, Inflame, Shockwave, Seeing Red.
+- **Worst:** Combust, Rupture, Ghostly Armor, Dark Embrace.
+
+![Which card to take](../images/neow-sub-choose-a-card.jpg)
+
+| Card | Tier | Wins per 100 | Taken when shown | n |
+|---|---:|---:|---:|---:|
+| [Battle Trance](../cards/battle-trance.md) | S | +3.87 ±1.84 | 99% | 934 |
+| [Feel No Pain](../cards/feel-no-pain.md) | S | +3.45 ±1.85 | 92% | 919 |
+| [Inflame](../cards/inflame.md) | S | +2.74 ±1.78 | 67% | 999 |
+| [Shockwave](../cards/shockwave.md) | S | +2.27 ±1.77 | 99% | 1,006 |
+| [Seeing Red](../cards/seeing-red.md) | S | +2.24 ±1.79 | 28% | 985 |
+| [Power Through](../cards/power-through.md) | S | +1.94 ±1.79 | 86% | 988 |
+| [Pommel Strike](../cards/pommel-strike.md) | A | +1.24 ±0.99 | 95% | 3,477 |
+| [Dropkick](../cards/dropkick.md) | C | (+1.62 ±1.84) | 29% | 928 |
+| [Uppercut](../cards/uppercut.md) | C | (+1.24 ±1.81) | 87% | 964 |
+| [Anger](../cards/anger.md) | C | (+0.92 ±0.98) | 69% | 3,555 |
+| [Headbutt](../cards/headbutt.md) | C | (+0.89 ±1.00) | 74% | 3,436 |
+| [Fire Breathing](../cards/fire-breathing.md) | C | (+0.79 ±1.78) | 37% | 1,000 |
+| [Armaments](../cards/armaments.md) | C | (+0.76 ±1.00) | 63% | 3,409 |
+| [Searing Blow](../cards/searing-blow.md) | C | (+0.68 ±1.80) | never | 973 |
+| [Spot Weakness](../cards/spot-weakness.md) | C | (+0.52 ±1.84) | 62% | 929 |
+| [True Grit](../cards/true-grit.md) | C | (+0.50 ±0.98) | under 1% | 3,561 |
+| [Shrug It Off](../cards/shrug-it-off.md) | C | (+0.44 ±0.99) | 73% | 3,499 |
+| [Infernal Blade](../cards/infernal-blade.md) | C | (+0.40 ±1.79) | 48% | 990 |
+| [Blood for Blood](../cards/blood-for-blood.md) | C | (+0.33 ±1.83) | 67% | 945 |
+| [Rampage](../cards/rampage.md) | C | (+0.23 ±1.81) | 26% | 958 |
+| [Body Slam](../cards/body-slam.md) | C | (+0.21 ±0.99) | never | 3,473 |
+| [Wild Strike](../cards/wild-strike.md) | C | (+0.11 ±0.99) | 13% | 3,448 |
+| [Clothesline](../cards/clothesline.md) | C | (+0.05 ±0.97) | 34% | 3,652 |
+| [Heavy Blade](../cards/heavy-blade.md) | C | (-0.02 ±0.99) | never | 3,470 |
+| [Twin Strike](../cards/twin-strike.md) | C | (-0.03 ±0.99) | 31% | 3,466 |
+| [Carnage](../cards/carnage.md) | C | (-0.05 ±1.81) | 90% | 962 |
+| [Second Wind](../cards/second-wind.md) | C | (-0.05 ±1.81) | 67% | 962 |
+| [Cleave](../cards/cleave.md) | C | (-0.19 ±0.99) | 5% | 3,465 |
+| [Iron Wave](../cards/iron-wave.md) | C | (-0.20 ±0.99) | 39% | 3,500 |
+| [Burning Pact](../cards/burning-pact.md) | C | (-0.23 ±1.82) | 46% | 954 |
+| [Disarm](../cards/disarm.md) | C | (-0.35 ±1.83) | 37% | 942 |
+| [Evolve](../cards/evolve.md) | C | (-0.36 ±1.79) | 28% | 987 |
+| [Perfected Strike](../cards/perfected-strike.md) | C | (-0.38 ±0.99) | under 1% | 3,490 |
+| [Flame Barrier](../cards/flame-barrier.md) | C | (-0.45 ±1.86) | 48% | 909 |
+| [Dual Wield](../cards/dual-wield.md) | C | (-0.50 ±1.78) | never | 994 |
+| [Reckless Charge](../cards/reckless-charge.md) | C | (-0.53 ±1.79) | 50% | 980 |
+| [Clash](../cards/clash.md) | C | (-0.54 ±1.00) | never | 3,433 |
+| [Warcry](../cards/warcry.md) | C | (-0.65 ±0.98) | never | 3,540 |
+| [Sentinel](../cards/sentinel.md) | C | (-0.66 ±1.82) | never | 955 |
+| [Flex](../cards/flex.md) | C | (-0.70 ±0.99) | never | 3,489 |
+| [Havoc](../cards/havoc.md) | C | (-0.72 ±0.99) | never | 3,472 |
+| [Intimidate](../cards/intimidate.md) | C | (-0.76 ±1.85) | 34% | 922 |
+| [Entrench](../cards/entrench.md) | C | (-0.81 ±1.81) | never | 961 |
+| [Thunderclap](../cards/thunderclap.md) | C | (-0.91 ±0.98) | under 1% | 3,583 |
+| [Sever Soul](../cards/sever-soul.md) | C | (-0.93 ±1.83) | 47% | 938 |
+| [Hemokinesis](../cards/hemokinesis.md) | C | (-0.95 ±1.82) | 50% | 947 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | C | (-0.97 ±0.98) | never | 3,530 |
+| [Whirlwind](../cards/whirlwind.md) | C | (-1.04 ±1.80) | 28% | 970 |
+| [Metallicize](../cards/metallicize.md) | C | (-1.07 ±1.84) | 66% | 935 |
+| [Bloodletting](../cards/bloodletting.md) | C | (-1.27 ±1.82) | 1% | 948 |
+| [Pummel](../cards/pummel.md) | C | (-1.74 ±1.78) | 20% | 994 |
+| [Rage](../cards/rage.md) | C | (-1.77 ±1.79) | 27% | 981 |
+| [Dark Embrace](../cards/dark-embrace.md) | F | -1.88 ±1.82 | 46% | 951 |
+| [Ghostly Armor](../cards/ghostly-armor.md) | F | -1.95 ±1.76 | 39% | 1,014 |
+| [Rupture](../cards/rupture.md) | F | -2.04 ±1.81 | never | 966 |
+| [Combust](../cards/combust.md) | F | -2.06 ±1.79 | 6% | 984 |
+
+0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck. A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.
+
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Small gifts
 
@@ -28,7 +98,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 |---|---:|---:|---:|---:|
 | [250 gold](250-gold.md) | (-0.06 ±0.15) | under 1% | 99k |  |
 | [Transform two cards](transform-two-cards.md) | (-0.01 ±0.14) | never | 134k |  |
-| [Remove two cards](remove-two-cards.md) | (-0.00 ±0.17) | under 1% | 99k |  |
+| [Remove two cards](remove-two-cards.md) | (0.00 ±0.17) | under 1% | 99k |  |
 | [A random rare relic](a-random-rare-relic.md) | -0.17 ±0.15 | 5% | 134k |  |
 | [Choose a rare card](choose-a-rare-card.md) | -0.20 ±0.15 | 5% | 134k |  |
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | -0.24 ±0.15 | 7% | 134k |  |
@@ -36,7 +106,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 No card's value changes by enough to tell.
 
@@ -53,6 +123,6 @@ Runs offered it against runs offered something else in that place, whether or no
 | Act 2: The Collector | -0.4 ±0.1 | -0.09 ±0.04 | 270k |
 | Act 2: Bronze Automaton | -0.3 ±0.1 | (-0.04 ±0.04) | 269k |
 | Act 3: Awakened One | -0.2 ±0.1 | (-0.01 ±0.02) | 531k |
-| Act 3: Time Eater | -0.2 ±0.0 | (-0.00 ±0.02) | 531k |
-| Act 3: Donu and Deca | -0.2 ±0.0 | (-0.00 ±0.01) | 530k |
+| Act 3: Time Eater | -0.2 ±0.0 | (0.00 ±0.02) | 531k |
+| Act 3: Donu and Deca | -0.2 ±0.0 | (0.00 ±0.01) | 530k |
 | Act 4: The Heart | -0.3 ±0.1 | -0.03 ±0.03 | 791k |

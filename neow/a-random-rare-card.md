@@ -8,16 +8,46 @@
 |---|---:|---:|
 | -0.22 ±0.06 | 5% | 833k |
 
+## Best and worst cards to get
+
+What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this card, against runs that got something else from this bonus.
+
+- **Best:** Feed, Offering, Fiend Fire, Reaper, Bludgeon.
+- **Worst:** Limit Break, Double Tap, Exhume, Berserk, Barricade.
+
+![Best and worst cards to get](../images/neow-sub-a-random-rare-card.jpg)
+
+| Card | Tier | Wins per 100 | n |
+|---|---:|---:|---:|
+| [Feed](../cards/feed.md) | A | +4.40 ±1.05 | 2,822 |
+| [Offering](../cards/offering.md) | A | +4.06 ±1.06 | 2,798 |
+| [Fiend Fire](../cards/fiend-fire.md) | A | +3.76 ±1.08 | 2,692 |
+| [Reaper](../cards/reaper.md) | A | +3.37 ±1.06 | 2,798 |
+| [Bludgeon](../cards/bludgeon.md) | A | +2.28 ±1.06 | 2,788 |
+| [Immolate](../cards/immolate.md) | B | +2.19 ±1.08 | 2,682 |
+| [Impervious](../cards/impervious.md) | B | +1.96 ±1.07 | 2,734 |
+| [Corruption](../cards/corruption.md) | C | (+1.04 ±1.07) | 2,755 |
+| [Demon Form](../cards/demon-form.md) | C | (+0.11 ±1.06) | 2,779 |
+| [Juggernaut](../cards/juggernaut.md) | D | -1.49 ±1.08 | 2,708 |
+| [Brutality](../cards/brutality.md) | D | -2.16 ±1.07 | 2,727 |
+| [Barricade](../cards/barricade.md) | D | -3.31 ±1.10 | 2,605 |
+| [Berserk](../cards/berserk.md) | F | -3.58 ±1.08 | 2,707 |
+| [Exhume](../cards/exhume.md) | F | -3.87 ±1.08 | 2,703 |
+| [Double Tap](../cards/double-tap.md) | F | -4.22 ±1.08 | 2,706 |
+| [Limit Break](../cards/limit-break.md) | F | -5.10 ±1.08 | 2,710 |
+
+0 is an average card from this bonus, so a minus means worse than the other cards, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
+
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Small gifts
 
 | Also offered | Wins per 100 | Taken | n offered | Differs |
 |---|---:|---:|---:|---:|
 | [100 gold](100-gold.md) | (-0.09 ±0.13) | under 1% | 167k |  |
-| [A random common relic](a-random-common-relic.md) | (-0.00 ±0.13) | never | 167k | yes |
+| [A random common relic](a-random-common-relic.md) | (0.00 ±0.13) | never | 167k | yes |
 | [Max HP +10%](max-hp-plus-10-percent.md) | -0.19 ±0.13 | 2% | 166k |  |
 | [Three potions](three-potions.md) | -0.36 ±0.13 | under 1% | 167k |  |
 | [Neow's Lament](neow-s-lament.md) | -0.46 ±0.13 | 23% | 166k | yes |
@@ -36,7 +66,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 No card's value changes by enough to tell.
 

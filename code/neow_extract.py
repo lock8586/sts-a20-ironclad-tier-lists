@@ -3,6 +3,7 @@
     # 1. the options on screen (sts-trace's venv: replays each game's first two decisions; ~10 minutes for 500 parts)
     python -I neow_extract.py options --data data --out work/neow
     # 2. the sums (duckdb + numpy)
+    python -I neow_extract.py subs --options work/neow --index index --out work/neow_subs.pkl
     python -I neow_extract.py sums --options work/neow --index index --offers work/offers --out work/neow_sums.pkl
 
 The stored index only has the option that was TAKEN. The other three come back by replaying the game from its seed.
@@ -133,6 +134,65 @@ def sums(a) -> None:
     os.replace(f"{a.out}.tmp", a.out)
 
 
+# ---- what each bonus led to (the second decision, or the random result) ----
+
+CHOOSE = ("choose a card", "choose a colorless card", "choose a rare card", "choose a rare colorless card")
+CARDS_GOT = ("transform a card", "transform two cards", "a random rare card")
+RELICS_GOT = ("a random common relic", "a random rare relic")
+CURSES = ("Ascender's Bane", "Clumsy", "Curse of the Bell", "Decay", "Doubt", "Injury", "Necronomicurse", "Normality", "Pain",
+          "Parasite", "Pride", "Regret", "Shame", "Writhe")
+
+
+def quoted(names: tuple) -> str:
+    return ", ".join("'" + n.replace("'", "''") + "'" for n in names)
+
+
+def subs(a) -> None:
+    """For the runs that TOOK a bonus: what was offered / received / picked next, with Heart kills.
+    runs[kind, bonus, drawback] = [runs, wins]; items[kind, bonus, drawback, item] = [runs, wins, times taken]."""
+    import duckdb
+
+    runs, items, missing = {}, {}, {}
+    parts = sorted(p.stem for p in Path(a.options).glob("p*.parquet"))
+    assert parts, f"no option files in {a.options}"
+    con = duckdb.connect()
+    con.execute(f"SET threads TO {a.threads}")
+    con.execute(f"SET memory_limit = '{a.memory}'")
+    t0 = time.time()
+    for i, p in enumerate(parts, 1):
+        index = lambda t: f"read_parquet('{a.index}/{t}/{p}.parquet')"
+        con.execute(f"""CREATE OR REPLACE TEMP TABLE n AS SELECT n.gid, {TOOK} AS took,
+            CASE WHEN n.taken = 2 THEN n.drawback ELSE '' END AS dr, g.heart_killed AS win
+            FROM read_parquet('{a.options}/{p}.parquet') n JOIN {index("games")} g USING (gid)""")
+        # (kind, gid, item, taken): the cards on the "choose" screen, and the cards / relics that appeared by floor 1
+        con.execute(f"""CREATE OR REPLACE TEMP TABLE got AS
+            SELECT 'offered' AS kind, gid, item, bool_or(item = choice) AS taken FROM (
+                SELECT gid, {BASE.format("choice")} AS choice, {BASE.format("unnest(offered)")} AS item
+                FROM {index("card_rewards")} JOIN n USING (gid) WHERE floor = 0 AND took IN ({quoted(CHOOSE)})) GROUP BY ALL
+            UNION ALL
+            SELECT 'got', gid, {BASE.format("card")}, true FROM {index("deck_changes")} JOIN n USING (gid)
+                WHERE floor = 1 AND delta > 0 AND took IN ({quoted(CARDS_GOT)}) AND {BASE.format("card")} NOT IN ({quoted(CURSES)})
+                GROUP BY ALL
+            UNION ALL
+            SELECT 'got', gid, relic, true FROM {index("relics")} JOIN n USING (gid)
+                WHERE first_floor = 1 AND relic <> 'Burning Blood' AND took IN ({quoted(RELICS_GOT)})
+            UNION ALL
+            SELECT 'picked', gid, {BASE.format("card")}, true FROM {index("card_selects")} JOIN n USING (gid)
+                WHERE source = 'NEOW' GROUP BY ALL""")
+        add(items, con.execute("""SELECT kind, took, dr, item, count(*), count(*) FILTER (win), count(*) FILTER (taken)
+            FROM got JOIN n USING (gid) GROUP BY ALL""").fetchall(), 4)
+        add(runs, con.execute("""SELECT kind, took, dr, count(*), count(*) FILTER (win)
+            FROM (SELECT DISTINCT kind, gid FROM got) JOIN n USING (gid) GROUP BY ALL""").fetchall(), 3)
+        add(missing, con.execute(f"""SELECT took, count(*) FROM n WHERE took IN ({quoted(CHOOSE + CARDS_GOT + RELICS_GOT)})
+            AND gid NOT IN (SELECT gid FROM got) GROUP BY ALL""").fetchall(), 1)
+        if not i % 50 or i == len(parts):
+            print(f"{i}/{len(parts)} parts ({time.time() - t0:.0f} s)", flush=True)
+    print("took a bonus but nothing recorded:", {k[0]: v[0] for k, v in missing.items()})
+    with open(f"{a.out}.tmp", "wb") as fh:
+        pickle.dump(dict(parts=len(parts), runs=runs, items=items), fh, protocol=4)
+    os.replace(f"{a.out}.tmp", a.out)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -148,8 +208,14 @@ def main() -> None:
     s.add_argument("--out", default="work/neow_sums.pkl")
     s.add_argument("--threads", type=int, default=2)
     s.add_argument("--memory", default="2GB")
+    f = sub.add_parser("subs")
+    f.add_argument("--options", default="work/neow")
+    f.add_argument("--index", default="index")
+    f.add_argument("--out", default="work/neow_subs.pkl")
+    f.add_argument("--threads", type=int, default=2)
+    f.add_argument("--memory", default="2GB")
     a = ap.parse_args()
-    {"options": options, "sums": sums}[a.cmd](a)
+    {"options": options, "sums": sums, "subs": subs}[a.cmd](a)
 
 
 if __name__ == "__main__":

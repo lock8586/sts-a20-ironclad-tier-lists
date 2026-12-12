@@ -15,6 +15,20 @@ Every Neow screen has four options: a **card option**, a **small gift**, a **bon
 
 **Where the AI's pick comes from:** bonus with a drawback 46%, small gift 28%, card option 27%, boss swap 0%.
 
+## What to take, and what you want to get
+
+These pages also have a tier list for what happens after you take the bonus:
+
+- [Choose a card](choose-a-card.md): which card to take
+- [Choose a colorless card](choose-a-colorless-card.md): which card to take
+- [Choose a rare card](choose-a-rare-card.md): which card to take
+- [Choose a rare colorless card](choose-a-rare-colorless-card.md): which card to take
+- [Transform a card](transform-a-card.md): the card you get
+- [Transform two cards](transform-two-cards.md): the cards you get
+- [A random rare card](a-random-rare-card.md): the card you get
+- [A random common relic](a-random-common-relic.md): the relic you get
+- [A random rare relic](a-random-rare-relic.md): the relic you get
+
 ## Card options
 
 ![Card options](../images/neow-card.jpg)
@@ -48,7 +62,7 @@ Every Neow screen has four options: a **card option**, a **small gift**, a **bon
 |---|---:|---:|---:|---:|
 | [250 gold](250-gold.md) | S | +1.56 ±0.07 | 95% | 596k |
 | [Transform two cards](transform-two-cards.md) | A | +0.88 ±0.06 | 86% | 803k |
-| [Remove two cards](remove-two-cards.md) | C | (+0.00 ±0.07) | 60% | 595k |
+| [Remove two cards](remove-two-cards.md) | C | (0.00 ±0.07) | 60% | 595k |
 | [Choose a rare card](choose-a-rare-card.md) | D | -0.37 ±0.06 | 33% | 803k |
 | [A random rare relic](a-random-rare-relic.md) | D | -0.39 ±0.06 | 36% | 801k |
 | [Choose a rare colorless card](choose-a-rare-colorless-card.md) | D | -0.58 ±0.06 | 10% | 805k |

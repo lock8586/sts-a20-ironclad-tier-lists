@@ -8,6 +8,48 @@
 |---|---:|---:|
 | -0.39 ±0.06 | 36% | 801k |
 
+## Best and worst relics to get
+
+What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this relic, against runs that got something else from this bonus.
+
+- **Best:** Pocketwatch, Dead Branch, Prayer Wheel, Thread and Needle, Charon's Ashes.
+- **Worst:** Turnip, Peace Pipe, Unceasing Top, Shovel, Ginger.
+
+![Best and worst relics to get](../images/neow-sub-a-random-rare-relic.jpg)
+
+| Relic | Tier | Wins per 100 | n |
+|---|---:|---:|---:|
+| [Pocketwatch](../relics/pocketwatch.md) | S | +5.88 ±0.51 | 10k |
+| [Dead Branch](../relics/dead-branch.md) | S | +5.57 ±0.50 | 10k |
+| [Prayer Wheel](../relics/prayer-wheel.md) | A | +4.51 ±0.51 | 10k |
+| [Thread and Needle](../relics/thread-and-needle.md) | A | +3.44 ±0.51 | 10k |
+| [Charon's Ashes](../relics/charon-s-ashes.md) | A | +2.89 ±0.50 | 10k |
+| [Old Coin](../relics/old-coin.md) | A | +2.80 ±0.51 | 10k |
+| [Fossilized Helix](../relics/fossilized-helix.md) | A | +2.66 ±0.51 | 10k |
+| [Captain's Wheel](../relics/captain-s-wheel.md) | A | +2.64 ±0.50 | 10k |
+| [Ice Cream](../relics/ice-cream.md) | A | +2.51 ±0.51 | 10k |
+| [Gambling Chip](../relics/gambling-chip.md) | B | +1.82 ±0.51 | 10k |
+| [Tungsten Rod](../relics/tungsten-rod.md) | B | +1.64 ±0.51 | 10k |
+| [Lizard Tail](../relics/lizard-tail.md) | B | +1.51 ±0.51 | 10k |
+| [Incense Burner](../relics/incense-burner.md) | B | +1.51 ±0.51 | 10k |
+| [Du-Vu Doll](../relics/du-vu-doll.md) | B | +0.96 ±0.51 | 10k |
+| [Magic Flower](../relics/magic-flower.md) | C | (-0.02 ±0.50) | 10k |
+| [Torii](../relics/torii.md) | C | (-0.36 ±0.51) | 10k |
+| [Mango](../relics/mango.md) | C | -0.68 ±0.50 | 10k |
+| [Stone Calendar](../relics/stone-calendar.md) | C | -1.05 ±0.51 | 10k |
+| [Bird-Faced Urn](../relics/bird-faced-urn.md) | C | -1.05 ±0.51 | 10k |
+| [Champion Belt](../relics/champion-belt.md) | D | -1.56 ±0.51 | 10k |
+| [Girya](../relics/girya.md) | D | -1.93 ±0.51 | 10k |
+| [Wing Boots](../relics/wing-boots.md) | D | -2.47 ±0.51 | 10k |
+| [Calipers](../relics/calipers.md) | D | -3.15 ±0.50 | 10k |
+| [Ginger](../relics/ginger.md) | F | -4.96 ±0.51 | 10k |
+| [Shovel](../relics/shovel.md) | F | -5.22 ±0.50 | 10k |
+| [Unceasing Top](../relics/unceasing-top.md) | F | -5.86 ±0.51 | 10k |
+| [Peace Pipe](../relics/peace-pipe.md) | F | -5.88 ±0.51 | 10k |
+| [Turnip](../relics/turnip.md) | F | -6.12 ±0.51 | 10k |
+
+0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
+
 ## By drawback
 
 First number: this bonus against the other bonuses carrying the same drawback. Second: this exact option against all other trade options.
@@ -17,11 +59,11 @@ First number: this bonus against the other bonuses carrying the same drawback. S
 | [Lose 10% max HP](drawback-lose-10-percent-max-hp.md) | -0.81 ±0.11 | -0.36 ±0.11 | 61% | 208k |
 | [Take 30% damage](drawback-take-30-percent-damage.md) | -0.51 ±0.12 | -0.33 ±0.12 | 44% | 179k |
 | [Lose all gold](drawback-lose-all-gold.md) | -0.25 ±0.12 | -0.51 ±0.11 | 39% | 207k |
-| [A curse](drawback-a-curse.md) | (-0.00 ±0.12) | -0.18 ±0.11 | never | 207k |
+| [A curse](drawback-a-curse.md) | (0.00 ±0.12) | -0.18 ±0.11 | never | 207k |
 
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -46,7 +88,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 No card's value changes by enough to tell.
 
@@ -57,12 +99,12 @@ Runs offered it against runs offered something else in that place, whether or no
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
 | Act 1: The Guardian | -0.2 ±0.1 | -0.08 ±0.03 | 265k |
-| Act 1: Hexaghost | (-0.0 ±0.1) | -0.13 ±0.05 | 265k |
+| Act 1: Hexaghost | (0.0 ±0.1) | -0.13 ±0.05 | 265k |
 | Act 1: Slime Boss | +0.2 ±0.1 | (-0.03 ±0.04) | 265k |
-| Act 2: The Champ | (-0.0 ±0.1) | -0.06 ±0.03 | 259k |
+| Act 2: The Champ | (0.0 ±0.1) | -0.06 ±0.03 | 259k |
 | Act 2: The Collector | -0.3 ±0.1 | -0.09 ±0.05 | 259k |
 | Act 2: Bronze Automaton | -0.3 ±0.1 | -0.14 ±0.04 | 259k |
-| Act 3: Awakened One | (+0.0 ±0.1) | -0.03 ±0.02 | 509k |
-| Act 3: Time Eater | +0.2 ±0.0 | (-0.00 ±0.02) | 509k |
-| Act 3: Donu and Deca | (+0.0 ±0.0) | (-0.01 ±0.01) | 510k |
+| Act 3: Awakened One | (0.0 ±0.1) | -0.03 ±0.02 | 509k |
+| Act 3: Time Eater | +0.2 ±0.0 | (0.00 ±0.02) | 509k |
+| Act 3: Donu and Deca | (0.0 ±0.0) | (-0.01 ±0.01) | 510k |
 | Act 4: The Heart | +0.2 ±0.1 | -0.07 ±0.03 | 759k |

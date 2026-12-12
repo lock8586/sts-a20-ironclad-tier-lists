@@ -1,8 +1,8 @@
 """Writes the Neow guides (one page per bonus and per drawback, plus neow/README.md) and the Neow tier-list images.
 
-    python neow_guides.py --sums work/neow_sums.pkl --cards <repo>/cards --out <repo>/neow --images <repo>/images
+    python neow_guides.py --sums work/neow_sums.pkl --subs work/neow_subs.pkl --cards <repo>/cards --out <repo>/neow --images <repo>/images
 
---sums from neow_extract.py; --cards is the folder of card guides, for links. Needs numpy + pillow (tierdraw.py).
+--sums and --subs from neow_extract.py; --cards is the folder of card guides, for links (relics/ is looked for beside it). Needs numpy + pillow (tierdraw.py).
 
 Every Neow screen has four options, each drawn at random from its own group, whatever the run goes on to do:
   card   choose / remove / upgrade / transform / colorless / random rare card
@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 
 import tierdraw
-from guidelib import STARTERS, TIER_ORDER, effect, num, signed, slug, table, tiers
+from guidelib import STARTERS, TIER_ORDER, effect, num, plus, signed, slug, table, tiers
 
 BOSSES = {1: ("The Guardian", "Hexaghost", "Slime Boss"), 2: ("The Champ", "The Collector", "Bronze Automaton"),
           3: ("Awakened One", "Time Eater", "Donu and Deca"), 4: ("The Heart",)}
@@ -55,8 +55,11 @@ def link(name: str) -> str:
 
 
 class Data:
-    def __init__(self, sums: str, cards_dir: str):
+    def __init__(self, sums: str, subs: str, cards_dir: str):
         d = pickle.loads(Path(sums).read_bytes())
+        self.sub = pickle.loads(Path(subs).read_bytes())
+        assert self.sub["parts"] == d["parts"], "the two sums files cover different games"
+        self.relics_dir = {p.stem for p in (Path(cards_dir).parent / "relics").glob("*.md")}
         self.parts = d["parts"]
         keys = np.array(list(d["games"]), dtype=object)  # a, b, c, drawback, taken
         v = np.array(list(d["games"].values()), float)
@@ -115,6 +118,30 @@ class Data:
 
     def taken_share(self) -> list[float]:
         return [self.n[self.taken == k].sum() / self.games for k in range(4)]
+
+    # ---- what a bonus led to ----
+
+    def inside(self, kind: str, bonus: str) -> list[dict]:
+        """For runs that took `bonus`: each card / relic it then showed or gave, with the extra Heart wins per 100 of those
+        runs that got it against those that got something else (compared within the same drawback). All of it is random."""
+        runs = {dr: v for (k, t, dr), v in self.sub["runs"].items() if (k, t) == (kind, bonus)}
+        by = defaultdict(dict)
+        for (k, t, dr, item), v in self.sub["items"].items():
+            if (k, t) == (kind, bonus):
+                by[item][dr] = v
+        total = sum(v[0] for v in runs.values())
+        out = []
+        for item, got in by.items():
+            cells = []
+            for dr, (n1, s1, _) in got.items():
+                n, w = runs[dr]
+                p = w / n
+                cells.append((n1, s1, n - n1, w - s1, p * (1 - p)))
+            e, se, _ = effect(cells)
+            n = sum(v[0] for v in got.values())
+            out.append(dict(item=item, extra=100 * e, se=100 * se, offered=n, take=sum(v[2] for v in got.values()) / n,
+                            share=n / total))
+        return sorted(out, key=lambda r: -r["extra"])
 
     # ---- bosses ----
 
@@ -233,9 +260,9 @@ def images(D: Data, L: dict, out: Path) -> None:
     short = lambda n: SHORT.get(n, n)
     for key, (label, rows, _) in L.items():
         if key == "pair":
-            chip = lambda r: (short(r["item"][0]), f"{short(r['item'][1])} · {r['extra']:+.2f} · {took(r['take'])}")
+            chip = lambda r: (short(r["item"][0]), f"{short(r['item'][1])} · {plus(r['extra'])} · {took(r['take'])}")
         else:
-            chip = lambda r: (short(r["item"]), f"{r['extra']:+.2f} ±{2 * r['se']:.2f} · {took(r['take'])}")
+            chip = lambda r: (short(r["item"]), f"{plus(r['extra'])} ±{2 * r['se']:.2f} · {took(r['take'])}")
         sub = ("Each drawback against the others, on the same bonus" if key == "drawback" else
                "Against the other trade options" if key == "pair" else
                "Against the other options in the same place on the screen")
@@ -260,7 +287,7 @@ def lead(D: Data, L: dict, name: str) -> list[str]:
     rank = sorted(rows, key=lambda x: -x["extra"]).index(r) + 1
     head = (f"**Tier {T[name]}** among {label.lower()}, ranked {rank} of {len(rows)}. " +
             ("Being offered it makes no measurable difference." if abs(r["extra"]) < 2 * r["se"] else
-             f"Being offered it is worth {r['extra']:+.2f} Heart wins per 100 runs compared with the other "
+             f"Being offered it is worth {plus(r['extra'])} Heart wins per 100 runs compared with the other "
              f"{'drawbacks' if g == 'drawback' else 'options in that place'}."))
     if g == "drawback":
         head += f" The AI takes an option with this drawback {100 * r['take']:.0f}% of the time it sees one."
@@ -298,9 +325,8 @@ def others_section(D: Data, name: str) -> list[str]:
     own = "trade" if name in DRAWBACKS else GROUP_OF[name]
     base = D.rating(name)
     out = ["## With what else is on the screen", "",
-           "The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further "
-           "from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or "
-           "two can still be luck.", ""]
+           "Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than "
+           "luck would usually explain.", ""]
     for g, (label, names) in GROUPS.items():
         if g == own:
             continue
@@ -319,10 +345,8 @@ def card_section(D: Data, name: str) -> list[str]:
     if name in DRAWBACKS:
         return []
     out = ["## Cards that change after taking it", "",
-           "What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took "
-           "another Neow option. \"Expected\" is the value in other runs, scaled for how often each group loses. Listed "
-           f"only with {num(MIN_SYN)}+ offers in each group, {Z_SYN:.0f} standard errors and the same direction in both "
-           "halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.", ""]
+           "Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. "
+           "These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).", ""]
     found = D.card_synergy(name)
     if not found:
         return out + ["No card's value changes by enough to tell.", ""]
@@ -330,7 +354,7 @@ def card_section(D: Data, name: str) -> list[str]:
         rows = []
         for c, d, with_, without, n, (ed, ew, eo) in [r for r in found if (r[1] > 0) == good][:8]:
             nm = f"[{c}](../cards/{slug(c)}.md)" if slug(c) in D.cards_dir else c
-            rows.append([nm, f"{with_:+.2f} ±{ew:.2f}", f"{with_ - d:+.2f}", f"{d:+.2f} ±{ed:.2f}", f"{without:+.2f} ±{eo:.2f}", num(n)])
+            rows.append([nm, f"{plus(with_)} ±{ew:.2f}", plus(with_ - d), f"{plus(d)} ±{ed:.2f}", f"{plus(without)} ±{eo:.2f}", num(n)])
         out += [f"**{label}**", "",
                 table(["Card", "Value after taking it", "Expected", "Difference", "Value in other runs", "n"], rows)
                 if rows else "No card passes the bar.", ""]
@@ -351,10 +375,92 @@ def boss_section(D: Data, name: str) -> list[str]:
             table(["Boss", "HP saved per fight", "Deaths avoided per 100 fights", "n fights"], rows), ""]
 
 
+# ---- inside a bonus: what to take from it, or what you want it to give ----
+
+# bonus -> (kind of sums, section title, list name for the image)
+INSIDE = {
+    **{b: ("offered", "Which card to take", "which card to take")
+       for b in ("choose a card", "choose a colorless card", "choose a rare card", "choose a rare colorless card")},
+    "transform a card": ("got", "Best and worst cards to get", "the card you get"),
+    "transform two cards": ("got", "Best and worst cards to get", "the cards you get"),
+    "a random rare card": ("got", "Best and worst cards to get", "the card you get"),
+    "a random common relic": ("got", "Best and worst relics to get", "the relic you get"),
+    "a random rare relic": ("got", "Best and worst relics to get", "the relic you get"),
+}
+RELIC_BONUSES = ("a random common relic", "a random rare relic")
+GIVES_UP = {"remove a card": "removes", "remove two cards": "removes", "transform a card": "transforms",
+            "transform two cards": "transforms"}
+
+
+def inside_image(name: str) -> str:
+    return f"neow-sub-{file_of(name)}.jpg"
+
+
+def thing(D: Data, item: str, relic: bool) -> str:
+    folder, have = ("relics", D.relics_dir) if relic else ("cards", D.cards_dir)
+    return f"[{item}](../{folder}/{slug(item)}.md)" if slug(item) in have else item
+
+
+def given_up(D: Data, name: str) -> list[str]:
+    """Which starter card the AI gave up or upgraded. Its own choice, so shares only."""
+    if name not in GIVES_UP and name != "upgrade a card":
+        return []
+    rows = D.inside("picked", name)
+    if name == "upgrade a card":
+        return ["## Which card to upgrade", "",
+                "What the AI picked. This is its own choice, so it shows a habit and not which pick wins more.", "",
+                table(["Card", "Picked", "n"], [[thing(D, r["item"], False), took(r["share"]), num(r["offered"])]
+                                                 for r in sorted(rows, key=lambda r: -r["share"])]), ""]
+    top = max(rows, key=lambda r: r["share"])
+    how = "Every time" if len(rows) == 1 else f"{took(top['share'])} of the time"
+    return [f"## Which card to give up", "", f"{how}, the AI {GIVES_UP[name]} a {top['item']}.", ""]
+
+
+def inside_section(D: Data, name: str) -> list[str]:
+    if name not in INSIDE:
+        return []
+    kind, heading, _ = INSIDE[name]
+    relic = name in RELIC_BONUSES
+    rows = D.inside(kind, name)
+    T = tiers(rows)
+    noun = "relic" if relic else "card"
+    clear = [r for r in rows if abs(r["extra"]) >= 2 * r["se"]]
+    best = [r["item"] for r in clear if r["extra"] > 0][:5]
+    worst = [r["item"] for r in clear[::-1] if r["extra"] < 0][:5]
+    intro = (f"The {noun}s on the screen are random. Wins per 100 = extra Heart kills per 100 runs shown this {noun}, among "
+             "runs that took this bonus." if kind == "offered" else
+             f"What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this {noun}, against runs that "
+             "got something else from this bonus.")
+    notes = [f"0 is an average {noun} from this bonus, so a minus means worse than the other {noun}s, not worse than nothing. "
+             "(Brackets) = cannot be told from average. With this many rows, a few small differences can be luck."]
+    if kind == "offered":
+        notes.append("A card the AI rarely takes scores near zero: that means seeing it changes little, not that it was tested.")
+    columns = ["Tier", "Wins per 100", *(["Taken when shown"] if kind == "offered" else []), "n"]
+    body = [[thing(D, r["item"], relic), T[r["item"]], signed(r["extra"], r["se"]),
+             *([took(r["take"])] if kind == "offered" else []), num(r["offered"])]
+            for r in sorted(rows, key=lambda r: (TIER_ORDER.index(T[r["item"]]), -r["extra"]))]
+    return [f"## {heading}", "", intro, "",
+            f"- **Best:** {', '.join(best) if best else 'none stands out'}.",
+            f"- **Worst:** {', '.join(worst) if worst else 'none stands out'}.", "",
+            f"![{heading}](../images/{inside_image(name)})", "",
+            table([title(noun), *columns], body), "", " ".join(notes), ""]
+
+
+def inside_images(D: Data, out: Path) -> None:
+    for name, (kind, _, what) in INSIDE.items():
+        def chip(r, kind=kind):
+            return r["item"], f"{plus(r['extra'])} ±{2 * r['se']:.2f}" + (f" · {took(r['take'])}" if kind == "offered" else "")
+        notes = ["Extra Heart kills per 100 runs that took the bonus" + (", then how often the AI took the card." if kind == "offered" else "."),
+                 f"0 = an average {'relic' if name in RELIC_BONUSES else 'card'} from this bonus. Tier C is close to average.",
+                 tierdraw.CREDIT]
+        tierdraw.draw(str(out / inside_image(name)), f"Neow, {name}: {what}", "A20 Ironclad.",
+                      tierdraw.tiers(D.inside(kind, name), chip), notes, chip_w=206)
+
+
 def page(D: Data, L: dict, name: str) -> str:
     what = "Drawback: " + name if name in DRAWBACKS else title(name)
     lines = [f"# Neow: {what}", "", HEAD, ""]
-    lines += lead(D, L, name) + drawback_section(D, name) + others_section(D, name) + card_section(D, name) + boss_section(D, name)
+    lines += lead(D, L, name) + inside_section(D, name) + given_up(D, name) + drawback_section(D, name) + others_section(D, name) + card_section(D, name) + boss_section(D, name)
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -384,7 +490,10 @@ def index_page(D: Data, L: dict) -> str:
              "- **n** is the number of runs behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range "
              "includes zero.", "",
              f"**Where the AI's pick comes from:** bonus with a drawback {100 * share[2]:.0f}%, small gift {100 * share[1]:.0f}%, "
-             f"card option {100 * share[0]:.0f}%, boss swap {100 * share[3]:.0f}%.", ""]
+             f"card option {100 * share[0]:.0f}%, boss swap {100 * share[3]:.0f}%.", "",
+             "## What to take, and what you want to get", "",
+             "These pages also have a tier list for what happens after you take the bonus:", "",
+             *[f"- {link(n)}: {what}" for n, (_, _, what) in INSIDE.items()], ""]
     for key, (label, rows, T) in L.items():
         if key == "pair":
             continue
@@ -403,11 +512,12 @@ def index_page(D: Data, L: dict) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--sums", default="work/neow_sums.pkl")
+    ap.add_argument("--subs", default="work/neow_subs.pkl")
     ap.add_argument("--cards", default="cards")
     ap.add_argument("--out", default="neow")
     ap.add_argument("--images", default="images")
     a = ap.parse_args()
-    D = Data(a.sums, a.cards)
+    D = Data(a.sums, a.subs, a.cards)
     L = lists(D)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -417,7 +527,8 @@ def main() -> None:
     for name, text in pages.items():
         (out / f"{name}.md").write_text(text, encoding="utf-8", newline="\n")
     images(D, L, Path(a.images))
-    print(f"{len(pages) - 1} Neow guides + index, {len(L)} images from {D.parts} parts, {num(D.games)} games -> {out}")
+    inside_images(D, Path(a.images))
+    print(f"{len(pages) - 1} Neow guides + index, {len(L) + len(INSIDE)} images from {D.parts} parts, {num(D.games)} games -> {out}")
 
 
 if __name__ == "__main__":

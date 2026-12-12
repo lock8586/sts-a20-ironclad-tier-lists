@@ -8,9 +8,56 @@
 |---|---:|---:|
 | +0.27 ±0.05 | 55% | 999k |
 
+## Best and worst relics to get
+
+What you get is random. Wins per 100 = extra Heart kills per 100 runs that got this relic, against runs that got something else from this bonus.
+
+- **Best:** Orichalcum, Centennial Puzzle, Red Skull, Preserved Insect, Akabeko.
+- **Worst:** Juzu Bracelet, Tiny Chest, The Boot, Regal Pillow, Smiling Mask.
+
+![Best and worst relics to get](../images/neow-sub-a-random-common-relic.jpg)
+
+| Relic | Tier | Wins per 100 | n |
+|---|---:|---:|---:|
+| [Orichalcum](../relics/orichalcum.md) | S | +3.05 ±0.39 | 17k |
+| [Centennial Puzzle](../relics/centennial-puzzle.md) | S | +2.69 ±0.38 | 17k |
+| [Red Skull](../relics/red-skull.md) | A | +2.38 ±0.38 | 17k |
+| [Preserved Insect](../relics/preserved-insect.md) | A | +2.34 ±0.39 | 16k |
+| [Akabeko](../relics/akabeko.md) | A | +2.21 ±0.38 | 17k |
+| [Bag of Preparation](../relics/bag-of-preparation.md) | A | +2.04 ±0.38 | 17k |
+| [Vajra](../relics/vajra.md) | A | +1.82 ±0.39 | 17k |
+| [Bronze Scales](../relics/bronze-scales.md) | A | +1.71 ±0.39 | 17k |
+| [Happy Flower](../relics/happy-flower.md) | A | +1.62 ±0.39 | 16k |
+| [Anchor](../relics/anchor.md) | A | +1.35 ±0.38 | 17k |
+| [Pen Nib](../relics/pen-nib.md) | A | +1.33 ±0.39 | 17k |
+| [Bag of Marbles](../relics/bag-of-marbles.md) | A | +1.23 ±0.38 | 17k |
+| [Lantern](../relics/lantern.md) | C | (+0.35 ±0.38) | 17k |
+| [Oddly Smooth Stone](../relics/oddly-smooth-stone.md) | C | (+0.28 ±0.38) | 17k |
+| [War Paint](../relics/war-paint.md) | C | (+0.09 ±0.38) | 17k |
+| [Whetstone](../relics/whetstone.md) | C | (+0.03 ±0.39) | 17k |
+| [Toy Ornithopter](../relics/toy-ornithopter.md) | C | (-0.19 ±0.38) | 17k |
+| [Nunchaku](../relics/nunchaku.md) | C | (-0.31 ±0.39) | 17k |
+| [Potion Belt](../relics/potion-belt.md) | C | -0.49 ±0.39 | 16k |
+| [Ceramic Fish](../relics/ceramic-fish.md) | D | -0.71 ±0.39 | 17k |
+| [Art of War](../relics/art-of-war.md) | D | -0.91 ±0.39 | 17k |
+| [Strawberry](../relics/strawberry.md) | D | -0.96 ±0.39 | 16k |
+| [Maw Bank](../relics/maw-bank.md) | D | -1.21 ±0.39 | 17k |
+| [Blood Vial](../relics/blood-vial.md) | D | -1.22 ±0.39 | 16k |
+| [Dream Catcher](../relics/dream-catcher.md) | D | -1.24 ±0.39 | 17k |
+| [Omamori](../relics/omamori.md) | D | -1.29 ±0.38 | 17k |
+| [Meal Ticket](../relics/meal-ticket.md) | D | -1.44 ±0.38 | 17k |
+| [Ancient Tea Set](../relics/ancient-tea-set.md) | D | -1.52 ±0.38 | 17k |
+| [Smiling Mask](../relics/smiling-mask.md) | D | -1.55 ±0.38 | 17k |
+| [Regal Pillow](../relics/regal-pillow.md) | F | -1.95 ±0.39 | 16k |
+| [The Boot](../relics/the-boot.md) | F | -2.89 ±0.38 | 17k |
+| [Tiny Chest](../relics/tiny-chest.md) | F | -2.92 ±0.39 | 16k |
+| [Juzu Bracelet](../relics/juzu-bracelet.md) | F | -3.72 ±0.38 | 17k |
+
+0 is an average relic from this bonus, so a minus means worse than the other relics, not worse than nothing. (Brackets) = cannot be told from average. With this many rows, a few small differences can be luck.
+
 ## With what else is on the screen
 
-The other places are drawn separately, so each row is its own fair comparison. **Differs** marks rows further from the overall figure than chance would explain (about 3 standard errors); with this many rows a mark or two can still be luck.
+Does it matter what it sits next to? **Differs: yes** means this row is further from the overall number than luck would usually explain.
 
 ### Card options
 
@@ -37,7 +84,7 @@ The other places are drawn separately, so each row is its own fair comparison. *
 
 ## Cards that change after taking it
 
-What being offered a card later (as a fight reward) is worth to runs that took this, against runs that took another Neow option. "Expected" is the value in other runs, scaled for how often each group loses. Listed only with 20k+ offers in each group, 4 standard errors and the same direction in both halves of the games. Which option a run takes is the AI's choice, so treat these as leads, not proof.
+Is any card worth more or less to see later, once you have taken this? Plus under Difference means worth more. These are strong hints, not proof ([how they are picked](../METHOD.md#neow-guides)).
 
 No card's value changes by enough to tell.
 
@@ -47,13 +94,13 @@ Runs offered it against runs offered something else in that place, whether or no
 
 | Boss | HP saved per fight | Deaths avoided per 100 fights | n fights |
 |---|---:|---:|---:|
-| Act 1: The Guardian | (-0.0 ±0.1) | +0.04 ±0.03 | 331k |
+| Act 1: The Guardian | (0.0 ±0.1) | +0.04 ±0.03 | 331k |
 | Act 1: Hexaghost | -0.1 ±0.1 | +0.10 ±0.05 | 330k |
 | Act 1: Slime Boss | -0.1 ±0.1 | +0.04 ±0.03 | 331k |
 | Act 2: The Champ | -0.1 ±0.0 | (-0.01 ±0.03) | 324k |
 | Act 2: The Collector | -0.1 ±0.1 | (+0.01 ±0.04) | 323k |
 | Act 2: Bronze Automaton | -0.1 ±0.1 | +0.04 ±0.04 | 324k |
-| Act 3: Awakened One | (+0.0 ±0.0) | +0.03 ±0.01 | 639k |
+| Act 3: Awakened One | (0.0 ±0.0) | +0.03 ±0.01 | 639k |
 | Act 3: Time Eater | +0.1 ±0.0 | (+0.01 ±0.02) | 637k |
-| Act 3: Donu and Deca | +0.1 ±0.0 | (+0.00 ±0.01) | 638k |
+| Act 3: Donu and Deca | +0.1 ±0.0 | (0.00 ±0.01) | 638k |
 | Act 4: The Heart | +0.3 ±0.1 | +0.04 ±0.03 | 951k |
