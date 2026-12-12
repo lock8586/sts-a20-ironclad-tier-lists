@@ -14,6 +14,8 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 - **n** is the number of offers behind a number. (Brackets) = within 2 standard errors of zero.
 
 ## Boss relics
+![Boss relics](charts/README-boss-relics.svg)
+
 
 ### Tier S
 
@@ -108,6 +110,8 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 </details>
 
 ## Elite and chest relics
+![Elite and chest relics](charts/README-elite-and-chest-relics.svg)
+
 
 ### Tier S
 
@@ -290,6 +294,8 @@ How to value each relic, from 5,000,000 games played by the Apotheosis AI (it wi
 </details>
 
 ## Shop-only relics
+![Shop-only relics](charts/README-shop-only-relics.svg)
+
 
 ### Tier S
 

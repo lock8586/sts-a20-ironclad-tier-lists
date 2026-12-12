@@ -30,7 +30,8 @@ CSS = """.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#25
 .viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
 .viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
 .viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
-.viz .hit{fill:transparent}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}"""
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}"""
 
 
 # ---- reading the pages ----
@@ -190,6 +191,70 @@ def bosses(acts: list[tuple]) -> str:
     return svg(y + (30 if unsure else 10), body, "Against the bosses")
 
 
+def scatter(name: str, points: list[tuple], verb: str, named: bool) -> str:
+    """points: (name, take %, value, sure, tooltip, href). All dots first, then names on top of them, so no dot can
+    cover a name. Value rises with take rate, which leaves the top left and bottom right empty: the names go there."""
+    height, x0, x1, y0, y1 = 520, 58, W - 24, 462, 70
+    lo = min(0.0, *(p[2] for p in points))
+    hi = max(0.0, *(p[2] for p in points))
+    pad = (hi - lo) * .05
+    lo, hi = lo - pad, hi + pad
+    X = lambda t: x0 + t / 100 * (x1 - x0)
+    Y = lambda v: y0 - (v - lo) / (hi - lo) * (y0 - y1)
+    body = [text(16, 24, name, "head"), text(16, 46, "Up: extra wins per 100 runs", "dim small"),
+            text((x0 + x1) / 2, y0 + 42, f"How often the AI {verb} it", "dim small", "middle")]
+    for t in (0, 25, 50, 75, 100):
+        body.append(f'<line class="rule" x1="{X(t):.1f}" x2="{X(t):.1f}" y1="{y1}" y2="{y0}"/>'
+                    + text(X(t), y0 + 20, f"{t}%", "dim small", "middle"))
+    step = next(s for s in (.1, .25, .5, 1, 2, 5, 10) if (hi - lo) / s <= 7)
+    for k in range(int(lo // step), int(hi // step) + 1):
+        if lo <= k * step <= hi:
+            body.append(f'<line class="{"rule" if k else "zero"}" x1="{x0}" x2="{x1}" y1="{Y(k * step):.1f}" y2="{Y(k * step):.1f}"/>'
+                        + text(x0 - 8, Y(k * step) + 4, f"{k * step:+g}" if k else "0", "dim small", "end"))
+    for _, take, v, sure, tip, href in points:
+        cls = "unsure" if not sure else "pos" if v >= 0 else "neg"
+        dot = (f'<g class="mark"><title>{esc(tip)}</title><circle class="hit" cx="{X(take):.1f}" cy="{Y(v):.1f}" r="11"/>'
+               f'<circle class="{cls} ring" cx="{X(take):.1f}" cy="{Y(v):.1f}" r="6"/></g>')
+        body.append(f'<a href="{esc(href)}">{dot}</a>' if href else dot)
+    ranked = sorted((p for p in points if p[3]), key=lambda p: -p[2])
+    best = [p for p in ranked if p[2] > 0][:6]
+    worst = [p for p in ranked if p[2] < 0][-4:]
+    gap = 20
+    for group, column, anchor, first in ((best, X(36), "end", y1 + 16),
+                                         (worst, X(66), "start", y0 - 14 - gap * (len(worst) - 1))):
+        for i, (label, take, v, *_) in enumerate(group if named else []):
+            ly = first + i * gap
+            start = column + (6 if anchor == "end" else -6)
+            dx, dy = X(take) - start, Y(v) - (ly - 4)
+            length = (dx * dx + dy * dy) ** .5 or 1
+            body.append(f'<line class="leader" x1="{start:.1f}" y1="{ly - 4:.1f}" x2="{X(take) - 8 * dx / length:.1f}" '
+                        f'y2="{Y(v) - 8 * dy / length:.1f}"/>' + text(column, ly, label, "halo", anchor))
+    return svg(height, body, f"{name}: value against how often the AI {verb} it")
+
+
+def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
+    """section of an index page -> (points from all its tier tables, "takes" or "buys")."""
+    out: dict[str, tuple[list, str]] = {}
+    section = ""
+    for kind, lines in blocks(page):
+        if kind == "line" and lines[0].startswith("## "):
+            section = lines[0][3:]
+        elif kind == "table":
+            head = [plain(h) for h in cells(lines[0])]
+            take = next((h for h in ("Taken", "Bought") if h in head), None)
+            if not take or "Wins per 100" not in head:
+                continue
+            for line in lines[2:]:
+                r = cells(line)
+                v, share = value(r[head.index("Wins per 100")]), plain(r[head.index(take)])
+                m = re.search(r"\]\(([^)]+)\)", r[0])
+                if v:
+                    tip = f"{plain(r[0])}: {v[0].text} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
+                    points = out.setdefault(section, ([], "buys" if take == "Bought" else "takes"))[0]
+                    points.append((plain(r[0]), float(share.rstrip("%")), v[0], v[1], tip, href(m[1]) if m else ""))
+    return out
+
+
 # ---- which chart a table gets ----
 
 def charts_for(head: list[str], rows: list[list[str]]) -> list[tuple[str, str]]:
@@ -305,6 +370,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     heading = section = ""
     is_index = page.startswith("# Card guides") or page.startswith("# Relic guides")
     domains = index_domains(page) if is_index else {}
+    spread = index_points(page, (lambda t: "") if static else href) if is_index else {}
     for kind, lines in blocks(page):
         if kind == "line":
             line = lines[0]
@@ -313,6 +379,10 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
             if line.startswith("#") or re.fullmatch(r"\*\*[^*]+\*\*", line):
                 heading = line.strip("#* ")
             out.append(line)
+            if line.startswith("## ") and section in spread:
+                points, verb = spread[section]
+                pic = scatter(section, points, verb, True)
+                out += [pic if inline else f"![{section}]({save(slugify(section), pic)})", ""]
             continue
         if is_index:
             pic, links = tier_chart(lines, domains[section], href, not static)

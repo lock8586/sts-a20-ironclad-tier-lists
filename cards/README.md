@@ -17,6 +17,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - Upgraded and plain copies count together unless a table says otherwise.
 
 ## Card rewards
+![Card rewards](charts/README-card-rewards.svg)
+
 
 ### Tier S
 
@@ -175,6 +177,8 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 </details>
 
 ## Shop cards
+![Shop cards](charts/README-shop-cards.svg)
+
 
 ### Tier S
 
