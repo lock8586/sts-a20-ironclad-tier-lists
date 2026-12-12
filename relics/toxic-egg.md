@@ -1,0 +1,119 @@
+# Toxic Egg
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** elite / chest relic, ranked 7 of 96. Being offered it is worth +1.16 Heart wins per 100 runs (better than an average offer). The AI takes it 94% of the time.
+
+- **Timing:** worth most when offered in Act 1 (+2.62), least in Act 3 (-0.04).
+- **Worth less if you already have:** Snecko Eye, Dual Wield, Astrolabe, Havoc.
+- **Cards that gain once you have it:** Dark Embrace.
+- **Cards that lose once you have it:** Fiend Fire, Corruption, Battle Trance.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | S | +1.16 | 94% | 616k |
+| Elite or chest | Act 1 | S | +2.62 | 100% | 214k |
+| Elite or chest | Act 2 | A | +0.80 | 100% | 199k |
+| Elite or chest | Act 3 | C | (-0.04) | 80% | 203k |
+| Shop | All | – | (-0.04) | 8% | 476k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | +2.95 | 100% | 58k |
+| 9-16 | +2.48 | 100% | 151k |
+| 17-25 | +1.05 | 100% | 57k |
+| 26-33 | +0.78 | 100% | 142k |
+| 34-42 | +0.14 | 99% | 70k |
+| 43-60 | -0.11 | 72% | 137k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (-0.12) | 0% | 111k |
+| 150-224 | (-0.10) | 1% | 111k |
+| 225-299 | (-0.00) | 3% | 106k |
+| 300 or more | (+0.03) | 24% | 147k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+No card or relic passes the bar.
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Dual Wield](../cards/dual-wield.md) | card | +0.11 | +0.91 | -0.80 | +1.16 | 88% / 94% | 20k |
+| [Havoc](../cards/havoc.md) | card | +0.42 | +1.14 | -0.72 | +1.25 | 89% / 94% | 95k |
+| [True Grit](../cards/true-grit.md) | card | +0.25 | +0.93 | -0.68 | +1.27 | 87% / 95% | 91k |
+| [Immolate](../cards/immolate.md) | card | +0.55 | +1.22 | -0.67 | +1.18 | 93% / 94% | 55k |
+| [Armaments](../cards/armaments.md) | card | +0.65 | +1.30 | -0.65 | +1.50 | 92% / 95% | 271k |
+| [Entrench](../cards/entrench.md) | card | +0.22 | +0.85 | -0.63 | +1.16 | 86% / 94% | 25k |
+| [Snecko Eye](snecko-eye.md) | relic | -0.18 | +0.79 | -0.97 | +1.21 | 88% / 94% | 40k |
+| [Astrolabe](astrolabe.md) | relic | +0.10 | +0.89 | -0.79 | +1.20 | 87% / 94% | 45k |
+| [Juzu Bracelet](juzu-bracelet.md) | relic | +0.60 | +1.38 | -0.78 | +1.15 | 90% / 94% | 30k |
+| [Cursed Key](cursed-key.md) | relic | +0.30 | +1.05 | -0.75 | +1.17 | 82% / 94% | 34k |
+| [Tiny Chest](tiny-chest.md) | relic | +0.69 | +1.43 | -0.73 | +1.15 | 94% / 94% | 29k |
+| [Philosopher's Stone](philosopher-s-stone.md) | relic | +0.30 | +1.02 | -0.71 | +1.16 | 87% / 94% | 29k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.37 | +0.24 | +0.13 | +0.65 | 233k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.21 | -0.02 | -0.19 | -0.05 | 180k |
+| [Corruption](../cards/corruption.md) | +0.06 | +0.20 | -0.15 | +0.50 | 186k |
+| [Battle Trance](../cards/battle-trance.md) | +0.17 | +0.32 | -0.14 | +0.87 | 226k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +0.8 | +0.13 | 100% | 70k |
+| Act 1: The Guardian | +2.1 | +0.23 | 100% | 69k |
+| Act 1: Hexaghost | +1.5 | +0.25 | 100% | 70k |
+| Act 2: Bronze Automaton | +1.4 | +0.28 | 100% | 134k |
+| Act 2: The Champ | +0.9 | +0.16 | 100% | 134k |
+| Act 2: The Collector | +1.4 | +0.37 | 100% | 135k |
+| Act 3: Awakened One | +1.3 | +0.11 | 93% | 405k |
+| Act 3: Time Eater | +0.9 | +0.10 | 93% | 405k |
+| Act 3: Donu and Deca | +0.5 | +0.06 | 93% | 405k |
+| Act 4: Shield and Spear | +0.7 | +0.02 | 93% | 605k |
+| Act 4: The Heart | +1.6 | +0.41 | 93% | 605k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| The Colosseum | 7,036 | 3.3 | – | – | 214k |
+| Scrap Ooze | 6,232 | 1.0 | – | – | 605k |
+| We Meet Again! | 5,915 | 1.2 | – | – | 505k |
+| Pleading Vagrant | 5,024 | 0.8 | – | – | 656k |
+| Dead Adventurer | 2,322 | 0.9 | – | – | 257k |
+| The Mausoleum | 970 | 0.1 | – | – | 653k |
+| Big Fish | 110 | <0.1 | – | – | 604k |
+| Wheel of Change | 44 | 0.2 | – | – | 18k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+634k of 5M runs had it at some point.

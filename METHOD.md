@@ -93,6 +93,20 @@ The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
   to read; look at deaths too.
 - **Events:** plain counts of the cards added, removed, transformed and upgraded on event floors. Not a comparison.
 
+## Relic guides
+
+The pages in [relics/](relics/README.md) use the relic comparison above (only runs that could still be offered it), cut
+more ways. Boss relics, elite and chest relics and shop relics are separate lists.
+
+- **By act, floor, shop gold:** the calculation above on just those offers.
+- **Synergies:** as for cards, among offers where the relic was still possible, matched on act, room, how many relics of
+  its rarity the run had seen, and (shops) gold. The card tables on a relic page turn the card synergies around: what
+  being offered a card is worth to runs holding the relic.
+- **Bosses:** HP lost and deaths in that fight after an offer of the relic, against offers where it was possible and not
+  shown, divided by the take rate.
+- **Events:** plain counts of relics that appeared after an event floor, or were last held on it.
+- **Starting and event relics** are never offered at random, so they are not rated.
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

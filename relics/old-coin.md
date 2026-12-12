@@ -1,0 +1,95 @@
+# Old Coin
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier A** elite / chest relic, ranked 20 of 96. Being offered it is worth +0.53 Heart wins per 100 runs (better than an average offer). The AI takes it 97% of the time.
+
+- **Timing:** worth most when offered in Act 1 (+1.23), least in Act 3 (+0.22).
+- **Cards that lose once you have it:** Battle Trance, Fiend Fire, Shockwave.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | A | +0.53 | 97% | 363k |
+| Elite or chest | Act 1 | A | +1.23 | 100% | 94k |
+| Elite or chest | Act 2 | B | +0.41 | 100% | 90k |
+| Elite or chest | Act 3 | B | +0.22 | 95% | 179k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | +1.45 | 100% | 30k |
+| 9-16 | +1.18 | 100% | 59k |
+| 17-25 | +0.32 | 100% | 31k |
+| 26-33 | +0.44 | 100% | 58k |
+| 34-42 | +0.25 | 100% | 100k |
+| 43-60 | +0.21 | 89% | 84k |
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+No card or relic passes the bar.
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Battle Trance](../cards/battle-trance.md) | +0.12 | +0.40 | -0.28 | +0.84 | 101k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.28 | -0.03 | -0.24 | -0.06 | 79k |
+| [Shockwave](../cards/shockwave.md) | +0.23 | +0.41 | -0.18 | +0.85 | 108k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +0.7 | +0.13 | 100% | 30k |
+| Act 1: The Guardian | +0.5 | (-0.02) | 100% | 29k |
+| Act 1: Hexaghost | +0.6 | (+0.09) | 100% | 30k |
+| Act 2: Bronze Automaton | +0.8 | +0.15 | 100% | 59k |
+| Act 2: The Champ | +0.4 | (+0.02) | 100% | 59k |
+| Act 2: The Collector | +0.9 | +0.28 | 100% | 59k |
+| Act 3: Awakened One | +0.4 | +0.05 | 97% | 239k |
+| Act 3: Time Eater | +0.4 | +0.04 | 97% | 239k |
+| Act 3: Donu and Deca | +0.2 | +0.02 | 97% | 239k |
+| Act 4: Shield and Spear | +0.8 | +0.03 | 97% | 356k |
+| Act 4: The Heart | +1.8 | +0.40 | 97% | 356k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Mind Bloom | 47k | 3.5 | – | – | 1.3M |
+| Mysterious Sphere | 46k | 3.4 | – | – | 1.3M |
+| Neow | 10k | 0.2 | – | – | 5.0M |
+| The Colosseum | 7,324 | 3.4 | – | – | 214k |
+| Scrap Ooze | 3,105 | 0.5 | – | – | 605k |
+| We Meet Again! | 2,848 | 0.6 | – | – | 505k |
+| Pleading Vagrant | 2,340 | 0.4 | – | – | 656k |
+| Dead Adventurer | 1,251 | 0.5 | – | – | 257k |
+| The Mausoleum | 497 | <0.1 | – | – | 653k |
+| N'loth | – | – | 209 | 5 | 162k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+373k of 5M runs had it at some point.

@@ -1,0 +1,127 @@
+# Prayer Wheel
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier A** elite / chest relic, ranked 18 of 96. Being offered it is worth +0.62 Heart wins per 100 runs (better than an average offer). The AI takes it 97% of the time.
+
+- **Timing:** worth most when offered in Act 1 (+2.10), least in Act 3 (-0.23).
+- **Worth less if you already have:** Astrolabe, Juzu Bracelet, Barricade, True Grit.
+- **Cards that gain once you have it:** Dark Embrace, Cleave, Flex, Sword Boomerang.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Shrug It Off.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | A | +0.62 | 97% | 365k |
+| Elite or chest | Act 1 | A | +2.10 | 100% | 94k |
+| Elite or chest | Act 2 | A | +0.73 | 100% | 90k |
+| Elite or chest | Act 3 | D | -0.23 | 94% | 181k |
+| Shop | All | – | +0.09 | 3% | 270k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | +2.43 | 100% | 31k |
+| 9-16 | +1.90 | 100% | 59k |
+| 17-25 | +1.04 | 100% | 32k |
+| 26-33 | +0.74 | 100% | 58k |
+| 34-42 | (-0.03) | 100% | 101k |
+| 43-60 | -0.45 | 88% | 85k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (-0.04) | 0% | 63k |
+| 150-224 | (+0.10) | 0% | 64k |
+| 225-299 | +0.22 | 1% | 60k |
+| 300 or more | (+0.07) | 10% | 83k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+No card or relic passes the bar.
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Barricade](../cards/barricade.md) | card | +0.03 | +0.55 | -0.52 | +0.78 | 95% / 97% | 48k |
+| [True Grit](../cards/true-grit.md) | card | +0.09 | +0.59 | -0.50 | +0.82 | 95% / 98% | 70k |
+| [Fiend Fire](../cards/fiend-fire.md) | card | +0.23 | +0.72 | -0.48 | +0.79 | 96% / 97% | 68k |
+| [Evolve](../cards/evolve.md) | card | +0.15 | +0.60 | -0.45 | +0.91 | 96% / 98% | 108k |
+| [Havoc](../cards/havoc.md) | card | +0.29 | +0.72 | -0.43 | +0.77 | 96% / 97% | 68k |
+| [Warcry](../cards/warcry.md) | card | +0.14 | +0.56 | -0.42 | +0.85 | 95% / 98% | 85k |
+| [Astrolabe](astrolabe.md) | relic | -0.21 | +0.61 | -0.82 | +0.77 | 95% / 97% | 33k |
+| [Juzu Bracelet](juzu-bracelet.md) | relic | +0.19 | +0.90 | -0.71 | +0.72 | 96% / 97% | 22k |
+| [Ancient Tea Set](ancient-tea-set.md) | relic | +0.09 | +0.71 | -0.62 | +0.74 | 96% / 97% | 29k |
+| [Dream Catcher](dream-catcher.md) | relic | +0.13 | +0.71 | -0.58 | +0.73 | 96% / 97% | 28k |
+| [Philosopher's Stone](philosopher-s-stone.md) | relic | +0.10 | +0.66 | -0.55 | +0.72 | 95% / 97% | 22k |
+| [Red Mask](red-mask.md) | relic | -0.01 | +0.51 | -0.52 | +0.76 | 95% / 97% | 35k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.37 | +0.25 | +0.12 | +0.63 | 196k |
+| [Cleave](../cards/cleave.md) | +0.05 | -0.05 | +0.09 | -0.13 | 354k |
+| [Flex](../cards/flex.md) | +0.05 | -0.04 | +0.09 | -0.11 | 351k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +0.05 | -0.04 | +0.09 | -0.11 | 350k |
+| [Battle Trance](../cards/battle-trance.md) | +0.07 | +0.33 | -0.26 | +0.85 | 185k |
+| [Shockwave](../cards/shockwave.md) | +0.12 | +0.34 | -0.21 | +0.87 | 193k |
+| [Offering](../cards/offering.md) | +0.31 | +0.48 | -0.18 | +1.13 | 122k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.14 | +0.00 | -0.15 | +0.01 | 499k |
+| [Power Through](../cards/power-through.md) | -0.08 | +0.06 | -0.14 | +0.16 | 162k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.02 | +0.09 | -0.11 | +0.24 | 436k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | +0.5 | +0.25 | 100% | 30k |
+| Act 1: The Guardian | +0.3 | +0.15 | 100% | 29k |
+| Act 1: Hexaghost | +0.7 | +0.20 | 100% | 30k |
+| Act 2: Bronze Automaton | +1.2 | +0.29 | 100% | 59k |
+| Act 2: The Champ | +0.9 | +0.20 | 100% | 59k |
+| Act 2: The Collector | +0.9 | +0.32 | 100% | 60k |
+| Act 3: Awakened One | +0.8 | +0.07 | 97% | 241k |
+| Act 3: Time Eater | +0.9 | +0.10 | 97% | 241k |
+| Act 3: Donu and Deca | +0.4 | +0.03 | 97% | 241k |
+| Act 4: Shield and Spear | +0.5 | +0.01 | 97% | 360k |
+| Act 4: The Heart | +1.5 | +0.32 | 97% | 359k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Mind Bloom | 48k | 3.6 | – | – | 1.3M |
+| Mysterious Sphere | 46k | 3.5 | – | – | 1.3M |
+| Neow | 10k | 0.2 | – | – | 5.0M |
+| The Colosseum | 7,349 | 3.4 | – | – | 214k |
+| Scrap Ooze | 3,012 | 0.5 | – | – | 605k |
+| We Meet Again! | 2,788 | 0.6 | – | – | 505k |
+| Pleading Vagrant | 2,393 | 0.4 | – | – | 656k |
+| Dead Adventurer | 1,251 | 0.5 | – | – | 257k |
+| The Mausoleum | 552 | <0.1 | – | – | 653k |
+| Big Fish | 63 | <0.1 | – | – | 604k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+383k of 5M runs had it at some point.

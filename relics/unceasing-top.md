@@ -1,0 +1,118 @@
+# Unceasing Top
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** elite / chest relic, ranked 83 of 96. Being offered it is worth -0.68 Heart wins per 100 runs (worse than an average offer). The AI takes it 85% of the time.
+
+- **Timing:** worth most when offered in Act 4 (-0.18), least in Act 1 (-1.56).
+- **Better if you already have:** Cursed Key, Happy Flower, Fiend Fire, True Grit.
+- **Cards that lose once you have it:** Battle Trance, Offering, Shockwave, Pommel Strike.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | D | -0.68 | 85% | 401k |
+| Elite or chest | Act 1 | D | -1.56 | 99% | 94k |
+| Elite or chest | Act 2 | D | -0.47 | 82% | 89k |
+| Elite or chest | Act 3 | F | -0.42 | 82% | 181k |
+| Elite or chest | Act 4 | D | -0.18 | 73% | 37k |
+| Shop | All | – | (+0.03) | 0% | 349k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | -1.79 | 100% | 31k |
+| 9-16 | -1.27 | 98% | 59k |
+| 17-25 | -1.15 | 95% | 31k |
+| 26-33 | -0.30 | 76% | 58k |
+| 34-42 | -0.51 | 87% | 101k |
+| 43-60 | -0.31 | 76% | 122k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (+0.08) | 0% | 77k |
+| 150-224 | (-0.10) | 0% | 86k |
+| 225-299 | +0.13 | 0% | 79k |
+| 300 or more | (+0.02) | 1% | 107k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Fiend Fire](../cards/fiend-fire.md) | card | -0.32 | -0.62 | +0.31 | -0.68 | 86% / 85% | 76k |
+| [True Grit](../cards/true-grit.md) | card | -0.21 | -0.49 | +0.28 | -0.71 | 82% / 86% | 83k |
+| [Barricade](../cards/barricade.md) | card | -0.19 | -0.46 | +0.27 | -0.68 | 83% / 86% | 56k |
+| [Shrug It Off](../cards/shrug-it-off.md) | card | -0.43 | -0.66 | +0.24 | -0.95 | 84% / 89% | 261k |
+| [Warcry](../cards/warcry.md) | card | -0.24 | -0.47 | +0.23 | -0.74 | 82% / 86% | 102k |
+| [Body Slam](../cards/body-slam.md) | card | -0.19 | -0.41 | +0.22 | -0.86 | 80% / 88% | 151k |
+| [Cursed Key](cursed-key.md) | relic | -0.13 | -0.61 | +0.48 | -0.65 | 86% / 85% | 33k |
+| [Happy Flower](happy-flower.md) | relic | -0.13 | -0.44 | +0.32 | -0.67 | 82% / 86% | 44k |
+| [Coffee Dripper](coffee-dripper.md) | relic | -0.14 | -0.39 | +0.25 | -0.69 | 82% / 86% | 56k |
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Battle Trance](../cards/battle-trance.md) | +0.30 | +0.72 | -0.42 | +0.83 | 96k |
+| [Offering](../cards/offering.md) | +0.77 | +1.11 | -0.34 | +1.11 | 88k |
+| [Shockwave](../cards/shockwave.md) | +0.45 | +0.73 | -0.28 | +0.85 | 102k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.03 | +0.19 | -0.23 | +0.23 | 232k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.8 | -0.24 | 99% | 30k |
+| Act 1: The Guardian | -1.1 | -0.21 | 99% | 29k |
+| Act 1: Hexaghost | -0.4 | -0.40 | 98% | 30k |
+| Act 2: Bronze Automaton | -0.5 | -0.12 | 90% | 58k |
+| Act 2: The Champ | -0.4 | -0.08 | 90% | 59k |
+| Act 2: The Collector | -0.6 | -0.30 | 91% | 58k |
+| Act 3: Awakened One | -0.2 | (-0.01) | 86% | 239k |
+| Act 3: Time Eater | -0.4 | -0.06 | 86% | 238k |
+| Act 3: Donu and Deca | -0.1 | -0.03 | 86% | 238k |
+| Act 4: Shield and Spear | -0.2 | (+0.00) | 86% | 355k |
+| Act 4: The Heart | -0.6 | -0.22 | 85% | 392k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Mind Bloom | 41k | 3.1 | – | – | 1.3M |
+| Mysterious Sphere | 39k | 3.0 | – | – | 1.3M |
+| Neow | 10k | 0.2 | – | – | 5.0M |
+| The Colosseum | 7,007 | 3.3 | – | – | 214k |
+| Scrap Ooze | 3,140 | 0.5 | – | – | 605k |
+| We Meet Again! | 2,831 | 0.6 | – | – | 505k |
+| Pleading Vagrant | 2,484 | 0.4 | – | – | 656k |
+| Dead Adventurer | 1,226 | 0.5 | – | – | 257k |
+| The Mausoleum | 529 | <0.1 | – | – | 653k |
+| N'loth | – | – | 97 | 2 | 162k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+335k of 5M runs had it at some point.

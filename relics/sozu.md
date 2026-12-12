@@ -1,0 +1,86 @@
+# Sozu
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** boss relic, ranked 15 of 22. Being offered it is worth -0.59 Heart wins per 100 runs (worse than an average offer). The AI takes it 29% of the time.
+
+- **Timing:** worth most when offered in Act 2 (-0.34), least in Act 1 (-0.84).
+- **Better if you already have:** Runic Pyramid, Feed.
+- **Worth less if you already have:** Potion Belt, Toy Ornithopter, Corruption.
+- **Cards that gain once you have it:** Dark Embrace, Clash, Wild Strike.
+- **Cards that lose once you have it:** Battle Trance, Fiend Fire, Shockwave, Offering.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Boss relic | All | D | -0.59 | 29% | 1.4M |
+| Boss relic | Act 1 | D | -0.84 | 25% | 670k |
+| Boss relic | Act 2 | D | -0.34 | 32% | 688k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (boss relic offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Feed](../cards/feed.md) | card | -0.28 | -0.44 | +0.15 | -0.74 | 48% / 19% | 452k |
+| [Runic Pyramid](runic-pyramid.md) | relic | +0.07 | -0.15 | +0.22 | -0.64 | 57% / 27% | 91k |
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | card | -0.54 | -0.41 | -0.13 | -0.61 | 25% / 30% | 385k |
+| [Potion Belt](potion-belt.md) | relic | -0.85 | -0.50 | -0.35 | -0.57 | 24% / 29% | 106k |
+| [Toy Ornithopter](toy-ornithopter.md) | relic | -0.82 | -0.54 | -0.28 | -0.57 | 24% / 29% | 108k |
+| [White Beast Statue](white-beast-statue.md) | relic | -0.67 | -0.41 | -0.26 | -0.58 | 21% / 29% | 88k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.81 | +0.53 | +0.28 | +0.61 | 133k |
+| [Clash](../cards/clash.md) | +0.13 | -0.09 | +0.22 | -0.11 | 242k |
+| [Wild Strike](../cards/wild-strike.md) | +0.07 | -0.10 | +0.17 | -0.12 | 241k |
+| [Battle Trance](../cards/battle-trance.md) | +0.24 | +0.71 | -0.47 | +0.84 | 124k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.47 | -0.06 | -0.41 | -0.06 | 62k |
+| [Shockwave](../cards/shockwave.md) | +0.34 | +0.73 | -0.39 | +0.85 | 134k |
+| [Offering](../cards/offering.md) | +0.75 | +1.12 | -0.37 | +1.11 | 77k |
+| [Reaper](../cards/reaper.md) | +0.36 | +0.68 | -0.33 | +0.67 | 72k |
+| [Power Through](../cards/power-through.md) | -0.13 | +0.13 | -0.26 | +0.16 | 110k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.24 | +0.01 | -0.25 | +0.01 | 338k |
+| [Havoc](../cards/havoc.md) | -0.44 | -0.20 | -0.24 | -0.24 | 258k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 2: Bronze Automaton | -2.5 | -0.51 | 25% | 219k |
+| Act 2: The Champ | -1.1 | -0.39 | 25% | 220k |
+| Act 2: The Collector | -3.8 | -0.95 | 25% | 221k |
+| Act 3: Awakened One | -0.1 | -0.10 | 29% | 888k |
+| Act 3: Time Eater | -0.5 | -0.20 | 29% | 888k |
+| Act 3: Donu and Deca | +0.1 | -0.06 | 29% | 888k |
+| Act 4: Shield and Spear | -2.2 | -0.13 | 29% | 1.3M |
+| Act 4: The Heart | -2.5 | -1.00 | 29% | 1.3M |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+No event gives or takes it often enough to list.
+
+390k of 5M runs had it at some point.

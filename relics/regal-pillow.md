@@ -1,0 +1,115 @@
+# Regal Pillow
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier F** elite / chest relic, ranked 88 of 96. Being offered it is worth -0.86 Heart wins per 100 runs (worse than an average offer). The AI takes it 48% of the time.
+
+- **Timing:** worth most when offered in Act 3 (-0.32), least in Act 1 (-1.54).
+- **Better if you already have:** Thunderclap, Hemokinesis, Runic Cube.
+- **Cards that gain once you have it:** Dark Embrace.
+- **Cards that lose once you have it:** Battle Trance, Metallicize, Shockwave, Offering.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | F | -0.86 | 48% | 763k |
+| Elite or chest | Act 1 | D | -1.54 | 95% | 266k |
+| Elite or chest | Act 2 | F | -0.68 | 34% | 240k |
+| Elite or chest | Act 3 | D | -0.32 | 12% | 257k |
+| Shop | All | – | +0.07 | 0% | 627k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | -1.54 | 99% | 78k |
+| 9-16 | -1.54 | 93% | 184k |
+| 17-25 | -0.81 | 53% | 75k |
+| 26-33 | -0.65 | 26% | 166k |
+| 34-42 | -0.47 | 18% | 93k |
+| 43-60 | -0.25 | 9% | 167k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (+0.08) | 0% | 145k |
+| 150-224 | +0.23 | 0% | 147k |
+| 225-299 | (+0.06) | 0% | 140k |
+| 300 or more | (-0.05) | 0% | 195k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Thunderclap](../cards/thunderclap.md) | card | -0.53 | -1.07 | +0.54 | -0.92 | 37% / 48% | 33k |
+| [Hemokinesis](../cards/hemokinesis.md) | card | -0.65 | -1.08 | +0.43 | -0.92 | 48% / 48% | 51k |
+| [Runic Cube](runic-cube.md) | relic | -0.23 | -0.51 | +0.27 | -0.96 | 19% / 50% | 64k |
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +1.02 | +0.68 | +0.34 | +0.60 | 191k |
+| [Battle Trance](../cards/battle-trance.md) | +0.40 | +0.94 | -0.54 | +0.84 | 179k |
+| [Metallicize](../cards/metallicize.md) | -0.47 | -0.10 | -0.37 | -0.09 | 147k |
+| [Shockwave](../cards/shockwave.md) | +0.62 | +0.95 | -0.34 | +0.85 | 191k |
+| [Offering](../cards/offering.md) | +1.13 | +1.42 | -0.30 | +1.10 | 182k |
+| [Feed](../cards/feed.md) | +0.23 | +0.51 | -0.29 | +0.40 | 172k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.03 | +0.26 | -0.28 | +0.23 | 434k |
+| [Headbutt](../cards/headbutt.md) | -0.18 | +0.01 | -0.19 | +0.01 | 363k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 | +0.01 | -0.18 | +0.01 | 490k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -2.6 | (+0.02) | 95% | 88k |
+| Act 1: The Guardian | -2.4 | +0.06 | 94% | 86k |
+| Act 1: Hexaghost | -3.2 | -0.15 | 96% | 87k |
+| Act 2: Bronze Automaton | -1.8 | -0.14 | 65% | 165k |
+| Act 2: The Champ | -1.3 | -0.12 | 65% | 164k |
+| Act 2: The Collector | -2.2 | -0.22 | 66% | 165k |
+| Act 3: Awakened One | -1.2 | -0.18 | 47% | 497k |
+| Act 3: Time Eater | -1.2 | -0.18 | 47% | 498k |
+| Act 3: Donu and Deca | -0.6 | -0.10 | 47% | 497k |
+| Act 4: Shield and Spear | -1.1 | -0.05 | 46% | 741k |
+| Act 4: The Heart | -2.1 | -0.75 | 46% | 740k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Neow | 16k | 0.3 | – | – | 5.0M |
+| Scrap Ooze | 8,048 | 1.3 | – | – | 605k |
+| We Meet Again! | 7,453 | 1.5 | – | – | 505k |
+| Pleading Vagrant | 6,453 | 1.0 | – | – | 656k |
+| Dead Adventurer | 3,175 | 1.2 | – | – | 257k |
+| The Mausoleum | 1,391 | 0.2 | – | – | 653k |
+| N'loth | – | – | 747 | 7 | 162k |
+| Big Fish | 161 | <0.1 | – | – | 604k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+404k of 5M runs had it at some point.

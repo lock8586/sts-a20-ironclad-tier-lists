@@ -1,0 +1,122 @@
+# Darkstone Periapt
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier F** elite / chest relic, ranked 95 of 96. Being offered it is worth -1.27 Heart wins per 100 runs (worse than an average offer). The AI takes it 47% of the time.
+
+- **Timing:** worth most when offered in Act 3 (-0.51), least in Act 1 (-2.36).
+- **Better if you already have:** Juzu Bracelet, Regal Pillow, Demon Form, Warcry.
+- **Cards that gain once you have it:** Dark Embrace, Bloodletting.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Feed, Pommel Strike.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | F | -1.27 | 47% | 614k |
+| Elite or chest | Act 1 | F | -2.36 | 64% | 214k |
+| Elite or chest | Act 2 | F | -0.86 | 43% | 199k |
+| Elite or chest | Act 3 | F | -0.51 | 34% | 202k |
+| Shop | All | – | (+0.02) | 0% | 476k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | -2.85 | 94% | 58k |
+| 9-16 | -2.15 | 51% | 151k |
+| 17-25 | -1.03 | 64% | 57k |
+| 26-33 | -0.84 | 36% | 141k |
+| 34-42 | -0.74 | 48% | 70k |
+| 43-60 | -0.42 | 28% | 136k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (+0.03) | 0% | 111k |
+| 150-224 | (+0.03) | 0% | 112k |
+| 225-299 | +0.16 | 0% | 106k |
+| 300 or more | -0.09 | 0% | 147k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Demon Form](../cards/demon-form.md) | card | -0.69 | -1.04 | +0.35 | -1.36 | 39% / 48% | 57k |
+| [Warcry](../cards/warcry.md) | card | -0.62 | -0.92 | +0.30 | -1.47 | 39% / 49% | 122k |
+| [Havoc](../cards/havoc.md) | card | -0.89 | -1.19 | +0.29 | -1.38 | 43% / 48% | 100k |
+| [Blood for Blood](../cards/blood-for-blood.md) | card | -0.86 | -1.12 | +0.25 | -1.42 | 41% / 49% | 128k |
+| [Fiend Fire](../cards/fiend-fire.md) | card | -0.91 | -1.15 | +0.25 | -1.38 | 45% / 48% | 101k |
+| [Seeing Red](../cards/seeing-red.md) | card | -0.72 | -0.93 | +0.21 | -1.43 | 38% / 49% | 114k |
+| [Juzu Bracelet](juzu-bracelet.md) | relic | -0.99 | -1.60 | +0.61 | -1.32 | 49% / 47% | 29k |
+| [Regal Pillow](regal-pillow.md) | relic | -1.04 | -1.57 | +0.53 | -1.32 | 48% / 47% | 33k |
+| [Blue Candle](blue-candle.md) | relic | -0.91 | -1.39 | +0.48 | -1.32 | 50% / 47% | 29k |
+| [Cursed Key](cursed-key.md) | relic | -0.76 | -1.19 | +0.43 | -1.33 | 58% / 47% | 34k |
+| [Potion Belt](potion-belt.md) | relic | -0.65 | -1.02 | +0.37 | -1.35 | 45% / 47% | 43k |
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +1.02 | +0.66 | +0.36 | +0.61 | 117k |
+| [Bloodletting](../cards/bloodletting.md) | +0.38 | +0.10 | +0.28 | +0.09 | 99k |
+| [Battle Trance](../cards/battle-trance.md) | +0.39 | +0.89 | -0.50 | +0.83 | 109k |
+| [Shockwave](../cards/shockwave.md) | +0.52 | +0.91 | -0.39 | +0.84 | 117k |
+| [Feed](../cards/feed.md) | +0.14 | +0.49 | -0.35 | +0.40 | 102k |
+| [Pommel Strike](../cards/pommel-strike.md) | +0.04 | +0.24 | -0.20 | +0.23 | 264k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 | +0.01 | -0.19 | +0.01 | 299k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -2.6 | -0.67 | 63% | 70k |
+| Act 1: The Guardian | -3.0 | -0.50 | 60% | 69k |
+| Act 1: Hexaghost | -1.8 | -1.12 | 65% | 70k |
+| Act 2: Bronze Automaton | -2.2 | -0.73 | 53% | 133k |
+| Act 2: The Champ | -1.3 | -0.36 | 54% | 134k |
+| Act 2: The Collector | -2.5 | -0.85 | 53% | 133k |
+| Act 3: Awakened One | -1.3 | -0.17 | 47% | 399k |
+| Act 3: Time Eater | -1.3 | -0.22 | 47% | 399k |
+| Act 3: Donu and Deca | -0.8 | -0.14 | 47% | 398k |
+| Act 4: Shield and Spear | -1.4 | -0.07 | 47% | 594k |
+| Act 4: The Heart | -2.8 | -0.74 | 47% | 593k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Scrap Ooze | 6,330 | 1.0 | – | – | 605k |
+| We Meet Again! | 5,818 | 1.2 | – | – | 505k |
+| Pleading Vagrant | 4,800 | 0.7 | – | – | 656k |
+| The Colosseum | 4,128 | 1.9 | – | – | 214k |
+| Dead Adventurer | 2,246 | 0.9 | – | – | 257k |
+| The Mausoleum | 838 | 0.1 | – | – | 653k |
+| N'loth | – | – | 520 | 9 | 162k |
+| Big Fish | 143 | <0.1 | – | – | 604k |
+| Wheel of Change | 26 | 0.1 | – | – | 18k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+309k of 5M runs had it at some point.

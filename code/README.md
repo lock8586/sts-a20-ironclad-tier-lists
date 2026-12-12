@@ -13,6 +13,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `events.py` | event images |
 | `pairs.py` | card pair image |
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
+| `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -77,6 +78,17 @@ python card_guides.py --db work/offers.duckdb --work work/guides --out cards
 ```
 
 About 15 minutes and 1 GB per worker for all 500 parts.
+
+## 6. Relic guides
+
+After `merge` and the card guides (step 5):
+
+```
+python relic_extract.py --index index --offers work/offers --db work/offers.duckdb --out work/relics --workers 2
+python relic_guides.py --db work/offers.duckdb --work work/relics --card-work work/guides --cards ../cards --out relics
+```
+
+About 20 minutes and 1 GB per worker for all 500 parts.
 
 ## Differences from the images in this repo
 

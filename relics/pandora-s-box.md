@@ -1,0 +1,102 @@
+# Pandora's Box
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** boss relic, ranked 2 of 22. Being offered it is worth +1.44 Heart wins per 100 runs (better than an average offer). The AI takes it 67% of the time.
+
+- **Timing:** worth most when offered in Act 1 (+2.42), least in Act 2 (+0.46).
+- **Better if you already have:** Offering.
+- **Worth less if you already have:** Astrolabe, Sozu, Dual Wield, Entrench.
+- **Cards that gain once you have it:** Clothesline, Perfected Strike, Dark Embrace, Searing Blow.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Shrug It Off, Feed.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Boss relic | All | S | +1.44 | 67% | 1.4M |
+| Boss relic | Act 1 | S | +2.42 | 82% | 670k |
+| Boss relic | Act 2 | A | +0.46 | 52% | 686k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (boss relic offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Offering](../cards/offering.md) | card | +1.08 | +0.92 | +0.16 | +1.64 | 68% / 66% | 484k |
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Dual Wield](../cards/dual-wield.md) | card | +0.45 | +1.35 | -0.90 | +1.46 | 48% / 67% | 27k |
+| [Entrench](../cards/entrench.md) | card | +0.48 | +1.25 | -0.77 | +1.46 | 47% / 67% | 31k |
+| [Double Tap](../cards/double-tap.md) | card | +1.04 | +1.77 | -0.74 | +1.45 | 55% / 67% | 23k |
+| [Corruption](../cards/corruption.md) | card | +0.60 | +1.20 | -0.59 | +1.77 | 52% / 73% | 382k |
+| [Rupture](../cards/rupture.md) | card | +0.79 | +1.30 | -0.50 | +1.46 | 56% / 67% | 32k |
+| [Barricade](../cards/barricade.md) | card | +0.86 | +1.32 | -0.46 | +1.53 | 56% / 69% | 171k |
+| [Astrolabe](astrolabe.md) | relic | -0.24 | +0.94 | -1.19 | +1.52 | 17% / 69% | 63k |
+| [Sozu](sozu.md) | relic | +0.76 | +1.76 | -1.00 | +1.46 | 57% / 67% | 27k |
+| [Peace Pipe](peace-pipe.md) | relic | +0.62 | +1.37 | -0.75 | +1.47 | 47% / 68% | 40k |
+| [Cursed Key](cursed-key.md) | relic | +0.69 | +1.41 | -0.72 | +1.47 | 60% / 67% | 52k |
+| [Snecko Eye](snecko-eye.md) | relic | +0.31 | +0.92 | -0.61 | +1.49 | 48% / 68% | 53k |
+| [Mark of Pain](mark-of-pain.md) | relic | +0.55 | +1.16 | -0.60 | +1.47 | 59% / 67% | 36k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Clothesline](../cards/clothesline.md) | +0.05 | -0.07 | +0.13 | -0.20 | 613k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.08 | -0.04 | +0.12 | -0.11 | 622k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.36 | +0.25 | +0.12 | +0.64 | 327k |
+| [Searing Blow](../cards/searing-blow.md) | +0.07 | -0.05 | +0.11 | -0.12 | 230k |
+| [Rampage](../cards/rampage.md) | +0.06 | -0.05 | +0.11 | -0.14 | 223k |
+| [Reckless Charge](../cards/reckless-charge.md) | +0.12 | +0.01 | +0.11 | +0.03 | 269k |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.06 | -0.04 | +0.10 | -0.10 | 625k |
+| [Clash](../cards/clash.md) | +0.06 | -0.04 | +0.10 | -0.12 | 614k |
+| [Battle Trance](../cards/battle-trance.md) | +0.01 | +0.34 | -0.33 | +0.89 | 308k |
+| [Shockwave](../cards/shockwave.md) | +0.05 | +0.35 | -0.30 | +0.91 | 323k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.22 | +0.01 | -0.23 | +0.02 | 819k |
+| [Feed](../cards/feed.md) | -0.04 | +0.16 | -0.20 | +0.42 | 189k |
+| [Havoc](../cards/havoc.md) | -0.27 | -0.09 | -0.18 | -0.25 | 640k |
+| [Power Through](../cards/power-through.md) | -0.10 | +0.06 | -0.16 | +0.17 | 273k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.17 | -0.02 | -0.15 | -0.05 | 160k |
+| [Corruption](../cards/corruption.md) | +0.04 | +0.18 | -0.14 | +0.50 | 173k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 2: Bronze Automaton | +3.9 | +0.76 | 83% | 222k |
+| Act 2: The Champ | +2.1 | +0.43 | 82% | 222k |
+| Act 2: The Collector | +4.1 | +0.96 | 82% | 220k |
+| Act 3: Awakened One | +0.8 | +0.12 | 67% | 896k |
+| Act 3: Time Eater | +1.2 | +0.20 | 67% | 894k |
+| Act 3: Donu and Deca | +0.8 | +0.09 | 67% | 894k |
+| Act 4: Shield and Spear | +1.6 | +0.05 | 67% | 1.3M |
+| Act 4: The Heart | +2.4 | +0.82 | 67% | 1.3M |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| N'loth | – | – | 176 | <1 | 162k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+908k of 5M runs had it at some point.

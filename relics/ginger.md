@@ -1,0 +1,110 @@
+# Ginger
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier F** elite / chest relic, ranked 87 of 96. Being offered it is worth -0.76 Heart wins per 100 runs (worse than an average offer). The AI takes it 92% of the time.
+
+- **Timing:** worth most when offered in Act 4 (-0.26), least in Act 1 (-1.39).
+- **Cards that gain once you have it:** Dark Embrace.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Pommel Strike.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | F | -0.76 | 92% | 401k |
+| Elite or chest | Act 1 | D | -1.39 | 100% | 94k |
+| Elite or chest | Act 2 | D | -0.65 | 87% | 89k |
+| Elite or chest | Act 3 | F | -0.59 | 94% | 181k |
+| Elite or chest | Act 4 | D | -0.26 | 74% | 37k |
+| Shop | All | – | (+0.04) | 0% | 349k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | -1.46 | 100% | 31k |
+| 9-16 | -1.23 | 100% | 60k |
+| 17-25 | -0.94 | 99% | 31k |
+| 26-33 | -0.59 | 81% | 58k |
+| 34-42 | -0.81 | 99% | 100k |
+| 43-60 | -0.34 | 85% | 122k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (+0.11) | 0% | 76k |
+| 150-224 | (+0.08) | 0% | 86k |
+| 225-299 | (+0.02) | 0% | 79k |
+| 300 or more | (-0.04) | 0% | 107k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+No card or relic passes the bar.
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.78 | +0.53 | +0.25 | +0.62 | 109k |
+| [Battle Trance](../cards/battle-trance.md) | +0.23 | +0.71 | -0.47 | +0.84 | 102k |
+| [Shockwave](../cards/shockwave.md) | +0.30 | +0.72 | -0.42 | +0.85 | 108k |
+| [Offering](../cards/offering.md) | +0.74 | +1.09 | -0.35 | +1.12 | 91k |
+| [Pommel Strike](../cards/pommel-strike.md) | +0.02 | +0.19 | -0.17 | +0.23 | 245k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.17 | +0.00 | -0.17 | +0.01 | 276k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.3 | -0.21 | 100% | 31k |
+| Act 1: The Guardian | -1.2 | -0.15 | 100% | 29k |
+| Act 1: Hexaghost | -1.0 | -0.59 | 100% | 30k |
+| Act 2: Bronze Automaton | -1.1 | -0.44 | 93% | 58k |
+| Act 2: The Champ | (-0.0) | (-0.02) | 93% | 58k |
+| Act 2: The Collector | +0.9 | +0.27 | 94% | 59k |
+| Act 3: Awakened One | -0.5 | -0.06 | 94% | 239k |
+| Act 3: Time Eater | -0.2 | -0.06 | 94% | 238k |
+| Act 3: Donu and Deca | -0.3 | -0.05 | 94% | 239k |
+| Act 4: Shield and Spear | -0.5 | -0.02 | 94% | 356k |
+| Act 4: The Heart | -0.6 | -0.27 | 92% | 392k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Mind Bloom | 47k | 3.6 | – | – | 1.3M |
+| Mysterious Sphere | 46k | 3.4 | – | – | 1.3M |
+| Neow | 10k | 0.2 | – | – | 5.0M |
+| The Colosseum | 7,337 | 3.4 | – | – | 214k |
+| Scrap Ooze | 3,045 | 0.5 | – | – | 605k |
+| We Meet Again! | 2,856 | 0.6 | – | – | 505k |
+| Pleading Vagrant | 2,386 | 0.4 | – | – | 656k |
+| Dead Adventurer | 1,280 | 0.5 | – | – | 257k |
+| The Mausoleum | 530 | <0.1 | – | – | 653k |
+| Big Fish | 56 | <0.1 | – | – | 604k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+362k of 5M runs had it at some point.

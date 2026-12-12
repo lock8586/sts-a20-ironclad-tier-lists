@@ -1,0 +1,28 @@
+# Golden Idol
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+Only comes from events. It is never offered at random the way reward, boss and shop relics are, so there is no rating, tier or pick rate that could be measured fairly.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Golden Idol | 63k | 9.5 | – | – | 662k |
+| The Moai Head | – | – | 12k | 99 | 21k |
+| Forgotten Altar | – | – | 5,340 | 64 | 656k |
+| N'loth | – | – | 39 | 2 | 162k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+63k of 5M runs had it at some point.
+
+## Synergies and anti-synergies
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+No card passes the bar.
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).

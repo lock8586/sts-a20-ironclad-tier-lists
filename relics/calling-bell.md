@@ -1,0 +1,79 @@
+# Calling Bell
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier D** boss relic, ranked 13 of 22. Being offered it is worth -0.50 Heart wins per 100 runs (worse than an average offer). The AI takes it 18% of the time.
+
+- **Timing:** worth most when offered in Act 2 (-0.30), least in Act 1 (-0.69).
+- **Better if you already have:** Omamori.
+- **Cards that gain once you have it:** Dark Embrace, Iron Wave.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Feed, Uppercut.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Boss relic | All | D | -0.50 | 18% | 1.4M |
+| Boss relic | Act 1 | D | -0.69 | 18% | 671k |
+| Boss relic | Act 2 | D | -0.30 | 18% | 687k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (boss relic offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Omamori](omamori.md) | relic | -0.19 | -0.53 | +0.34 | -0.52 | 28% / 17% | 107k |
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +1.27 | +0.67 | +0.61 | +0.60 | 87k |
+| [Iron Wave](../cards/iron-wave.md) | +0.06 | -0.15 | +0.22 | -0.15 | 169k |
+| [Battle Trance](../cards/battle-trance.md) | +0.13 | +0.90 | -0.78 | +0.83 | 82k |
+| [Shockwave](../cards/shockwave.md) | +0.43 | +0.92 | -0.49 | +0.84 | 87k |
+| [Feed](../cards/feed.md) | +0.04 | +0.45 | -0.42 | +0.40 | 49k |
+| [Uppercut](../cards/uppercut.md) | -0.26 | +0.09 | -0.34 | +0.08 | 67k |
+| [Pommel Strike](../cards/pommel-strike.md) | -0.06 | +0.24 | -0.30 | +0.23 | 196k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 2: Bronze Automaton | -5.5 | -1.12 | 17% | 220k |
+| Act 2: The Champ | -3.2 | -0.78 | 17% | 220k |
+| Act 2: The Collector | -5.3 | -1.29 | 18% | 220k |
+| Act 3: Awakened One | -1.9 | -0.28 | 18% | 888k |
+| Act 3: Time Eater | -1.7 | -0.22 | 18% | 888k |
+| Act 3: Donu and Deca | -0.7 | -0.14 | 17% | 888k |
+| Act 4: Shield and Spear | -0.9 | -0.06 | 17% | 1.3M |
+| Act 4: The Heart | -1.5 | -0.59 | 17% | 1.3M |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| N'loth | – | – | 776 | 19 | 162k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+242k of 5M runs had it at some point.

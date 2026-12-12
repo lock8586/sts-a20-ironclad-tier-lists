@@ -15,9 +15,10 @@ Card, relic and potion tier lists, by act: card rewards, relics, shops, colorles
 One page per card with its tier, when the AI takes it, what it works with and against, how it does against each boss,
 and which events touch it.
 
-## [Relic Guides (coming soon)](relics/README.md)
+## [Relic Guides](relics/README.md)
 
-How to value each relic.
+One page per relic with its tier, when it is worth most, what it works with and against, how it does against each boss,
+and which events give it or take it.
 
 ## [Potion Guides (coming soon)](potions/README.md)
 

@@ -1,0 +1,118 @@
+# Ornamental Fan
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier C** elite / chest relic, ranked 55 of 96. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it 93% of the time.
+
+- **Timing:** worth most when offered in Act 4 (-0.01), least in Act 1 (-0.33).
+- **Better if you already have:** Anger, Iron Wave, Pommel Strike.
+- **Worth less if you already have:** Fire Breathing.
+- **Cards that gain once you have it:** Dark Embrace, Body Slam.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Fiend Fire, Shrug It Off.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | C | -0.12 | 93% | 704k |
+| Elite or chest | Act 1 | C | -0.33 | 100% | 214k |
+| Elite or chest | Act 2 | C | (-0.06) | 97% | 198k |
+| Elite or chest | Act 3 | C | (-0.01) | 80% | 204k |
+| Elite or chest | Act 4 | C | (-0.01) | 97% | 88k |
+| Shop | All | – | (-0.04) | 1% | 637k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 1-8 | -0.39 | 100% | 58k |
+| 9-16 | -0.32 | 100% | 151k |
+| 17-25 | -0.22 | 100% | 57k |
+| 26-33 | (-0.01) | 96% | 141k |
+| 34-42 | +0.12 | 97% | 70k |
+| 43-60 | (-0.05) | 82% | 226k |
+
+| Gold on entering the shop | Wins per 100 | Bought | n offered |
+|---|---:|---:|---:|
+| under 150 | (-0.06) | 0% | 140k |
+| 150-224 | (-0.01) | 0% | 158k |
+| 225-299 | (+0.03) | 0% | 145k |
+| 300 or more | -0.11 | 2% | 194k |
+
+Offers count whether or not the run could pay, so a low-gold row mostly shows how often it could not.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Anger](../cards/anger.md) | card | +0.08 | -0.26 | +0.33 | -0.23 | 94% / 93% | 187k |
+| [Iron Wave](../cards/iron-wave.md) | card | +0.06 | -0.20 | +0.26 | -0.19 | 92% / 93% | 107k |
+| [Pommel Strike](../cards/pommel-strike.md) | card | -0.03 | -0.22 | +0.19 | -0.34 | 92% / 95% | 425k |
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Fire Breathing](../cards/fire-breathing.md) | card | -0.35 | -0.09 | -0.26 | -0.11 | 91% / 94% | 111k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.71 | +0.43 | +0.27 | +0.62 | 208k |
+| [Body Slam](../cards/body-slam.md) | +0.11 | +0.01 | +0.10 | +0.02 | 454k |
+| [Battle Trance](../cards/battle-trance.md) | +0.22 | +0.59 | -0.37 | +0.85 | 196k |
+| [Shockwave](../cards/shockwave.md) | +0.26 | +0.61 | -0.35 | +0.87 | 209k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.25 | -0.04 | -0.20 | -0.05 | 164k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 | +0.01 | -0.19 | +0.01 | 530k |
+| [Power Through](../cards/power-through.md) | -0.08 | +0.11 | -0.19 | +0.16 | 178k |
+| [Pommel Strike](../cards/pommel-strike.md) | +0.04 | +0.16 | -0.12 | +0.23 | 484k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 1: Slime Boss | -0.6 | -0.11 | 100% | 70k |
+| Act 1: The Guardian | -1.4 | -0.20 | 100% | 69k |
+| Act 1: Hexaghost | +1.2 | +0.15 | 100% | 69k |
+| Act 2: Bronze Automaton | +0.2 | (-0.04) | 99% | 134k |
+| Act 2: The Champ | +0.2 | (-0.00) | 98% | 134k |
+| Act 2: The Collector | +0.3 | (+0.02) | 99% | 134k |
+| Act 3: Awakened One | +0.2 | (+0.00) | 93% | 402k |
+| Act 3: Time Eater | -0.2 | -0.03 | 93% | 403k |
+| Act 3: Donu and Deca | (-0.0) | (-0.01) | 92% | 402k |
+| Act 4: Shield and Spear | -0.3 | -0.01 | 93% | 613k |
+| Act 4: The Heart | -0.3 | -0.10 | 93% | 688k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| The Colosseum | 6,881 | 3.2 | – | – | 214k |
+| Scrap Ooze | 6,274 | 1.0 | – | – | 605k |
+| We Meet Again! | 5,812 | 1.2 | – | – | 505k |
+| Pleading Vagrant | 4,939 | 0.8 | – | – | 656k |
+| Dead Adventurer | 2,404 | 0.9 | – | – | 257k |
+| The Mausoleum | 981 | 0.2 | – | – | 653k |
+| Big Fish | 117 | <0.1 | – | – | 604k |
+| Wheel of Change | 48 | 0.3 | – | – | 18k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+606k of 5M runs had it at some point.

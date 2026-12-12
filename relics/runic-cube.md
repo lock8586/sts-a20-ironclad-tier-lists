@@ -1,0 +1,96 @@
+# Runic Cube
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier A** boss relic, ranked 5 of 22. Being offered it is worth +0.67 Heart wins per 100 runs (better than an average offer). The AI takes it 66% of the time.
+
+- **Timing:** worth most when offered in Act 2 (+0.84), least in Act 1 (+0.50).
+- **Better if you already have:** Brutality, Bloodletting, Sozu, Fusion Hammer.
+- **Worth less if you already have:** Snecko Eye, Immolate.
+- **Cards that gain once you have it:** Bloodletting, Brutality, Reaper, Feel No Pain.
+- **Cards that lose once you have it:** Battle Trance, Shockwave, Offering, Feed.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Boss relic | All | A | +0.67 | 66% | 1.4M |
+| Boss relic | Act 1 | B | +0.50 | 58% | 670k |
+| Boss relic | Act 2 | S | +0.84 | 74% | 689k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (boss relic offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Brutality](../cards/brutality.md) | card | +1.60 | +0.52 | +1.09 | +0.53 | 86% / 63% | 175k |
+| [Bloodletting](../cards/bloodletting.md) | card | +1.42 | +0.38 | +1.04 | +0.53 | 88% / 62% | 220k |
+| [Rupture](../cards/rupture.md) | card | +1.23 | +0.56 | +0.67 | +0.66 | 82% / 66% | 38k |
+| [Reaper](../cards/reaper.md) | card | +0.84 | +0.39 | +0.46 | +0.60 | 74% / 63% | 420k |
+| [Hemokinesis](../cards/hemokinesis.md) | card | +1.21 | +0.76 | +0.44 | +0.63 | 72% / 66% | 91k |
+| [Blood for Blood](../cards/blood-for-blood.md) | card | +0.97 | +0.54 | +0.43 | +0.59 | 72% / 65% | 289k |
+| [Sozu](sozu.md) | relic | +1.71 | +0.85 | +0.86 | +0.65 | 83% / 66% | 26k |
+| [Fusion Hammer](fusion-hammer.md) | relic | +1.31 | +0.54 | +0.77 | +0.64 | 83% / 65% | 61k |
+| [Cursed Key](cursed-key.md) | relic | +1.41 | +0.66 | +0.75 | +0.64 | 82% / 66% | 50k |
+| [Philosopher's Stone](philosopher-s-stone.md) | relic | +1.28 | +0.59 | +0.69 | +0.66 | 84% / 66% | 35k |
+| [Mark of Pain](mark-of-pain.md) | relic | +1.07 | +0.56 | +0.51 | +0.66 | 82% / 66% | 35k |
+| [Coffee Dripper](coffee-dripper.md) | relic | +0.82 | +0.34 | +0.48 | +0.66 | 84% / 65% | 76k |
+
+**Worse with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Immolate](../cards/immolate.md) | card | +0.58 | +0.83 | -0.25 | +0.68 | 63% / 67% | 143k |
+| [Snecko Eye](snecko-eye.md) | relic | +0.06 | +0.43 | -0.37 | +0.70 | 51% / 67% | 52k |
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Bloodletting](../cards/bloodletting.md) | +0.52 | +0.03 | +0.49 | +0.05 | 301k |
+| [Brutality](../cards/brutality.md) | +0.18 | -0.10 | +0.28 | -0.20 | 158k |
+| [Reaper](../cards/reaper.md) | +0.57 | +0.34 | +0.23 | +0.67 | 167k |
+| [Feel No Pain](../cards/feel-no-pain.md) | +0.52 | +0.41 | +0.11 | +0.85 | 305k |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.04 | -0.05 | +0.09 | -0.10 | 575k |
+| [Battle Trance](../cards/battle-trance.md) | +0.10 | +0.42 | -0.32 | +0.88 | 274k |
+| [Shockwave](../cards/shockwave.md) | +0.19 | +0.43 | -0.23 | +0.89 | 292k |
+| [Offering](../cards/offering.md) | +0.36 | +0.57 | -0.21 | +1.15 | 172k |
+| [Feed](../cards/feed.md) | +0.05 | +0.21 | -0.15 | +0.41 | 157k |
+| [Pummel](../cards/pummel.md) | -0.21 | -0.07 | -0.13 | -0.16 | 211k |
+| [Metallicize](../cards/metallicize.md) | -0.16 | -0.05 | -0.12 | -0.10 | 228k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.10 | +0.00 | -0.10 | +0.01 | 725k |
+| [Warcry](../cards/warcry.md) | -0.19 | -0.09 | -0.10 | -0.18 | 707k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (boss relic) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 2: Bronze Automaton | -3.2 | -0.32 | 58% | 220k |
+| Act 2: The Champ | -2.3 | -0.10 | 58% | 221k |
+| Act 2: The Collector | -2.3 | -0.10 | 58% | 221k |
+| Act 3: Awakened One | -0.5 | (+0.01) | 66% | 892k |
+| Act 3: Time Eater | -1.0 | (+0.01) | 66% | 892k |
+| Act 3: Donu and Deca | -0.4 | (+0.00) | 66% | 891k |
+| Act 4: Shield and Spear | +0.5 | +0.07 | 66% | 1.3M |
+| Act 4: The Heart | +1.5 | +0.81 | 66% | 1.3M |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+No event gives or takes it often enough to list.
+
+900k of 5M runs had it at some point.

@@ -1,0 +1,84 @@
+# Nilry's Codex
+
+[All relic guides](README.md) · A20 Ironclad · played by an AI, not a human
+
+**Tier S** elite / chest relic, ranked 8 of 96. Being offered it is worth +1.12 Heart wins per 100 runs (better than an average offer). The AI takes it 100% of the time.
+
+- **Better if you already have:** Feel No Pain.
+- **Cards that gain once you have it:** Dark Embrace, Feel No Pain.
+- **Cards that lose once you have it:** Battle Trance, Fiend Fire, Offering, Power Through.
+
+## Rating
+
+| Offered as | Act | Tier | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|---:|
+| Elite or chest | All | S | +1.12 | 100% | 206k |
+| Elite or chest | Act 2 | S | +1.12 | 100% | 206k |
+
+Wins per 100 = extra Heart kills per 100 runs offered it. Each source has its own baseline, so do not compare across sources. Tiers are relative within one list, the same lists as the [images](../tier-lists/README.md); – = not ranked there. Act 4 has few offers and only the Heart left. (Brackets) = cannot be told from zero.
+
+## When it is worth most
+
+| Floor | Wins per 100 | Taken | n offered |
+|---|---:|---:|---:|
+| 17-25 | +1.40 | 100% | 145k |
+| 26-33 | +0.53 | 100% | 61k |
+
+## Synergies and anti-synergies
+
+### Taking it, given what you already hold (elite or chest offers)
+
+Value = extra Heart wins per 100 runs offered this relic, split by what the run already held. "Expected" is what it would be if holding that thing made no difference (the value without it, scaled by how often each group loses anyway). Only clear cases: 4 standard errors, same direction in both halves of the games, 20k+ offers, and taken at least 10% of the time with or without it. Treat them as strong leads, not proof.
+
+**Better with**
+
+| Already held |  | Value with it | Expected | Difference | Value without it | Taken with / without | n with it |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | card | +1.24 | +0.94 | +0.30 | +1.58 | 100% / 100% | 84k |
+
+**Worse with**
+
+No card or relic passes the bar.
+
+### Cards, once you have it
+
+The other direction: what being offered a card is worth to runs holding this relic, against runs without it (card rewards; same bar).
+
+| Card | Value with it | Expected | Difference | Value without it | n with it |
+|---|---:|---:|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.46 | +0.22 | +0.24 | +0.62 | 74k |
+| [Feel No Pain](../cards/feel-no-pain.md) | +0.48 | +0.29 | +0.19 | +0.83 | 78k |
+| [Battle Trance](../cards/battle-trance.md) | -0.01 | +0.28 | -0.29 | +0.83 | 70k |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.29 | -0.02 | -0.26 | -0.06 | 52k |
+| [Offering](../cards/offering.md) | +0.17 | +0.41 | -0.25 | +1.12 | 64k |
+| [Power Through](../cards/power-through.md) | -0.18 | +0.05 | -0.23 | +0.15 | 62k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -0.18 | +0.00 | -0.18 | +0.00 | 187k |
+
+Runs holding something can also differ in other ways (a bigger deck, another plan).
+
+## Against the bosses
+
+What one taken copy is worth in that fight: runs offered it (elite or chest) at any earlier point against runs that could have been and were not. Which boss a run meets is random. Positive is good. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+
+| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
+|---|---:|---:|---:|---:|
+| Act 2: Bronze Automaton | +3.9 | +0.38 | 100% | 68k |
+| Act 2: The Champ | +4.7 | +0.41 | 100% | 69k |
+| Act 2: The Collector | +3.6 | +0.44 | 100% | 68k |
+| Act 3: Awakened One | +2.0 | +0.16 | 100% | 135k |
+| Act 3: Time Eater | +2.0 | +0.19 | 100% | 136k |
+| Act 3: Donu and Deca | +0.9 | +0.09 | 100% | 135k |
+| Act 4: Shield and Spear | +0.9 | +0.03 | 100% | 203k |
+| Act 4: The Heart | +3.3 | +0.56 | 100% | 203k |
+
+This assumes that seeing the relic without taking it changes nothing. It only counts runs that reached the fight. Relics that heal or raise max HP make HP lost harder to read; look at deaths too.
+
+## Events
+
+| Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
+|---|---:|---:|---:|---:|---:|
+| Cursed Tome | 206k | 31.4 | – | – | 658k |
+
+Plain counts over all 5M games (Neow is the starting bonus), not a comparison.
+
+206k of 5M runs had it at some point.
