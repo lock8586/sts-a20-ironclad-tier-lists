@@ -10,9 +10,213 @@
 
 ## The short answer
 
-- **Clicks:** **Riches?** 63% (440k), **How do I leave?** 23% (162k), **A Pick Me Up?** 13% (93k), Success? 3,908 times.
+- **One visit:** it buys 3.3 things on average, then leaves (middle half 2-4). Per visit that is gold 2.7 times, a potion 0.6 and a card 0.02; a card in 2% of visits.
+- **Order:** it opens with gold 78%, a potion 16% and leaves straight away 4%. A potion slot matters: it asks for a potion on 28% of screens with a free slot and 4% with none.
+- **Most common visits:** Gold ×3, Leave (16%); Gold ×4, Leave (12%); Gold ×2, Leave (12%).
 - **Success? brings in:** Deep Breath 6%, Impatience 6%, Discovery 6%.
-- **Does it make sense?** Yes. It buys gold while it has HP and leaves when it runs low.
+- **Does it make sense?** Yes. It mostly buys gold, about three things in all, and leaves more often as its HP drops. It rarely asks for a potion with no slot to put it in, and almost never wants the card.
+
+## A whole visit
+
+Here one button can be pressed again and again, so these follow each of 162k visits from arrival to the end. They are the AI's choices, not a test of which is best.
+
+Each thing costs 6 HP the first time and 1 more each time you buy that same thing again. Leaving costs 6 HP. Gold is 90 a time, the card is a random uncommon colorless one and the potion is random.
+
+### How many things it buys before leaving
+
+![How many things it buys before leaving](charts/knowing-skull-things-bought.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Things bought | Visits | Share |
+|---|---:|---:|
+| 0 | 7,144 | 4% |
+| 1 | 13k | 8% |
+| 2 | 27k | 17% |
+| 3 | 41k | 25% |
+| 4 | 40k | 25% |
+| 5 | 22k | 14% |
+| 6 | 8,511 | 5% |
+| 7 | 2,428 | 1% |
+| 8 or more | 869 | 1% |
+
+</details>
+
+### How many times it presses each button in a visit
+
+![How many times it presses each button in a visit](charts/knowing-skull-times.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Never | Once | Twice | 3-4 times | 5 or more | n visits |
+|---|---:|---:|---:|---:|---:|---:|
+| Gold | 8% | 11% | 23% | 49% | 9% | 162k |
+| Potion | 56% | 32% | 10% | 2% | <1% | 162k |
+| Card | 98% | 1% | <1% | <1% | <1% | 162k |
+
+</details>
+
+### What it presses first, second, third
+
+Of the visits that got that far:
+
+![What it presses first, second, third](charts/knowing-skull-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Gold | Potion | Card | Leave | n screens |
+|---|---:|---:|---:|---:|---:|
+| Press 1 | 78% | 16% | 1% | 4% | 162k |
+| Press 2 | 81% | 11% | 1% | 8% | 155k |
+| Press 3 | 69% | 12% | 0% | 19% | 142k |
+| Press 4 | 49% | 15% | 0% | 36% | 115k |
+| Press 5 | 31% | 15% | 0% | 54% | 74k |
+| Press 6 | 22% | 12% | 0% | 66% | 34k |
+| Press 7 | 17% | 10% | 0% | 72% | 12k |
+| Press 8 or later | 17% | 9% | 1% | 73% | 4,489 |
+
+</details>
+
+### Most common visits
+
+![Most common visits](charts/knowing-skull-in-order.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| In order | Visits | Share |
+|---|---:|---:|
+| Gold ×3, Leave | 26k | 16% |
+| Gold ×4, Leave | 19k | 12% |
+| Gold ×2, Leave | 19k | 12% |
+| Gold, Leave | 9,087 | 6% |
+| Gold ×3, Potion, Leave | 7,292 | 4% |
+| Gold ×5, Leave | 7,273 | 4% |
+| Leave | 7,144 | 4% |
+| Gold ×2, Potion, Leave | 5,400 | 3% |
+| Potion, Gold ×2, Leave | 4,765 | 3% |
+| Gold ×4, Potion, Leave | 4,179 | 3% |
+
+</details>
+
+The ten above are 68% of all visits.
+
+### When it buys, and what
+
+Each time it had the choice, by the state at that moment. HP is the HP it had just before pressing. Free potion slots are counted from the last fight, reward or shop before the event.
+
+![When it buys, and what](charts/knowing-skull-switch-when-it-buys-and-what.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Gold | Potion | Card | Leave | n screens |
+|---|---:|---:|---:|---:|---:|
+| HP: under 13 | 15% | 5% | 1% | 80% | 2,076 |
+| HP: 13-20 | 21% | 10% | 0% | 68% | 6,271 |
+| HP: 21-30 | 27% | 11% | 0% | 62% | 23k |
+| HP: 31-45 | 35% | 13% | 0% | 52% | 119k |
+| HP: 46-60 | 59% | 14% | 0% | 27% | 223k |
+| HP: 61+ | 79% | 14% | 1% | 6% | 326k |
+| Gold: under 100 | 72% | 19% | 2% | 7% | 70k |
+| Gold: 100-199 | 79% | 11% | 1% | 9% | 120k |
+| Gold: 200-299 | 73% | 11% | 0% | 16% | 151k |
+| Gold: 300-499 | 58% | 13% | 0% | 28% | 254k |
+| Gold: 500+ | 36% | 16% | 0% | 48% | 104k |
+| Max HP: under 70 | 63% | 11% | 0% | 26% | 59k |
+| Max HP: 70-84 | 63% | 13% | 0% | 24% | 452k |
+| Max HP: 85-99 | 62% | 15% | 1% | 22% | 140k |
+| Max HP: 100+ | 61% | 19% | 1% | 19% | 48k |
+| Free potion slots: 0 | 65% | 4% | 1% | 31% | 417k |
+| Free potion slots: 1 | 60% | 26% | 0% | 14% | 203k |
+| Free potion slots: 2 or more | 58% | 34% | 1% | 8% | 78k |
+| Press: number 1 | 78% | 16% | 1% | 4% | 162k |
+| Press: number 2 | 81% | 11% | 1% | 8% | 155k |
+| Press: number 3 | 69% | 12% | 0% | 19% | 142k |
+| Press: number 4 | 49% | 15% | 0% | 36% | 115k |
+| Press: number 5 | 31% | 15% | 0% | 54% | 74k |
+| Press: number 6 | 22% | 12% | 0% | 66% | 34k |
+| Press: number 7 | 17% | 10% | 0% | 72% | 12k |
+| Press: number 8 or later | 17% | 9% | 1% | 73% | 4,489 |
+
+</details>
+
+### How far it goes, by how it arrived
+
+Average things bought in a visit, by the state on arrival.
+
+![How far it goes, by how it arrived](charts/knowing-skull-arrived.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Arrived with | Average things bought | Gold | Potion | Card | n visits |
+|---|---:|---:|---:|---:|---:|
+| HP: under 35% | 1.07 | 0.72 | 0.34 | 0.01 | 1,825 |
+| HP: 35-59% | 1.85 | 1.39 | 0.45 | 0.01 | 12k |
+| HP: 60-84% | 2.72 | 2.15 | 0.55 | 0.02 | 48k |
+| HP: 85%+ | 3.81 | 3.17 | 0.61 | 0.03 | 100k |
+| Gold: under 75 | 3.24 | 2.66 | 0.54 | 0.04 | 38k |
+| Gold: 75-199 | 3.45 | 2.85 | 0.58 | 0.02 | 63k |
+| Gold: 200+ | 3.21 | 2.60 | 0.59 | 0.02 | 61k |
+| Max HP: under 70 | 2.83 | 2.40 | 0.41 | 0.02 | 15k |
+| Max HP: 70-84 | 3.23 | 2.68 | 0.53 | 0.02 | 107k |
+| Max HP: 85-99 | 3.57 | 2.85 | 0.69 | 0.03 | 31k |
+| Max HP: 100+ | 4.25 | 3.21 | 0.99 | 0.05 | 9,082 |
+| Floor: first half of the act | 3.07 | 2.53 | 0.52 | 0.02 | 112k |
+| Floor: second half of the act | 3.86 | 3.12 | 0.70 | 0.03 | 51k |
+| Free potion slots: 0 | 3.02 | 2.88 | 0.11 | 0.03 | 76k |
+| Free potion slots: 1 | 3.43 | 2.63 | 0.78 | 0.02 | 58k |
+| Free potion slots: 2 or more | 3.87 | 2.43 | 1.42 | 0.03 | 28k |
+| Holding: Tungsten Rod | 3.72 | 3.07 | 0.62 | 0.02 | 4,262 |
+| Holding: Ectoplasm | 1.11 | 0.96 | 0.14 | 0.01 | 2,273 |
+| Holding: Sozu | 2.59 | 2.56 | 0.00 | 0.03 | 5,858 |
+
+</details>
+
+### HP it pays
+
+29.2 HP a visit on average, the price of leaving included.
+
+![HP it pays](charts/knowing-skull-hp-paid-in-the-visit.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP paid in the visit | Visits | Share |
+|---|---:|---:|
+| 1-9 HP | 7,144 | 4% |
+| 10-19 HP | 40k | 25% |
+| 20-29 HP | 42k | 26% |
+| 30-39 HP | 40k | 25% |
+| 40-49 HP | 26k | 16% |
+| 50+ HP | 7,839 | 5% |
+
+</details>
+
+### HP it has left when it leaves
+
+After the last thing it paid for.
+
+![HP it has left when it leaves](charts/knowing-skull-hp-left.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP left | Visits | Share |
+|---|---:|---:|
+| 10 or less | 3,352 | 2% |
+| 11-20 | 9,280 | 6% |
+| 21-30 | 26k | 16% |
+| 31-40 | 48k | 29% |
+| 41-50 | 46k | 28% |
+| 51-60 | 21k | 13% |
+| 61 or more | 9,714 | 6% |
+
+</details>
 
 ## What each button does
 
@@ -22,6 +226,8 @@ A skull that sells answers for HP.
 - **Riches?:** Gain 90 gold for HP.
 - **Success?:** Get a colorless card for HP.
 - **How do I leave?:** Leave, for a little HP.
+
+The table and the comparison further down count one press at a time, not a whole visit.
 
 On average a visit changes HP by -28.6, max HP by +0.1 and gold by +243 (up to the event's last button), and the deck by +0.02 cards (from arrival to the next floor). 162k visits.
 
@@ -36,44 +242,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | How do I leave? | -5.9 | 0.0 | 0 | +0.02 | 0.00 | – | 162k |
 | A Pick Me Up? | -6.3 | 0.0 | 0 | +0.02 | 0.00 | – | 93k |
 | Success? | -6.5 | 0.0 | +1 | +1.50 | 0.00 | – | 3,908 |
-
-</details>
-
-## What the AI clicks
-
-### A Pick Me Up? / How do I leave? / Riches? / Success?
-
-![A Pick Me Up? / How do I leave? / Riches? / Success?](charts/knowing-skull-clicks.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button | Times clicked | Share |
-|---|---:|---:|
-| Riches? | 440k | 62.9% |
-| How do I leave? | 162k | 23.2% |
-| A Pick Me Up? | 93k | 13.4% |
-| Success? | 3,908 | 0.6% |
-
-</details>
-
-**When does it switch?** The share of clicks by the state it arrived in:
-
-![A Pick Me Up? / How do I leave? / Riches? / Success?](charts/knowing-skull-switch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Riches? | How do I leave? | A Pick Me Up? | n screens |
-|---|---:|---:|---:|---:|
-| Act 2 | 63% | 23% | 13% | 699k |
-| HP under 35% | 24% | 65% | 11% | 20k |
-| HP 35-59% | 34% | 52% | 14% | 143k |
-| HP 60-84% | 65% | 20% | 14% | 346k |
-| HP 85%+ | 84% | 2% | 13% | 189k |
-| Gold under 75 | 70% | 7% | 20% | 51k |
-| Gold 75-199 | 79% | 8% | 12% | 138k |
-| Gold 200+ | 58% | 29% | 13% | 509k |
 
 </details>
 

@@ -10,9 +10,185 @@
 
 ## The short answer
 
-- **Clicks:** **Deeper** 97% (842k), **Leave** 3% (27k).
-- **Clicks:** **Reach Inside** 90% (543k), **Leave** 10% (62k).
-- **Does it make sense?** Yes. It reaches in when it has HP to spend and stops when it does not.
+- **One visit:** it reaches in 2.3 times on average (middle half 1-3) and pays 14 HP.
+- **It usually stays until the relic comes out:** it gets the relic in 85% of visits, walks past without reaching in 10% and gives up after at least one miss in 5%.
+- **Most common visits:** Reach ×2, relic (24%); Reach, relic (23%); Reach ×3, relic (19%).
+- **Does it make sense?** Yes, as far as these numbers go. The odds improve with every miss, so once it starts it nearly always keeps going. It gives up mostly before the first reach when HP is low, or deep into a run of misses when the HP price has piled up.
+
+## A whole visit
+
+Here one button can be pressed again and again, so these follow each of 605k visits from arrival to the end. They are the AI's choices, not a test of which is best.
+
+The first reach costs 5 HP and works 26% of the time. Every miss makes the next one cost 1 HP more and work 10 points more often: 36%, 46%, 56%, 66%, 76%, 86%, 96%, then always.
+
+### How the visit ends
+
+![How the visit ends](charts/scrap-ooze-how-it-ended.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| How it ended | Visits | Share |
+|---|---:|---:|
+| Relic on reach 1 | 141k | 23% |
+| Relic on reach 2 | 143k | 24% |
+| Relic on reach 3 | 115k | 19% |
+| Relic on reach 4 | 72k | 12% |
+| Relic on reach 5 | 33k | 5% |
+| Relic on reach 6 | 10k | 2% |
+| Relic on reach 7 or later | 1,953 | <1% |
+| Left without reaching | 62k | 10% |
+| Left after 1 miss | 4,240 | 1% |
+| Left after 2 misses | 5,498 | 1% |
+| Left after 3 misses | 7,175 | 1% |
+| Left after 4 or more misses | 11k | 2% |
+| Died reaching in | 406 | <1% |
+
+</details>
+
+### Most common visits
+
+![Most common visits](charts/scrap-ooze-in-order.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| In order | Visits | Share |
+|---|---:|---:|
+| Reach ×2, relic | 143k | 24% |
+| Reach, relic | 141k | 23% |
+| Reach ×3, relic | 115k | 19% |
+| Reach ×4, relic | 72k | 12% |
+| Leave | 62k | 10% |
+| Reach ×5, relic | 33k | 5% |
+| Reach ×6, relic | 10k | 2% |
+| Reach ×3, Leave | 7,175 | 1% |
+| Reach ×4, Leave | 5,818 | 1% |
+| Reach ×2, Leave | 5,498 | 1% |
+
+</details>
+
+The ten above are 98% of all visits.
+
+### When it keeps reaching
+
+Each time it had the choice, by the state at that moment. HP is the HP it had just before pressing.
+
+![When it keeps reaching](charts/scrap-ooze-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Reach | Leave | n screens |
+|---|---:|---:|---:|
+| HP: under 13 | 41% | 59% | 4,697 |
+| HP: 13-20 | 57% | 43% | 15k |
+| HP: 21-30 | 77% | 23% | 52k |
+| HP: 31-45 | 89% | 11% | 228k |
+| HP: 46-60 | 95% | 5% | 508k |
+| HP: 61+ | 98% | 2% | 667k |
+| Max HP: under 70 | 94% | 6% | 218k |
+| Max HP: 70-84 | 94% | 6% | 1.2M |
+| Max HP: 85-99 | 94% | 6% | 52k |
+| Max HP: 100+ | 94% | 6% | 1,174 |
+| Reach: number 1 | 90% | 10% | 605k |
+| Reach: number 2 | 99% | 1% | 402k |
+| Reach: number 3 | 98% | 2% | 255k |
+| Reach: number 4 | 95% | 5% | 135k |
+| Reach: number 5 | 90% | 10% | 56k |
+| Reach: number 6 | 80% | 20% | 17k |
+| Reach: number 7 or later | 64% | 36% | 3,635 |
+
+</details>
+
+### When it gives up
+
+The share that leaves instead of going on, by HP now and which reach is next.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP now | Reach 1 | Reach 2 | Reach 3 | Reach 4 | Reach 5 | Reach 6+ |
+|---|---:|---:|---:|---:|---:|---:|
+| HP under 13 | 86% | – | 24% | 49% | 59% | 74% |
+| HP 13-20 | 77% | 13% | 15% | 31% | 43% | 55% |
+| HP 21-30 | 56% | 7% | 8% | 15% | 20% | 23% |
+| HP 31-45 | 31% | 3% | 4% | 6% | 6% | 9% |
+| HP 46-60 | 14% | 1% | 1% | 3% | 4% | – |
+| HP 61+ | 4% | <1% | 1% | 2% | – | – |
+
+</details>
+
+### How far it goes, by how it arrived
+
+Average reaches in a visit, by the state on arrival.
+
+![How far it goes, by how it arrived](charts/scrap-ooze-arrived.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Arrived with | Average reaches | Got the relic | HP paid | n visits |
+|---|---:|---:|---:|---:|
+| HP: under 35% | 0.66 | 22% | 3.8 | 8,826 |
+| HP: 35-59% | 1.57 | 56% | 9.3 | 57k |
+| HP: 60-84% | 2.21 | 82% | 13.5 | 201k |
+| HP: 85%+ | 2.50 | 94% | 15.4 | 338k |
+| Gold: under 75 | 2.26 | 84% | 13.9 | 160k |
+| Gold: 75-199 | 2.32 | 86% | 14.2 | 336k |
+| Gold: 200+ | 2.25 | 83% | 13.8 | 110k |
+| Max HP: under 70 | 2.29 | 85% | 14.0 | 89k |
+| Max HP: 70-84 | 2.29 | 85% | 14.0 | 494k |
+| Max HP: 85-99 | 2.31 | 86% | 14.1 | 21k |
+| Floor: first half of the act | 2.34 | 88% | 14.4 | 423k |
+| Floor: second half of the act | 2.17 | 80% | 13.1 | 182k |
+| Free potion slots: 0 | 2.37 | 88% | 14.5 | 151k |
+| Free potion slots: 1 | 2.29 | 85% | 14.0 | 279k |
+| Free potion slots: 2 or more | 2.22 | 83% | 13.6 | 175k |
+
+</details>
+
+### HP it pays
+
+14.0 HP a visit on average (15.4 in visits that got the relic).
+
+![HP it pays](charts/scrap-ooze-hp-paid-in-the-visit.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP paid in the visit | Visits | Share |
+|---|---:|---:|
+| nothing | 62k | 10% |
+| 1-9 HP | 146k | 24% |
+| 10-19 HP | 269k | 45% |
+| 20-29 HP | 77k | 13% |
+| 30-39 HP | 37k | 6% |
+| 40-49 HP | 11k | 2% |
+| 50+ HP | 2,213 | <1% |
+
+</details>
+
+### HP it has left when it leaves
+
+Only visits that walked out without the relic.
+
+![HP it has left when it leaves](charts/scrap-ooze-hp-left.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP left | Visits | Share |
+|---|---:|---:|
+| 10 or less | 1,762 | 2% |
+| 11-20 | 7,324 | 8% |
+| 21-30 | 12k | 13% |
+| 31-40 | 16k | 17% |
+| 41-50 | 20k | 22% |
+| 51-60 | 17k | 19% |
+| 61 or more | 16k | 18% |
+
+</details>
 
 ## What each button does
 
@@ -21,6 +197,8 @@ A slime with a relic inside.
 - **Reach Inside:** Take damage for a small chance of a relic.
 - **Deeper:** Try again: more damage, better chance.
 - **Leave:** Stop.
+
+The table and the comparison further down count one press at a time, not a whole visit.
 
 On average a visit changes HP by -13.6, max HP by +0.3 and gold by +2 (up to the event's last button), and the deck by 0.00 cards (from arrival to the next floor). 605k visits.
 
@@ -34,76 +212,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Deeper | -6.7 | +0.1 | +1 | 0.00 | 0.94 | – | 842k |
 | Reach Inside | -4.9 | +0.1 | 0 | 0.00 | 0.95 | – | 543k |
 | Leave | 0.0 | 0.0 | 0 | 0.00 | 0.00 | – | 89k |
-
-</details>
-
-## What the AI clicks
-
-### Deeper / Leave
-
-![Deeper / Leave](charts/scrap-ooze-clicks.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 1 | Times clicked | Share |
-|---|---:|---:|
-| Deeper | 842k | 96.8% |
-| Leave | 27k | 3.2% |
-
-</details>
-
-**When does it switch?** The share of clicks by the state it arrived in:
-
-![Deeper / Leave](charts/scrap-ooze-switch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Deeper | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 97% | 3% | 869k |
-| HP under 35% | 73% | 27% | 35k |
-| HP 35-59% | 95% | 5% | 178k |
-| HP 60-84% | 98% | 2% | 453k |
-| HP 85%+ | 99% | 1% | 202k |
-| Gold under 75 | 97% | 3% | 226k |
-| Gold 75-199 | 97% | 3% | 488k |
-| Gold 200+ | 96% | 4% | 155k |
-
-</details>
-
-### Leave / Reach Inside
-
-![Leave / Reach Inside](charts/scrap-ooze-clicks-leave-reach-inside.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 2 | Times clicked | Share |
-|---|---:|---:|
-| Reach Inside | 543k | 89.8% |
-| Leave | 62k | 10.2% |
-
-</details>
-
-**When does it switch?** The share of clicks by the state it arrived in:
-
-![Leave / Reach Inside](charts/scrap-ooze-switch-leave-reach-inside.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Reach Inside | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 90% | 10% | 605k |
-| HP under 35% | 32% | 68% | 8,826 |
-| HP 35-59% | 67% | 33% | 57k |
-| HP 60-84% | 87% | 13% | 201k |
-| HP 85%+ | 97% | 3% | 338k |
-| Gold under 75 | 89% | 11% | 160k |
-| Gold 75-199 | 91% | 9% | 336k |
-| Gold 200+ | 89% | 11% | 110k |
 
 </details>
 

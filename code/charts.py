@@ -191,8 +191,8 @@ def versus(name: str, rows: list[tuple], columns: tuple = ("With it", "Without")
 
 def stacked(names: list[str], rows: list[tuple]) -> str:
     """One bar per state, cut by the share each button got. rows: (state, [percent per name], n)."""
-    left, right = 190, W - 80
-    shade = (1, .6, .35, .18)
+    left, right = max([190] + [int(16 + 7.6 * len(r[0])) for r in rows]), W - 80
+    shade = (1, .6, .35, .18) if len(names) <= 4 else (1, .75, .52, .32, .18)
     body, y = [], 14
     x = left
     for name, a in zip(names, shade):  # the key
@@ -395,9 +395,21 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             data.append((plain(r[0]), v, True, plain(r[1]), f"{plain(r[0])}: {plain(r[1])} times, {plain(r[2])} {head[2].lower()}",
                          target(r[0]), False))
         return [("picks", bars(head[0], data, "Times", what=head[2]))] if data else []
-    if head[0] == "State" and head[-1] == "n screens":
-        return [("switch", stacked(head[1:-1], [(plain(r[0]), [int(plain(x).strip("%")) for x in r[1:-1]], plain(r[-1]))
-                                                for r in rows]))]
+    if (head[0] == "State" and head[-1] == "n screens") or (head[0] == "Button" and head[-1] == "n visits"):
+        return [("switch" if head[0] == "State" else "times",
+                 stacked(head[1:-1], [(plain(r[0]), [int(plain(x).strip("<%")) for x in r[1:-1]], plain(r[-1])) for r in rows]))]
+    if head[1:] == ["Visits", "Share"] or head[0] == "Arrived with":  # (whole visits: STS-77)
+        arrived = head[0] == "Arrived with"
+        data = []
+        for r in rows:
+            shown = plain(r[1 if arrived else 2])
+            v = Num(float(shown.strip("<%")))
+            v.text = v.full = shown
+            n = plain(r[-1 if arrived else 1])
+            data.append((plain(r[0]), v, True, n, f"{plain(r[0])}: {head[1].lower() if arrived else 'share'} {shown}, {n} visits",
+                         "", False))
+        what = head[1] if arrived else "Share of visits"
+        return [("arrived" if arrived else slugify(head[0]), bars(head[0], data, "n" if arrived else "Visits", what=what))]
     if head[1:2] == ["Picked"]:
         data = []
         for r in rows:

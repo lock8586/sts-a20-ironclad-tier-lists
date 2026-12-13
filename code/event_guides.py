@@ -20,6 +20,7 @@ from pathlib import Path
 
 import numpy as np
 
+import event_repeat
 import tierdraw
 from event_text import EVENTS as TEXT
 from event_text import LABELS, READS, TITLES
@@ -49,7 +50,7 @@ def add(into: dict, part: dict) -> None:
 
 
 class Data:
-    def __init__(self, work: str, cards: str, relics: str, picks: str):
+    def __init__(self, work: str, cards: str, relics: str, picks: str, repeat: str):
         files = sorted(Path(work).glob("e*.pkl"))
         if not files:
             raise SystemExit(f"no event_extract.py output in {work}")
@@ -68,6 +69,7 @@ class Data:
                     held[k] = cell
         self.events, self.cards, self.relics = W["events"], W["cards"], W["relics"]
         self.files = len(files)
+        self.repeat = event_repeat.load(repeat)  # event -> its whole visits (buttons pressed again and again)
 
         # got / elig: event -> stratum -> [got n, got wins, possible n, possible wins, sums of state x2]
         self.strata = defaultdict(dict)
@@ -384,8 +386,8 @@ def picks_section(D: Data, e: str) -> list[str]:
 
 def answer(D: Data, e: str) -> list[str]:
     """The short answer: the clicks, the cards, and a read of whether it makes sense."""
-    out = []
-    for screen in screens(D, e):
+    out = event_repeat.answer(e, D.repeat[e]) if e in D.repeat else []
+    for screen in [] if e in D.repeat else screens(D, e):
         tot = pressed(D, e, screen)
         n = sum(v[0] for v in tot.values())
         bits = [f"**{b}** {100 * tot[b][0] / n:.0f}% ({num(tot[b][0])})" if tot[b][0] >= .01 * n else
@@ -410,6 +412,8 @@ def options_section(D: Data, e: str) -> tuple[list[str], list[str]]:
     out += [about, ""]
     if texts:
         out += [f"- **{b}:** {t}" for b, t in texts.items()] + [""]
+    if e in D.repeat:
+        out += ["The table and the comparison further down count one press at a time, not a whole visit.", ""]
     sums = every(D, e)
     net = sum(got for got, _ in D.strata[e].values())
     if net[0]:
@@ -685,7 +689,9 @@ def summary(D: Data, e: str) -> list[str]:
 def page(D: Data, e: str, images: Path) -> str:
     lines = [f"# {title(e)}", "", HEAD, ""]
     what, matter = options_section(D, e)
-    lines += summary(D, e) + what + clicks_section(D, e) + picks_section(D, e) + matter
+    visit = event_repeat.section(e, D.repeat[e]) if e in D.repeat else []
+    clicks = [] if e in D.repeat else clicks_section(D, e)
+    lines += summary(D, e) + visit + what + clicks + picks_section(D, e) + matter
     lines += sub_section(D, e, images) + rating_section(D, e)
     lines += by_boss_section(D, e) + synergy_section(D, e)
     lines += boss_section(D, e) + links_section(D, e)
@@ -774,6 +780,8 @@ def chat_data(D: Data) -> dict:
             clicks = [[b, round(100 * tot[b][0] / n, 1)] for b in sorted(tot, key=lambda b: -tot[b][0])]
         out[e] = dict(title=title(e), slug=slug(title(e)), tier=D.tiers[e], rank=D.order.index(e) + 1, of=len(D.order),
                       value=round(D.value[e][0], 2), clicks=clicks)
+        if e in D.repeat:
+            out[e]["visit"] = event_repeat.chat(e, D.repeat[e])
     return out
 
 
@@ -785,9 +793,10 @@ def main() -> None:
     ap.add_argument("--out", default="events")
     ap.add_argument("--images", default="images")
     ap.add_argument("--picks", default="picks.pkl", help="event_picks.py's output")
+    ap.add_argument("--repeat", default="repeat.pkl", help="event_repeat_extract.py's output")
     ap.add_argument("--chat", help="also write the stream bot's !event data to this file")
     a = ap.parse_args()
-    D = Data(a.work, a.cards, a.relics, a.picks)
+    D = Data(a.work, a.cards, a.relics, a.picks, a.repeat)
     out, pics = Path(a.out), Path(a.images)
     out.mkdir(parents=True, exist_ok=True)
     pics.mkdir(parents=True, exist_ok=True)

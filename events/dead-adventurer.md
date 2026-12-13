@@ -10,9 +10,171 @@
 
 ## The short answer
 
-- **Clicks:** **Search** 84% (216k), **Leave** 16% (41k).
-- **Clicks:** **Continue** 97% (188k), **Leave** 3% (6,257).
-- **Does it make sense?** Yes. It searches when healthy and leaves when hurt. Once it has started it nearly always keeps going.
+- **One visit:** it searches 1.6 times on average and ends up in the elite fight in 79% of visits.
+- **It usually keeps searching:** it leaves without searching in 16% of visits and stops after a search in 2%. It comes out with the relic in 81%.
+- **Most common visits:** Search ×2, elite fight (32%); Search, elite fight (29%); Search ×3, elite fight (17%).
+- **Does it make sense?** Yes. Whether to start is decided mostly by HP: it walks past when hurt and searches when healthy. Once it has started it nearly always keeps going.
+
+## A whole visit
+
+Here one button can be pressed again and again, so these follow each of 257k visits from arrival to the end. They are the AI's choices, not a test of which is best.
+
+Three searches at most. Behind them are 30 gold, a relic and nothing, in random order. Each search can instead wake an elite: 35% on the first, 60% on the second, 85% on the third. Win the fight and you still get what was left to find.
+
+### How the visit ends
+
+![How the visit ends](charts/dead-adventurer-how-it-ended.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| How it ended | Visits | Share |
+|---|---:|---:|
+| Elite on search 1 | 76k | 29% |
+| Elite on search 2 | 82k | 32% |
+| Elite on search 3 | 44k | 17% |
+| Left without searching | 41k | 16% |
+| Left after 1 search | 4,466 | 2% |
+| Left after 2 searches | 1,791 | 1% |
+| All three searches, no elite | 7,956 | 3% |
+
+</details>
+
+### Most common visits
+
+![Most common visits](charts/dead-adventurer-in-order.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| In order | Visits | Share |
+|---|---:|---:|
+| Search ×2, elite fight | 82k | 32% |
+| Search, elite fight | 76k | 29% |
+| Search ×3, elite fight | 44k | 17% |
+| Leave | 41k | 16% |
+| Search ×3 | 7,956 | 3% |
+| Search, Leave | 4,466 | 2% |
+| Search ×2, Leave | 1,791 | 1% |
+
+</details>
+
+The ten above are 100% of all visits.
+
+### When it keeps searching
+
+Each time it had the choice, by the state at that moment. HP is the HP it had just before pressing.
+
+![When it keeps searching](charts/dead-adventurer-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Search | Leave | n screens |
+|---|---:|---:|---:|
+| HP: under 13 | 28% | 72% | 1,161 |
+| HP: 13-20 | 48% | 52% | 4,258 |
+| HP: 21-30 | 68% | 32% | 16k |
+| HP: 31-45 | 84% | 16% | 77k |
+| HP: 46-60 | 90% | 10% | 153k |
+| HP: 61+ | 94% | 6% | 200k |
+| Gold: under 100 | 87% | 13% | 141k |
+| Gold: 100-199 | 91% | 9% | 204k |
+| Gold: 200-299 | 91% | 9% | 84k |
+| Gold: 300+ | 89% | 11% | 22k |
+| Max HP: under 70 | 89% | 11% | 59k |
+| Max HP: 70-84 | 89% | 11% | 360k |
+| Max HP: 85-99 | 92% | 8% | 32k |
+| Max HP: 100+ | 94% | 6% | 953 |
+| Search: number 1 | 84% | 16% | 257k |
+| Search: number 2 | 97% | 3% | 140k |
+| Search: number 3 | 97% | 3% | 54k |
+
+</details>
+
+### When it gives up
+
+The share that leaves instead of going on, by HP now and which search is next.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP now | Search 1 | Search 2 | Search 3 |
+|---|---:|---:|---:|
+| HP under 13 | 83% | – | – |
+| HP 13-20 | 65% | 6% | – |
+| HP 21-30 | 46% | 4% | 3% |
+| HP 31-45 | 25% | 4% | 4% |
+| HP 46-60 | 14% | 4% | 4% |
+| HP 61+ | 9% | 3% | 3% |
+
+</details>
+
+### How far it goes, by how it arrived
+
+Average searches in a visit, by the state on arrival.
+
+![How far it goes, by how it arrived](charts/dead-adventurer-arrived.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Arrived with | Average searches | Fought | Got the relic | n visits |
+|---|---:|---:|---:|---:|
+| HP: under 35% | 0.74 | 37% | 37% | 9,469 |
+| HP: 35-59% | 1.38 | 69% | 70% | 49k |
+| HP: 60-84% | 1.61 | 81% | 83% | 111k |
+| HP: 85%+ | 1.72 | 86% | 89% | 87k |
+| Gold: under 75 | 1.51 | 75% | 78% | 57k |
+| Gold: 75-199 | 1.60 | 80% | 82% | 145k |
+| Gold: 200+ | 1.58 | 79% | 81% | 55k |
+| Max HP: under 70 | 1.56 | 78% | 80% | 34k |
+| Max HP: 70-84 | 1.57 | 78% | 81% | 205k |
+| Max HP: 85-99 | 1.63 | 82% | 84% | 18k |
+| Max HP: 100+ | 1.73 | 86% | 88% | 519 |
+| Floor: first half of the act | 1.30 | 65% | 67% | 59k |
+| Floor: second half of the act | 1.65 | 83% | 85% | 198k |
+| Free potion slots: 0 | 1.70 | 85% | 88% | 96k |
+| Free potion slots: 1 | 1.55 | 77% | 80% | 111k |
+| Free potion slots: 2 or more | 1.39 | 69% | 71% | 50k |
+
+</details>
+
+### The elite fight
+
+Which of the three it is was set when the event appeared.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Elite | Fights | HP lost | Died |
+|---|---:|---:|---:|
+| 3 Sentries | 79k | 12.5 | 0.3% |
+| Gremlin Nob | 73k | 14.0 | 0.5% |
+| Lagavulin | 50k | 22.6 | 1.1% |
+
+</details>
+
+### HP it has left when it leaves
+
+Only visits that walked away without a fight.
+
+![HP it has left when it leaves](charts/dead-adventurer-hp-left.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| HP left | Visits | Share |
+|---|---:|---:|
+| 10 or less | 467 | 1% |
+| 11-20 | 2,586 | 5% |
+| 21-30 | 5,108 | 11% |
+| 31-40 | 7,737 | 16% |
+| 41-50 | 9,801 | 21% |
+| 51-60 | 9,663 | 20% |
+| 61 or more | 12k | 25% |
+
+</details>
 
 ## What each button does
 
@@ -21,6 +183,8 @@ A corpse to loot, with something still nearby.
 - **Search:** Search for gold, a relic or nothing. Each search can start an elite fight, more likely every time.
 - **Continue:** Search again, at a higher risk.
 - **Leave:** Stop with what you have.
+
+The table and the comparison further down count one press at a time, not a whole visit.
 
 On average a visit changes HP by +0.2, max HP by +0.1 and gold by +8 (up to the event's last button), and the deck by +0.58 cards (from arrival to the next floor). 257k visits.
 
@@ -34,76 +198,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Search | +0.1 | +0.1 | +7 | +0.69 | 0.97 | 0.54% | 216k |
 | Continue | 0.0 | 0.0 | +3 | +0.69 | 0.99 | 0.44% | 188k |
 | Leave | 0.0 | 0.0 | 0 | 0.00 | 0.06 | – | 47k |
-
-</details>
-
-## What the AI clicks
-
-### Leave / Search
-
-![Leave / Search](charts/dead-adventurer-clicks.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 1 | Times clicked | Share |
-|---|---:|---:|
-| Search | 216k | 84.0% |
-| Leave | 41k | 16.0% |
-
-</details>
-
-**When does it switch?** The share of clicks by the state it arrived in:
-
-![Leave / Search](charts/dead-adventurer-switch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Search | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 84% | 16% | 257k |
-| HP under 35% | 40% | 60% | 9,469 |
-| HP 35-59% | 74% | 26% | 49k |
-| HP 60-84% | 86% | 14% | 111k |
-| HP 85%+ | 92% | 8% | 87k |
-| Gold under 75 | 81% | 19% | 57k |
-| Gold 75-199 | 85% | 15% | 145k |
-| Gold 200+ | 84% | 16% | 55k |
-
-</details>
-
-### Continue / Leave
-
-![Continue / Leave](charts/dead-adventurer-clicks-continue-leave.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 2 | Times clicked | Share |
-|---|---:|---:|
-| Continue | 188k | 96.8% |
-| Leave | 6,257 | 3.2% |
-
-</details>
-
-**When does it switch?** The share of clicks by the state it arrived in:
-
-![Continue / Leave](charts/dead-adventurer-switch-continue-leave.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Continue | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 97% | 3% | 194k |
-| HP under 35% | 95% | 5% | 3,342 |
-| HP 35-59% | 96% | 4% | 33k |
-| HP 60-84% | 96% | 4% | 86k |
-| HP 85%+ | 97% | 3% | 72k |
-| Gold under 75 | 96% | 4% | 31k |
-| Gold 75-199 | 97% | 3% | 112k |
-| Gold 200+ | 98% | 2% | 51k |
 
 </details>
 

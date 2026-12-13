@@ -163,6 +163,9 @@ buttons were on screen, so every event screen of all 5,000,000 games was read ag
 - **Which button.** This is the AI's choice. Buttons are compared only between screens where both could be pressed, matched
   on act, half of the act, HP, gold and deck size. The AI sees more than that, so these are leads, not proof. A button it
   almost never (or almost always) presses cannot be judged.
+- **Whole visits** (Knowing Skull, Scrap Ooze, Dead Adventurer): the same replayed screens, strung together visit by visit
+  in the order pressed. HP prices are the game's rules, not the HP change on screen. Potion slots are counted from the last
+  fight, reward or shop before the event. These are the AI's choices and are not compared for which wins more.
 - **Synergies:** the draw comparison again, among runs holding a card or relic and among runs not holding it. Only clear
   cases are listed: 4 standard errors, the same direction in both halves of the games, and enough visits.
 - **What you get:** where the game picks the card or relic (transforms, relic boxes, the wheel), each result is compared
