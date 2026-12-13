@@ -155,7 +155,8 @@ def number(x: float, se: float, digits: int = 2):
 
 
 def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: int = 2,
-         note: str = "Blue = better, red = worse, darker = bigger. Grey = may be no effect.", left: int = 170) -> str:
+         note: str = "Blue = better, red = worse, darker = bigger. Grey = may be no effect.", tail: str = "shown in",
+         left: int = 170) -> str:
     """One coloured box per card and column. lines: (card, [result or None per column]). Grey = may be no effect."""
     import charts
     from guidelib import plus
@@ -176,7 +177,7 @@ def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: i
             sure = abs(r["extra"]) >= 2 * r["se"]
             cls = "unsure" if not sure else "pos" if r["extra"] >= 0 else "neg"
             alpha = .28 if not sure else .22 + .4 * min(abs(r["extra"]) / big, 1)
-            tip = f"{card}, {columns[k]}: {plus(r['extra'], digits)} ±{2 * r['se']:.{digits}f}, shown in {r['offered']:,.0f}"
+            tip = f"{card}, {columns[k]}: {plus(r['extra'], digits)} ±{2 * r['se']:.{digits}f}, {tail} {r['offered']:,.0f}"
             body.append(f'<g class="mark"><title>{charts.esc(tip)}</title><rect class="{cls}" x="{x + 2:.1f}" y="{y + 2}" '
                         f'width="{cw - 4:.1f}" height="24" rx="4" opacity="{alpha:.2f}"/>'
                         + charts.text(x + cw / 2, y + 19, plus(r["extra"], digits), "num", "middle") + "</g>")
