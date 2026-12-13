@@ -149,7 +149,5 @@ python colorless_study.py build .. --rows work/colorless --sums work/neow_sums.p
 
 ## Differences from the images in this repo
 
-`make_tiers.py` gives the same numbers as the posted images (checked over 2,058 values; largest difference 0.0005). The
-posted card, shop card and potion images measured the margin of error by resampling; this code uses the formula in
-METHOD.md. So a few items close to zero sit at the end of C in one version and not the other (1 of 72 cards in the
-all-acts reward list, 9 of 107 in the all-acts shop list).
+None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in
+METHOD.md.
