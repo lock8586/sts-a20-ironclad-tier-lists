@@ -253,7 +253,9 @@ Needs the index (step 5).
 
 ```
 python long_act4_study.py rows --index index --out work/long_act4.npz
-python long_act4_study.py build .. --sums work/long_act4.npz
+python long_act4_study.py plays --data <dataset parts> --index index --out work/plays
+python long_act4_study.py rows --index index --plays work/plays --long 110 --out work/long_act4_cards.npz
+python long_act4_study.py build .. --sums work/long_act4.npz --cards work/long_act4_cards.npz
 ```
 
 ## Differences from the images in this repo

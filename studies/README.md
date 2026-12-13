@@ -9,4 +9,4 @@ One-off questions, answered from the same 5,000,000 games. These are an AI's res
 - **[Snecko Eye: the draw or the random costs?](snecko-eye.md)**: the relic's two halves tested separately in the game engine, on the same decks.
 - **[Which Ironclad card from Neow?](neow-ironclad.md)**: one tier list of all the Ironclad cards Neow can give on floor 1, from every source, with pick rates, bosses and what the drawback costs.
 - **[Is Ritual Dagger worth it?](ritual-dagger.md)**: when the AI takes the dagger from The Nest, how big it grows it, and what feeding it costs.
-- **[Which combos make the Act 4 fights long?](long-act4-fights.md)**: which card and relic pairs go with the most turns against Spire Shield and Spear and the Heart.
+- **[Which combos make the Act 4 fights long?](long-act4-fights.md)**: which card and relic pairs go with the longest Spire Shield and Spear and Heart fights, in cards played and turns.
