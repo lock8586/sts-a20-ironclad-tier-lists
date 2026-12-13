@@ -13,13 +13,17 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 - **Bought** = how often the AI buys it in a shop when it can pay.
 - **n** is the number of drops behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.
 
-## Tier list
-![Tier list](charts/README-tier-list.svg)
+## Potion tiers
+
+![Potion tiers](../images/potions.jpg)
+
+## Wins against how often it is bought
+![Wins against how often it is bought](charts/README-wins-against-how-often-it-is-bought.svg)
 
 
 ### Tier S
 
-![Tier list, Tier S](charts/README-tier-list-tier-s.svg)
+![Wins against how often it is bought, Tier S](charts/README-wins-against-how-often-it-is-bought-tier-s.svg)
 
 <sub>Open a guide: [Fairy in a Bottle](fairy-in-a-bottle.md)</sub>
 
@@ -34,7 +38,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier A
 
-![Tier list, Tier A](charts/README-tier-list-tier-a.svg)
+![Wins against how often it is bought, Tier A](charts/README-wins-against-how-often-it-is-bought-tier-a.svg)
 
 <sub>Open a guide: [Distilled Chaos](distilled-chaos.md), [Entropic Brew](entropic-brew.md), [Heart of Iron](heart-of-iron.md)</sub>
 
@@ -51,7 +55,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier B
 
-![Tier list, Tier B](charts/README-tier-list-tier-b.svg)
+![Wins against how often it is bought, Tier B](charts/README-wins-against-how-often-it-is-bought-tier-b.svg)
 
 <sub>Open a guide: [Attack Potion](attack-potion.md), [Liquid Memories](liquid-memories.md), [Power Potion](power-potion.md), [Fruit Juice](fruit-juice.md), [Snecko Oil](snecko-oil.md), [Skill Potion](skill-potion.md), [Blood Potion](blood-potion.md), [Swift Potion](swift-potion.md), [Fire Potion](fire-potion.md), [Duplication Potion](duplication-potion.md), [Regen Potion](regen-potion.md)</sub>
 
@@ -76,7 +80,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier C
 
-![Tier list, Tier C](charts/README-tier-list-tier-c.svg)
+![Wins against how often it is bought, Tier C](charts/README-wins-against-how-often-it-is-bought-tier-c.svg)
 
 <sub>Open a guide: [Gambler's Brew](gambler-s-brew.md), [Cultist Potion](cultist-potion.md), [Colorless Potion](colorless-potion.md), [Blessing of the Forge](blessing-of-the-forge.md), [Block Potion](block-potion.md), [Strength Potion](strength-potion.md), [Flex Potion](flex-potion.md), [Energy Potion](energy-potion.md), [Explosive Potion](explosive-potion.md), [Elixir](elixir.md), [Weak Potion](weak-potion.md)</sub>
 
@@ -101,7 +105,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier D
 
-![Tier list, Tier D](charts/README-tier-list-tier-d.svg)
+![Wins against how often it is bought, Tier D](charts/README-wins-against-how-often-it-is-bought-tier-d.svg)
 
 <sub>Open a guide: [Fear Potion](fear-potion.md), [Essence of Steel](essence-of-steel.md), [Liquid Bronze](liquid-bronze.md), [Dexterity Potion](dexterity-potion.md), [Speed Potion](speed-potion.md), [Ancient Potion](ancient-potion.md)</sub>
 
@@ -121,7 +125,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 
 ### Tier F
 
-![Tier list, Tier F](charts/README-tier-list-tier-f.svg)
+![Wins against how often it is bought, Tier F](charts/README-wins-against-how-often-it-is-bought-tier-f.svg)
 
 <sub>Open a guide: [Smoke Bomb](smoke-bomb.md)</sub>
 

@@ -406,7 +406,8 @@ def index_page(D: Data) -> str:
              "- **Bought** = how often the AI buys it in a shop when it can pay.",
              "- **n** is the number of drops behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range "
              "includes zero.", "",
-             "## Tier list", ""]
+             "## Potion tiers", "", "![Potion tiers](../images/potions.jpg)", "",  # (potion_picture.py draws it)
+             "## Wins against how often it is bought", ""]
     for t in TIER_ORDER:
         group = [p for p in D.order if D.tiers["all"][p] == t]
         if not group:
