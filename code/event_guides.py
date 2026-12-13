@@ -748,6 +748,18 @@ def image(D: Data, out: Path) -> None:
                   [r for r in rows if r[1]], ["Compared within the events possible at that point. Buttons are the AI's choice.",
                                               "Events too close to zero to tell apart sit at the end of C.", tierdraw.CREDIT],
                   chip_w=206)
+    # one list per act, as the card and relic tier lists have (an event in several acts is counted again within each)
+    for act in (1, 2, 3):
+        rows_ = {e: v for e in D.events if e in D.strata
+                 if (v := D.effect(e, lambda k, a=act: k[0] == a))[2] >= MIN_BOSS and not math.isinf(v[1])}
+        T = tiers([dict(item=e, extra=v[0], se=v[1]) for e, v in rows_.items()])
+        order = sorted(rows_, key=lambda e: -rows_[e][0])
+        chips = [(t, [(title(e), f"{plus(rows_[e][0])} ±{2 * rows_[e][1]:.2f}", False) for e in order if T[e] == t])
+                 for t in TIER_ORDER]
+        tierdraw.draw(str(out / f"events-act{act}.jpg"), f"Events: act {act}",
+                      f"Extra Heart kills per 100 runs that drew the event in act {act}, against drawing another one. A20 Ironclad.",
+                      [c for c in chips if c[1]], ["Events too close to zero to tell apart sit at the end of C.", tierdraw.CREDIT],
+                      chip_w=206)
 
 
 def chat_data(D: Data) -> dict:

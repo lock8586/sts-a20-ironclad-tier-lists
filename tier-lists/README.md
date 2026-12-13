@@ -1,6 +1,6 @@
 # Tier Lists: A20 Ironclad
 
-[Main page](../README.md) · Card, relic and potion tier lists, **through the Heart**, counted from 5,000,000 AI games.
+[Main page](../README.md) · Card, relic, potion and event tier lists, **through the Heart**, counted from 5,000,000 AI games.
 
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
@@ -18,6 +18,7 @@
 - [Card pairs](#card-pairs)
 - [Card + relic pairs](#card--relic-pairs)
 - [Relic + relic pairs](#relic--relic-pairs)
+- [Events](#events)
 - [Neow](#neow)
 - [How to read these lists](#read-this-before-arguing-with-a-placement)
 - [How the numbers are made](#how-the-numbers-are-made)
@@ -274,6 +275,30 @@ Read both lists with care:
   less reliable.
 - Holding the other half is not random, so runs with and without it can differ in other ways too.
 
+## Events
+
+How good it is to run into each ? room event. [One page per event](../events/README.md).
+
+![Events, all acts](../images/events.jpg)
+
+<details><summary>Events: Act 1</summary>
+
+![Events, act 1](../images/events-act1.jpg)
+
+</details>
+
+<details><summary>Events: Act 2</summary>
+
+![Events, act 2](../images/events-act2.jpg)
+
+</details>
+
+<details><summary>Events: Act 3</summary>
+
+![Events, act 3](../images/events-act3.jpg)
+
+</details>
+
 ## Neow
 
 The starting bonus. [One page per bonus](../neow/README.md).
@@ -305,4 +330,4 @@ experiment, and it needs no model, only counting.
 - **The effects are small**, because the AI already wins most runs. Items close to zero are within noise of each other,
   and per-act lists are noisier than all-acts lists.
 - **Shop relics bought less than 10% of the time get no tier.**
-- Each list only compares items within its own source. Event items are not covered; [Neow's options](#neow) have their own lists.
+- Each list only compares items within its own source. Cards and relics handed out by events are not in these lists (events have [their own list](#events)); [Neow's options](#neow) have their own lists.
