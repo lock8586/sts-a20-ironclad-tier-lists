@@ -216,6 +216,16 @@ python potion_guides.py --db work/offers.duckdb --work work/potions --cards ../c
 
 Set `OPENBLAS_NUM_THREADS=1`. About 5 minutes and under 1 GB per worker for all 500 parts.
 
+## Ad-hoc study: Ritual Dagger
+
+Needs steps 2 and 3, and the DuckDB file. `gids.csv` lists part, seed and gid of the games that gained a Ritual Dagger.
+
+```
+python -I dagger_extract.py gids.csv work/dagger
+python dagger_stats.py apotheosis.duckdb work/dagger work/dagger/stats.json
+python dagger_study.py build .. --stats work/dagger/stats.json
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in

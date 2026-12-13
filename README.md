@@ -32,7 +32,7 @@ it does against each boss.
 
 ## [Ad-hoc Studies](studies/README.md)
 
-One-off questions answered from the same games. First: which colorless card to take from Neow. Also: [which Ironclad card](studies/neow-ironclad.md) Neow can give is best. And [whether Snecko Eye is good for the draw or the random costs](studies/snecko-eye.md).
+One-off questions answered from the same games. First: which colorless card to take from Neow. Also: [which Ironclad card](studies/neow-ironclad.md) Neow can give is best. And [whether Snecko Eye is good for the draw or the random costs](studies/snecko-eye.md). Also: [whether Ritual Dagger is worth it](studies/ritual-dagger.md).
 
 ## [Event Guides](events/README.md)
 
