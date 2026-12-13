@@ -145,6 +145,12 @@ Split between the two halves: the draw +21.5 ±0.9, the random costs -28.2 ±1.1
 
 </details>
 
+## Runs where the AI picked Snecko Eye
+
+The positions above are all from runs that did **not** pick Snecko Eye there: it was either not offered, or offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) were left out, and they are the ones where the AI thought it fit best.
+
+The same four-way test on exactly those runs is running now and will be added here.
+
 ## By the deck's average card cost
 
 Average printed cost of the cards in the deck at the time (X-cost and unplayable cards left out). The bands are quarters of all decks seen at a boss relic screen.

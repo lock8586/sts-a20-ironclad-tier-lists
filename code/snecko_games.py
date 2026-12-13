@@ -56,11 +56,16 @@ def find(a) -> None:
 
         cols = ["gid", "seed", "t", "act", "floor", "hp", "max_hp", "action", "room", "encounter", "fight_floor"]
         sites = pl.concat([pre.select(cols), relic.select(cols)])
+        if a.took:  # only the boss relic screens where the AI did pick Snecko Eye (screens.parquet of snecko_data.py)
+            took = pl.read_parquet(a.took).filter(pl.col("took")).select(pl.col("gid").cast(pl.Int64), pl.col("act").cast(pl.Int32))
+            sites = relic.select(cols).join(took, on=["gid", "act"], how="semi")
         # the arms add Snecko Eye (or half of it): leave out positions that already hold it
         held = pl.read_parquet(f"{a.index}/relics/{p}.parquet").filter(pl.col("relic").cast(pl.String) == "Snecko Eye")
         held = held.select(pl.col("gid").cast(pl.Int64), pl.col("first_floor").cast(pl.Int32))
         sites = sites.join(held, on="gid", how="left")
-        sites = sites.filter(pl.col("first_floor").is_null() | (pl.col("first_floor") > pl.col("floor") + 1))
+        # a run that picks it at this very screen first holds it on the next floor: not "already held" there
+        gap = 0 if a.took else 1
+        sites = sites.filter(pl.col("first_floor").is_null() | (pl.col("first_floor") > pl.col("floor") + gap))
         sites = sites.drop("first_floor").with_columns(part=pl.lit(p))
         sites.write_parquet(out / f"{p}.parquet")
         print(f"{p}: {sites.height} positions", flush=True)
@@ -258,6 +263,7 @@ def main() -> int:
     f.add_argument("--index", default="index")
     f.add_argument("--out", default="work/sites")
     f.add_argument("--parts", type=int, default=20)
+    f.add_argument("--took", help="screens.parquet: keep only the screens where the AI picked Snecko Eye")
     r = sub.add_parser("run")
     r.add_argument("--data", default="data")
     r.add_argument("--sites", default="work/sites")

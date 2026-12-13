@@ -148,6 +148,15 @@ def sums(a) -> None:
                                 for b in names for part in [w.filter(pl.col("band") == b)] if part.height > 1}}
     out["runs"] = runs
 
+    out["took"] = {}
+    if a.took and any(Path(a.took).glob("*.parquet")):
+        games, wide = widen(a.took, ["none", "draw", "confuse", "full"], ["win", "end_act"])
+        wide = wide.with_columns([(pl.col(f"win_{x}").cast(pl.Float64) * 100).alias(f"wins_{x}") for x in ("none", "draw", "confuse", "full")])
+        for fork in FORKS:
+            w = wide.filter(pl.col("kind") == fork)
+            out["took"][fork] = {"n": w.height, "win": {x: 100 * float(w[f"win_{x}"].mean()) for x in ("none", "draw", "confuse", "full")},
+                                 "wins": split(w, "wins")}
+
     s = screens.with_columns(band=pl.col("cost").cut(edges, labels=names, left_closed=True).cast(pl.String))
     seen = {}
     for act in (1, 2):
@@ -337,6 +346,29 @@ def build(a) -> None:
                                         [["Nothing", f"{r['win']['none']:.1f}%", "–"]] +
                                         [[ARMS[k], f"{r['win'][k]:.1f}%", show(r["wins"][k])] for k in keys]).split("\n")), ""]
 
+    took = S.get("took") or {}
+    if not preliminary:
+        lines += ["## Runs where the AI picked Snecko Eye", "",
+                  "The positions above are all from runs that did **not** pick Snecko Eye there: it was either not offered, or "
+                  "offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) were left out, and they are "
+                  "the ones where the AI thought it fit best.", ""]
+        if not took:
+            lines += ["The same four-way test on exactly those runs is running now and will be added here.", ""]
+        for fork, label in FORKS.items():
+            if fork not in took:
+                continue
+            t, r = took[fork], R[fork]
+            rows = [bar_row(ARMS[k], t["wins"][k], f"{t['win'][k]:.1f}%", "Heart wins per 100 runs") for k in keys]
+            lines += [f"### Picked it {label.lower()}", "",
+                      f"{num(t['n'])} runs, rebuilt at the screen where the AI picked it. With no boss relic here it won "
+                      f"{t['win']['none']:.1f}% of them.", "",
+                      f"![Picked it {label.lower()}]({save('took-' + fork, charts.bars('Added', rows, 'Win rate', what='Extra Heart wins per 100'))})", "",
+                      f"Split between the two halves: the draw {show(t['wins']['draw_share'])}, the random costs "
+                      f"{show(t['wins']['confuse_share'])}.", "",
+                      *charts.details(table(["Added", "Win rate: runs that picked it", "Win rate: runs that did not"],
+                                            [["Nothing" if k == "none" else ARMS[k], f"{t['win'][k]:.1f}%", f"{r['win'][k]:.1f}%"]
+                                             for k in ("none", *keys)]).split("\n")), ""]
+
     lines += ["## By the deck's average card cost", "",
               "Average printed cost of the cards in the deck at the time (X-cost and unplayable cards left out). The bands "
               "are quarters of all decks seen at a boss relic screen.", ""]
@@ -453,6 +485,7 @@ def main() -> None:
     s.add_argument("--runs", default="work/runs")
     s.add_argument("--screens", default="work/screens.parquet")
     s.add_argument("--costs", default="work/costs.json")
+    s.add_argument("--took", default="work/took_runs")
     s.add_argument("--data", default="data")
     s.add_argument("--out", default="work/snecko.json")
     b = sub.add_parser("build")
