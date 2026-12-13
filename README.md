@@ -45,6 +45,10 @@ One-off questions answered from the same games:
 A tier list of the events a ? room can turn into, and one page per event: what each button does, what the AI presses and
 when, what it is worth, and how it does against each boss.
 
+## [Future Work](future-work/README.md)
+
+[Test Conventional Wisdom](future-work/README.md#test-conventional-wisdom): popular sayings to check against the data, one ticket each (CW-1 and up).
+
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.
