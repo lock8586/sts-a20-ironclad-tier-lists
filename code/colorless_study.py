@@ -155,12 +155,12 @@ def number(x: float, se: float, digits: int = 2):
 
 
 def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: int = 2,
-         note: str = "Blue = better, red = worse, darker = bigger. Grey = may be no effect.") -> str:
+         note: str = "Blue = better, red = worse, darker = bigger. Grey = may be no effect.", left: int = 170) -> str:
     """One coloured box per card and column. lines: (card, [result or None per column]). Grey = may be no effect."""
     import charts
     from guidelib import plus
 
-    left, top = 170, 58
+    top = 58
     cw = (charts.W - 16 - left) / len(columns)
     big = max((abs(r["extra"]) for _, cells in lines for r in cells if r and abs(r["extra"]) >= 2 * r["se"]), default=1)
     body = [charts.text(16, 22, name, "head"), charts.text(charts.W - 16, 22, what, "dim small", "end")]

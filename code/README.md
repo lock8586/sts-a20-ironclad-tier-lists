@@ -180,6 +180,16 @@ python snecko_study.py sums --fights work/fights --runs work/runs --screens work
 python snecko_study.py build .. --sums work/snecko.json
 ```
 
+## Ad-hoc study: Neow's Ironclad cards
+
+Needs steps 2 and 7.
+
+```
+python neow_cards_study.py rows --options work/neow --index index --out work/neowcards
+python neow_extract.py subs --options work/neow --index index --out work/neow_subs.pkl
+python neow_cards_study.py build .. --rows work/neowcards --sums work/neow_sums.pkl --subs work/neow_subs.pkl
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in

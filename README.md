@@ -31,7 +31,7 @@ it does against each boss.
 
 ## [Ad-hoc Studies](studies/README.md)
 
-One-off questions answered from the same games. First: which colorless card to take from Neow.
+One-off questions answered from the same games. First: which colorless card to take from Neow. Also: [which Ironclad card](studies/neow-ironclad.md) Neow can give is best.
 
 ## How the numbers are made
 
