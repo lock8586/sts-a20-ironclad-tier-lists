@@ -121,7 +121,7 @@ No card, relic or potion passes the bar.
 | [Astrolabe](../relics/astrolabe.md) | relic | -0.38 ±0.09 | -0.03 | -0.35 ±0.09 | -0.05 ±0.03 | 16% / 40% | 124k |
 | [Red Mask](../relics/red-mask.md) | relic | -0.36 ±0.07 | -0.03 | -0.33 ±0.08 | -0.05 ±0.03 | 22% / 40% | 173k |
 | [Cursed Key](../relics/cursed-key.md) | relic | -0.36 ±0.11 | -0.05 | -0.31 ±0.11 | -0.05 ±0.03 | 29% / 39% | 118k |
-| Fairy in a Bottle | potion | -0.17 ±0.05 | -0.03 | -0.14 ±0.05 | -0.05 ±0.03 | 31% / 40% | 363k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | -0.17 ±0.05 | -0.03 | -0.14 ±0.05 | -0.05 ±0.03 | 31% / 40% | 363k |
 
 </details>
 

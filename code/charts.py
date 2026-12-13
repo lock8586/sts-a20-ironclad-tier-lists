@@ -20,7 +20,7 @@ from pathlib import Path
 W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
 RAW = "https://raw.githubusercontent.com/lock8586/sts-a20-ironclad-tier-lists/main/"  # docs/ cannot see images/
-FOLDERS = ("cards", "relics", "neow", "events")
+FOLDERS = ("cards", "relics", "potions", "neow", "events")
 TWIN = "**[Interactive version of this page]("
 OPEN = "<sub>Open a guide: "
 # blue / red diverging pair on a neutral surface
@@ -322,7 +322,7 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
                 if v:
                     tip = f"{plain(r[0])}: {v[0].full} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
                     points = out.setdefault(section, ([], "buys" if take == "Bought" else "takes"))[0]
-                    points.append((plain(r[0]), {"never": 0, "under 1%": .5}.get(share, None) if "%" not in share or "<" in share
+                    points.append((plain(r[0]), {"never": 0, "0%": 0, "under 1%": .5, "<1%": .5}.get(share, None) if "%" not in share or "<" in share
                                    or share.startswith("under") else float(share.rstrip("%")), v[0], v[1], tip, href(m[1]) if m else ""))
     return out
 
@@ -364,6 +364,16 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             data.append((plain(r[0]), v, True, plain(r[col["n"]]), f"{plain(r[0])}: picked {share}, n {plain(r[col['n']])}",
                          target(r[0]), False))
         return [("picked", bars(head[0], data, "n", what="How often it was picked"))] if data else []
+    if head[1:2] in (["Bought it"], ["Used it"]):
+        data = []
+        for r in rows:
+            share = plain(r[1])
+            v = Num(share.strip("<%"))
+            v.text = v.full = share
+            data.append((plain(r[0]), v, True, plain(r[col["n"]]), f"{plain(r[0])}: {head[1].lower()} {share}, n {plain(r[col['n']])}",
+                         "", False))
+        what = "How often it was bought" if head[1] == "Bought it" else "How often it was drunk"
+        return [("by-" + slugify(head[0]) if head[1] == "Bought it" else "drunk", bars(head[0], data, "n", what=what))] if data else []
     if "Against same drawback" in col:
         pairs = [(plain(r[0]), value(r[col["Against same drawback"]]), value(r[col["Against all"]]),
                   f"{plain(r[0])}: {plain(r[col['Against same drawback']])} against the same drawback, "
@@ -489,7 +499,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     """The page with charts in front of each table and the table collapsed. save(name, svg) -> image path."""
     out: list[str] = []
     heading = section = ""
-    is_index = page.startswith(("# Card guides", "# Relic guides", "# Event guides"))
+    is_index = page.startswith(("# Card guides", "# Relic guides", "# Potion guides", "# Event guides"))
     domains = index_domains(page) if is_index else {}
     is_neow = page.startswith("# Neow guides")  # its tier lists are pictures already; it only gets the scatter
     spread = index_points(page, (lambda t: "") if static else href) if is_index or is_neow else {}
@@ -512,7 +522,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
                 pic = scatter(section, points, verb, True)
                 out += [pic if inline else f"![{section}]({save(slugify(section), pic)})", ""]
             continue
-        if is_index:
+        if is_index and "Wins per 100" in [plain(h) for h in cells(lines[0])]:
             pic, links = tier_chart(lines, domains[section], href, not static)
             out += [pic if inline else f"![{section}, {heading}]({save(slugify(section + ' ' + heading), pic)})", ""]
             if static and links:  # a picture cannot be clicked
@@ -669,6 +679,8 @@ def main() -> None:
         write(site / f"{name}.html", to_html(page, href, text.split("\n")[0].lstrip("# ")))
     if not a.out:
         write(site / ".nojekyll", "")
+        potions = (["- **[Potion guides](potions/README.html)**: one page per potion, with when it is bought and drunk."]
+                   if len(list((repo / "potions").glob("*.md"))) > 1 else [])
         neow = (["- **[Neow guides](neow/README.html)**: what to take at the start of the run, and how that changes with the Act 1 boss."]
                 if (repo / "neow").is_dir() else [])
         events = (["- **[Event guides](events/README.html)**: how good each ? room event is to run into, and what each button does."]
@@ -681,7 +693,7 @@ def main() -> None:
                  f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
-                 *neow, *events,
+                 *potions, *neow, *events,
                  *(["- **[Ad-hoc studies](studies/README.html)**: one-off questions, such as which colorless card to take "
                     "from Neow."] if (repo / "studies").is_dir() else []), "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]

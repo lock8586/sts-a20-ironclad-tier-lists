@@ -132,9 +132,9 @@ A potion counts as held if it was in a slot when the card was offered. Potions g
 | [Brimstone](../relics/brimstone.md) | relic | -0.39 ±0.12 | +0.01 | -0.40 ±0.12 | +0.01 ±0.01 | 54% / 60% | 129k |
 | [Medical Kit](../relics/medical-kit.md) | relic | -0.33 ±0.09 | 0.00 | -0.34 ±0.09 | 0.00 ±0.01 | 50% / 60% | 123k |
 | [Tiny House](../relics/tiny-house.md) | relic | -0.31 ±0.11 | 0.00 | -0.32 ±0.11 | 0.00 ±0.01 | 53% / 60% | 150k |
-| Distilled Chaos | potion | -0.13 ±0.05 | +0.01 | -0.14 ±0.05 | +0.01 ±0.01 | 57% / 60% | 605k |
-| Swift Potion | potion | -0.11 ±0.05 | +0.01 | -0.12 ±0.05 | +0.01 ±0.01 | 58% / 60% | 652k |
-| Fairy in a Bottle | potion | -0.10 ±0.03 | +0.01 | -0.11 ±0.03 | +0.02 ±0.01 | 55% / 61% | 1.3M |
+| [Distilled Chaos](../potions/distilled-chaos.md) | potion | -0.13 ±0.05 | +0.01 | -0.14 ±0.05 | +0.01 ±0.01 | 57% / 60% | 605k |
+| [Swift Potion](../potions/swift-potion.md) | potion | -0.11 ±0.05 | +0.01 | -0.12 ±0.05 | +0.01 ±0.01 | 58% / 60% | 652k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | -0.10 ±0.03 | +0.01 | -0.11 ±0.03 | +0.02 ±0.01 | 55% / 61% | 1.3M |
 
 </details>
 

@@ -169,6 +169,20 @@ buttons were on screen, so every event screen of all 5,000,000 games was read ag
   that reached the boss count.
 - **Neow** and the Heart's doorway are not events here; see the [Neow guides](neow/README.md).
 
+## Potion guides
+
+The pages in [potions/](potions/README.md) rate a potion by what happens when a fight drops it. Which potion drops is
+random, so "this drop was X" against "this drop was another potion" is a fair comparison, matched on act, kind of fight
+and whether a potion slot was free. That gives 875k to 2.3M drops per potion, far more than shop buys.
+
+- **It is relative to the average potion**, not to an empty slot. It counts the drop, whether or not the potion was kept,
+  drunk or thrown away.
+- **Synergies:** as for cards, the drop's value among runs holding Y against runs not holding it, with 20,000+ drops while
+  holding Y, at least 4 standard errors from zero and the same sign in two halves of the games.
+- **Bosses:** HP lost and deaths in the next act boss after the drop (Shield and Spear and the Heart: after Act 3 drops).
+- **Shops:** the same offered-vs-not comparison as the shop potion images. **Buying and drinking** are plain counts of
+  what the AI did, not a comparison.
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

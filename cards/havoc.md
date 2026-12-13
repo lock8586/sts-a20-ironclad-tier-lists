@@ -131,7 +131,7 @@ A potion counts as held if it was in a slot when the card was offered. Potions g
 | [Pandora's Box](../relics/pandora-s-box.md) | relic | -0.27 ±0.03 | -0.09 | -0.18 ±0.03 | -0.25 ±0.02 | 14% / 16% | 640k |
 | [Letter Opener](../relics/letter-opener.md) | relic | -0.33 ±0.05 | -0.17 | -0.16 ±0.05 | -0.24 ±0.01 | 21% / 16% | 435k |
 | [Red Mask](../relics/red-mask.md) | relic | -0.28 ±0.04 | -0.13 | -0.15 ±0.04 | -0.25 ±0.02 | 15% / 16% | 505k |
-| Fairy in a Bottle | potion | -0.21 ±0.03 | -0.11 | -0.10 ±0.03 | -0.25 ±0.02 | 15% / 16% | 1.0M |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | -0.21 ±0.03 | -0.11 | -0.10 ±0.03 | -0.25 ±0.02 | 15% / 16% | 1.0M |
 
 </details>
 

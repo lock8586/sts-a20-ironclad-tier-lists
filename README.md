@@ -20,9 +20,10 @@ and which events touch it.
 One page per relic with its tier, when it is worth most, what it works with and against, how it does against each boss,
 and which events give it or take it.
 
-## [Potion Guides (coming soon)](potions/README.md)
+## [Potion Guides](potions/README.md)
 
-How to value each potion.
+A potion tier list, and one page per potion with when it is worth most, when the AI buys it and drinks it, what it works
+with and against, and how it does against each boss.
 
 ## [Neow Guides](neow/README.md)
 

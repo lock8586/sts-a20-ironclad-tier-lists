@@ -118,8 +118,8 @@ A potion counts as held if it was in a slot when the card was offered. Potions g
 | [Bird-Faced Urn](../relics/bird-faced-urn.md) | relic | +0.72 ±0.08 | +0.46 | +0.26 ±0.09 | +0.83 ±0.02 | 92% / 87% | 120k |
 | [Mummified Hand](../relics/mummified-hand.md) | relic | +0.64 ±0.06 | +0.42 | +0.22 ±0.06 | +0.83 ±0.02 | 93% / 87% | 235k |
 | [Calipers](../relics/calipers.md) | relic | +0.72 ±0.09 | +0.52 | +0.20 ±0.09 | +0.82 ±0.02 | 90% / 88% | 116k |
-| Elixir | potion | +0.93 ±0.08 | +0.71 | +0.23 ±0.08 | +0.82 ±0.02 | 89% / 88% | 199k |
-| Fairy in a Bottle | potion | +0.48 ±0.04 | +0.40 | +0.08 ±0.04 | +0.87 ±0.02 | 89% / 87% | 534k |
+| [Elixir](../potions/elixir.md) | potion | +0.93 ±0.08 | +0.71 | +0.23 ±0.08 | +0.82 ±0.02 | 89% / 88% | 199k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | +0.48 ±0.04 | +0.40 | +0.08 ±0.04 | +0.87 ±0.02 | 89% / 87% | 534k |
 
 </details>
 

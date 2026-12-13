@@ -122,7 +122,7 @@ No card, relic or potion passes the bar.
 | [Whetstone](../relics/whetstone.md) | relic | -0.17 ±0.08 | +0.07 | -0.24 ±0.08 | +0.09 ±0.02 | 29% / 41% | 186k |
 | [Eternal Feather](../relics/eternal-feather.md) | relic | -0.16 ±0.09 | +0.07 | -0.23 ±0.09 | +0.09 ±0.02 | 30% / 41% | 147k |
 | [Ancient Tea Set](../relics/ancient-tea-set.md) | relic | -0.14 ±0.08 | +0.08 | -0.22 ±0.09 | +0.09 ±0.02 | 31% / 41% | 190k |
-| Fairy in a Bottle | potion | -0.05 ±0.04 | +0.04 | -0.10 ±0.04 | +0.10 ±0.02 | 32% / 42% | 409k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | -0.05 ±0.04 | +0.04 | -0.10 ±0.04 | +0.10 ±0.02 | 32% / 42% | 409k |
 
 </details>
 

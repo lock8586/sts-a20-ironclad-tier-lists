@@ -19,6 +19,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
 | `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
 | `event_screens.py`, `event_extract.py`, `event_guides.py` | the event guides in `events/` and their image |
+| `potion_extract.py`, `potion_guides.py` | the potion guides in `potions/` |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -203,6 +204,17 @@ python event_guides.py --work work/events --cards ../cards --relics ../relics --
 ```
 
 The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.
+
+## Potion guides
+
+After `merge`, `index_potions.py` (step 5) and the card guides:
+
+```
+python potion_extract.py --index index --db work/offers.duckdb --out work/potions --workers 3
+python potion_guides.py --db work/offers.duckdb --work work/potions --cards ../cards --out potions
+```
+
+Set `OPENBLAS_NUM_THREADS=1`. About 5 minutes and under 1 GB per worker for all 500 parts.
 
 ## Differences from the images in this repo
 

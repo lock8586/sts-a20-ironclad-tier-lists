@@ -122,10 +122,10 @@ No card, relic or potion passes the bar.
 | [Tiny House](../relics/tiny-house.md) | relic | +0.07 ±0.16 | +0.83 | -0.76 ±0.17 | +0.83 ±0.02 | 54% / 70% | 57k |
 | [Brimstone](../relics/brimstone.md) | relic | +0.17 ±0.18 | +0.88 | -0.70 ±0.18 | +0.83 ±0.02 | 62% / 69% | 49k |
 | [Necronomicon](../relics/necronomicon.md) | relic | +0.12 ±0.18 | +0.76 | -0.64 ±0.18 | +0.83 ±0.02 | 58% / 69% | 43k |
-| Distilled Chaos | potion | +0.41 ±0.07 | +0.62 | -0.21 ±0.07 | +0.84 ±0.02 | 62% / 70% | 220k |
-| Swift Potion | potion | +0.59 ±0.08 | +0.76 | -0.17 ±0.08 | +0.83 ±0.02 | 65% / 70% | 238k |
-| Liquid Memories | potion | +0.49 ±0.08 | +0.66 | -0.16 ±0.08 | +0.84 ±0.02 | 63% / 70% | 209k |
-| Fairy in a Bottle | potion | +0.25 ±0.04 | +0.41 | -0.16 ±0.04 | +0.91 ±0.02 | 59% / 71% | 486k |
+| [Distilled Chaos](../potions/distilled-chaos.md) | potion | +0.41 ±0.07 | +0.62 | -0.21 ±0.07 | +0.84 ±0.02 | 62% / 70% | 220k |
+| [Swift Potion](../potions/swift-potion.md) | potion | +0.59 ±0.08 | +0.76 | -0.17 ±0.08 | +0.83 ±0.02 | 65% / 70% | 238k |
+| [Liquid Memories](../potions/liquid-memories.md) | potion | +0.49 ±0.08 | +0.66 | -0.16 ±0.08 | +0.84 ±0.02 | 63% / 70% | 209k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | +0.25 ±0.04 | +0.41 | -0.16 ±0.04 | +0.91 ±0.02 | 59% / 71% | 486k |
 
 </details>
 

@@ -122,8 +122,8 @@ No card, relic or potion passes the bar.
 | [Bottled Flame](../relics/bottled-flame.md) | relic | +0.52 ±0.17 | +1.06 | -0.54 ±0.17 | +0.84 ±0.02 | 80% / 83% | 68k |
 | [Tiny House](../relics/tiny-house.md) | relic | +0.31 ±0.16 | +0.86 | -0.54 ±0.16 | +0.84 ±0.02 | 76% / 83% | 60k |
 | [Empty Cage](../relics/empty-cage.md) | relic | +0.09 ±0.11 | +0.60 | -0.52 ±0.11 | +0.85 ±0.02 | 75% / 83% | 91k |
-| Distilled Chaos | potion | +0.47 ±0.07 | +0.63 | -0.16 ±0.07 | +0.86 ±0.02 | 81% / 83% | 233k |
-| Fairy in a Bottle | potion | +0.32 ±0.04 | +0.42 | -0.10 ±0.04 | +0.92 ±0.02 | 80% / 84% | 515k |
+| [Distilled Chaos](../potions/distilled-chaos.md) | potion | +0.47 ±0.07 | +0.63 | -0.16 ±0.07 | +0.86 ±0.02 | 81% / 83% | 233k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | +0.32 ±0.04 | +0.42 | -0.10 ±0.04 | +0.92 ±0.02 | 80% / 84% | 515k |
 
 </details>
 

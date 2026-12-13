@@ -122,9 +122,9 @@ No card, relic or potion passes the bar.
 | [Brimstone](../relics/brimstone.md) | relic | -0.15 ±0.12 | +0.23 | -0.38 ±0.12 | +0.23 ±0.01 | 41% / 52% | 117k |
 | [Calling Bell](../relics/calling-bell.md) | relic | -0.06 ±0.09 | +0.24 | -0.30 ±0.10 | +0.23 ±0.01 | 32% / 52% | 196k |
 | [Regal Pillow](../relics/regal-pillow.md) | relic | -0.03 ±0.06 | +0.26 | -0.28 ±0.07 | +0.23 ±0.01 | 40% / 52% | 434k |
-| Distilled Chaos | potion | +0.05 ±0.05 | +0.17 | -0.12 ±0.05 | +0.23 ±0.01 | 42% / 52% | 554k |
-| Liquid Memories | potion | +0.07 ±0.05 | +0.18 | -0.11 ±0.05 | +0.23 ±0.01 | 43% / 52% | 523k |
-| Fairy in a Bottle | potion | +0.03 ±0.03 | +0.11 | -0.09 ±0.03 | +0.25 ±0.01 | 39% / 54% | 1.2M |
+| [Distilled Chaos](../potions/distilled-chaos.md) | potion | +0.05 ±0.05 | +0.17 | -0.12 ±0.05 | +0.23 ±0.01 | 42% / 52% | 554k |
+| [Liquid Memories](../potions/liquid-memories.md) | potion | +0.07 ±0.05 | +0.18 | -0.11 ±0.05 | +0.23 ±0.01 | 43% / 52% | 523k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | +0.03 ±0.03 | +0.11 | -0.09 ±0.03 | +0.25 ±0.01 | 39% / 54% | 1.2M |
 
 </details>
 

@@ -114,7 +114,7 @@ A potion counts as held if it was in a slot when the card was offered. Potions g
 | [Body Slam](body-slam.md) | card | +0.16 ±0.03 | +0.07 | +0.10 ±0.03 | +0.15 ±0.03 | 47% / 49% | 909k |
 | [Mark of Pain](../relics/mark-of-pain.md) | relic | +0.50 ±0.09 | +0.10 | +0.40 ±0.09 | +0.14 ±0.02 | 55% / 48% | 138k |
 | [Singing Bowl](../relics/singing-bowl.md) | relic | +0.28 ±0.07 | +0.11 | +0.18 ±0.08 | +0.14 ±0.02 | 38% / 49% | 211k |
-| Fairy in a Bottle | potion | +0.18 ±0.04 | +0.07 | +0.12 ±0.04 | +0.15 ±0.02 | 49% / 49% | 451k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | +0.18 ±0.04 | +0.07 | +0.12 ±0.04 | +0.15 ±0.02 | 49% / 49% | 451k |
 
 </details>
 

@@ -121,7 +121,7 @@ No card, relic or potion passes the bar.
 | [Pear](../relics/pear.md) | relic | -0.35 ±0.08 | -0.06 | -0.28 ±0.08 | -0.09 ±0.02 | 19% / 33% | 165k |
 | [Blue Candle](../relics/blue-candle.md) | relic | -0.35 ±0.11 | -0.09 | -0.26 ±0.11 | -0.10 ±0.02 | 20% / 33% | 125k |
 | [Frozen Egg](../relics/frozen-egg.md) | relic | -0.31 ±0.08 | -0.06 | -0.25 ±0.08 | -0.10 ±0.02 | 32% / 32% | 173k |
-| Fairy in a Bottle | potion | -0.16 ±0.04 | -0.04 | -0.11 ±0.04 | -0.10 ±0.02 | 20% / 34% | 406k |
+| [Fairy in a Bottle](../potions/fairy-in-a-bottle.md) | potion | -0.16 ±0.04 | -0.04 | -0.11 ±0.04 | -0.10 ±0.02 | 20% / 34% | 406k |
 
 </details>
 
