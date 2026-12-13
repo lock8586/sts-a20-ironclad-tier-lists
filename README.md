@@ -44,6 +44,7 @@ One-off questions answered from the same games:
 - [Snecko Eye: the draw or the random costs?](studies/snecko-eye.md)
 - [Which Ironclad card from Neow?](studies/neow-ironclad.md)
 - [Is Ritual Dagger worth it?](studies/ritual-dagger.md)
+- [Which combos make the Act 4 fights long?](studies/long-act4-fights.md)
 
 ## [Event Guides](events/README.md)
 

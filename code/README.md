@@ -247,6 +247,15 @@ python encounter_guides.py --work work/enemies --clone .. --out ../enemies --ima
 
 About 8 minutes for all 500 parts.
 
+## Ad-hoc study: long-act4-fights
+
+Needs the index (step 5).
+
+```
+python long_act4_study.py rows --index index --out work/long_act4.npz
+python long_act4_study.py build .. --sums work/long_act4.npz
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in
