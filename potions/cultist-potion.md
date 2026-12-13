@@ -126,9 +126,6 @@ How often a fight entered with it in a slot saw it drunk:
 
 **14 fights stand out** as places the AI turns to it; in 4 of them, runs holding it also did better there than runs holding other potions.
 
-<details>
-<summary title="Show the table">▦ Table</summary>
-
 | Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [The Heart](../enemies/the-heart.md) (Act 4 boss) | 98% | 18% | +80 ±1 | 53k | -1.34 ±0.17 | -0.129 ±0.098 | No, worse |
@@ -145,8 +142,6 @@ How often a fight entered with it in a slot saw it drunk:
 | [Bronze Automaton](../enemies/bronze-automaton.md) (Act 2 boss) | 87% | 79% | +7 ±1 | 52k | +0.95 ±0.15 | +0.240 ±0.078 | Yes |
 | [Spire Growth](../enemies/spire-growth.md) (Act 3 hallway) | 12% | 6% | +6 ±1 | 33k | -0.12 ±0.07 | (-0.011 ±0.013) | No, worse |
 | [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 5% | 0% | +5 ±1 | 25k | -2.66 ±0.17 | -0.223 ±0.055 | No, worse |
-
-</details>
 
 - **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
 - **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.

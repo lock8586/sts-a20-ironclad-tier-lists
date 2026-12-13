@@ -630,7 +630,9 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
                     suffix += "-" + slugify(heading)
                 used.add(suffix)
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
-        out += lines if plain(cells(lines[0])[0]) == "Enemy" else details(lines)  # (enemy lists are read as they are)
+        head = [plain(h) for h in cells(lines[0])]
+        shown = head[0] == "Enemy" or head[1:2] == ["Drunk there"]  # (read as they are)
+        out += lines if shown else details(lines)
     return out
 
 

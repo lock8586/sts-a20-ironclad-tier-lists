@@ -126,9 +126,6 @@ How often a fight entered with it in a slot saw it drunk:
 
 **12 fights stand out** as places the AI turns to it; in 9 of them, runs holding it also did better there than runs holding other potions.
 
-<details>
-<summary title="Show the table">▦ Table</summary>
-
 | Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [The Heart](../enemies/the-heart.md) (Act 4 boss) | 60% | 10% | +50 ±1 | 461k | +1.63 ±0.06 | -0.116 ±0.030 | Mixed |
@@ -143,8 +140,6 @@ How often a fight entered with it in a slot saw it drunk:
 | [The Collector](../enemies/the-collector.md) (Act 2 boss) | 30% | 22% | +8 ±1 | 108k | +0.60 ±0.12 | (+0.003 ±0.061) | Yes |
 | [Exordium Thugs](../enemies/exordium-thugs.md) (Act 1 hallway) | 13% | 5% | +8 ±1 | 54k | -0.66 ±0.11 | (-0.011 ±0.029) | No, worse |
 | [Shield and Spear](../enemies/shield-and-spear.md) (Act 4 elite) | 19% | 11% | +7 ±1 | 517k | +0.59 ±0.03 | +0.016 ±0.008 | Yes |
-
-</details>
 
 - **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
 - **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
