@@ -4,7 +4,7 @@ Which potion a fight drops is random, so every comparison is "the drop was X" ag
 matched on act, kind of fight and whether a potion slot was free:
 
   syn     drops / Heart wins of X, split by what the run HELD (a card, a relic, a potion in a slot)
-  boss    after a drop, that act's boss (act 4: after an Act 3 drop): HP lost and deaths
+  drank   boss fights in which a potion was drunk: HP lost and deaths, by boss, starting HP, number drunk and potion
   got     potions given, by where from          events  potions given on an event's floor, and visits
   shop    potion shelves: act, gold, affordable, bought
   uses    every potion drunk or thrown away: act, fight, turn, HP
@@ -29,7 +29,7 @@ from relic_extract import BASE, CHUNK, add, tally, vocab
 
 ROOMS = ("MONSTER", "ELITE", "BOSS", "EVENT")
 ACT4 = ("Shield and Spear", "The Heart")
-COUNTED = ("got", "visits", "events", "shop", "uses", "carried")
+COUNTED = ("got", "visits", "events", "shop", "uses", "carried", "drank")
 
 
 def potion_names(index: str) -> list[str]:
@@ -42,12 +42,12 @@ def chunk(job: tuple) -> int:
     done = Path(out) / f"p{c:03d}.pkl"
     if done.exists():
         return c
-    tot = dict(syn={}, boss={}, **{k: {} for k in COUNTED})
+    tot = dict(syn={}, **{k: {} for k in COUNTED})
     for p in parts:
         part(index, p, V, tot)
     with open(f"{done}.tmp", "wb") as fh:
         rows = {k: [(*key, *v) for key, v in tot[k].items()] for k in COUNTED}
-        pickle.dump(dict(V, syn=tot["syn"], boss=tot["boss"], chunk=c, **rows), fh, protocol=4)
+        pickle.dump(dict(V, syn=tot["syn"], chunk=c, **rows), fh, protocol=4)
     os.replace(f"{done}.tmp", done)
     return c
 
@@ -101,21 +101,6 @@ def part(index: str, p: int, V: dict, tot: dict) -> None:
             nh=Hs.sum(0, dtype=np.float64), sh=y @ Hs, oh=O.T @ Hs, soh=(O * y[:, None]).T @ Hs)
     del H
 
-    # ---- the next act boss after a drop (act 4's two fights: after an Act 3 drop) ----
-    boss = con.execute(f"""WITH bf AS (SELECT f.gid, f.floor, f.encounter,
-            CASE WHEN f.encounter IN {ACT4} THEN 4 ELSE f.act END AS act,
-            CASE WHEN f.died THEN f.hp_in ELSE f.hp_in - coalesce(f.hp_after, g.hp) END AS lost, f.died::INT AS died
-          FROM fights f JOIN games g USING (gid) WHERE f.room = 'BOSS' OR f.encounter IN {ACT4})
-        SELECT b.act, b.encounter, d.act AS dact, list_position({list(ROOMS)}, d.room) - 1 AS room, d.free::INT AS free,
-            v.y - {NC + NR} AS x, count(*), sum(b.lost::BIGINT), sum(b.lost::BIGINT * b.lost), sum(b.died::BIGINT)
-        FROM d JOIN bf b ON b.gid = d.gid AND b.floor > d.floor AND d.act = least(b.act, 3)
-        JOIN v ON v.item = d.potion AND v.kind = 'potion' GROUP BY ALL""").fetchall()
-    for fight_act, enc, dact, r, fr, i, *vals in boss:
-        a = tot["boss"].get((fight_act, enc, (dact * 4 + r) * 2 + fr))
-        if a is None:
-            a = tot["boss"][fight_act, enc, (dact * 4 + r) * 2 + fr] = np.zeros((4, NP))
-        a[:, i] += [v or 0 for v in vals]
-
     # ---- plain counts ----
     got = con.execute("""SELECT potion, CASE WHEN fid IS NOT NULL THEN 'fight' WHEN room = 'NONE' THEN 'neow'
         WHEN room = 'SHOP' THEN 'cauldron' ELSE 'event' END, count(*) FILTER (taken) FROM potion_drops GROUP BY ALL""").fetchall()
@@ -136,8 +121,19 @@ def part(index: str, p: int, V: dict, tot: dict) -> None:
           u AS (SELECT DISTINCT gid, fid, potion FROM potion_use_detail WHERE in_combat AND verb = 'use')
         SELECT h.potion, k.kind, count(*), count(u.gid) FROM h JOIN kind k ON k.gid = h.gid AND k.fid = h.fid
         LEFT JOIN u ON u.gid = h.gid AND u.fid = h.fid AND u.potion = h.potion WHERE h.potion IS NOT NULL GROUP BY ALL""").fetchall()
+    # boss fights where a potion was drunk; the '' rows are all of them, the rest those that drank that potion
+    drank = con.execute(f"""WITH j AS (SELECT f.gid, f.fid, f.encounter, CASE WHEN f.encounter IN {ACT4} THEN 4 ELSE f.act END AS act,
+            least(f.hp_in * 4 // greatest(f.max_hp, 1), 3) AS band,
+            (CASE WHEN f.died THEN f.hp_in ELSE f.hp_in - coalesce(f.hp_after, g.hp) END)::BIGINT AS lost, f.died::BIGINT AS died
+          FROM fights f JOIN games g USING (gid) WHERE f.room = 'BOSS' OR f.encounter IN {ACT4}),
+          u AS (SELECT gid, fid, potion, count(*) AS c FROM potion_use_detail
+                WHERE in_combat AND verb = 'use' AND potion IS NOT NULL GROUP BY ALL),
+          b AS (SELECT j.*, k.k FROM j JOIN (SELECT gid, fid, least(sum(c), 3)::INT AS k FROM u GROUP BY ALL) k USING (gid, fid))
+        SELECT act, encounter, band, k, '', count(*), sum(lost), sum(lost * lost), sum(died) FROM b GROUP BY ALL
+        UNION ALL SELECT act, encounter, band, k, u.potion, count(*), sum(lost), sum(lost * lost), sum(died)
+          FROM b JOIN u USING (gid, fid) GROUP BY ALL""").fetchall()
     for name_, found, keys in (("got", got, 2), ("visits", visits, 1), ("events", events, 2), ("shop", shop, 4),
-                               ("uses", uses, 7), ("carried", carried, 2)):
+                               ("uses", uses, 7), ("carried", carried, 2), ("drank", drank, 5)):
         tally(tot[name_], found, keys)
     con.close()
 

@@ -174,28 +174,7 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-A drop of this potion against a drop of another, followed to the next act boss (for Shield and Spear and the Heart: drops in Act 3). Positive is good. It is measured per drop, so it counts the runs that drank it earlier or never drank it, and is much smaller than what drinking it in that fight does. ± = 2 standard errors. (Brackets) = cannot be told from zero.
-
-![Against the bosses](charts/fairy-in-a-bottle-bosses.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Boss | HP saved | Deaths avoided per 100 | n offered |
-|---|---:|---:|---:|
-| Act 1: Slime Boss | -0.57 ±0.10 | +0.39 ±0.05 | 90k |
-| Act 1: The Guardian | -0.90 ±0.09 | +0.35 ±0.05 | 89k |
-| Act 1: Hexaghost | (+0.09 ±0.10) | +0.67 ±0.07 | 92k |
-| Act 2: Bronze Automaton | -1.01 ±0.10 | +0.39 ±0.06 | 81k |
-| Act 2: The Champ | -0.55 ±0.08 | +0.15 ±0.05 | 81k |
-| Act 2: The Collector | -1.29 ±0.11 | +0.38 ±0.07 | 81k |
-| Act 3: Awakened One | -0.53 ±0.06 | +0.10 ±0.03 | 173k |
-| Act 3: Time Eater | -0.26 ±0.05 | +0.15 ±0.03 | 173k |
-| Act 3: Donu and Deca | -0.23 ±0.04 | +0.07 ±0.02 | 173k |
-| Act 4: Shield and Spear | -1.45 ±0.05 | +0.03 ±0.01 | 259k |
-| Act 4: The Heart | -2.73 ±0.08 | +0.33 ±0.05 | 259k |
-
-</details>
+It goes off by itself and is never recorded as drunk, so there is nothing to compare here.
 
 ## Where it comes from
 

@@ -51,7 +51,7 @@ HEAD = "[All potion guides](README.md) · A20 Ironclad · played by an AI, not a
 # ---- potion_extract.py's sums ----
 
 def load(folder: str) -> dict:
-    halves, boss = [{}, {}], {}
+    halves = [{}, {}]
     rows = defaultdict(lambda: defaultdict(lambda: 0))
     files = sorted(Path(folder).glob("p*.pkl"))
     if not files:
@@ -65,12 +65,10 @@ def load(folder: str) -> dict:
             else:
                 for a, b in v.items():
                     tot[k][a] += b
-        for k, v in d["boss"].items():
-            boss[k] = boss.get(k, 0) + v
-        for name, keys in (("got", 2), ("visits", 1), ("events", 2), ("shop", 4), ("uses", 7), ("carried", 2)):
+        for name, keys in (("got", 2), ("visits", 1), ("events", 2), ("shop", 4), ("uses", 7), ("carried", 2), ("drank", 5)):
             for r in d[name]:
                 rows[name][r[:keys]] += np.array(r[keys:], float)
-    return dict(cards=d["cards"], relics=d["relics"], potions=d["potions"], halves=halves, boss=boss, files=len(files), rows=rows)
+    return dict(cards=d["cards"], relics=d["relics"], potions=d["potions"], halves=halves, files=len(files), rows=rows)
 
 
 def drop_effects(strata: list[tuple], x: int) -> tuple[float, float, float, float]:
@@ -350,30 +348,33 @@ def synergy_section(D: Data, potion: str) -> list[str]:
 
 
 def boss_section(D: Data, potion: str) -> list[str]:
-    x = D.ix[potion]
+    cells = defaultdict(dict)  # (act, boss) -> (starting HP, potions drunk, potion or "") -> sums
+    for (act, enc, band, k, p), v in D.work["rows"]["drank"].items():
+        cells[act, enc][band, k, p] = v
     rows = []
     for act, bosses in BOSSES.items():
         for b in bosses:
             hp, deaths, total = [], [], 0.0
-            for (a, enc, _), v in D.work["boss"].items():
-                if (a, enc) != (act, b):
+            for (band, k, p), (n1, s1, q1, d1) in cells[act, b].items():
+                if p != potion:
                     continue
-                n, s, q, d = v
-                N, S_, Q, Dd = n.sum(), s.sum(), q.sum(), d.sum()
-                p = Dd / N
-                hp.append((n[x], s[x], N - n[x], S_ - s[x], max(Q / N - (S_ / N) ** 2, 0)))
-                deaths.append((n[x], d[x], N - n[x], Dd - d[x], p * (1 - p)))
-                total += n[x]
-            if total < 3000:
+                n, s, q, d = cells[act, b][band, k, ""]
+                hp.append((n1, s1, n - n1, s - s1, max(q / n - (s / n) ** 2, 0)))
+                deaths.append((n1, d1, n - n1, d - d1, d / n * (1 - d / n)))
+                total += n1
+            if total < 1000:
                 continue
-            h, k = effect(hp), effect(deaths)
-            rows.append([f"Act {act}: {b}", signed(-h[0], h[1], 2), signed(-100 * k[0], 100 * k[1], 2), num(total)])
-    return ["## Against the bosses", "",
-            "A drop of this potion against a drop of another, followed to the next act boss (for Shield and Spear and the Heart: "
-            "drops in Act 3). Positive is good. It is measured per drop, so it counts the runs that drank it earlier or never "
-            "drank it, and is much smaller than what drinking it in that fight does. ± = 2 standard errors. (Brackets) = cannot be "
-            "told from zero.", "",
-            table(["Boss", "HP saved", "Deaths avoided per 100", "n offered"], rows), ""]
+            h, k_ = effect(hp), effect(deaths)
+            rows.append([f"Act {act}: {b}", signed(-h[0], h[1], 2), signed(-100 * k_[0], 100 * k_[1], 2), num(total)])
+    out = ["## Against the bosses", ""]
+    if not rows:
+        return out + ["It goes off by itself and is never recorded as drunk, so there is nothing to compare here." if potion == AUTOMATIC
+                      else "Too rarely drunk in a boss fight to measure.", ""]
+    return out + [
+        "Boss fights where the AI drank this potion, against fights with the same boss where it drank a different one, starting "
+        "at similar HP and drinking as many potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from "
+        "zero. The AI chose what to drink and when, so this is weaker evidence than the rating.", "",
+        table(["Boss", "HP saved", "Deaths avoided per 100", "n fights"], rows), ""]
 
 
 def source_section(D: Data, potion: str) -> list[str]:

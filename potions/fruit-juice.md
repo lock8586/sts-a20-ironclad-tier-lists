@@ -164,26 +164,16 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-A drop of this potion against a drop of another, followed to the next act boss (for Shield and Spear and the Heart: drops in Act 3). Positive is good. It is measured per drop, so it counts the runs that drank it earlier or never drank it, and is much smaller than what drinking it in that fight does. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+Boss fights where the AI drank this potion, against fights with the same boss where it drank a different one, starting at similar HP and drinking as many potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. The AI chose what to drink and when, so this is weaker evidence than the rating.
 
 ![Against the bosses](charts/fruit-juice-bosses.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Boss | HP saved | Deaths avoided per 100 | n offered |
+| Boss | HP saved | Deaths avoided per 100 | n fights |
 |---|---:|---:|---:|
-| Act 1: Slime Boss | -1.18 ±0.10 | (-0.02 ±0.05) | 91k |
-| Act 1: The Guardian | -1.24 ±0.09 | (+0.03 ±0.05) | 89k |
-| Act 1: Hexaghost | -2.48 ±0.10 | -0.21 ±0.08 | 91k |
-| Act 2: Bronze Automaton | -0.78 ±0.10 | -0.07 ±0.06 | 82k |
-| Act 2: The Champ | -0.40 ±0.08 | (+0.01 ±0.05) | 81k |
-| Act 2: The Collector | -1.06 ±0.11 | -0.09 ±0.07 | 81k |
-| Act 3: Awakened One | -0.24 ±0.06 | -0.03 ±0.03 | 174k |
-| Act 3: Time Eater | -0.15 ±0.05 | (+0.01 ±0.03) | 173k |
-| Act 3: Donu and Deca | -0.15 ±0.04 | (+0.01 ±0.02) | 173k |
-| Act 4: Shield and Spear | -0.16 ±0.05 | +0.01 ±0.01 | 258k |
-| Act 4: The Heart | -0.38 ±0.08 | +0.06 ±0.05 | 258k |
+| Act 4: The Heart | +1.41 ±0.41 | +0.72 ±0.22 | 10k |
 
 </details>
 

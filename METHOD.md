@@ -182,7 +182,9 @@ and whether a potion slot was free. That gives 875k to 2.3M drops per potion, fa
   drunk or thrown away.
 - **Synergies:** as for cards, the drop's value among runs holding Y against runs not holding it, with 20,000+ drops while
   holding Y, at least 4 standard errors from zero and the same sign in two halves of the games.
-- **Bosses:** HP lost and deaths in the next act boss after the drop (Shield and Spear and the Heart: after Act 3 drops).
+- **Bosses:** HP lost and deaths in boss fights where this potion was drunk, against fights with that boss where a
+  different potion was, matched on starting HP (quarters of max) and the number drunk (1, 2, 3+). Which potion a run
+  holds comes mostly from random drops, but when to drink it is the AI's choice, so this is weaker than the rating.
 - **Shops:** the same offered-vs-not comparison as the shop potion images. **Buying and drinking** are plain counts of
   what the AI did, not a comparison.
 

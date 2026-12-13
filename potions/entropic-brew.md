@@ -173,26 +173,26 @@ Runs holding something can also differ in other ways (a bigger deck, another pla
 
 ## Against the bosses
 
-A drop of this potion against a drop of another, followed to the next act boss (for Shield and Spear and the Heart: drops in Act 3). Positive is good. It is measured per drop, so it counts the runs that drank it earlier or never drank it, and is much smaller than what drinking it in that fight does. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+Boss fights where the AI drank this potion, against fights with the same boss where it drank a different one, starting at similar HP and drinking as many potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. The AI chose what to drink and when, so this is weaker evidence than the rating.
 
 ![Against the bosses](charts/entropic-brew-bosses.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Boss | HP saved | Deaths avoided per 100 | n offered |
+| Boss | HP saved | Deaths avoided per 100 | n fights |
 |---|---:|---:|---:|
-| Act 1: Slime Boss | +0.95 ±0.10 | +0.17 ±0.05 | 91k |
-| Act 1: The Guardian | +1.03 ±0.09 | +0.14 ±0.05 | 89k |
-| Act 1: Hexaghost | +1.27 ±0.10 | +0.31 ±0.08 | 91k |
-| Act 2: Bronze Automaton | +0.54 ±0.10 | +0.12 ±0.06 | 81k |
-| Act 2: The Champ | +0.30 ±0.08 | +0.09 ±0.05 | 81k |
-| Act 2: The Collector | +0.75 ±0.11 | +0.18 ±0.07 | 81k |
-| Act 3: Awakened One | +0.08 ±0.06 | +0.03 ±0.03 | 173k |
-| Act 3: Time Eater | +0.12 ±0.05 | (+0.02 ±0.03) | 174k |
-| Act 3: Donu and Deca | +0.06 ±0.04 | (+0.01 ±0.02) | 174k |
-| Act 4: Shield and Spear | (+0.03 ±0.05) | (0.00 ±0.01) | 259k |
-| Act 4: The Heart | +0.13 ±0.08 | (+0.04 ±0.05) | 258k |
+| Act 1: Slime Boss | +4.69 ±0.60 | +4.96 ±0.73 | 6,307 |
+| Act 1: The Guardian | +1.22 ±0.50 | +3.63 ±0.58 | 6,596 |
+| Act 1: Hexaghost | +3.95 ±0.34 | +5.78 ±0.48 | 17k |
+| Act 2: Bronze Automaton | +4.05 ±0.54 | +3.60 ±0.55 | 7,533 |
+| Act 2: The Champ | +3.41 ±0.66 | +4.00 ±0.68 | 4,627 |
+| Act 2: The Collector | +4.06 ±0.49 | +3.55 ±0.50 | 9,285 |
+| Act 3: Awakened One | -2.58 ±0.87 | +2.97 ±0.84 | 2,426 |
+| Act 3: Time Eater | -5.43 ±1.11 | +3.68 ±1.31 | 1,612 |
+| Act 3: Donu and Deca | -4.52 ±0.88 | +2.98 ±0.97 | 1,241 |
+| Act 4: Shield and Spear | -5.15 ±0.45 | (-0.08 ±0.25) | 6,660 |
+| Act 4: The Heart | -3.06 ±0.23 | (-0.05 ±0.17) | 37k |
 
 </details>
 
