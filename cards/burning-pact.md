@@ -7,7 +7,7 @@
 **Tier A** card reward, ranked 10 of 72. Being offered it is worth +0.35 Heart wins per 100 runs (better than an average offer). The AI takes it 74% of the time.
 
 - **Timing:** picked most in Act 2 (82%), least in Act 1 (65%).
-- **Copies:** a second copy still helps.
+- **How many to take:** **two are worth seeking.** A third copy is about an average offer: it stops helping. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt. **With Feel No Pain**, extra copies are worth more (+0.12 wins per 100 against +0.02 without it); worth seeking: two, against one.
 - **Pairs well with:** [Sundial](../relics/sundial.md), [Singing Bowl](../relics/singing-bowl.md), [Feel No Pain](feel-no-pain.md), [Bloodletting](bloodletting.md).
 - **Loses value with:** [Snecko Eye](../relics/snecko-eye.md).
 
@@ -61,19 +61,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/burning-pact-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.45 ±0.03 | 76% | 2.7M |
-| Second copy | +0.10 ±0.03 | 70% | 850k |
-| Third or later | (-0.06 ±0.06) | 59% | 189k |
-
-</details>
-
 ![When to take it](charts/burning-pact-by-offered-as.svg)
 
 <details>
@@ -83,6 +70,62 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 |---|---:|---:|---:|
 | Plain | +0.21 ±0.02 | 72% | 3.1M |
 | Upgraded | +0.86 ±0.04 | 83% | 688k |
+
+</details>
+
+## How many copies
+
+**How many to take:** **two are worth seeking.** A third copy is about an average offer: it stops helping. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/burning-pact-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.45 ±0.03 | 76% | 2.7M | – |
+| Second | +0.10 ±0.03 | 70% | 850k | -0.40 ±0.09 |
+| Third | (-0.05 ±0.06) | 60% | 167k | -0.42 ±0.14 |
+| Fourth | (-0.12 ±0.16) | 52% | 20k | -0.65 ±0.34 |
+| Fifth or later | too few runs | – | 1,789 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.28 ±0.04 | +0.78 ±0.04 | +0.36 ±0.04 |
+| Second | (+0.03 ±0.15) | +0.21 ±0.06 | (+0.04 ±0.04) |
+| Third | too few runs | (-0.07 ±0.16) | (-0.05 ±0.07) |
+| Fourth | too few runs | too few runs | (-0.13 ±0.18) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+### With and without Feel No Pain
+
+**With Feel No Pain**, extra copies are worth more (+0.12 wins per 100 against +0.02 without it); worth seeking: two, against one.
+
+![With and without Feel No Pain](charts/burning-pact-copies-with-feel-no-pain.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | With Feel No Pain | Without Feel No Pain | Taken with / without | n with it |
+|---|---:|---:|---:|---:|
+| First | +0.58 ±0.03 | +0.40 ±0.03 | 86% / 71% | 943k |
+| Second | +0.16 ±0.04 | (+0.04 ±0.06) | 75% / 65% | 456k |
+| Third | (-0.01 ±0.07) | -0.14 ±0.13 | 63% / 53% | 107k |
+| Fourth | (-0.12 ±0.16) | (-0.15 ±0.40) | 55% / 45% | 15k |
 
 </details>
 

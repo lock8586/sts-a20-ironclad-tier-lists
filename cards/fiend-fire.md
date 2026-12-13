@@ -7,6 +7,7 @@
 **Tier C** card reward, ranked 29 of 72. Being offered it is worth -0.04 Heart wins per 100 runs (worse than an average offer). The AI takes it 39% of the time.
 
 - **Timing:** picked most in Act 1 (55%), least in Act 2 (24%).
+- **How many to take:** **do not go looking for it.** Even the first copy is only about an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Loses value with:** [Necronomicon](../relics/necronomicon.md), [Empty Cage](../relics/empty-cage.md), [Immolate](immolate.md), [Rupture](rupture.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/fiend-fire-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | (+0.01 ±0.03) | 43% | 2.3M |
-| Second copy | -0.33 ±0.06 | 17% | 357k |
-| Third or later | -0.38 ±0.28 | 14% | 17k |
-
-</details>
-
 ![When to take it](charts/fiend-fire-by-offered-as.svg)
 
 <details>
@@ -83,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.26 ±0.08 | 40% | 179k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is only about an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/fiend-fire-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | (+0.01 ±0.03) | 43% | 2.3M | – |
+| Second | -0.33 ±0.06 | 17% | 357k | -0.36 ±0.18 |
+| Third | -0.39 ±0.28 | 14% | 17k | (-0.29 ±0.85) |
+| Fourth | too few runs | – | 514 | too few runs |
+| Fifth or later | too few runs | – | 11 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.27 ±0.04 | -0.27 ±0.04 | -0.24 ±0.06 |
+| Second | -0.51 ±0.14 | -0.27 ±0.08 | -0.25 ±0.12 |
+| Third | too few runs | (-0.25 ±0.37) | too few runs |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

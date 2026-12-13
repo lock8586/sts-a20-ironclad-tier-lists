@@ -7,7 +7,7 @@
 **Tier B** card reward, ranked 16 of 72. Being offered it is worth +0.09 Heart wins per 100 runs (better than an average offer). The AI takes it 46% of the time.
 
 - **Timing:** picked most in Act 2 (55%), least in Act 1 (33%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Runic Cube](../relics/runic-cube.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Hemokinesis](hemokinesis.md), [Fiend Fire](fiend-fire.md).
 
 ## By act
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/bloodletting-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.11 ±0.02 | 48% | 2.8M |
-| Second copy | (+0.02 ±0.04) | 33% | 445k |
-| Third or later | (-0.05 ±0.11) | 33% | 34k |
-
-</details>
-
 ![When to take it](charts/bloodletting-by-offered-as.svg)
 
 <details>
@@ -84,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.60 ±0.04 | 57% | 603k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/bloodletting-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.11 ±0.02 | 48% | 2.8M | – |
+| Second | (+0.02 ±0.04) | 33% | 445k | -0.30 ±0.10 |
+| Third | (-0.06 ±0.11) | 33% | 32k | -0.80 ±0.23 |
+| Fourth | too few runs | – | 1,609 | too few runs |
+| Fifth or later | too few runs | – | 57 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | -0.13 ±0.04 | +0.38 ±0.04 | +0.17 ±0.03 |
+| Second | (-0.03 ±0.25) | (+0.03 ±0.09) | (+0.02 ±0.05) |
+| Third | too few runs | (-0.07 ±0.36) | (-0.07 ±0.12) |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

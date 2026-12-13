@@ -15,6 +15,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `combo_lists.py`, `combo_images.py` | card + relic and relic + relic pair scores and images |
 | `index_potions.py` | which potions each run held, was given and used (three more tables) |
 | `extract.py`, `card_guides.py`, `guidelib.py` | the card guides in `cards/` |
+| `copies_extract.py`, `copies_section.py` | the "How many copies" part of each card guide |
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
 | `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
@@ -81,7 +82,7 @@ python build_offers.py tiers --out work --source reward --kind card --act 2
 
 ## 5. Card guides
 
-After `merge` (with `copies`):
+After `merge`:
 
 The card guides also need to know which potions each run held. That is a second replay of every part, about as slow as
 step 3. It writes to its own folder; move the three tables next to the others:
@@ -95,7 +96,9 @@ Then:
 
 ```
 python extract.py --index index --db work/offers.duckdb --out work/guides --workers 2
-python card_guides.py --db work/offers.duckdb --work work/guides --out cards
+python copies_extract.py cells --index index --out work/copies
+python copies_extract.py summary --cells work/copies --out work/copies.parquet
+python card_guides.py --db work/offers.duckdb --work work/guides --copies work/copies.parquet --out cards
 ```
 
 About 15 minutes and 1 GB per worker for all 500 parts.

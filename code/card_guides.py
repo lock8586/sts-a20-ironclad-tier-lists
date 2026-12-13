@@ -1,19 +1,21 @@
 """Writes one markdown guide per Ironclad card, plus cards/README.md.
 
-    python card_guides.py --db work/offers.duckdb --work work/guides --out cards
---db from build_offers.py (build, copies, merge); --work from extract.py. Needs duckdb + numpy. Takes about a minute.
+    python card_guides.py --db work/offers.duckdb --work work/guides --copies work/copies.parquet --out cards
+--db from build_offers.py (build, merge); --work from extract.py; --copies from copies_extract.py (cells, summary). Needs duckdb + numpy. Takes about a minute.
 """
 from __future__ import annotations
 
 import argparse
 import pickle
+import re
 from collections import defaultdict
 from pathlib import Path
 
 import duckdb
 import numpy as np
 
-from build_offers import TIERS, copies_sql
+import copies_section
+from build_offers import TIERS
 from guidelib import STARTERS, TIER_ORDER, effect, num, plus, rate, signed, slug, table, tiers
 
 W = "source = '{}' AND kind = 'card'"
@@ -195,16 +197,18 @@ def boss_effects(work: dict) -> dict:
 # ---- the page ----
 
 class Data:
-    def __init__(self, db: str, folder: str):
+    def __init__(self, db: str, folder: str, copies: str, links: str | None = None):
         import build_offers
         globals()["TIERS"] = build_offers.TIERS if " AS se" in build_offers.TIERS else load_tiers_sql()
         con = duckdb.connect(db, read_only=True)
         self.reward = {a: lists(con, "reward", f"act = {a}" if a else "") for a in range(5)}
         self.shop = lists(con, "shop", only=set(self.reward[0]))
         self.situ = {g: [(lab, lists(con, "reward", w)) for lab, w in rows] for g, rows in SITUATIONS.items()}
-        self.copies = defaultdict(dict)
-        for item, k, extra, se, take, n in con.execute(copies_sql(0)).fetchall():
-            self.copies[item][k] = dict(extra=extra, se=se, take=take, offered=n)
+        self.copies = copies_section.Copies(copies)
+        self.links = {}  # event name -> its link cell on the published pages (a later publish step adds those links)
+        for f in Path(links).glob("*.md") if links else []:
+            for m in re.finditer(r"(?m)^\| (\[([^\]]+)\]\(\.\./(?:events|neow)/[^)]+\)) \|", f.read_text(encoding="utf-8")):
+                self.links[m[2]] = m[1]
         self.work = load_work(folder)
         self.ci = {c: i for i, c in enumerate(self.work["cards"])}
         self.syn = synergies(self.work)
@@ -224,11 +228,11 @@ def held_names(D: Data) -> list[str]:
 
 
 def held_link(D: Data, y: int) -> str:
-    """y: index into held_names (what a run holds) -> a link to its guide (potions have none yet)."""
+    """y: index into held_names (what a run holds) -> a link to its guide ."""
     name, cards = held_names(D)[y], len(D.work["cards"])
     if y < cards:
         return link(name, D)
-    return f"[{name}](../relics/{slug(name)}.md)" if y < cards + len(D.work["relics"]) else name
+    return f"[{name}](../{'relics' if y < cards + len(D.work['relics']) else 'potions'}/{slug(name)}.md)"
 
 
 def partners(D: Data, card: str, kind: str, good: bool, most: int) -> list[int]:
@@ -316,7 +320,7 @@ def event_section(D: Data, card: str) -> list[str]:
             continue
         held = W_["held"].get((ev, c), 0)
         cell = lambda v: num(v) if v else "–"
-        rows.append((gained + acted, [ev, cell(gained), cell(removed), cell(trans), cell(up),
+        rows.append((gained + acted, [D.links.get(ev, ev), cell(gained), cell(removed), cell(trans), cell(up),
                                       rate(acted, held) if acted and held >= 500 else "–", cell(held)]))
     rows.sort(key=lambda r: -r[0])
     out = ["## Events", ""]
@@ -356,16 +360,11 @@ def timing_sections(D: Data, card: str) -> list[str]:
         rows = [[lab, signed(l[card]["extra"], l[card]["se"]), f"{100 * l[card]['take']:.0f}%", num(l[card]["offered"])]
                 for lab, l in cells if card in l]
         out += [table([group, "Wins per 100", "Taken", "n offered"], rows), ""]
-    c = D.copies.get(card, {})
-    rows = [[{0: "First copy", 1: "Second copy", 2: "Third or later"}[k], signed(v["extra"], v["se"]),
-             f"{100 * v['take']:.0f}%", num(v["offered"])] for k, v in sorted(c.items())]
-    if rows:
-        out += [table(["Copies", "Wins per 100", "Taken", "n offered"], rows), ""]
     u = upgraded_offers(D.work, D.ci[card])
     if len(u) == 2:
         out += [table(["Offered as", "Wins per 100", "Taken", "n offered"],
                       [[lab, signed(e, se), f"{100 * t:.0f}%", num(n)] for lab, e, se, t, n in u]), ""]
-    return out
+    return out + copies_section.section(D.copies, card)
 
 
 def summary(D: Data, card: str) -> list[str]:
@@ -387,13 +386,7 @@ def summary(D: Data, card: str) -> list[str]:
         worst = min(acts, key=lambda a: acts[a]["take"])
         if acts[best]["take"] - acts[worst]["take"] >= 0.1:
             bullets.append(f"**Timing:** picked most in Act {best} ({100 * acts[best]['take']:.0f}%), least in Act {worst} ({100 * acts[worst]['take']:.0f}%).")
-    c = D.copies.get(card, {})
-    if 0 in c and 1 in c and take >= 0.1:
-        first, second = c[0], c[1]
-        if second["extra"] > 2 * second["se"]:
-            bullets.append("**Copies:** a second copy still helps.")
-        elif first["extra"] > 2 * first["se"]:
-            bullets.append("**Copies:** one is the sweet spot; a second is not clearly better than an average offer.")
+    bullets += copies_section.summary_bullets(D.copies, card)
     for good, lab in ((True, "Pairs well with"), (False, "Loses value with")):
         ys = partners(D, card, "card", good, 3) + partners(D, card, "relic", good, 2) + partners(D, card, "potion", good, 1)
         ys.sort(key=lambda y: -abs(D.syn["d"][D.ci[card], y]))
@@ -435,6 +428,8 @@ def index_page(D: Data) -> str:
              "- It answers \"should I care that I am offered it?\". A card the AI rarely takes scores near the cost of a wasted "
              "offer, whether or not taking it would be bad.",
              "- **n** is the number of offers behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.",
+             "- **Copies** = how many are worth seeking: the first ones that each still beat an average offer (+ = too few runs "
+             "to say about more, 0 = not even the first). See each guide for the detail.",
              "- **Card it lifts most** = the card reward whose value rises the most once you hold this card. – = no card "
              "passes the bar used in the guides' synergy tables.",
              "- **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).",
@@ -446,9 +441,12 @@ def index_page(D: Data) -> str:
             if not group:
                 continue
             rows = [[link(c, D), signed(source[c]["extra"], source[c]["se"]), f"{100 * source[c]['take']:.0f}%",
-                     num(source[c]["offered"]), lifts_most(D, c)] for c in group]
+                     num(source[c]["offered"]),
+                     *([copies_section.take_up_to(*copies_section.stops(D.copies, c))] if title == "Card rewards" else []),
+                     lifts_most(D, c)] for c in group]
             label = f"Tier {t}" if t in TIER_ORDER else t
-            lines += [f"### {label}", "", table(["Card", "Wins per 100", verb, "n offered", "Card it lifts most"], rows), ""]
+            lines += [f"### {label}", "", table(["Card", "Wins per 100", verb, "n offered", *(["Copies"] if title == "Card rewards" else []),
+                                       "Card it lifts most"], rows), ""]
     lines += ["## Starting cards", "",
               "These are never offered as a reward, so they are not rated. Their pages show what events, campfires and shops "
               "do to them.", "", ", ".join(link(c, D) for c in STARTERS), ""]
@@ -459,9 +457,11 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--db", default="work/offers.duckdb")
     ap.add_argument("--work", default="work/guides")
+    ap.add_argument("--copies", default="work/copies.parquet")
+    ap.add_argument("--links", help="published cards/ folder to keep its event links from")
     ap.add_argument("--out", default="cards")
     a = ap.parse_args()
-    D = Data(a.db, a.work)
+    D = Data(a.db, a.work, a.copies, a.links)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     pages = {"README": index_page(D), **{slug(c): page(D, c) for c in D.cards},

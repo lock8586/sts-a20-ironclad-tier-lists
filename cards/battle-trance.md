@@ -7,7 +7,7 @@
 **Tier S** card reward, ranked 3 of 72. Being offered it is worth +0.84 Heart wins per 100 runs (better than an average offer). The AI takes it 69% of the time.
 
 - **Timing:** picked most in Act 1 (90%), least in Act 3 (50%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt. **With Runic Pyramid**, extra copies are worth more (+0.03 wins per 100 against -0.15 without it); taking more does not go steadily worse, as it does without it.
 - **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Velvet Choker](../relics/velvet-choker.md), [Havoc](havoc.md), [Entrench](entrench.md).
 
 ## By act
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/battle-trance-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +1.29 ±0.03 | 84% | 2.5M |
-| Second copy | -0.13 ±0.03 | 39% | 986k |
-| Third or later | (+0.02 ±0.08) | 18% | 126k |
-
-</details>
-
 ![When to take it](charts/battle-trance-by-offered-as.svg)
 
 <details>
@@ -82,6 +69,62 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 |---|---:|---:|---:|
 | Plain | +0.85 ±0.02 | 70% | 2.9M |
 | Upgraded | +0.65 ±0.04 | 65% | 658k |
+
+</details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/battle-trance-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +1.29 ±0.03 | 84% | 2.5M | – |
+| Second | -0.13 ±0.03 | 39% | 986k | -0.35 ±0.09 |
+| Third | (+0.02 ±0.08) | 19% | 120k | -0.34 ±0.21 |
+| Fourth | (+0.03 ±0.36) | 14% | 5,741 | too few runs |
+| Fifth or later | too few runs | – | 194 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +2.18 ±0.05 | +0.94 ±0.05 | +0.10 ±0.04 |
+| Second | -0.21 ±0.09 | -0.17 ±0.06 | -0.06 ±0.04 |
+| Third | too few runs | (+0.07 ±0.18) | (-0.01 ±0.09) |
+| Fourth | too few runs | too few runs | (+0.21 ±0.40) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+### With and without Runic Pyramid
+
+**With Runic Pyramid**, extra copies are worth more (+0.03 wins per 100 against -0.15 without it); taking more does not go steadily worse, as it does without it.
+
+![With and without Runic Pyramid](charts/battle-trance-copies-with-runic-pyramid.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | With Runic Pyramid | Without Runic Pyramid | Taken with / without | n with it |
+|---|---:|---:|---:|---:|
+| First | +0.08 ±0.04 | +1.40 ±0.03 | 77% / 85% | 220k |
+| Second | (+0.04 ±0.04) | -0.17 ±0.03 | 39% / 38% | 156k |
+| Third | (-0.01 ±0.11) | (+0.02 ±0.10) | 18% / 19% | 23k |
+| Fourth | too few runs | (-0.01 ±0.43) | – | – |
 
 </details>
 

@@ -7,6 +7,7 @@
 **Tier D** card reward, ranked 46 of 72. Being offered it is worth -0.13 Heart wins per 100 runs (worse than an average offer). The AI takes it 21% of the time.
 
 - **Timing:** picked most in Act 3 (31%), least in Act 1 (8%).
+- **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt. **With Corruption**, extra copies are worth more (-0.03 wins per 100 against -0.18 without it, still no better than an average offer); taking more does not go steadily worse, as it does without it.
 - **Loses value with:** [Dark Embrace](dark-embrace.md), [Runic Pyramid](../relics/runic-pyramid.md), [Feed](feed.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/true-grit-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | -0.13 ±0.02 | 20% | 7.0M |
-| Second copy | -0.12 ±0.03 | 24% | 1.1M |
-| Third or later | -0.16 ±0.08 | 26% | 140k |
-
-</details>
-
 ![When to take it](charts/true-grit-by-offered-as.svg)
 
 <details>
@@ -81,6 +69,62 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 |---|---:|---:|---:|
 | Plain | -0.25 ±0.02 | 11% | 6.5M |
 | Upgraded | +0.29 ±0.02 | 56% | 1.7M |
+
+</details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/true-grit-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | -0.13 ±0.02 | 20% | 7.0M | – |
+| Second | -0.12 ±0.03 | 24% | 1.1M | -0.27 ±0.08 |
+| Third | -0.15 ±0.08 | 25% | 127k | (-0.15 ±0.18) |
+| Fourth | -0.26 ±0.24 | 30% | 12k | (-0.08 ±0.54) |
+| Fifth or later | too few runs | – | 1,174 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | -0.21 ±0.03 | -0.07 ±0.03 | -0.08 ±0.02 |
+| Second | (-0.18 ±0.19) | -0.15 ±0.07 | -0.10 ±0.03 |
+| Third | too few runs | (-0.17 ±0.26) | -0.15 ±0.09 |
+| Fourth | too few runs | too few runs | (-0.26 ±0.27) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+### With and without Corruption
+
+**With Corruption**, extra copies are worth more (-0.03 wins per 100 against -0.18 without it, still no better than an average offer); taking more does not go steadily worse, as it does without it.
+
+![With and without Corruption](charts/true-grit-copies-with-corruption.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | With Corruption | Without Corruption | Taken with / without | n with it |
+|---|---:|---:|---:|---:|
+| First | -0.06 ±0.03 | -0.15 ±0.02 | 27% / 18% | 1.5M |
+| Second | (-0.02 ±0.04) | -0.17 ±0.04 | 28% / 22% | 384k |
+| Third | (-0.06 ±0.10) | -0.23 ±0.12 | 29% / 22% | 57k |
+| Fourth | (-0.08 ±0.31) | -0.43 ±0.38 | 34% / 27% | 6,047 |
 
 </details>
 

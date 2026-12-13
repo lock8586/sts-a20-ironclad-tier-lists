@@ -6,7 +6,7 @@
 
 **Tier S** card reward, ranked 4 of 72. Being offered it is worth +0.83 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
 
-- **Copies:** a second copy still helps.
+- **How many to take:** **three are worth seeking.** A fourth copy is about an average offer: it stops helping. From the fourth copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Velvet Choker](../relics/velvet-choker.md), [Medical Kit](../relics/medical-kit.md), [Corruption](corruption.md), [Sever Soul](sever-soul.md).
 - **Loses value with:** [The Abacus](../relics/the-abacus.md).
 
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/feel-no-pain-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +1.23 ±0.03 | 91% | 2.3M |
-| Second copy | +0.35 ±0.03 | 85% | 1.1M |
-| Third or later | +0.07 ±0.03 | 74% | 457k |
-
-</details>
-
 ![When to take it](charts/feel-no-pain-by-offered-as.svg)
 
 <details>
@@ -84,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.91 ±0.04 | 94% | 677k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **three are worth seeking.** A fourth copy is about an average offer: it stops helping. From the fourth copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/feel-no-pain-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +1.23 ±0.03 | 91% | 2.3M | – |
+| Second | +0.35 ±0.03 | 85% | 1.1M | -0.60 ±0.13 |
+| Third | +0.08 ±0.04 | 77% | 370k | -0.94 ±0.14 |
+| Fourth | (+0.04 ±0.07) | 64% | 77k | -0.86 ±0.18 |
+| Fifth or later | (+0.13 ±0.18) | 50% | 9,695 | -0.75 ±0.33 |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +1.22 ±0.05 | +1.30 ±0.05 | +1.10 ±0.05 |
+| Second | +0.25 ±0.10 | +0.42 ±0.05 | +0.31 ±0.04 |
+| Third | (+0.25 ±0.38) | (+0.07 ±0.09) | (+0.04 ±0.05) |
+| Fourth | too few runs | (-0.08 ±0.26) | (+0.03 ±0.08) |
+| Fifth or later | too few runs | too few runs | (+0.08 ±0.21) |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

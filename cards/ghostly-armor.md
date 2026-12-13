@@ -7,6 +7,7 @@
 **Tier D** card reward, ranked 69 of 72. Being offered it is worth -0.29 Heart wins per 100 runs (worse than an average offer). The AI takes it 18% of the time.
 
 - **Timing:** picked most in Act 1 (25%), least in Act 3 (11%).
+- **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Loses value with:** [Velvet Choker](../relics/velvet-choker.md), [Juggernaut](juggernaut.md), [Barricade](barricade.md), [Demon Form](demon-form.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/ghostly-armor-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | -0.28 ±0.02 | 18% | 2.7M |
-| Second copy | -0.38 ±0.08 | 17% | 236k |
-| Third or later | -0.57 ±0.30 | 20% | 15k |
-
-</details>
-
 ![When to take it](charts/ghostly-armor-by-offered-as.svg)
 
 <details>
@@ -83,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | (+0.04 ±0.04) | 20% | 545k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/ghostly-armor-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | -0.28 ±0.02 | 18% | 2.7M | – |
+| Second | -0.38 ±0.08 | 17% | 236k | -0.51 ±0.24 |
+| Third | -0.61 ±0.31 | 20% | 14k | (-0.37 ±0.83) |
+| Fourth | too few runs | – | 790 | too few runs |
+| Fifth or later | too few runs | – | 30 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | -0.32 ±0.04 | -0.37 ±0.04 | -0.18 ±0.03 |
+| Second | -0.44 ±0.24 | -0.43 ±0.15 | -0.35 ±0.09 |
+| Third | too few runs | too few runs | -0.59 ±0.37 |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

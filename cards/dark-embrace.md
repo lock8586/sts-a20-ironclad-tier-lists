@@ -7,7 +7,7 @@
 **Tier S** card reward, ranked 6 of 72. Being offered it is worth +0.63 Heart wins per 100 runs (better than an average offer). The AI takes it 75% of the time.
 
 - **Timing:** picked most in Act 2 (85%), least in Act 1 (65%).
-- **Copies:** a second copy still helps.
+- **How many to take:** **two are worth seeking.** A third copy is worse than an average offer. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Ectoplasm](../relics/ectoplasm.md), [Calling Bell](../relics/calling-bell.md), [Corruption](corruption.md), [Armaments](armaments.md).
 - **Loses value with:** [Dead Branch](../relics/dead-branch.md).
 
@@ -61,19 +61,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/dark-embrace-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.94 ±0.03 | 81% | 2.5M |
-| Second copy | +0.13 ±0.03 | 68% | 1.0M |
-| Third or later | -0.07 ±0.05 | 42% | 255k |
-
-</details>
-
 ![When to take it](charts/dark-embrace-by-offered-as.svg)
 
 <details>
@@ -85,6 +72,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.85 ±0.04 | 84% | 662k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **two are worth seeking.** A third copy is worse than an average offer. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/dark-embrace-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.94 ±0.03 | 81% | 2.5M | – |
+| Second | +0.13 ±0.03 | 68% | 1.0M | -0.76 ±0.10 |
+| Third | -0.07 ±0.05 | 44% | 231k | -1.05 ±0.13 |
+| Fourth | (-0.08 ±0.15) | 25% | 23k | -1.55 ±0.35 |
+| Fifth or later | too few runs | – | 991 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.49 ±0.04 | +1.44 ±0.05 | +1.25 ±0.05 |
+| Second | (-0.09 ±0.13) | +0.22 ±0.05 | +0.12 ±0.03 |
+| Third | too few runs | -0.18 ±0.13 | (-0.04 ±0.06) |
+| Fourth | too few runs | too few runs | (-0.10 ±0.17) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

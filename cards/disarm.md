@@ -7,7 +7,7 @@
 **Tier C** card reward, ranked 26 of 72. Being offered it makes no measurable difference. The AI takes it 65% of the time.
 
 - **Timing:** picked most in Act 3 (76%), least in Act 1 (56%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **do not go looking for it.** Even the first copy is only about an average offer.
 - **Pairs well with:** [Brimstone](../relics/brimstone.md), [Singing Bowl](../relics/singing-bowl.md).
 - **Loses value with:** [Rupture](rupture.md), [Astrolabe](../relics/astrolabe.md), [Body Slam](body-slam.md), [Orrery](../relics/orrery.md).
 
@@ -61,19 +61,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/disarm-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.04 ±0.02 | 66% | 2.8M |
-| Second copy | -0.17 ±0.04 | 64% | 692k |
-| Third or later | -0.16 ±0.08 | 63% | 121k |
-
-</details>
-
 ![When to take it](charts/disarm-by-offered-as.svg)
 
 <details>
@@ -85,6 +72,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.47 ±0.04 | 79% | 683k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is only about an average offer.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/disarm-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.04 ±0.02 | 66% | 2.8M | – |
+| Second | -0.17 ±0.04 | 64% | 692k | (+0.05 ±0.10) |
+| Third | -0.17 ±0.09 | 63% | 108k | +0.26 ±0.20 |
+| Fourth | (+0.04 ±0.25) | 63% | 12k | (+0.19 ±0.50) |
+| Fifth or later | too few runs | – | 1,168 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.14 ±0.04 | -0.04 ±0.04 | -0.06 ±0.03 |
+| Second | +0.17 ±0.16 | -0.26 ±0.08 | -0.20 ±0.05 |
+| Third | too few runs | -0.28 ±0.23 | -0.14 ±0.10 |
+| Fourth | too few runs | too few runs | (-0.09 ±0.27) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

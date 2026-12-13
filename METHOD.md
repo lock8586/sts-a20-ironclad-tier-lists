@@ -96,6 +96,14 @@ bought it. It also assumes that seeing a relic without buying it changes nothing
 The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
 
 - **By act, deck size, HP, copies, upgraded:** the calculation above on just those offers.
+- **How many copies:** the same comparison among runs already holding 0, 1, 2, 3 or 4+ copies (upgraded ones count).
+  "Worth seeking" = the leading copies that are each at least 2 standard errors and 0.05 wins per 100 better than an average offer. "Starts to
+  hurt" uses a second, weaker measure: taken against passed at the same floor, deck size and HP, compared with the same
+  gap for a first copy (by 0.2+ points and 2+ standard errors, and only with 1,000+ picks each way and a 10%+ pick rate).
+  The level of that gap is not shown, since the AI chooses when to take. Build-around exceptions are checked for a list
+  fixed beforehand (10 cards, 4 relics): the two sides must be 0.15 wins per 100 and 4 standard errors apart, or one side
+  must get steadily worse to take while the other does not. Numbers with under 3,000 offers, or a range wider than
+  ±0.5, read "too few runs". Code: `copies_extract.py`, `copies_section.py`.
 - **Synergies:** the offer of X is random whatever the run already holds, so X's value can be measured among runs holding Y
   and among runs without Y. Matched on act, room, floor (bands of 8) and number of choices. A strong Y lowers how often
   runs lose, so less is left to gain: the value without Y is scaled by the ratio of the two groups' loss rates before

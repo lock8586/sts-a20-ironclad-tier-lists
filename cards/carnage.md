@@ -7,6 +7,7 @@
 **Tier C** card reward, ranked 27 of 72. Being offered it makes no measurable difference. The AI takes it 25% of the time.
 
 - **Timing:** picked most in Act 1 (51%), least in Act 3 (3%).
+- **How many to take:** **do not go looking for it.** Even the first copy is only about an average offer.
 - **Loses value with:** [Hemokinesis](hemokinesis.md), [Art of War](../relics/art-of-war.md), [Anger](anger.md), [Metallicize](metallicize.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/carnage-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | (+0.01 ±0.02) | 28% | 2.5M |
-| Second copy | -0.14 ±0.06 | 11% | 389k |
-| Third or later | (-0.21 ±0.23) | 8% | 23k |
-
-</details>
-
 ![When to take it](charts/carnage-by-offered-as.svg)
 
 <details>
@@ -83,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | (0.00 ±0.05) | 16% | 498k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is only about an average offer.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/carnage-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | (+0.01 ±0.02) | 28% | 2.5M | – |
+| Second | -0.14 ±0.06 | 11% | 389k | (-0.19 ±0.24) |
+| Third | (-0.18 ±0.23) | 8% | 22k | too few runs |
+| Fourth | too few runs | – | 854 | too few runs |
+| Fifth or later | too few runs | – | 19 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.19 ±0.05 | -0.27 ±0.05 | (-0.01 ±0.03) |
+| Second | -0.18 ±0.14 | -0.23 ±0.11 | (-0.02 ±0.07) |
+| Third | too few runs | (-0.42 ±0.44) | (+0.02 ±0.28) |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

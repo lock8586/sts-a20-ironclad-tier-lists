@@ -6,7 +6,7 @@
 
 **Tier S** card reward, ranked 1 of 72. Being offered it is worth +1.11 Heart wins per 100 runs (better than an average offer). The AI takes it 88% of the time.
 
-- **Copies:** a second copy still helps.
+- **How many to take:** **two are worth seeking.** A third copy is about an average offer: it stops helping. **With Snecko Eye**, extra copies are worth less (-0.24 wins per 100 against +0.22 without it); worth seeking: none, against two.
 - **Loses value with:** [Velvet Choker](../relics/velvet-choker.md), [Snecko Eye](../relics/snecko-eye.md), [Heavy Blade](heavy-blade.md), [Immolate](immolate.md).
 
 ## By act
@@ -59,19 +59,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/offering-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +1.43 ±0.03 | 91% | 2.2M |
-| Second copy | +0.26 ±0.04 | 80% | 615k |
-| Third or later | (-0.02 ±0.06) | 69% | 138k |
-
-</details>
-
 ![When to take it](charts/offering-by-offered-as.svg)
 
 <details>
@@ -81,6 +68,62 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 |---|---:|---:|---:|
 | Plain | +1.03 ±0.02 | 87% | 2.8M |
 | Upgraded | +2.07 ±0.07 | 89% | 216k |
+
+</details>
+
+## How many copies
+
+**How many to take:** **two are worth seeking.** A third copy is about an average offer: it stops helping.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/offering-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +1.43 ±0.03 | 91% | 2.2M | – |
+| Second | +0.26 ±0.04 | 80% | 615k | (+0.07 ±0.11) |
+| Third | (0.00 ±0.07) | 70% | 123k | (+0.14 ±0.17) |
+| Fourth | -0.19 ±0.18 | 59% | 14k | (-0.07 ±0.39) |
+| Fifth or later | too few runs | – | 947 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +2.07 ±0.04 | +0.80 ±0.04 | +0.39 ±0.07 |
+| Second | +0.40 ±0.10 | +0.25 ±0.05 | +0.15 ±0.07 |
+| Third | (-0.02 ±0.43) | (+0.01 ±0.10) | (-0.06 ±0.11) |
+| Fourth | too few runs | (-0.26 ±0.28) | (-0.12 ±0.27) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+### With and without Snecko Eye
+
+**With Snecko Eye**, extra copies are worth less (-0.24 wins per 100 against +0.22 without it); worth seeking: none, against two.
+
+![With and without Snecko Eye](charts/offering-copies-with-snecko-eye.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | With Snecko Eye | Without Snecko Eye | Taken with / without | n with it |
+|---|---:|---:|---:|---:|
+| First | -0.13 ±0.10 | +1.51 ±0.03 | 66% / 92% | 107k |
+| Second | -0.25 ±0.17 | +0.28 ±0.04 | 58% / 81% | 31k |
+| Third | (-0.16 ±0.46) | (+0.01 ±0.07) | 53% / 71% | 3,698 |
+| Fourth | too few runs | -0.20 ±0.18 | – | – |
 
 </details>
 

@@ -7,7 +7,7 @@
 **Tier B** card reward, ranked 17 of 72. Being offered it is worth +0.07 Heart wins per 100 runs (better than an average offer). The AI takes it 40% of the time.
 
 - **Timing:** picked most in Act 1 (59%), least in Act 3 (26%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. **With Corruption**, extra copies are worth more (-0.03 wins per 100 against -0.21 without it, still no better than an average offer); taking more does not go steadily worse, as it does without it.
 - **Loses value with:** [Calling Bell](../relics/calling-bell.md), [Clothesline](clothesline.md), [Cursed Key](../relics/cursed-key.md), [Bludgeon](bludgeon.md).
 
 ## By act
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/uppercut-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.12 ±0.02 | 46% | 2.6M |
-| Second copy | -0.15 ±0.05 | 13% | 500k |
-| Third or later | (-0.08 ±0.21) | 12% | 22k |
-
-</details>
-
 ![When to take it](charts/uppercut-by-offered-as.svg)
 
 <details>
@@ -82,6 +69,61 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 |---|---:|---:|---:|
 | Plain | +0.08 ±0.03 | 40% | 2.5M |
 | Upgraded | +0.07 ±0.04 | 43% | 558k |
+
+</details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is worse than an average offer.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/uppercut-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.12 ±0.02 | 46% | 2.6M | – |
+| Second | -0.15 ±0.05 | 13% | 500k | (+0.07 ±0.15) |
+| Third | (-0.08 ±0.22) | 12% | 22k | +1.26 ±0.60 |
+| Fourth | too few runs | – | 654 | too few runs |
+| Fifth or later | too few runs | – | 12 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.41 ±0.04 | -0.12 ±0.05 | -0.11 ±0.03 |
+| Second | -0.29 ±0.15 | -0.19 ±0.09 | (-0.04 ±0.06) |
+| Third | too few runs | (-0.13 ±0.48) | (+0.07 ±0.25) |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+### With and without Corruption
+
+**With Corruption**, extra copies are worth more (-0.03 wins per 100 against -0.21 without it, still no better than an average offer); taking more does not go steadily worse, as it does without it.
+
+![With and without Corruption](charts/uppercut-copies-with-corruption.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | With Corruption | Without Corruption | Taken with / without | n with it |
+|---|---:|---:|---:|---:|
+| First | -0.05 ±0.04 | +0.16 ±0.03 | 42% / 47% | 523k |
+| Second | (-0.03 ±0.07) | -0.21 ±0.06 | 18% / 10% | 167k |
+| Third | (-0.05 ±0.25) | (-0.11 ±0.34) | 14% / 10% | 10k |
 
 </details>
 

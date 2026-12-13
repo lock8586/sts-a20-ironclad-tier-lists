@@ -6,6 +6,7 @@
 
 **Tier D** card reward, ranked 55 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 34% of the time.
 
+- **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer.
 - **Pairs well with:** [Snecko Eye](../relics/snecko-eye.md), [Dark Embrace](dark-embrace.md).
 
 ## By act
@@ -58,19 +59,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/flame-barrier-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | -0.14 ±0.02 | 33% | 2.7M |
-| Second copy | -0.17 ±0.06 | 40% | 368k |
-| Third or later | -0.22 ±0.14 | 55% | 45k |
-
-</details>
-
 ![When to take it](charts/flame-barrier-by-offered-as.svg)
 
 <details>
@@ -82,6 +70,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.35 ±0.04 | 44% | 584k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/flame-barrier-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | -0.14 ±0.02 | 33% | 2.7M | – |
+| Second | -0.17 ±0.06 | 40% | 368k | +0.38 ±0.13 |
+| Third | -0.22 ±0.15 | 55% | 40k | +0.64 ±0.32 |
+| Fourth | (-0.30 ±0.42) | 63% | 4,317 | (+0.51 ±0.87) |
+| Fifth or later | too few runs | – | 454 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | -0.23 ±0.04 | -0.09 ±0.04 | -0.08 ±0.03 |
+| Second | -0.44 ±0.21 | -0.16 ±0.11 | -0.13 ±0.07 |
+| Third | too few runs | (-0.32 ±0.39) | -0.22 ±0.17 |
+| Fourth | too few runs | too few runs | (-0.39 ±0.47) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

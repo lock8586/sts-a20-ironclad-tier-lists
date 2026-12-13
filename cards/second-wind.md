@@ -6,7 +6,7 @@
 
 **Tier S** card reward, ranked 7 of 72. Being offered it is worth +0.54 Heart wins per 100 runs (better than an average offer). The AI takes it 79% of the time.
 
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Velvet Choker](../relics/velvet-choker.md), [Power Through](power-through.md), [Calipers](../relics/calipers.md), [Dark Embrace](dark-embrace.md).
 - **Loses value with:** [Corruption](corruption.md), [Sever Soul](sever-soul.md), [Pandora's Box](../relics/pandora-s-box.md).
 
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/second-wind-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.80 ±0.03 | 87% | 2.6M |
-| Second copy | (-0.02 ±0.03) | 65% | 972k |
-| Third or later | (-0.03 ±0.05) | 52% | 179k |
-
-</details>
-
 ![When to take it](charts/second-wind-by-offered-as.svg)
 
 <details>
@@ -84,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.84 ±0.04 | 85% | 696k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/second-wind-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.80 ±0.03 | 87% | 2.6M | – |
+| Second | (-0.02 ±0.03) | 65% | 972k | -0.60 ±0.10 |
+| Third | (-0.04 ±0.06) | 52% | 162k | -0.98 ±0.14 |
+| Fourth | (+0.07 ±0.15) | 48% | 15k | -1.18 ±0.29 |
+| Fifth or later | too few runs | – | 1,190 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.77 ±0.04 | +0.93 ±0.05 | +0.67 ±0.04 |
+| Second | -0.21 ±0.12 | +0.09 ±0.06 | -0.04 ±0.04 |
+| Third | too few runs | (0.00 ±0.15) | (-0.05 ±0.06) |
+| Fourth | too few runs | too few runs | (+0.08 ±0.16) |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

@@ -7,7 +7,7 @@
 **Tier A** card reward, ranked 11 of 72. Being offered it is worth +0.23 Heart wins per 100 runs (better than an average offer). The AI takes it 52% of the time.
 
 - **Timing:** picked most in Act 1 (75%), least in Act 3 (28%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Velvet Choker](../relics/velvet-choker.md), [Immolate](immolate.md), [Bludgeon](bludgeon.md).
 
 ## By act
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/pommel-strike-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.50 ±0.02 | 71% | 4.6M |
-| Second copy | -0.02 ±0.02 | 38% | 3.3M |
-| Third or later | -0.07 ±0.03 | 16% | 1.2M |
-
-</details>
-
 ![When to take it](charts/pommel-strike-by-offered-as.svg)
 
 <details>
@@ -84,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.18 ±0.02 | 57% | 1.7M |
 
 </details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/pommel-strike-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.50 ±0.02 | 71% | 4.6M | – |
+| Second | -0.02 ±0.02 | 38% | 3.3M | -0.30 ±0.06 |
+| Third | -0.07 ±0.03 | 17% | 1.1M | -0.96 ±0.10 |
+| Fourth | (-0.08 ±0.08) | 10% | 144k | too few runs |
+| Fifth or later | (+0.04 ±0.32) | 8% | 11k | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.79 ±0.03 | +0.20 ±0.04 | (0.00 ±0.03) |
+| Second | (+0.02 ±0.05) | -0.05 ±0.04 | (-0.02 ±0.02) |
+| Third | -0.19 ±0.14 | -0.09 ±0.06 | -0.04 ±0.04 |
+| Fourth | too few runs | (-0.18 ±0.18) | (-0.06 ±0.10) |
+| Fifth or later | too few runs | too few runs | (+0.04 ±0.38) |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

@@ -7,6 +7,7 @@
 **Tier C** card reward, ranked 35 of 72. Being offered it is worth -0.09 Heart wins per 100 runs (worse than an average offer). The AI takes it 32% of the time.
 
 - **Timing:** picked most in Act 1 (55%), least in Act 3 (10%).
+- **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Loses value with:** [Regal Pillow](../relics/regal-pillow.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Demon Form](demon-form.md), [Shrug It Off](shrug-it-off.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/metallicize-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | -0.06 ±0.02 | 33% | 2.6M |
-| Second copy | -0.22 ±0.06 | 26% | 452k |
-| Third or later | -0.41 ±0.17 | 26% | 53k |
-
-</details>
-
 ![When to take it](charts/metallicize-by-offered-as.svg)
 
 <details>
@@ -83,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | -0.23 ±0.04 | 31% | 543k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/metallicize-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | -0.06 ±0.02 | 33% | 2.6M | – |
+| Second | -0.22 ±0.06 | 26% | 452k | -0.64 ±0.16 |
+| Third | -0.37 ±0.17 | 26% | 48k | -0.64 ±0.43 |
+| Fourth | too few runs | – | 3,907 | too few runs |
+| Fifth or later | too few runs | – | 297 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.18 ±0.04 | -0.39 ±0.04 | -0.14 ±0.03 |
+| Second | (+0.01 ±0.14) | -0.41 ±0.10 | -0.23 ±0.07 |
+| Third | too few runs | -0.45 ±0.32 | -0.48 ±0.22 |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

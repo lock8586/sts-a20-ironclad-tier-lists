@@ -4,9 +4,10 @@
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/cards/warcry.html)** · hover for exact numbers, sortable tables
 
-**Tier D** card reward, ranked 58 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 28% of the time.
+**Tier D** card reward, ranked 59 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it 28% of the time.
 
 - **Timing:** picked most in Act 3 (38%), least in Act 1 (12%).
+- **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Loses value with:** [Feel No Pain](feel-no-pain.md), [Feed](feed.md), [The Abacus](../relics/the-abacus.md), [Self-Forming Clay](../relics/self-forming-clay.md).
 
 ## By act
@@ -59,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/warcry-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | -0.15 ±0.02 | 25% | 6.9M |
-| Second copy | -0.19 ±0.03 | 38% | 1.3M |
-| Third or later | -0.20 ±0.05 | 45% | 338k |
-
-</details>
-
 ![When to take it](charts/warcry-by-offered-as.svg)
 
 <details>
@@ -83,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.33 ±0.02 | 67% | 1.9M |
 
 </details>
+
+## How many copies
+
+**How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/warcry-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | -0.15 ±0.02 | 25% | 6.9M | – |
+| Second | -0.19 ±0.03 | 38% | 1.3M | -0.28 ±0.07 |
+| Third | -0.20 ±0.05 | 44% | 274k | -0.22 ±0.12 |
+| Fourth | -0.25 ±0.11 | 48% | 53k | -0.42 ±0.23 |
+| Fifth or later | (-0.21 ±0.22) | 52% | 11k | -0.67 ±0.46 |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | -0.17 ±0.03 | -0.12 ±0.03 | -0.13 ±0.02 |
+| Second | -0.36 ±0.16 | -0.16 ±0.06 | -0.19 ±0.03 |
+| Third | too few runs | -0.25 ±0.14 | -0.19 ±0.06 |
+| Fourth | too few runs | (-0.30 ±0.38) | -0.27 ±0.12 |
+| Fifth or later | too few runs | too few runs | -0.26 ±0.24 |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

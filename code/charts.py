@@ -400,6 +400,13 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
         return []
     if head == ["Wins per 100", "Taken", "n offered"]:  # one row, already said in the first line of the page
         return []
+    if head[0] == "Copies" and head[1].startswith("With "):  # (card guides: with and without a build-around)
+        pairs = [(plain(r[0]), value(r[1]), value(r[2]),
+                  f"{plain(r[0])} copy: {plain(r[1])} {head[1].lower()}, {plain(r[2])} {head[2].lower()}, n with it {plain(r[-1])}")
+                 for r in rows]
+        name = head[1][5:]
+        return [("copies-with-" + slugify(name), bosses([("", pairs)], ("Copy", head[1], head[2]),
+                                                        f"Extra wins per 100 runs, with and without {name}"))]
     if "Value after taking it" in col:
         out = []
         for r in rows:

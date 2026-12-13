@@ -6,7 +6,7 @@
 
 **Tier S** card reward, ranked 5 of 72. Being offered it is worth +0.68 Heart wins per 100 runs (better than an average offer). The AI takes it 70% of the time.
 
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Demon Form](demon-form.md), [Necronomicon](../relics/necronomicon.md), [Spot Weakness](spot-weakness.md), [Limit Break](limit-break.md).
 - **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Philosopher's Stone](../relics/philosopher-s-stone.md), [Barricade](barricade.md), [Body Slam](body-slam.md).
 
@@ -60,19 +60,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/reaper-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.90 ±0.03 | 78% | 2.3M |
-| Second copy | -0.08 ±0.04 | 42% | 564k |
-| Third or later | -0.25 ±0.12 | 28% | 54k |
-
-</details>
-
 ![When to take it](charts/reaper-by-offered-as.svg)
 
 <details>
@@ -84,6 +71,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.79 ±0.08 | 67% | 195k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/reaper-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.90 ±0.03 | 78% | 2.3M | – |
+| Second | -0.08 ±0.04 | 42% | 564k | -0.87 ±0.10 |
+| Third | -0.27 ±0.12 | 28% | 51k | -1.09 ±0.28 |
+| Fourth | too few runs | – | 2,410 | too few runs |
+| Fifth or later | too few runs | – | 56 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +1.11 ±0.04 | +0.75 ±0.04 | +0.48 ±0.07 |
+| Second | -0.18 ±0.12 | (-0.05 ±0.05) | -0.08 ±0.07 |
+| Third | too few runs | -0.34 ±0.17 | -0.22 ±0.19 |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 

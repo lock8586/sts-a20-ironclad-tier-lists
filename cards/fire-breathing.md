@@ -7,7 +7,7 @@
 **Tier B** card reward, ranked 18 of 72. Being offered it is worth +0.07 Heart wins per 100 runs (better than an average offer). The AI takes it 26% of the time.
 
 - **Timing:** picked most in Act 1 (39%), least in Act 3 (12%).
-- **Copies:** one is the sweet spot; a second is not clearly better than an average offer.
+- **How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Wild Strike](wild-strike.md), [Reckless Charge](reckless-charge.md), [Power Through](power-through.md).
 - **Loses value with:** [Anger](anger.md).
 
@@ -61,19 +61,6 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 
 </details>
 
-![When to take it](charts/fire-breathing-by-copies.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Copies | Wins per 100 | Taken | n offered |
-|---|---:|---:|---:|
-| First copy | +0.07 ±0.02 | 27% | 2.7M |
-| Second copy | (+0.03 ±0.05) | 13% | 369k |
-| Third or later | (+0.16 ±0.23) | 12% | 16k |
-
-</details>
-
 ![When to take it](charts/fire-breathing-by-offered-as.svg)
 
 <details>
@@ -85,6 +72,46 @@ Tier letters rank cards within one row's list only; compare the numbers across r
 | Upgraded | +0.14 ±0.04 | 27% | 539k |
 
 </details>
+
+## How many copies
+
+**How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
+
+Each row compares runs offered the card with runs offered something else at the same floor, both already holding that many copies (upgraded ones count). A plus means the copy is worth more than an average offer. A minus means worse than an average offer, not that taking it loses games: the comparison is with the other card you could have had, not with taking nothing. Runs holding many copies are ones that lived long enough to be offered them, so compare across rows with care. The one-line answer counts a copy less than 0.05 above an average offer as average.
+
+![How many copies](charts/fire-breathing-by-copies.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copies | Wins per 100 | Taken | n offered | Taking it, against the first copy |
+|---|---:|---:|---:|---:|
+| First | +0.07 ±0.02 | 27% | 2.7M | – |
+| Second | (+0.03 ±0.05) | 13% | 369k | -0.28 ±0.17 |
+| Third | (+0.15 ±0.23) | 12% | 15k | -1.06 ±0.66 |
+| Fourth | too few runs | – | 463 | too few runs |
+| Fifth or later | too few runs | – | 4 | too few runs |
+
+</details>
+
+The table's last column, "against the first copy", is taken against passed (another card or none) at the same floor, minus the same number for a first copy. A minus means that taking one more goes worse than taking the first did. The AI chooses when to take, so this is weaker evidence than the first number.
+
+**By act** (wins per 100):
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Copy | Act 1 | Act 2 | Act 3 |
+|---|---:|---:|---:|
+| First | +0.12 ±0.04 | (+0.03 ±0.04) | (+0.03 ±0.03) |
+| Second | (-0.05 ±0.19) | (+0.02 ±0.10) | +0.08 ±0.06 |
+| Third | too few runs | too few runs | (-0.02 ±0.27) |
+| Fourth | too few runs | too few runs | too few runs |
+| Fifth or later | too few runs | too few runs | too few runs |
+
+</details>
+
+None of the build-around cards and relics checked clearly changes this.
 
 ## Synergies and anti-synergies
 
