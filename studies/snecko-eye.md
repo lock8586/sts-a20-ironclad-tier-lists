@@ -2,20 +2,27 @@
 
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
-**Preliminary:** the single fights are complete, but the test that plays out whole runs is still running and will be added here.
-
 Snecko Eye does two things: you draw 2 more cards each turn, and every card you draw gets a random cost from 0 to 3. The game has no relic that does only one of them, so this test makes them in a copy of the game engine.
 
 ## The short answer
 
-**The draw is the good half. The random costs are the price you pay for it.**
+**The draw is the good half, by a wide margin. The random costs are the price you pay for it.**
 
-- **+2 draw alone** saves 5.5 HP per fight over having nothing.
-- **Random costs alone** lose 13.8 HP per fight.
-- **Snecko Eye, both together,** loses 2.3 HP per fight on decks that were built without it. That is 6 HP better than the two halves added up: with more cards in hand, a bad roll matters less, because you have other cards to play.
-- **Split fairly between them,** the draw is worth +8.5 HP per fight and the random costs -10.8.
-- **Deck cost decides it.** The draw is worth about the same in every deck (+7 to +10). The random costs hurt a cheap deck far more (-18 in the cheapest quarter, -4 in the most expensive), so the whole relic goes from -8.5 to +3.
-- **In real games** the AI drafts for it and takes it mostly with expensive decks. Being offered it after the Act 1 boss adds 1.3 Heart wins per 100 runs, from -0.8 with the cheapest decks to +3.0 with the most expensive.
+Whole runs, with the half handed out after the Act 1 boss and the AI drafting from then on:
+
+| After the Act 1 boss | Heart win rate |
+|---|---:|
+| +2 draw only | 98.3% |
+| Snecko Eye (both) | 93.2% |
+| Nothing | 78.8% |
+| Random costs only | 30.8% |
+
+- **Split fairly between the two halves,** the draw is worth +41 wins per 100 runs and the random costs -27, for Snecko Eye's +14.
+- **They rescue each other.** Added separately they would come to -29. Together they make +14: with more cards in hand, a bad roll matters less, because you have other cards to play.
+- **Taken late it is different.** After the Act 2 boss, on a deck built without it: draw only +6, random costs only -44, Snecko Eye -7.
+- **Deck cost matters, mostly through the random costs.** After Act 1, Snecko Eye adds 1 win per 100 to the cheapest quarter of decks and 19 to the most expensive.
+- **In single fights,** with the same deck and no time to draft for it: draw only saves 5.5 HP, random costs only lose 13.8, both lose 2.3.
+- **In the 5,000,000 real games** the AI takes it mostly with expensive decks. Being offered it after the Act 1 boss adds 1.3 Heart wins per 100 runs, from -0.8 with the cheapest decks to +3.0 with the most expensive.
 
 ## How the test works
 
@@ -94,6 +101,50 @@ Compared with nothing. A death counts as losing all remaining HP.
 
 </details>
 
+## The rest of the run
+
+A fight with a deck built without the relic is only half the story: you pick cards differently once you have it. Here the copy gets its effect at the boss relic screen (no other boss relic is taken in any copy), and the AI plays the whole rest of the run: card picks, shops, fights, up to the Heart.
+
+### After the Act 1 boss
+
+4,000 positions. With no boss relic here the AI won 78.8% of these runs.
+
+![After the Act 1 boss](charts/snecko-eye-relic1.svg)
+
+Split between the two halves: the draw +41.0 ±1.1, the random costs -26.6 ±1.0. Both together do +43.0 better than the two added up.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Added | Win rate | Extra Heart wins per 100 |
+|---|---:|---:|
+| Nothing | 78.8% | – |
+| +2 draw only | 98.3% | +19.5 ±1.3 |
+| Random costs only | 30.8% | -48.1 ±1.7 |
+| Snecko Eye | 93.2% | +14.3 ±1.4 |
+
+</details>
+
+### After the Act 2 boss
+
+4,000 positions. With no boss relic here the AI won 92.8% of these runs.
+
+![After the Act 2 boss](charts/snecko-eye-relic2.svg)
+
+Split between the two halves: the draw +21.5 ±0.9, the random costs -28.2 ±1.1. Both together do +30.9 better than the two added up.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Added | Win rate | Extra Heart wins per 100 |
+|---|---:|---:|
+| Nothing | 92.8% | – |
+| +2 draw only | 98.9% | +6.0 ±0.8 |
+| Random costs only | 49.2% | -43.7 ±1.6 |
+| Snecko Eye | 86.2% | -6.7 ±1.2 |
+
+</details>
+
 ## By the deck's average card cost
 
 Average printed cost of the cards in the deck at the time (X-cost and unplayable cards left out). The bands are quarters of all decks seen at a boss relic screen.
@@ -111,6 +162,38 @@ Average printed cost of the cards in the deck at the time (X-cost and unplayable
 | Cost 1.00 to 1.11 | +5.6 ±0.2 | -13.8 ±0.4 | -1.8 ±0.4 | +6.4 ±0.4 | 12k |
 | Cost 1.11 to 1.19 | +5.5 ±0.3 | -9.5 ±0.6 | +0.9 ±0.5 | +5.0 ±0.5 | 6,413 |
 | Cost 1.19 and up | +5.1 ±0.3 | -5.4 ±0.6 | +3.2 ±0.5 | +3.5 ±0.6 | 5,047 |
+
+</details>
+
+### Rest of the run, after the act 1 boss: extra Heart wins per 100
+
+![By deck cost, after the act 1 boss](charts/snecko-eye-cost-relic1.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Deck cost | +2 draw only | Random costs only | Snecko Eye | Both halves together beyond their sum | Positions |
+|---|---:|---:|---:|---:|---:|
+| Cost under 1.00 | +15.8 ±3.6 | -66.7 ±4.8 | (+1.2 ±4.5) | +52.1 ±6.1 | 424 |
+| Cost 1.00 to 1.11 | +18.3 ±2.1 | -55.7 ±2.7 | +12.1 ±2.2 | +49.4 ±3.1 | 1,477 |
+| Cost 1.11 to 1.19 | +22.2 ±2.6 | -45.5 ±3.5 | +18.3 ±2.8 | +41.5 ±3.8 | 1,023 |
+| Cost 1.19 and up | +19.9 ±2.6 | -32.7 ±3.4 | +19.0 ±2.7 | +31.8 ±3.6 | 1,076 |
+
+</details>
+
+### Rest of the run, after the act 2 boss: extra Heart wins per 100
+
+![By deck cost, after the act 2 boss](charts/snecko-eye-cost-relic2.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Deck cost | +2 draw only | Random costs only | Snecko Eye | Both halves together beyond their sum | Positions |
+|---|---:|---:|---:|---:|---:|
+| Cost under 1.00 | +6.6 ±1.8 | -63.0 ±3.4 | -19.5 ±3.3 | +37.0 ±4.2 | 801 |
+| Cost 1.00 to 1.11 | +5.0 ±1.2 | -45.9 ±2.6 | -7.0 ±1.9 | +33.9 ±2.7 | 1,555 |
+| Cost 1.11 to 1.19 | +7.8 ±1.9 | -33.1 ±3.4 | (-0.1 ±2.5) | +25.1 ±3.6 | 847 |
+| Cost 1.19 and up | +5.6 ±1.7 | -31.1 ±3.5 | (-0.1 ±2.3) | +25.3 ±3.6 | 797 |
 
 </details>
 

@@ -330,6 +330,9 @@ def build(a) -> None:
         lines += [f"### {label}", "",
                   f"{num(r['n'])} positions. With no boss relic here the AI won {r['win']['none']:.1f}% of these runs.", "",
                   f"![{label}]({save(fork, charts.bars('Added', rows, 'Win rate', what='Extra Heart wins per 100'))})", "",
+                  f"Split between the two halves: the draw {show(r['wins']['draw_share'])}, the random costs "
+                  f"{show(r['wins']['confuse_share'])}. Both together do {plus(r['wins']['interaction'][0], 1)} better than the two "
+                  "added up.", "",
                   *charts.details(table(["Added", "Win rate", "Extra Heart wins per 100"],
                                         [["Nothing", f"{r['win']['none']:.1f}%", "–"]] +
                                         [[ARMS[k], f"{r['win'][k]:.1f}%", show(r["wins"][k])] for k in keys]).split("\n")), ""]
@@ -408,6 +411,16 @@ def build(a) -> None:
     if f"{NAME}.html" not in page.read_text(encoding="utf-8"):
         edit(page, "</li></ul>", f'</li><li><strong><a href="{NAME}.html">{TITLE}</a></strong>: the relic\'s two halves '
              "tested separately in the game engine, on the same decks.</li></ul>", f"{NAME}.html")
+    # the front pages' list of studies
+    for path, mark, old, new in (
+            (clone / "README.md", "(studies/snecko-eye.md)", "\n\n## [Event Guides]",
+             f" And [whether Snecko Eye is good for the draw or the random costs](studies/{NAME}.md).\n\n## [Event Guides]"),
+            (clone / "docs" / "index.html", "studies/snecko-eye.html", "colorless card to take from Neow.</li></ul>",
+             f'colorless card to take from Neow, or <a href="studies/{NAME}.html">whether Snecko Eye is good for the draw or '
+             "the random costs</a>.</li></ul>")):
+        text = path.read_text(encoding="utf-8")
+        if mark not in text and text.count(old) == 1:
+            path.write_text(text.replace(old, new), encoding="utf-8", newline="\n")
     for f in ("snecko_games.py", "snecko_study.py", "snecko_data.py"):
         shutil.copyfile(HERE / f, clone / "code" / f)
     shutil.copyfile(HERE.parent.parent / "engine-patches" / "patch_snecko_study.py", clone / "code" / "patch_snecko_study.py")
