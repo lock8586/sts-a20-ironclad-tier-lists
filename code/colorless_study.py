@@ -414,7 +414,7 @@ INDEX = ["# Ad-hoc studies: A20 Ironclad", "", "[Main page](../README.md)", "",
          f"- **[Which colorless card from Neow?]({NAME}.md)**: one tier list of all the uncommon and rare colorless cards "
          "Neow can offer on floor 1, with pick rates, bosses and what the drawback costs.",
          "- **[Clumsy or a Strike: which should you remove?](clumsy-or-strike.md)**: what the AI removes when it holds "
-         "Clumsy, by act, against every other curse."]
+         "Clumsy, by act, and both choices played out."]
 
 
 def edit(path: Path, old: str, new: str, mark: str) -> None:
@@ -474,7 +474,7 @@ One-off questions answered from the same games. First: which colorless card to t
          'boss.</li><li><strong><a href="studies/README.html">Ad-hoc studies</a></strong>: one-off questions, such as which '
          "colorless card to take from Neow.</li></ul>", "studies/README.html")
     shutil.copyfile(HERE / "colorless_study.py", clone / "code" / "colorless_study.py")
-    edit(clone / "code" / "README.md", "## Differences from the images in this repo", """## 8. Ad-hoc study: Neow's colorless cards
+    edit(clone / "code" / "README.md", "## Differences from the images in this repo", """## Ad-hoc study: Neow's colorless cards
 
 Needs steps 2 and 7.
 
@@ -484,7 +484,7 @@ python neow_extract.py subs --options work/neow --index index --out work/neow_su
 python colorless_study.py build .. --rows work/colorless --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 ```
 
-## Differences from the images in this repo""", "## 8. Ad-hoc study")
+## Differences from the images in this repo""", "## Ad-hoc study: Neow's colorless")
     print(f"{len(pages)} pages -> {clone / 'studies'} and {clone / 'docs' / 'studies'}")
 
 

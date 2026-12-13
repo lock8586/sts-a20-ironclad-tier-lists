@@ -689,6 +689,16 @@ def write(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+def studies(repo: Path) -> list[str]:
+    """The front page's line on the ad-hoc studies, naming every one listed in studies/README.md."""
+    index = repo / "studies" / "README.md"
+    if not index.exists():
+        return []
+    found = re.findall(r"^- \*\*\[([^\]]+)\]\(([^)]+)\.md\)\*\*", index.read_text(encoding="utf-8"), re.M)
+    return ["- **[Ad-hoc studies](studies/README.html)**: one-off questions. "
+            + " · ".join(f"[{title}](studies/{stem}.html)" for title, stem in found)]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("repo")
@@ -749,8 +759,7 @@ def main() -> None:
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
                  *potions, *neow, *events,
-                 *(["- **[Ad-hoc studies](studies/README.html)**: one-off questions, such as which colorless card to take "
-                    "from Neow."] if (repo / "studies").is_dir() else []), "",
+                 *studies(repo), "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))
     print(f"{len(pages)} pages -> {md_root} and {site}")

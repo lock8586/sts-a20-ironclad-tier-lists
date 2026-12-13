@@ -69,9 +69,7 @@ bought it. It also assumes that seeing a relic without buying it changes nothing
 
 - **How many copies?** (`copies` in `build_offers.py`) Among runs already holding 0, 1, or 2+ copies of X, compare being
   offered X with not being offered it.
-- **Events** (`code/events.py`) Which event you run into is random. Only screens where the event was still possible are
-  compared, matched on act, floor, HP, gold and the number of events already seen. A few events have entry requirements
-  that are not matched on; they are marked `*`.
+- **Events:** which event a ? room becomes is random too; see [Event guides](#event-guides).
 - **Card pairs** (`code/pairs.py`) How much more does offering X help runs that had been offered Y on an earlier floor,
   beyond what each does alone? Matched on act and room type only. Shown only if at least 4 standard errors from zero and
   the same sign in two halves of the games. Treat as leads.

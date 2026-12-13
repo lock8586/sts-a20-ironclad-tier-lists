@@ -25,7 +25,7 @@
 
 ## Card rewards
 
-Cards offered after a fight.
+Cards offered after a fight. [One page per card](../cards/README.md).
 
 ![Card rewards, all acts](../images/cards-all.jpg)
 
@@ -55,6 +55,8 @@ Cards offered after a fight.
 
 ## Elite and chest relics
 
+[One page per relic](../relics/README.md).
+
 ![Elite and chest relics, all acts](../images/relic-drops-all.jpg)
 
 <details><summary>Elite and chest relics: Act 1</summary>
@@ -83,6 +85,8 @@ Cards offered after a fight.
 
 ## Boss relics
 
+[One page per relic](../relics/README.md).
+
 ![Boss relics, all acts](../images/boss-relics-all.jpg)
 
 <details><summary>Boss relics: Act 1</summary>
@@ -99,7 +103,7 @@ Cards offered after a fight.
 
 ## Shop cards
 
-Ironclad cards bought in shops (colorless cards have their own lists below). Cards bought under 10% of the time are in **Skip**: that is about paying gold for them, not about taking them as a free reward. There is no Situational row here: in half of the card types the AI buys every card at least now and then, so there is nothing sound to compare "one purchase" with.
+Ironclad cards bought in shops (colorless cards have their own lists below). Cards bought under 10% of the time are in **Skip**: that is about paying gold for them, not about taking them as a free reward. There is no Situational row here: in half of the card types the AI buys every card at least now and then, so there is nothing sound to compare "one purchase" with. [One page per card](../cards/README.md).
 
 ![Shop cards, all acts](../images/shop-cards-all.jpg)
 
@@ -129,6 +133,8 @@ Ironclad cards bought in shops (colorless cards have their own lists below). Car
 
 ## Shop potions
 
+[One page per potion](../potions/README.md).
+
 ![Shop potions, all acts](../images/shop-potions-all.jpg)
 
 <details><summary>Shop potions: Act 1</summary>
@@ -157,7 +163,7 @@ Ironclad cards bought in shops (colorless cards have their own lists below). Car
 
 ## Shop-only relics
 
-The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](../METHOD.md#shop-only-relics-and-colorless-cards-the-situational-and-skip-rows)); that is not the same as "always buy". **Skip** ones the AI almost never buys; that is its judgment, not a measured result.
+The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Relics that also drop from elites and chests are not in these lists. Most of the 17 are bought too rarely to get a tier. **Situational** ones are rarely bought but clearly add wins when the AI does buy them ([how](../METHOD.md#shop-only-relics-and-colorless-cards-the-situational-and-skip-rows)); that is not the same as "always buy". **Skip** ones the AI almost never buys; that is its judgment, not a measured result. [One page per relic](../relics/README.md).
 
 ![Shop-only relics, all acts](../images/shop-only-relics-all.jpg)
 
@@ -187,7 +193,7 @@ The 17 relics you can only get in a shop (Membership Card, Orrery and so on). Re
 
 ## Colorless cards
 
-The colorless cards from the shop, ranked among themselves. Most are bought so rarely that they get no tier: they are **Situational** (rarely bought, but clearly add wins when the AI does buy them) or **Skip** (the AI almost never buys them).
+The colorless cards from the shop, ranked among themselves. Most are bought so rarely that they get no tier: they are **Situational** (rarely bought, but clearly add wins when the AI does buy them) or **Skip** (the AI almost never buys them). [One page per card](../cards/README.md).
 
 ![Colorless cards, all acts](../images/colorless-all.jpg)
 

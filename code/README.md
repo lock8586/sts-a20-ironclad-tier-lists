@@ -10,7 +10,6 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `make_tiers.py` | card, relic, potion and copy-count images |
 | `shop_relics.py` | shop-only relic images, with the Situational row |
 | `colorless.py` | colorless card images, with the Situational and Skip rows |
-| `events.py` | event images |
 | `pairs.py` | card pair image |
 | `combo_lists.py`, `combo_images.py` | card + relic and relic + relic pair scores and images |
 | `index_potions.py` | which potions each run held, was given and used (three more tables) |
@@ -20,6 +19,11 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
 | `event_screens.py`, `event_extract.py`, `event_guides.py` | the event guides in `events/` and their image |
 | `potion_extract.py`, `potion_guides.py` | the potion guides in `potions/` |
+| `colorless_study.py` | study: Neow's colorless cards |
+| `removal_curses.py`, `removal_games.py`, `removal_study.py` | study: Clumsy or a Strike |
+| `patch_snecko_study.py`, `snecko_games.py`, `snecko_data.py`, `snecko_study.py` | study: Snecko Eye |
+| `neow_cards_study.py` | study: Neow's Ironclad cards |
+| `dagger_extract.py`, `dagger_stats.py`, `dagger_study.py` | study: Ritual Dagger |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -63,7 +67,6 @@ python build_offers.py merge  --out work                              # -> work/
 python make_tiers.py --db work/offers.duckdb --out images
 python shop_relics.py --index index --db work/offers.duckdb --out images
 python colorless.py --index index --db work/offers.duckdb --out images
-python events.py --index index --out images
 python pairs.py  --index index --db work/offers.duckdb --out images
 ```
 
@@ -106,19 +109,9 @@ python relic_guides.py --db work/offers.duckdb --work work/relics --card-work wo
 
 About 20 minutes and 1 GB per worker for all 500 parts.
 
-## 7. Charts
-
-After any change to `cards/` or `relics/`:
-
-```
-python code/charts.py . --pages-url https://lock8586.github.io/sts-a20-ironclad-tier-lists/
-```
-
-Run from the top of this repo. Standard library only, a few seconds. It rewrites the guide pages and rebuilds `docs/`.
-
 ## 7. Neow guides
 
-Needs the raw parts as well as `index` (step 2) and `work/offers` (step 3). `neow_extract.py options` runs in sts-trace's
+Needs the raw parts as well as `index` (step 3) and `work/offers` (step 4). `neow_extract.py options` runs in sts-trace's
 environment (the one `index_part.py` uses):
 
 ```
@@ -130,7 +123,33 @@ python neow_guides.py --sums work/neow_sums.pkl --subs work/neow_subs.pkl --card
 
 About 10 minutes for all 500 parts.
 
-## 9. Card + relic and relic + relic pairs
+## 8. Event guides
+
+Needs the raw parts as well as `index` (step 3) and `work/offers` (step 4). `event_screens.py` runs in sts-trace's
+environment, once per part (`index_all.py --script event_screens.py` runs many):
+
+```
+python event_screens.py --part data/p00 --out work/index_events
+python event_extract.py --events work/index_events --index index --db work/offers.duckdb --out work/events --workers 2
+python event_picks.py --events work/index_events --index index --out work/picks.pkl
+python event_repeat_extract.py --events work/index_events --index index --out work/repeat.pkl
+python event_guides.py --repeat work/repeat.pkl --work work/events --picks work/picks.pkl --cards ../cards --relics ../relics --out ../events --images ../images
+```
+
+The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.
+
+## 9. Potion guides
+
+After `merge`, `index_potions.py` (step 5) and the card guides:
+
+```
+python potion_extract.py --index index --db work/offers.duckdb --out work/potions --workers 3
+python potion_guides.py --db work/offers.duckdb --work work/potions --cards ../cards --out potions
+```
+
+Set `OPENBLAS_NUM_THREADS=1`. About 5 minutes and under 1 GB per worker for all 500 parts.
+
+## 10. Card + relic and relic + relic pairs
 
 After steps 5 and 6 (needs their `extract.py` and `relic_extract.py` output). Seconds, about 2 GB:
 
@@ -139,7 +158,19 @@ python combo_lists.py  --db work/offers.duckdb --cards work/guides --relics work
 python combo_images.py work/pairs.json ../images
 ```
 
-## 8. Ad-hoc study: Neow's colorless cards
+## 11. Charts
+
+After any change to the guide pages:
+
+```
+python code/charts.py . --pages-url https://lock8586.github.io/sts-a20-ironclad-tier-lists/
+```
+
+Run from the top of this repo. Standard library only, a few seconds. It rewrites the guide pages and rebuilds `docs/`.
+
+## Ad-hoc studies
+
+### Ad-hoc study: Neow's colorless cards
 
 Needs steps 2 and 7.
 
@@ -149,9 +180,9 @@ python neow_extract.py subs --options work/neow --index index --out work/neow_su
 python colorless_study.py build .. --rows work/colorless --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 ```
 
-## 9. Ad-hoc study: Clumsy or a Strike
+### Ad-hoc study: Clumsy or a Strike
 
-The counts need steps 1 and 2 (the raw games and their index).
+The counts need steps 2 and 3 (the raw games and their index).
 
 ```
 python removal_curses.py index > curses.json
@@ -167,7 +198,7 @@ python removal_games.py run --data data --sites work/sites --ckpt pi3c10.pt --ou
 python removal_study.py build .. --curses curses.json --sites work/sites --pairs work/pairs
 ```
 
-## Ad-hoc study: Snecko Eye's two halves
+### Ad-hoc study: Snecko Eye's two halves
 
 Needs the [Apotheosis repo](https://github.com/StS-Apotheosis/Apotheosis) at v1.2.0, a Rust toolchain and a GPU. The
 engine is changed in a copy, only to hand out one half of the relic.
@@ -184,7 +215,7 @@ python snecko_study.py sums --fights work/fights --runs work/runs --took work/to
 python snecko_study.py build .. --sums work/snecko.json
 ```
 
-## Ad-hoc study: Neow's Ironclad cards
+### Ad-hoc study: Neow's Ironclad cards
 
 Needs steps 2 and 7.
 
@@ -194,33 +225,7 @@ python neow_extract.py subs --options work/neow --index index --out work/neow_su
 python neow_cards_study.py build .. --rows work/neowcards --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 ```
 
-## 8. Event guides
-
-Needs the raw parts as well as `index` (step 2) and `work/offers` (step 3). `event_screens.py` runs in sts-trace's
-environment, once per part (`index_all.py --script event_screens.py` runs many):
-
-```
-python event_screens.py --part data/p00 --out work/index_events
-python event_extract.py --events work/index_events --index index --db work/offers.duckdb --out work/events --workers 2
-python event_picks.py --events work/index_events --index index --out work/picks.pkl
-python event_repeat_extract.py --events work/index_events --index index --out work/repeat.pkl
-python event_guides.py --repeat work/repeat.pkl --work work/events --picks work/picks.pkl --cards ../cards --relics ../relics --out ../events --images ../images
-```
-
-The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.
-
-## Potion guides
-
-After `merge`, `index_potions.py` (step 5) and the card guides:
-
-```
-python potion_extract.py --index index --db work/offers.duckdb --out work/potions --workers 3
-python potion_guides.py --db work/offers.duckdb --work work/potions --cards ../cards --out potions
-```
-
-Set `OPENBLAS_NUM_THREADS=1`. About 5 minutes and under 1 GB per worker for all 500 parts.
-
-## Ad-hoc study: Ritual Dagger
+### Ad-hoc study: Ritual Dagger
 
 Needs steps 2 and 3, and the DuckDB file. `gids.csv` lists part, seed and gid of the games that gained a Ritual Dagger.
 

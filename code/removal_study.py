@@ -411,7 +411,7 @@ def build(a) -> None:
         charts.write(clone / "docs" / "studies" / f"{name}.html", charts.to_html(html_lines, href, page[0].lstrip("# ")))
     for f in ("removal_curses.py", "removal_games.py", "removal_study.py", "colorless_study.py"):
         shutil.copyfile(HERE / f, clone / "code" / f)
-    colorless_study.edit(clone / "code" / "README.md", "## Differences from the images in this repo", """## 9. Ad-hoc study: Clumsy or a Strike
+    colorless_study.edit(clone / "code" / "README.md", "## Differences from the images in this repo", """## Ad-hoc study: Clumsy or a Strike
 
 The counts need steps 1 and 2 (the raw games and their index).
 
@@ -429,7 +429,7 @@ python removal_games.py run --data data --sites work/sites --ckpt pi3c10.pt --ou
 python removal_study.py build .. --curses curses.json --sites work/sites --pairs work/pairs
 ```
 
-## Differences from the images in this repo""", "## 9. Ad-hoc study")
+## Differences from the images in this repo""", "## Ad-hoc study: Clumsy")
     print(f"{len(pages)} pages -> {clone / 'studies'} and {clone / 'docs' / 'studies'}")
 
 
