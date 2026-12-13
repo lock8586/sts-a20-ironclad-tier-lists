@@ -2,7 +2,7 @@
 
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
-**Preliminary:** the single fights below are a first sample, and the whole-run test is still running. Numbers will change a little.
+**Preliminary:** the single fights are complete, but the test that plays out whole runs is still running and will be added here.
 
 Snecko Eye does two things: you draw 2 more cards each turn, and every card you draw gets a random cost from 0 to 3. The game has no relic that does only one of them, so this test makes them in a copy of the game engine.
 
@@ -10,11 +10,11 @@ Snecko Eye does two things: you draw 2 more cards each turn, and every card you 
 
 **The draw is the good half. The random costs are the price you pay for it.**
 
-- **+2 draw alone** saves 5.4 HP per fight over having nothing.
-- **Random costs alone** lose 13.7 HP per fight.
-- **Snecko Eye, both together,** loses 2.2 HP per fight on decks that were built without it. That is 6 HP better than the two halves added up: with more cards in hand, a bad roll matters less, because you have other cards to play.
-- **Split fairly between them,** the draw is worth +8.4 HP per fight and the random costs -10.6.
-- **Deck cost decides it.** The draw is worth about the same in every deck (+7 to +9). The random costs hurt a cheap deck far more (-19 in the cheapest quarter, -4 in the most expensive), so the whole relic goes from -10 to +3.
+- **+2 draw alone** saves 5.5 HP per fight over having nothing.
+- **Random costs alone** lose 13.8 HP per fight.
+- **Snecko Eye, both together,** loses 2.3 HP per fight on decks that were built without it. That is 6 HP better than the two halves added up: with more cards in hand, a bad roll matters less, because you have other cards to play.
+- **Split fairly between them,** the draw is worth +8.5 HP per fight and the random costs -10.8.
+- **Deck cost decides it.** The draw is worth about the same in every deck (+7 to +10). The random costs hurt a cheap deck far more (-18 in the cheapest quarter, -4 in the most expensive), so the whole relic goes from -8.5 to +3.
 - **In real games** the AI drafts for it and takes it mostly with expensive decks. Being offered it after the Act 1 boss adds 1.3 Heart wins per 100 runs, from -0.8 with the cheapest decks to +3.0 with the most expensive.
 
 ## How the test works
@@ -28,7 +28,7 @@ A published game can be rebuilt exactly from its seed and the moves made. So one
 
 ## Same fight, same deck
 
-2,887 elite and boss fights taken from published games, each played 5 ways from the same deck, HP, relics and potions. These decks were built without Snecko Eye.
+32k elite and boss fights taken from published games, each played 5 ways from the same deck, HP, relics and potions. These decks were built without Snecko Eye.
 
 ![Each half's share](charts/snecko-eye-share.svg)
 
@@ -45,15 +45,15 @@ Compared with nothing. A death counts as losing all remaining HP.
 
 | Fight | +2 draw only | Random costs only | Snecko Eye | Both halves together beyond their sum | Positions |
 |---|---:|---:|---:|---:|---:|
-| All fights | +5.4 ±0.4 | -13.7 ±0.9 | -2.2 ±0.8 | +6.0 ±0.8 | 2,887 |
-| Act 1 elites | +7.7 ±1.0 | -4.5 ±1.6 | +7.4 ±1.2 | +4.2 ±1.5 | 366 |
-| Act 1 boss | +11.4 ±1.3 | -9.3 ±2.1 | +8.2 ±1.8 | +6.1 ±2.0 | 362 |
-| Act 2 elites | +4.9 ±1.1 | -10.0 ±2.1 | (+0.9 ±1.7) | +6.0 ±1.9 | 364 |
-| Act 2 boss | +5.2 ±1.2 | -15.6 ±2.7 | -3.2 ±2.2 | +7.1 ±2.3 | 356 |
-| Act 3 elites | +2.8 ±0.8 | -8.6 ±1.9 | (-1.2 ±1.5) | +4.5 ±1.7 | 364 |
-| Act 3 bosses | +2.6 ±1.0 | -18.4 ±3.1 | -10.2 ±2.8 | +5.6 ±2.2 | 354 |
-| Shield and Spear | +4.5 ±1.4 | -14.7 ±2.8 | -2.9 ±2.2 | +7.2 ±2.3 | 364 |
-| The Heart | +4.0 ±1.6 | -28.3 ±3.9 | -16.9 ±3.7 | +7.4 ±3.4 | 357 |
+| All fights | +5.5 ±0.1 | -13.8 ±0.3 | -2.3 ±0.2 | +6.0 ±0.2 | 32k |
+| Act 1 elites | +7.6 ±0.3 | -4.9 ±0.5 | +6.7 ±0.4 | +4.0 ±0.5 | 3,997 |
+| Act 1 boss | +10.3 ±0.4 | -9.2 ±0.6 | +8.0 ±0.5 | +6.8 ±0.6 | 3,997 |
+| Act 2 elites | +5.5 ±0.3 | -8.8 ±0.6 | +2.2 ±0.5 | +5.5 ±0.5 | 3,996 |
+| Act 2 boss | +5.3 ±0.4 | -17.2 ±0.8 | -3.6 ±0.7 | +8.3 ±0.7 | 3,991 |
+| Act 3 elites | +2.2 ±0.2 | -9.5 ±0.7 | -2.7 ±0.5 | +4.7 ±0.6 | 3,996 |
+| Act 3 bosses | +3.2 ±0.3 | -18.4 ±0.9 | -8.5 ±0.8 | +6.7 ±0.7 | 3,988 |
+| Shield and Spear | +3.7 ±0.3 | -13.7 ±0.8 | -3.9 ±0.7 | +6.1 ±0.7 | 3,998 |
+| The Heart | +5.8 ±0.5 | -28.9 ±1.2 | -17.0 ±1.1 | +6.1 ±1.0 | 3,994 |
 
 </details>
 
@@ -66,15 +66,15 @@ Compared with nothing. A death counts as losing all remaining HP.
 
 | Fight | +2 draw only | Random costs only | Snecko Eye | Both halves together beyond their sum | Positions |
 |---|---:|---:|---:|---:|---:|
-| All fights | +0.5 ±0.3 | -6.5 ±0.9 | -2.2 ±0.6 | +3.8 ±0.9 | 2,887 |
-| Act 1 elites | +1.1 ±1.1 | -3.0 ±1.9 | (+0.5 ±0.8) | +2.5 ±2.2 | 366 |
-| Act 1 boss | (+0.6 ±0.8) | -10.2 ±3.3 | (-0.3 ±1.2) | +9.4 ±3.3 | 362 |
-| Act 2 elites | (0.0 ±0.8) | -3.8 ±2.0 | (-1.1 ±1.3) | +2.7 ±2.0 | 364 |
-| Act 2 boss | (+0.6 ±0.8) | -10.4 ±3.2 | -2.5 ±2.0 | +7.3 ±3.1 | 356 |
-| Act 3 elites | 0.0 ±0.0 | -2.7 ±1.7 | (-0.5 ±0.8) | +2.2 ±1.5 | 364 |
-| Act 3 bosses | (+0.8 ±1.0) | -5.4 ±2.5 | -3.1 ±2.2 | (+1.4 ±2.2) | 354 |
-| Shield and Spear | 0.0 ±0.0 | -3.0 ±1.8 | (-0.3 ±0.5) | +2.7 ±1.7 | 364 |
-| The Heart | (+0.8 ±1.0) | -13.4 ±3.6 | -10.1 ±3.3 | (+2.5 ±3.5) | 357 |
+| All fights | +0.5 ±0.1 | -6.9 ±0.3 | -2.3 ±0.2 | +4.1 ±0.3 | 32k |
+| Act 1 elites | +0.4 ±0.2 | -2.3 ±0.5 | +0.3 ±0.2 | +2.1 ±0.5 | 3,997 |
+| Act 1 boss | +0.9 ±0.3 | -9.2 ±1.0 | +0.5 ±0.3 | +8.8 ±1.0 | 3,997 |
+| Act 2 elites | (+0.2 ±0.2) | -4.4 ±0.7 | -0.8 ±0.4 | +3.5 ±0.7 | 3,996 |
+| Act 2 boss | +0.7 ±0.3 | -11.1 ±1.0 | -3.4 ±0.7 | +7.1 ±1.0 | 3,991 |
+| Act 3 elites | (+0.1 ±0.1) | -3.5 ±0.6 | -1.3 ±0.4 | +2.1 ±0.6 | 3,996 |
+| Act 3 bosses | +0.3 ±0.2 | -6.4 ±0.8 | -3.0 ±0.6 | +3.1 ±0.7 | 3,988 |
+| Shield and Spear | +0.1 ±0.1 | -2.6 ±0.5 | -1.0 ±0.3 | +1.5 ±0.5 | 3,998 |
+| The Heart | +1.2 ±0.4 | -15.5 ±1.2 | -9.3 ±1.0 | +5.0 ±1.1 | 3,994 |
 
 </details>
 
@@ -83,14 +83,14 @@ Compared with nothing. A death counts as losing all remaining HP.
 
 | Fight | Nothing: HP after / died | +2 draw only: HP after / died | Random costs only: HP after / died | Snecko Eye: HP after / died |
 |---|---:|---:|---:|---:|
-| Act 1 elites | 52.5 / 1.1% | 60.2 / 0.0% | 48.1 / 4.1% | 59.9 / 0.5% |
-| Act 1 boss | 44.2 / 0.6% | 55.6 / 0.0% | 34.9 / 10.8% | 52.4 / 0.8% |
-| Act 2 elites | 68.2 / 0.3% | 73.1 / 0.3% | 58.2 / 4.1% | 69.1 / 1.4% |
-| Act 2 boss | 73.9 / 0.6% | 79.1 / 0.0% | 58.3 / 11.0% | 70.6 / 3.1% |
-| Act 3 elites | 90.8 / 0.0% | 93.7 / 0.0% | 82.3 / 2.7% | 89.6 / 0.5% |
-| Act 3 bosses | 98.6 / 1.1% | 101.2 / 0.3% | 80.2 / 6.5% | 88.4 / 4.2% |
-| Shield and Spear | 102.8 / 0.0% | 107.3 / 0.0% | 88.1 / 3.0% | 99.9 / 0.3% |
-| The Heart | 91.1 / 1.1% | 95.1 / 0.3% | 62.7 / 14.6% | 74.2 / 11.2% |
+| Act 1 elites | 52.9 / 0.4% | 60.6 / 0.0% | 48.0 / 2.7% | 59.6 / 0.2% |
+| Act 1 boss | 47.0 / 0.9% | 57.3 / 0.0% | 37.9 / 10.0% | 55.0 / 0.4% |
+| Act 2 elites | 67.3 / 0.3% | 72.7 / 0.1% | 58.4 / 4.7% | 69.5 / 1.1% |
+| Act 2 boss | 73.1 / 0.7% | 78.4 / 0.1% | 55.8 / 11.9% | 69.5 / 4.1% |
+| Act 3 elites | 90.2 / 0.1% | 92.4 / 0.0% | 80.7 / 3.5% | 87.5 / 1.4% |
+| Act 3 bosses | 98.6 / 0.5% | 101.8 / 0.2% | 80.2 / 6.9% | 90.1 / 3.5% |
+| Shield and Spear | 104.5 / 0.1% | 108.2 / 0.0% | 90.8 / 2.7% | 100.6 / 1.1% |
+| The Heart | 90.1 / 1.6% | 95.9 / 0.4% | 61.2 / 17.0% | 73.2 / 10.9% |
 
 </details>
 
@@ -107,10 +107,10 @@ Average printed cost of the cards in the deck at the time (X-cost and unplayable
 
 | Deck cost | +2 draw only | Random costs only | Snecko Eye | Both halves together beyond their sum | Positions |
 |---|---:|---:|---:|---:|---:|
-| Cost under 1.00 | +4.3 ±0.8 | -23.5 ±2.2 | -9.9 ±1.8 | +9.3 ±1.9 | 685 |
-| Cost 1.00 to 1.11 | +5.5 ±0.7 | -14.3 ±1.5 | -1.9 ±1.2 | +6.9 ±1.3 | 1,129 |
-| Cost 1.11 to 1.19 | +5.8 ±1.1 | -7.4 ±1.6 | +2.1 ±1.4 | +3.8 ±1.5 | 608 |
-| Cost 1.19 and up | +5.6 ±1.1 | -6.1 ±1.8 | +3.1 ±1.6 | +3.5 ±1.7 | 465 |
+| Cost under 1.00 | +5.5 ±0.3 | -22.1 ±0.6 | -8.5 ±0.5 | +8.1 ±0.5 | 8,000 |
+| Cost 1.00 to 1.11 | +5.6 ±0.2 | -13.8 ±0.4 | -1.8 ±0.4 | +6.4 ±0.4 | 12k |
+| Cost 1.11 to 1.19 | +5.5 ±0.3 | -9.5 ±0.6 | +0.9 ±0.5 | +5.0 ±0.5 | 6,413 |
+| Cost 1.19 and up | +5.1 ±0.3 | -5.4 ±0.6 | +3.2 ±0.5 | +3.5 ±0.6 | 5,047 |
 
 </details>
 
@@ -297,7 +297,7 @@ After picking it, the AI drafts far more 2-cost cards and far fewer 0-cost ones.
 ## Limits
 
 - The AI never saw a draw-only or cost-only relic in training. It does know both effects: Snecko Eye gives them together, and Snecko the monster confuses you. It sees its hand, the costs and how many cards it draws.
-- As a check, the draw-only fights were also played with the AI seeing the Snecko Eye relic (random costs switched off). That changed HP saved per fight by (+0.11 ±0.23).
+- As a check, the draw-only fights were also played with the AI seeing the Snecko Eye relic (random costs switched off). That changed HP saved per fight by -0.08 ±0.07.
 - In the rest-of-run test, "random costs only" shows the AI the relic, so it picks cards for random costs. "+2 draw only" shows it no relic, only the larger hand.
 - One AI, playing without search. A player who uses the extra cards or random costs differently may get different sizes.
 - The baseline is no boss relic at all. Snecko Eye in a real run costs you the other two relics on the screen.

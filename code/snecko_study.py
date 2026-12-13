@@ -285,8 +285,8 @@ def build(a) -> None:
     answer = (HERE / "snecko_answer.md").read_text(encoding="utf-8").strip().split("\n")
     lines = [f"# {TITLE}", "",
              "[All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human", "",
-             *(["**Preliminary:** the single fights below are a first sample, and the whole-run test is still "
-                "running. Numbers will change a little.", ""] if preliminary else []),
+             *(["**Preliminary:** the single fights are complete, but the test that plays out whole runs is still "
+                "running and will be added here.", ""] if preliminary else []),
              "Snecko Eye does two things: you draw 2 more cards each turn, and every card you draw gets a random cost from 0 to 3. "
              "The game has no relic that does only one of them, so this test makes them in a copy of the game engine.", "",
              "## The short answer", "", *answer, "",
