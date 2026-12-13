@@ -10,3 +10,4 @@ One-off questions, answered from the same 5,000,000 games. These are an AI's res
 - **[Which Ironclad card from Neow?](neow-ironclad.md)**: one tier list of all the Ironclad cards Neow can give on floor 1, from every source, with pick rates, bosses and what the drawback costs.
 - **[Is Ritual Dagger worth it?](ritual-dagger.md)**: when the AI takes the dagger from The Nest, how big it grows it, and what feeding it costs.
 - **[Which combos make the Act 4 fights long?](long-act4-fights.md)**: which card and relic pairs go with the longest Spire Shield and Spear and Heart fights, in cards played and turns.
+- **[Does the AI really throw Smoke Bomb at once?](smoke-bomb.md)**: how soon the AI escapes a fight with it, against which enemies, and at what HP.
