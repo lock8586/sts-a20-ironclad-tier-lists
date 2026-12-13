@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Desecrate / Sacrifice:** the AI presses Sacrifice 87% of the time. Matched on the state, Sacrifice goes with +3.06 ±0.24 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Sacrifice** 87% (565k), **Desecrate** 13% (82k).
+- **Desecrate brings in:** Decay 100%.
+- **Does it make sense?** Mostly. It gives the HP when healthy and takes the Decay curse when it cannot, more readily with Omamori.
 
 ## What each button does
 
@@ -33,7 +37,62 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Desecrate / Sacrifice
+
+![Desecrate / Sacrifice](charts/forgotten-altar-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Sacrifice | 565k | 87.3% |
+| Desecrate | 82k | 12.7% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Desecrate / Sacrifice](charts/forgotten-altar-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Sacrifice | Desecrate | n screens |
+|---|---:|---:|---:|
+| Act 2 | 87% | 13% | 648k |
+| HP under 35% | 18% | 82% | 7,039 |
+| HP 35-59% | 52% | 48% | 41k |
+| HP 60-84% | 79% | 21% | 186k |
+| HP 85%+ | 96% | 4% | 413k |
+| Gold under 75 | 89% | 11% | 146k |
+| Gold 75-199 | 89% | 11% | 252k |
+| Gold 200+ | 84% | 16% | 249k |
+
+</details>
+
+- **Desecrate leans on Omamori**, a relic that blocks curses (here, Decay). The AI presses Desecrate in 55.3% of visits once it has picked up Omamori and 9.1% when it has not, so much of what Desecrate shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Desecrate: the card that comes in
+
+55k cards over 82k clicks.
+
+![Desecrate: the card that comes in](charts/forgotten-altar-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Decay | 55k | 67 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -50,24 +109,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Sacrifice | +3.06 ±0.24 | 87.3% | 648k | 94.6% |
 | Desecrate | -3.06 ±0.24 | 12.7% | 648k | 86.4% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Sacrifice | Desecrate | n screens |
-|---|---:|---:|---:|
-| Act 2 | 87% | 13% | 648k |
-| HP under 35% | 18% | 82% | 7,039 |
-| HP 35-59% | 52% | 48% | 41k |
-| HP 60-84% | 79% | 21% | 186k |
-| HP 85%+ | 96% | 4% | 413k |
-| Gold under 75 | 89% | 11% | 146k |
-| Gold 75-199 | 89% | 11% | 252k |
-| Gold 200+ | 84% | 16% | 249k |
 
 </details>
 

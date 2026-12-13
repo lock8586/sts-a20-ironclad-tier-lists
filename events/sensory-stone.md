@@ -8,7 +8,13 @@
 
 **Where:** Act 3.
 
-- **Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards):** the AI presses Recall (Add 3 Colorless cards) 99% of the time. Matched on the state, Recall (Add 1 Colorless card) goes with +2.99 ±0.37 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Recall (Add 3 Colorless cards)** 99% (1.3M), **Recall (Add 1 Colorless card)** 1% (15k), Recall (Add 2 Colorless cards) 1,526 times.
+- **Recall (Add 3 Colorless cards) brings in:** Dark Shackles 14%, Purity 10%, Master of Strategy 8%.
+- **Recall (Add 1 Colorless card) brings in:** Dark Shackles 15%, Master of Strategy 10%, Bandage Up 10%.
+- **Recall (Add 2 Colorless cards) brings in:** Dark Shackles 19%, Master of Strategy 13%, Bandage Up 8%.
+- **Does it make sense?** Looks odd. It takes all three card rewards almost every time and pays HP for them, while taking just one goes with more wins. The runs that take one are few and often hurt, so this is worth testing rather than trusting.
 
 ## What each button does
 
@@ -33,7 +39,112 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards)
+
+![Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards)](charts/sensory-stone-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Recall (Add 3 Colorless cards) | 1.3M | 98.8% |
+| Recall (Add 1 Colorless card) | 15k | 1.1% |
+| Recall (Add 2 Colorless cards) | 1,526 | 0.1% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards)](charts/sensory-stone-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Recall (Add 3 Colorless cards) | Recall (Add 1 Colorless card) | n screens |
+|---|---:|---:|---:|
+| Act 3 | 99% | 1% | 1.3M |
+| HP under 35% | 54% | 46% | 2,498 |
+| HP 35-59% | 87% | 12% | 13k |
+| HP 60-84% | 96% | 3% | 102k |
+| HP 85%+ | 99% | 1% | 1.2M |
+| Gold under 75 | 98% | 2% | 167k |
+| Gold 75-199 | 99% | 1% | 479k |
+| Gold 200+ | 99% | 1% | 687k |
+
+</details>
+
+## What it does with the click
+
+### Recall (Add 3 Colorless cards): the card that comes in
+
+2.5M cards over 1.3M clicks.
+
+![Recall (Add 3 Colorless cards): the card that comes in](charts/sensory-stone-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Dark Shackles | 352k | 27 |
+| Purity | 255k | 19 |
+| Master of Strategy | 207k | 16 |
+| Apotheosis | 194k | 15 |
+| Flash of Steel | 192k | 15 |
+| Panic Button | 177k | 13 |
+| Bandage Up | 174k | 13 |
+| Discovery | 171k | 13 |
+
+</details>
+
+### Recall (Add 1 Colorless card): the card that comes in
+
+7,939 cards over 15k clicks.
+
+![Recall (Add 1 Colorless card): the card that comes in](charts/sensory-stone-picks-recall-add-1-colorless-card-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Dark Shackles | 1,180 | 8 |
+| Master of Strategy | 828 | 6 |
+| Bandage Up | 806 | 5 |
+| Apotheosis | 679 | 5 |
+| Secret Technique | 676 | 5 |
+| Flash of Steel | 594 | 4 |
+| Violence | 559 | 4 |
+| Purity | 546 | 4 |
+
+</details>
+
+### Recall (Add 2 Colorless cards): the card that comes in
+
+1,357 cards over 1,525 clicks.
+
+![Recall (Add 2 Colorless cards): the card that comes in](charts/sensory-stone-picks-recall-add-2-colorless-cards-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Dark Shackles | 256 | 17 |
+| Master of Strategy | 183 | 12 |
+| Bandage Up | 109 | 7 |
+| Secret Technique | 108 | 7 |
+| Apotheosis | 103 | 7 |
+| Purity | 101 | 7 |
+| Panic Button | 100 | 7 |
+| Violence | 87 | 6 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +162,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Recall (Add 3 Colorless cards) | -2.81 ±0.34 | 98.8% | 1.3M | 97.8% |
 | Recall (Add 1 Colorless card) | +2.99 ±0.37 | 1.1% | 1.3M | 96.2% |
 | Recall (Add 2 Colorless cards) | – | 0.1% | 1.3M | 98.2% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Recall (Add 3 Colorless cards) | Recall (Add 1 Colorless card) | n screens |
-|---|---:|---:|---:|
-| Act 3 | 99% | 1% | 1.3M |
-| HP under 35% | 54% | 46% | 2,498 |
-| HP 35-59% | 87% | 12% | 13k |
-| HP 60-84% | 96% | 3% | 102k |
-| HP 85%+ | 99% | 1% | 1.2M |
-| Gold under 75 | 98% | 2% | 167k |
-| Gold 75-199 | 99% | 1% | 479k |
-| Gold 200+ | 99% | 1% | 687k |
 
 </details>
 

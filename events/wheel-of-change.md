@@ -8,13 +8,61 @@
 
 **Where:** Any act.
 
+## The short answer
+
+- **The event takes out:** Strike 67%, Defend 6%, Anger 3%.
+- **The event brings in:** Decay 99%, Parasite 1%.
+- **Does it make sense?** No choice. The wheel decides.
+
 ## What each button does
 
 A wheel decides: gold, a relic, a heal, a curse, a removal or damage.
 
 On average a visit changes HP by -0.4, max HP by +0.1 and gold by +35 (up to the event's last button), and the deck by -0.01 cards (from arrival to the next floor). 520k visits.
 
-It never gives a choice between two buttons, so there is nothing to compare.
+## What the AI clicks
+
+There is only one thing to press here, so there is no choice to study.
+
+## What it does with the click
+
+### the card it takes out
+
+87k cards over 519k visits.
+
+![the card it takes out](charts/wheel-of-change-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 visits |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 59k | 11 |
+| [Defend](../cards/defend.md) | 5,420 | 1 |
+| [Anger](../cards/anger.md) | 2,223 | <1 |
+| [Headbutt](../cards/headbutt.md) | 1,047 | <1 |
+| [Bash](../cards/bash.md) | 1,028 | <1 |
+| [Immolate](../cards/immolate.md) | 1,024 | <1 |
+| [Twin Strike](../cards/twin-strike.md) | 979 | <1 |
+| [Wild Strike](../cards/wild-strike.md) | 809 | <1 |
+
+</details>
+
+### the card that comes in
+
+81k cards over 519k visits.
+
+![the card that comes in](charts/wheel-of-change-picks-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 visits |
+|---|---:|---:|
+| Decay | 81k | 16 |
+| Parasite | 674 | <1 |
+
+</details>
 
 ## Best and worst prizes
 
@@ -134,4 +182,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dream Catcher](../relics/dream-catcher.md), [Eternal Feather](../relics/eternal-feather.md), [Frozen Egg](../relics/frozen-egg.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Potion Belt](../relics/potion-belt.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md).
+- **Relics:** 57 guides list it in their Events table ([all relics](../relics/README.md)).

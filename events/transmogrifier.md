@@ -8,7 +8,11 @@
 
 **Where:** Any act.
 
-- **Leave / Pray:** the AI presses Pray 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Pray** 100% (530k), Leave 38 times.
+- **Pray takes out:** Strike 70%, Defend 4%, Anger 3%.
+- **Does it make sense?** Yes. It always transforms, usually a Strike.
 
 ## What each button does
 
@@ -30,7 +34,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Pray
+
+![Leave / Pray](charts/transmogrifier-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Pray | 530k | 100.0% |
+| Leave | 38 | 0.0% |
+
+</details>
+
+## What it does with the click
+
+### Pray: the card it takes out
+
+530k cards over 530k clicks.
+
+![Pray: the card it takes out](charts/transmogrifier-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 371k | 70 |
+| [Defend](../cards/defend.md) | 24k | 4 |
+| [Anger](../cards/anger.md) | 16k | 3 |
+| [Bash](../cards/bash.md) | 9,285 | 2 |
+| [Immolate](../cards/immolate.md) | 7,091 | 1 |
+| [Headbutt](../cards/headbutt.md) | 6,979 | 1 |
+| [Twin Strike](../cards/twin-strike.md) | 6,565 | 1 |
+| [Wild Strike](../cards/wild-strike.md) | 5,988 | 1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -252,4 +296,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Berserk](../cards/berserk.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Defend](../cards/defend.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Perfected Strike](../cards/perfected-strike.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 75 guides list it in their Events table ([all cards](../cards/README.md)).

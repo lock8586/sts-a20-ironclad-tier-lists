@@ -8,7 +8,12 @@
 
 **Where:** Any act.
 
-- **Forge / Leave / Rummage:** the AI presses Forge 63% of the time. Matched on the state, Forge goes with +1.16 ±0.14 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Forge** 63% (322k), **Rummage** 37% (188k), Leave 3 times.
+- **Forge upgrades:** Feel No Pain 12%, Pommel Strike 9%, Offering 8%.
+- **Rummage brings in:** Pain 100%, Parasite 0%.
+- **Does it make sense?** Mostly. It upgrades a card more often than it takes Warped Tongs, and takes the Tongs far more readily with Omamori to block the curse.
 
 ## What each button does
 
@@ -32,7 +37,88 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Forge / Leave / Rummage
+
+![Forge / Leave / Rummage](charts/ominous-forge-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Forge | 322k | 63.2% |
+| Rummage | 188k | 36.8% |
+| Leave | 3 | 0.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Forge / Leave / Rummage](charts/ominous-forge-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Forge | Rummage | n screens |
+|---|---:|---:|---:|
+| Act 1 | 29% | 71% | 169k |
+| Act 2 | 75% | 25% | 156k |
+| Act 3 | 84% | 16% | 185k |
+| HP under 35% | 65% | 35% | 5,469 |
+| HP 35-59% | 60% | 40% | 30k |
+| HP 60-84% | 58% | 42% | 114k |
+| HP 85%+ | 65% | 35% | 361k |
+| Gold under 75 | 66% | 34% | 109k |
+| Gold 75-199 | 58% | 42% | 221k |
+| Gold 200+ | 69% | 31% | 180k |
+
+</details>
+
+- **Rummage leans on Omamori**, a relic that blocks curses (here, Pain). The AI presses Rummage in 87.8% of visits once it has picked up Omamori and 33.0% when it has not, so much of what Rummage shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Forge: the card it upgrades
+
+322k cards over 322k clicks.
+
+![Forge: the card it upgrades](charts/ominous-forge-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | 40k | 12 |
+| [Pommel Strike](../cards/pommel-strike.md) | 29k | 9 |
+| [Offering](../cards/offering.md) | 25k | 8 |
+| [Dark Embrace](../cards/dark-embrace.md) | 24k | 7 |
+| [Armaments](../cards/armaments.md) | 18k | 6 |
+| [Second Wind](../cards/second-wind.md) | 16k | 5 |
+| [Corruption](../cards/corruption.md) | 12k | 4 |
+| [Evolve](../cards/evolve.md) | 12k | 4 |
+
+</details>
+
+### Rummage: the card that comes in
+
+156k cards over 188k clicks.
+
+![Rummage: the card that comes in](charts/ominous-forge-picks-rummage-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Pain | 155k | 83 |
+| Parasite | 165 | <1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -50,26 +136,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Forge | +1.16 ±0.14 | 63.2% | 510k | 96.7% |
 | Rummage | -1.15 ±0.14 | 36.8% | 510k | 95.3% |
 | Leave | – | 0.0% | 510k | – |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Forge | Rummage | n screens |
-|---|---:|---:|---:|
-| Act 1 | 29% | 71% | 169k |
-| Act 2 | 75% | 25% | 156k |
-| Act 3 | 84% | 16% | 185k |
-| HP under 35% | 65% | 35% | 5,469 |
-| HP 35-59% | 60% | 40% | 30k |
-| HP 60-84% | 58% | 42% | 114k |
-| HP 85%+ | 65% | 35% | 361k |
-| Gold under 75 | 66% | 34% | 109k |
-| Gold 75-199 | 58% | 42% | 221k |
-| Gold 200+ | 69% | 31% | 180k |
 
 </details>
 
@@ -192,4 +258,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 ## Guides that mention it
 
 - **Relics:** [Warped Tongs](../relics/warped-tongs.md).
-- **Cards:** [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Battle Trance](../cards/battle-trance.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Demon Form](../cards/demon-form.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Havoc](../cards/havoc.md), [Impervious](../cards/impervious.md), [Inflame](../cards/inflame.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Offering](../cards/offering.md), [Pommel Strike](../cards/pommel-strike.md), [Rage](../cards/rage.md), [Second Wind](../cards/second-wind.md), [Sentinel](../cards/sentinel.md), [Shockwave](../cards/shockwave.md), [Spot Weakness](../cards/spot-weakness.md), [True Grit](../cards/true-grit.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md).
+- **Cards:** 31 guides list it in their Events table ([all cards](../cards/README.md)).

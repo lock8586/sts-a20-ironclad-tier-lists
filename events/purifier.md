@@ -8,7 +8,11 @@
 
 **Where:** Any act.
 
-- **Leave / Pray:** the AI presses Pray 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Pray** 100% (534k), Leave 5 times.
+- **Pray takes out:** Strike 68%, Defend 6%, Anger 2%.
+- **Does it make sense?** Yes. A free removal, always taken, mostly on a Strike.
 
 ## What each button does
 
@@ -30,7 +34,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Pray
+
+![Leave / Pray](charts/purifier-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Pray | 534k | 100.0% |
+| Leave | 5 | 0.0% |
+
+</details>
+
+## What it does with the click
+
+### Pray: the card it takes out
+
+534k cards over 534k clicks.
+
+![Pray: the card it takes out](charts/purifier-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 365k | 68 |
+| [Defend](../cards/defend.md) | 33k | 6 |
+| [Anger](../cards/anger.md) | 13k | 2 |
+| [Headbutt](../cards/headbutt.md) | 6,399 | 1 |
+| [Bash](../cards/bash.md) | 6,119 | 1 |
+| [Immolate](../cards/immolate.md) | 5,754 | 1 |
+| [Twin Strike](../cards/twin-strike.md) | 5,605 | 1 |
+| [Wild Strike](../cards/wild-strike.md) | 5,292 | 1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -163,4 +207,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Bash](../cards/bash.md), [Berserk](../cards/berserk.md), [Bludgeon](../cards/bludgeon.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Defend](../cards/defend.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Fiend Fire](../cards/fiend-fire.md), [Flex](../cards/flex.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Infernal Blade](../cards/infernal-blade.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Perfected Strike](../cards/perfected-strike.md), [Pummel](../cards/pummel.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Sever Soul](../cards/sever-soul.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [Twin Strike](../cards/twin-strike.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 34 guides list it in their Events table ([all cards](../cards/README.md)).

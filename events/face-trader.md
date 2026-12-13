@@ -8,7 +8,10 @@
 
 **Where:** Act 1 and Act 2.
 
-- **Leave / Touch / Trade:** the AI presses Touch 84% of the time. Matched on the state, Touch goes with +2.31 ±0.28 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Touch** 84% (279k), **Leave** 16% (54k), Trade 771 times.
+- **Does it make sense?** Yes. It sells HP for gold when healthy, leaves when hurt, and all but never takes a random face.
 
 ## What each button does
 
@@ -33,7 +36,45 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Touch / Trade
+
+![Leave / Touch / Trade](charts/face-trader-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Touch | 279k | 83.6% |
+| Leave | 54k | 16.2% |
+| Trade | 771 | 0.2% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Touch / Trade](charts/face-trader-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Touch | Leave | n screens |
+|---|---:|---:|---:|
+| Act 1 | 85% | 15% | 177k |
+| Act 2 | 83% | 17% | 157k |
+| HP under 35% | 24% | 74% | 4,978 |
+| HP 35-59% | 50% | 50% | 28k |
+| HP 60-84% | 73% | 27% | 95k |
+| HP 85%+ | 94% | 6% | 207k |
+| Gold under 75 | 79% | 21% | 82k |
+| Gold 75-199 | 87% | 13% | 160k |
+| Gold 200+ | 83% | 16% | 92k |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,25 +92,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Touch | +2.31 ±0.28 | 83.6% | 334k | 94.4% |
 | Leave | -1.87 ±0.28 | 16.2% | 334k | 89.7% |
 | Trade | – | 0.2% | 334k | 69.1% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Touch | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 85% | 15% | 177k |
-| Act 2 | 83% | 17% | 157k |
-| HP under 35% | 24% | 74% | 4,978 |
-| HP 35-59% | 50% | 50% | 28k |
-| HP 60-84% | 73% | 27% | 95k |
-| HP 85%+ | 94% | 6% | 207k |
-| Gold under 75 | 79% | 21% | 82k |
-| Gold 75-199 | 87% | 13% | 160k |
-| Gold 200+ | 83% | 16% | 92k |
 
 </details>
 

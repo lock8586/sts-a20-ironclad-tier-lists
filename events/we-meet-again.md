@@ -8,9 +8,13 @@
 
 **Where:** Any act.
 
-- **Attack / Give Card / Give Gold / Give Potion:** the AI presses Give Potion 53% of the time. Matched on the state, Attack goes with +2.04 ±0.25 more wins per 100 than the other buttons.
-- **Attack / Give Card / Give Gold:** the AI presses Give Card 51% of the time. Matched on the state, Attack goes with +3.02 ±0.45 more wins per 100 than the other buttons.
-- **Attack / Give Card / Give Potion:** the AI presses Give Potion 58% of the time. Matched on the state, Attack goes with +1.79 ±0.69 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Give Potion** 53% (192k), **Give Card** 33% (122k), **Give Gold** 9% (34k), **Attack** 5% (17k).
+- **Clicks:** **Give Card** 51% (34k), **Give Gold** 33% (22k), **Attack** 16% (11k).
+- **Clicks:** **Give Potion** 58% (35k), **Give Card** 35% (21k), **Attack** 7% (4,376).
+- **Give Card takes out:** Headbutt 7%, Shrug It Off 6%, Anger 5%.
+- **Does it make sense?** Mostly. It hands over a potion or a card far more often than gold. Attack, which does nothing, goes with more wins than giving, which may mean the trade often is not worth it.
 
 ## What each button does
 
@@ -37,29 +41,27 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
-
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+## What the AI clicks
 
 ### Attack / Give Card / Give Gold / Give Potion
 
-**Attack / Give Card / Give Gold / Give Potion:** the AI presses Give Potion 53% of the time. Matched on the state, Attack goes with +2.04 ±0.25 more wins per 100 than the other buttons.
-
-![Attack / Give Card / Give Gold / Give Potion](charts/we-meet-again-by-button-screen-1.svg)
+![Attack / Give Card / Give Gold / Give Potion](charts/we-meet-again-clicks.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Give Potion | +0.64 ±0.13 | 52.5% | 365k | 96.6% |
-| Give Card | -0.62 ±0.14 | 33.5% | 365k | 95.6% |
-| Give Gold | -1.32 ±0.25 | 9.3% | 365k | 93.7% |
-| Attack | +2.04 ±0.25 | 4.7% | 365k | 99.3% |
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Give Potion | 192k | 52.5% |
+| Give Card | 122k | 33.5% |
+| Give Gold | 34k | 9.3% |
+| Attack | 17k | 4.7% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Attack / Give Card / Give Gold / Give Potion](charts/we-meet-again-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -81,22 +83,22 @@ How often the AI presses each, by the state it arrived in:
 
 ### Attack / Give Card / Give Gold
 
-**Attack / Give Card / Give Gold:** the AI presses Give Card 51% of the time. Matched on the state, Attack goes with +3.02 ±0.45 more wins per 100 than the other buttons.
-
-![Attack / Give Card / Give Gold](charts/we-meet-again-by-button-screen-2.svg)
+![Attack / Give Card / Give Gold](charts/we-meet-again-clicks-attack-give-card-give-gold.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Give Card | -0.83 ±0.35 | 51.5% | 67k | 94.0% |
-| Give Gold | -0.54 ±0.40 | 32.6% | 67k | 93.6% |
-| Attack | +3.02 ±0.45 | 15.9% | 67k | 98.6% |
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Give Card | 34k | 51.5% |
+| Give Gold | 22k | 32.6% |
+| Attack | 11k | 15.9% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Attack / Give Card / Give Gold](charts/we-meet-again-switch-attack-give-card-give-gold.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -117,22 +119,22 @@ How often the AI presses each, by the state it arrived in:
 
 ### Attack / Give Card / Give Potion
 
-**Attack / Give Card / Give Potion:** the AI presses Give Potion 58% of the time. Matched on the state, Attack goes with +1.79 ±0.69 more wins per 100 than the other buttons.
-
-![Attack / Give Card / Give Potion](charts/we-meet-again-by-button-screen-3.svg)
+![Attack / Give Card / Give Potion](charts/we-meet-again-clicks-attack-give-card-give-potion.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 3 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Give Potion | +0.53 ±0.37 | 57.8% | 61k | 95.2% |
-| Give Card | -1.07 ±0.38 | 35.0% | 61k | 93.9% |
-| Attack | +1.79 ±0.69 | 7.2% | 61k | 96.7% |
+| Button, screen 3 | Times clicked | Share |
+|---|---:|---:|
+| Give Potion | 35k | 57.8% |
+| Give Card | 21k | 35.0% |
+| Attack | 4,376 | 7.2% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Attack / Give Card / Give Potion](charts/we-meet-again-switch-attack-give-card-give-potion.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -146,6 +148,86 @@ How often the AI presses each, by the state it arrived in:
 | HP 60-84% | 55% | 39% | 6% | 15k |
 | HP 85%+ | 60% | 33% | 8% | 42k |
 | Gold under 75 | 58% | 35% | 7% | 61k |
+
+</details>
+
+## What it does with the click
+
+### Give Card: the card it takes out
+
+185k cards over 185k clicks.
+
+![Give Card: the card it takes out](charts/we-meet-again-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Headbutt](../cards/headbutt.md) | 12k | 7 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 11k | 6 |
+| [Anger](../cards/anger.md) | 8,686 | 5 |
+| [Pommel Strike](../cards/pommel-strike.md) | 6,834 | 4 |
+| [Clothesline](../cards/clothesline.md) | 6,511 | 4 |
+| [Iron Wave](../cards/iron-wave.md) | 6,439 | 3 |
+| [Twin Strike](../cards/twin-strike.md) | 5,239 | 3 |
+| [Warcry](../cards/warcry.md) | 4,661 | 3 |
+
+</details>
+
+## Does the button matter?
+
+**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+
+### Attack / Give Card / Give Gold / Give Potion
+
+**Attack / Give Card / Give Gold / Give Potion:** the AI presses Give Potion 53% of the time. Matched on the state, Attack goes with +2.04 ±0.25 more wins per 100 than the other buttons.
+
+![Attack / Give Card / Give Gold / Give Potion](charts/we-meet-again-by-button-screen-1.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Give Potion | +0.64 ±0.13 | 52.5% | 365k | 96.6% |
+| Give Card | -0.62 ±0.14 | 33.5% | 365k | 95.6% |
+| Give Gold | -1.32 ±0.25 | 9.3% | 365k | 93.7% |
+| Attack | +2.04 ±0.25 | 4.7% | 365k | 99.3% |
+
+</details>
+
+### Attack / Give Card / Give Gold
+
+**Attack / Give Card / Give Gold:** the AI presses Give Card 51% of the time. Matched on the state, Attack goes with +3.02 ±0.45 more wins per 100 than the other buttons.
+
+![Attack / Give Card / Give Gold](charts/we-meet-again-by-button-screen-2.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Give Card | -0.83 ±0.35 | 51.5% | 67k | 94.0% |
+| Give Gold | -0.54 ±0.40 | 32.6% | 67k | 93.6% |
+| Attack | +3.02 ±0.45 | 15.9% | 67k | 98.6% |
+
+</details>
+
+### Attack / Give Card / Give Potion
+
+**Attack / Give Card / Give Potion:** the AI presses Give Potion 58% of the time. Matched on the state, Attack goes with +1.79 ±0.69 more wins per 100 than the other buttons.
+
+![Attack / Give Card / Give Potion](charts/we-meet-again-by-button-screen-3.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 3 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Give Potion | +0.53 ±0.37 | 57.8% | 61k | 95.2% |
+| Give Card | -1.07 ±0.38 | 35.0% | 61k | 93.9% |
+| Attack | +1.79 ±0.69 | 7.2% | 61k | 96.7% |
 
 </details>
 
@@ -368,5 +450,5 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Dream Catcher](../relics/dream-catcher.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Old Coin](../relics/old-coin.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Pocketwatch](../relics/pocketwatch.md), [Potion Belt](../relics/potion-belt.md), [Prayer Wheel](../relics/prayer-wheel.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Regal Pillow](../relics/regal-pillow.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shovel](../relics/shovel.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Stone Calendar](../relics/stone-calendar.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Tiny Chest](../relics/tiny-chest.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md), [Wing Boots](../relics/wing-boots.md).
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Berserk](../cards/berserk.md), [Brutality](../cards/brutality.md), [Carnage](../cards/carnage.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Exhume](../cards/exhume.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Immolate](../cards/immolate.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Perfected Strike](../cards/perfected-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Shrug It Off](../cards/shrug-it-off.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Wild Strike](../cards/wild-strike.md).
+- **Relics:** 87 guides list it in their Events table ([all relics](../relics/README.md)).
+- **Cards:** 46 guides list it in their Events table ([all cards](../cards/README.md)).

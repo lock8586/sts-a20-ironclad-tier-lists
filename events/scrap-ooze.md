@@ -8,8 +8,11 @@
 
 **Where:** Act 1.
 
-- **Deeper / Leave:** the AI presses Deeper 97% of the time. No button can be shown to do better than the others.
-- **Leave / Reach Inside:** the AI presses Reach Inside 90% of the time. Matched on the state, Reach Inside goes with +0.99 ±0.25 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Deeper** 97% (842k), **Leave** 3% (27k).
+- **Clicks:** **Reach Inside** 90% (543k), **Leave** 10% (62k).
+- **Does it make sense?** Yes. It reaches in when it has HP to spend and stops when it does not.
 
 ## What each button does
 
@@ -34,27 +37,25 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
-
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+## What the AI clicks
 
 ### Deeper / Leave
 
-**Deeper / Leave:** the AI presses Deeper 97% of the time. No button can be shown to do better than the others.
-
-![Deeper / Leave](charts/scrap-ooze-by-button-screen-1.svg)
+![Deeper / Leave](charts/scrap-ooze-clicks.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Deeper | (-0.20 ±0.41) | 96.8% | 869k | 91.8% |
-| Leave | (+0.20 ±0.41) | 3.2% | 869k | 88.1% |
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Deeper | 842k | 96.8% |
+| Leave | 27k | 3.2% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Deeper / Leave](charts/scrap-ooze-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -74,21 +75,21 @@ How often the AI presses each, by the state it arrived in:
 
 ### Leave / Reach Inside
 
-**Leave / Reach Inside:** the AI presses Reach Inside 90% of the time. Matched on the state, Reach Inside goes with +0.99 ±0.25 more wins per 100 than the other buttons.
-
-![Leave / Reach Inside](charts/scrap-ooze-by-button-screen-2.svg)
+![Leave / Reach Inside](charts/scrap-ooze-clicks-leave-reach-inside.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Reach Inside | +0.99 ±0.25 | 89.8% | 605k | 93.3% |
-| Leave | -0.99 ±0.25 | 10.2% | 605k | 90.1% |
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Reach Inside | 543k | 89.8% |
+| Leave | 62k | 10.2% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Reach Inside](charts/scrap-ooze-switch-leave-reach-inside.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -103,6 +104,42 @@ How often the AI presses each, by the state it arrived in:
 | Gold under 75 | 89% | 11% | 160k |
 | Gold 75-199 | 91% | 9% | 336k |
 | Gold 200+ | 89% | 11% | 110k |
+
+</details>
+
+## Does the button matter?
+
+**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+
+### Deeper / Leave
+
+**Deeper / Leave:** the AI presses Deeper 97% of the time. No button can be shown to do better than the others.
+
+![Deeper / Leave](charts/scrap-ooze-by-button-screen-1.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Deeper | (-0.20 ±0.41) | 96.8% | 869k | 91.8% |
+| Leave | (+0.20 ±0.41) | 3.2% | 869k | 88.1% |
+
+</details>
+
+### Leave / Reach Inside
+
+**Leave / Reach Inside:** the AI presses Reach Inside 90% of the time. Matched on the state, Reach Inside goes with +0.99 ±0.25 more wins per 100 than the other buttons.
+
+![Leave / Reach Inside](charts/scrap-ooze-by-button-screen-2.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Reach Inside | +0.99 ±0.25 | 89.8% | 605k | 93.3% |
+| Leave | -0.99 ±0.25 | 10.2% | 605k | 90.1% |
 
 </details>
 
@@ -299,4 +336,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Dream Catcher](../relics/dream-catcher.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Old Coin](../relics/old-coin.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Pocketwatch](../relics/pocketwatch.md), [Potion Belt](../relics/potion-belt.md), [Prayer Wheel](../relics/prayer-wheel.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Regal Pillow](../relics/regal-pillow.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shovel](../relics/shovel.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Stone Calendar](../relics/stone-calendar.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Tiny Chest](../relics/tiny-chest.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 87 guides list it in their Events table ([all relics](../relics/README.md)).

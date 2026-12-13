@@ -11,6 +11,7 @@ Two different questions, kept apart on every page:
 from __future__ import annotations
 
 import argparse
+import json
 import math
 import pickle
 import re
@@ -21,7 +22,7 @@ import numpy as np
 
 import tierdraw
 from event_text import EVENTS as TEXT
-from event_text import LABELS, TITLES
+from event_text import LABELS, READS, TITLES
 from guidelib import TIER_ORDER, effect, num, plus, signed, slug, table, tiers
 
 BOSSES = {1: ("The Guardian", "Hexaghost", "Slime Boss"), 2: ("The Champ", "The Collector", "Bronze Automaton"),
@@ -48,7 +49,7 @@ def add(into: dict, part: dict) -> None:
 
 
 class Data:
-    def __init__(self, work: str, cards: str, relics: str):
+    def __init__(self, work: str, cards: str, relics: str, picks: str):
         files = sorted(Path(work).glob("e*.pkl"))
         if not files:
             raise SystemExit(f"no event_extract.py output in {work}")
@@ -88,6 +89,9 @@ class Data:
             cell[pressed] = cell.get(pressed, np.zeros(9)) + v
         # (event, button) -> [visits it was pressed in, net cards, relics gained]
         self.bvisit = {(e, LABELS.get((e, b), b)): v for (e, b), v in tot["bvisit"].items()}
+        # (event, button or "") -> visits, those holding Omamori, and each card lost / upgraded / got (event_picks.py)
+        with open(picks, "rb") as fh:
+            self.picks = {(e, LABELS.get((e, b), b)): c for (e, b), c in pickle.load(fh).items()}
         # what a visit gave: event -> item -> stratum (act, late, hp, boss) -> [visits, wins]; and all that gave anything
         self.sub = defaultdict(lambda: defaultdict(dict))
         for (e, item_, *k), v in tot["sub"].items():
@@ -268,26 +272,154 @@ def call(D: Data, e: str, screen: tuple) -> str:
     return head + f" Matched on the state, {best} goes with {plus(d)} ±{2 * se:.2f} more wins per 100 than the other buttons."
 
 
-def options_section(D: Data, e: str) -> list[str]:
+# ---- the study: what gets clicked, and what the click does ----
+
+# buttons that hand out a curse, which Omamori blocks
+CURSE = {("Big Fish", "Box"): "Regret", ("Pleading Vagrant", "Rob"): "Shame", ("The Mausoleum", "Open Coffin"): "Writhe",
+         ("Forgotten Altar", "Desecrate"): "Decay", ("Golden Shrine", "Desecrate"): "Regret",
+         ("The Ssssserpent", "Agree"): "Doubt", ("Ominous Forge", "Rummage"): "Pain", ("Winding Halls", "Focus"): "Writhe",
+         ("Mushrooms", "Eat"): "Parasite", ("Mind Bloom", "I am Rich"): "Normality",
+         ("Mind Bloom", "I am Healthy"): "Doubt", ("Golden Idol", "Outrun"): "Injury"}
+FIGHTS = ("The Colosseum", "Masked Bandits", "Mind Bloom", "Mushrooms", "Mysterious Sphere", "Dead Adventurer")
+WHAT = {"lost": ("the card it takes out", "takes out"), "up": ("the card it upgrades", "upgrades"),
+        "got": ("the card that comes in", "brings in")}
+
+
+def every(D: Data, e: str) -> dict:
+    """button -> sums over every screen of the event."""
+    tot: dict = defaultdict(lambda: np.zeros(9))
+    for s in D.options.get(e, {}):
+        for b, v in pressed(D, e, s).items():
+            tot[b] += v
+    return tot
+
+
+def omamori(D: Data, e: str) -> list[str]:
+    """For a curse button: how often it is pressed with and without the relic that blocks the curse."""
+    out = []
+    all_ = D.picks.get((e, ""))
+    for (ev, b), curse in CURSE.items():
+        c = D.picks.get((ev, b))
+        if ev != e or not c or not all_:
+            continue
+        with_ = c["om"] / max(all_["om"], 1)
+        without = (c["n"] - c["om"]) / max(all_["n"] - all_["om"], 1)
+        if with_ < 2 * without:
+            continue
+        out.append(f"- **{b} leans on Omamori**, a relic that blocks curses (here, {curse}). The AI presses {b} in "
+                   f"{100 * with_:.1f}% of visits once it has picked up Omamori and {100 * without:.1f}% when it has not, so "
+                   f"much of what {b} shows comes from runs that paid no curse. The comparisons below do not match on Omamori.")
+    return out
+
+
+def card_changes(D: Data, e: str) -> list[tuple]:
+    """[(button or "", kind, presses, [(card, times)])] for the card changes worth listing."""
+    from event_extract import SUB
+
+    listed = every(D, e)
+    names = sorted((b for ev, b in D.picks if ev == e and b in listed), key=lambda b: -D.picks[e, b]["n"]) if listed else [""]
+    out = []
+    for b in names:
+        c = D.picks.get((e, b))
+        if not c or c["n"] < 500:
+            continue
+        for kind in ("lost", "up", "got"):
+            if kind == "got" and SUB.get(e, ("",))[0] == "cards_in" and e != "Shining Light":
+                continue  # (a random card: ranked in its own section)
+            cards = sorted(((k[1], v) for k, v in c.items() if isinstance(k, tuple) and k[0] == kind), key=lambda t: -t[1])
+            if sum(v for _, v in cards) > .05 * c["n"]:
+                out.append((b, kind, c["n"], cards))
+    return out
+
+
+def clicks_section(D: Data, e: str) -> list[str]:
+    found = screens(D, e)
+    out = ["## What the AI clicks", ""]
+    if not found:
+        return out + ["There is only one thing to press here, so there is no choice to study.", ""]
+    for i, screen in enumerate(found):
+        tot = pressed(D, e, screen)
+        n = sum(v[0] for v in tot.values())
+        order = sorted(tot, key=lambda b: -tot[b][0])
+        head = "Button" if len(found) == 1 else f"Button, screen {i + 1}"
+        out += [f"### {' / '.join(screen)}", "",
+                table([head, "Times clicked", "Share"], [[b, num(tot[b][0]), f"{100 * tot[b][0] / n:.1f}%"] for b in order]), ""]
+        common = [b for b in order if tot[b][0] >= .01 * n][:4]
+        if len(common) < 2:
+            continue
+        when = []
+        cuts = [(f"Act {a}", lambda k, a=a: k[0] == a) for a in (1, 2, 3)]
+        cuts += [(f"HP {h}", lambda k, i=j: k[2] == i) for j, h in enumerate(HP_BANDS)]
+        cuts += [(f"Gold {g}", lambda k, i=j: k[3] == i) for j, g in enumerate(OPT_GOLD)]
+        for lab, keep in cuts:
+            t = pressed(D, e, screen, keep)
+            m = sum(v[0] for v in t.values())
+            if m >= MIN_BUTTON:
+                when.append([lab] + [f"{100 * t[b][0] / m:.0f}%" if b in t else "0%" for b in common] + [num(m)])
+        if when:
+            out += ["**When does it switch?** The share of clicks by the state it arrived in:", "",
+                    table(["State"] + common + ["n screens"], when), ""]
+    notes = omamori(D, e)
+    return out + (notes + [""] if notes else [])
+
+
+def picks_section(D: Data, e: str) -> list[str]:
+    changes_ = card_changes(D, e)
+    if not changes_:
+        return []
+    out = ["## What it does with the click", ""]
+    for b, kind, n, cards in changes_:
+        what = WHAT[kind][0]
+        if kind == "got" and e in FIGHTS:
+            what = "the card taken afterwards (fight rewards included)"
+        elif kind == "lost" and e == "Falling":
+            what = "the card lost (the game offers one of each type, the AI picks the type)"
+        total = sum(v for _, v in cards)
+        rows = [[D.link(card, "cards"), num(v), f"{100 * v / n:.0f}" if v >= .005 * n else "<1"] for card, v in cards[:8]]
+        out += [f"### {b + ': ' if b else ''}{what}", "",
+                f"{num(total)} cards over {num(n)} {'clicks' if b else 'visits'}.", "",
+                table(["Card", "Times", "Per 100 clicks" if b else "Per 100 visits"], rows), ""]
+    return out
+
+
+def answer(D: Data, e: str) -> list[str]:
+    """The short answer: the clicks, the cards, and a read of whether it makes sense."""
+    out = []
+    for screen in screens(D, e):
+        tot = pressed(D, e, screen)
+        n = sum(v[0] for v in tot.values())
+        bits = [f"**{b}** {100 * tot[b][0] / n:.0f}% ({num(tot[b][0])})" if tot[b][0] >= .01 * n else
+                f"{b} {num(tot[b][0])} times" for b in sorted(tot, key=lambda b: -tot[b][0])]
+        out.append(f"- **Clicks:** {', '.join(bits)}.")
+    for b, kind, n, cards in card_changes(D, e):
+        if kind == "got" and e in FIGHTS:
+            continue
+        total = sum(v for _, v in cards)
+        top = [f"{card} {100 * v / total:.0f}%" for card, v in cards[:3]]
+        out.append(f"- **{b or 'The event'} {WHAT[kind][1]}:** {', '.join(top)}.")
+    if e in READS:
+        out.append(f"- **Does it make sense?** {READS[e]}")
+    return out
+
+
+def options_section(D: Data, e: str) -> tuple[list[str], list[str]]:
+    """(what each button does, whether the choice goes with winning)."""
     found = screens(D, e)
     out = ["## What each button does", ""]
     about, texts = TEXT[e]
     out += [about, ""]
     if texts:
         out += [f"- **{b}:** {t}" for b, t in texts.items()] + [""]
-    every: dict = defaultdict(lambda: np.zeros(9))
-    for s in D.options.get(e, {}):
-        for b, v in pressed(D, e, s).items():
-            every[b] += v
+    sums = every(D, e)
     net = sum(got for got, _ in D.strata[e].values())
     if net[0]:
         out += [f"On average a visit changes HP by {plus(net[6] / net[0], 1)}, max HP by {plus(net[7] / net[0], 1)} and gold by "
                 f"{plus(net[8] / net[0], 0)} (up to the event's last button), and the deck by {plus(net[9] / net[0])} cards "
                 f"(from arrival to the next floor). {num(net[0])} visits.", ""]
-    if not every:
-        return out + ["It never gives a choice between two buttons, so there is nothing to compare.", ""]
+    if not sums:
+        return out, []
     rows = []
-    for b, v in sorted(every.items(), key=lambda t: -t[1][0]):
+    for b, v in sorted(sums.items(), key=lambda t: -t[1][0]):
         if v[0] < 200:
             continue
         n = v[0]
@@ -299,7 +431,7 @@ def options_section(D: Data, e: str) -> list[str]:
             "deck size; a transform or upgrade counts as 0) and relics gained cover the whole visit, from arrival to the next "
             "floor, in visits where the button was pressed.", "",
             table(["Button", "HP", "Max HP", "Gold", "Cards", "Relics", "Died in the fight it started", "n presses"], rows), ""]
-    out += ["## Which button, and when", "",
+    what, out = out, ["## Does the button matter?", "",
             "**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and "
             "deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.", ""]
     for i, screen in enumerate(found):
@@ -314,22 +446,7 @@ def options_section(D: Data, e: str) -> list[str]:
         head = "Button" if len(found) == 1 else f"Button, screen {i + 1}"
         out += [f"### {label}", "", call(D, e, screen), "",
                 table([head, "Wins per 100", "Taken", "n offered", "Heart kills"], rows), ""]
-        common = [b for b in sorted(tot, key=lambda b: -tot[b][0]) if tot[b][0] >= .01 * n]
-        if len(common) < 2:
-            continue
-        when = []
-        cuts = [(f"Act {a}", lambda k, a=a: k[0] == a) for a in (1, 2, 3)]
-        cuts += [(f"HP {h}", lambda k, i=j: k[2] == i) for j, h in enumerate(HP_BANDS)]
-        cuts += [(f"Gold {g}", lambda k, i=j: k[3] == i) for j, g in enumerate(OPT_GOLD)]
-        for lab, keep in cuts:
-            t = pressed(D, e, screen, keep)
-            m = sum(v[0] for v in t.values())
-            if m >= MIN_BUTTON:
-                when.append([lab] + [f"{100 * t[b][0] / m:.0f}%" if b in t else "0%" for b in common] + [num(m)])
-        if when:
-            out += ["How often the AI presses each, by the state it arrived in:", "",
-                    table(["State"] + common + ["n screens"], when), ""]
-    return out
+    return what, out
 
 
 def rating_section(D: Data, e: str) -> list[str]:
@@ -419,7 +536,9 @@ def links_section(D: Data, e: str) -> list[str]:
         return []
     out = ["## Guides that mention it", ""]
     for kind, label in (("relics", "Relics"), ("cards", "Cards")):
-        if m[kind]:
+        if len(m[kind]) > 12:  # (a wall of links says nothing: point at the index instead)
+            out += [f"- **{label}:** {len(m[kind])} guides list it in their Events table ([all {kind}](../{kind}/README.md))."]
+        elif m[kind]:
             out += [f"- **{label}:** " + ", ".join(D.link(n, kind) for n in m[kind]) + "."]
     return out + [""]
 
@@ -559,13 +678,15 @@ def summary(D: Data, e: str) -> list[str]:
     else:
         lead = f"Not ranked: too rare ({num(n)} visits)."
     out = [f"{lead}", "", f"**Where:** {rule_text(e)}.", ""]
-    calls = [call(D, e, s) for s in screens(D, e)]
-    return out + [f"- {c}" for c in calls] + ([""] if calls else [])
+    said = answer(D, e)
+    return out + (["## The short answer", ""] + said + [""] if said else [])
 
 
 def page(D: Data, e: str, images: Path) -> str:
     lines = [f"# {title(e)}", "", HEAD, ""]
-    lines += summary(D, e) + options_section(D, e) + sub_section(D, e, images) + rating_section(D, e)
+    what, matter = options_section(D, e)
+    lines += summary(D, e) + what + clicks_section(D, e) + picks_section(D, e) + matter
+    lines += sub_section(D, e, images) + rating_section(D, e)
     lines += by_boss_section(D, e) + synergy_section(D, e)
     lines += boss_section(D, e) + links_section(D, e)
     return "\n".join(lines).rstrip() + "\n"
@@ -629,6 +750,21 @@ def image(D: Data, out: Path) -> None:
                   chip_w=206)
 
 
+def chat_data(D: Data) -> dict:
+    """What the stream's !event command says (scripts/sts_stream/events_5m.json)."""
+    out = {}
+    for e in D.order:
+        shown = screens(D, e)
+        clicks = []
+        if shown:
+            tot = max((pressed(D, e, s) for s in shown), key=lambda t: sum(v[0] for v in t.values()))
+            n = sum(v[0] for v in tot.values())
+            clicks = [[b, round(100 * tot[b][0] / n, 1)] for b in sorted(tot, key=lambda b: -tot[b][0])]
+        out[e] = dict(title=title(e), slug=slug(title(e)), tier=D.tiers[e], rank=D.order.index(e) + 1, of=len(D.order),
+                      value=round(D.value[e][0], 2), clicks=clicks)
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--work", default="work/events")
@@ -636,8 +772,10 @@ def main() -> None:
     ap.add_argument("--relics", default="relics")
     ap.add_argument("--out", default="events")
     ap.add_argument("--images", default="images")
+    ap.add_argument("--picks", default="picks.pkl", help="event_picks.py's output")
+    ap.add_argument("--chat", help="also write the stream bot's !event data to this file")
     a = ap.parse_args()
-    D = Data(a.work, a.cards, a.relics)
+    D = Data(a.work, a.cards, a.relics, a.picks)
     out, pics = Path(a.out), Path(a.images)
     out.mkdir(parents=True, exist_ok=True)
     pics.mkdir(parents=True, exist_ok=True)
@@ -647,6 +785,8 @@ def main() -> None:
     for name, text in pages.items():
         (out / f"{name}.md").write_text(text, encoding="utf-8", newline="\n")
     image(D, Path(a.images))
+    if a.chat:
+        Path(a.chat).write_text(json.dumps(chat_data(D), indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(pages) - 1} event and boss pages, ({len(D.tiers)} ranked) + index from {D.files} extract files -> {out}")
 
 

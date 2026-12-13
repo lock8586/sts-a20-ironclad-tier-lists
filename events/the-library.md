@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Read / Sleep:** the AI presses Read 99% of the time. Matched on the state, Read goes with +3.82 ±0.65 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Read** 99% (647k), **Sleep** 1% (9,059).
+- **Read brings in:** Feel No Pain 12%, Dark Embrace 11%, Second Wind 10%.
+- **Does it make sense?** Yes. It reads unless it badly needs the heal, and the cards it takes (Feel No Pain, Dark Embrace, Second Wind, Shockwave) are ones the card guides rate highly.
 
 ## What each button does
 
@@ -31,7 +35,67 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Read / Sleep
+
+![Read / Sleep](charts/the-library-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Read | 647k | 98.6% |
+| Sleep | 9,059 | 1.4% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Read / Sleep](charts/the-library-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Read | Sleep | n screens |
+|---|---:|---:|---:|
+| Act 2 | 99% | 1% | 656k |
+| HP under 35% | 70% | 30% | 8,529 |
+| HP 35-59% | 92% | 8% | 49k |
+| HP 60-84% | 99% | 1% | 196k |
+| HP 85%+ | 100% | 0% | 402k |
+| Gold under 75 | 99% | 1% | 148k |
+| Gold 75-199 | 99% | 1% | 255k |
+| Gold 200+ | 98% | 2% | 253k |
+
+</details>
+
+## What it does with the click
+
+### Read: the card that comes in
+
+646k cards over 646k clicks.
+
+![Read: the card that comes in](charts/the-library-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | 76k | 12 |
+| [Dark Embrace](../cards/dark-embrace.md) | 73k | 11 |
+| [Second Wind](../cards/second-wind.md) | 65k | 10 |
+| [Shockwave](../cards/shockwave.md) | 60k | 9 |
+| [Burning Pact](../cards/burning-pact.md) | 50k | 8 |
+| [Battle Trance](../cards/battle-trance.md) | 41k | 6 |
+| [Bloodletting](../cards/bloodletting.md) | 28k | 4 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 23k | 4 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +112,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Read | +3.82 ±0.65 | 98.6% | 656k | 96.4% |
 | Sleep | -3.82 ±0.65 | 1.4% | 656k | 87.0% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Read | Sleep | n screens |
-|---|---:|---:|---:|
-| Act 2 | 99% | 1% | 656k |
-| HP under 35% | 70% | 30% | 8,529 |
-| HP 35-59% | 92% | 8% | 49k |
-| HP 60-84% | 99% | 1% | 196k |
-| HP 85%+ | 100% | 0% | 402k |
-| Gold under 75 | 99% | 1% | 148k |
-| Gold 75-199 | 99% | 1% | 255k |
-| Gold 200+ | 98% | 2% | 253k |
 
 </details>
 
@@ -152,4 +198,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Barricade](../cards/barricade.md), [Battle Trance](../cards/battle-trance.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Dropkick](../cards/dropkick.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Havoc](../cards/havoc.md), [Impervious](../cards/impervious.md), [Intimidate](../cards/intimidate.md), [Offering](../cards/offering.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Rage](../cards/rage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [True Grit](../cards/true-grit.md), [Warcry](../cards/warcry.md).
+- **Cards:** 38 guides list it in their Events table ([all cards](../cards/README.md)).

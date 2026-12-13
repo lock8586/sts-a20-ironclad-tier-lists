@@ -8,7 +8,11 @@
 
 **Where:** Act 1.
 
-- **Agree / Disagree:** the AI presses Disagree 67% of the time. Matched on the state, Agree goes with +0.37 ±0.16 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Disagree** 67% (405k), **Agree** 33% (201k).
+- **Agree brings in:** Doubt 100%.
+- **Does it make sense?** Mostly. With Omamori it always takes the money. Without it, it agrees about a third of the time.
 
 ## What each button does
 
@@ -31,7 +35,62 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Agree / Disagree
+
+![Agree / Disagree](charts/the-ssssserpent-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Disagree | 405k | 66.9% |
+| Agree | 201k | 33.1% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Agree / Disagree](charts/the-ssssserpent-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Disagree | Agree | n screens |
+|---|---:|---:|---:|
+| Act 1 | 67% | 33% | 605k |
+| HP under 35% | 72% | 28% | 10k |
+| HP 35-59% | 72% | 28% | 60k |
+| HP 60-84% | 68% | 32% | 201k |
+| HP 85%+ | 65% | 35% | 333k |
+| Gold under 75 | 90% | 10% | 158k |
+| Gold 75-199 | 59% | 41% | 342k |
+| Gold 200+ | 57% | 43% | 105k |
+
+</details>
+
+- **Agree leans on Omamori**, a relic that blocks curses (here, Doubt). The AI presses Agree in 99.9% of visits once it has picked up Omamori and 32.0% when it has not, so much of what Agree shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Agree: the card that comes in
+
+189k cards over 200k clicks.
+
+![Agree: the card that comes in](charts/the-ssssserpent-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Doubt | 189k | 94 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +107,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Disagree | -0.37 ±0.16 | 66.9% | 605k | 92.5% |
 | Agree | +0.37 ±0.16 | 33.1% | 605k | 92.9% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Disagree | Agree | n screens |
-|---|---:|---:|---:|
-| Act 1 | 67% | 33% | 605k |
-| HP under 35% | 72% | 28% | 10k |
-| HP 35-59% | 72% | 28% | 60k |
-| HP 60-84% | 68% | 32% | 201k |
-| HP 85%+ | 65% | 35% | 333k |
-| Gold under 75 | 90% | 10% | 158k |
-| Gold 75-199 | 59% | 41% | 342k |
-| Gold 200+ | 57% | 43% | 105k |
 
 </details>
 

@@ -8,7 +8,13 @@
 
 **Where:** Act 1.
 
-- **Change / Forget / Grow:** the AI presses Change 71% of the time. Matched on the state, Forget goes with +2.28 ±0.16 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Change** 71% (472k), **Forget** 17% (113k), **Grow** 12% (79k).
+- **Change takes out:** Strike 97%, Defend 1%, Searing Blow 1%.
+- **Forget takes out:** Strike 86%, Doubt 4%, Pain 3%.
+- **Grow upgrades:** Blood for Blood 14%, Pommel Strike 11%, Armaments 9%.
+- **Does it make sense?** Mostly. Changing a Strike is a reasonable gamble, but Forget goes with more wins than Change in the same spot, and the AI still changes 71% of the time. It removes or upgrades more often when hurt. Worth testing head to head before calling it a mistake.
 
 ## What each button does
 
@@ -33,7 +39,112 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Change / Forget / Grow
+
+![Change / Forget / Grow](charts/living-wall-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Change | 472k | 71.0% |
+| Forget | 113k | 17.0% |
+| Grow | 79k | 12.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Change / Forget / Grow](charts/living-wall-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Change | Forget | Grow | n screens |
+|---|---:|---:|---:|---:|
+| Act 1 | 71% | 17% | 12% | 665k |
+| HP under 35% | 39% | 27% | 34% | 10k |
+| HP 35-59% | 51% | 30% | 19% | 60k |
+| HP 60-84% | 66% | 22% | 12% | 212k |
+| HP 85%+ | 78% | 12% | 10% | 382k |
+| Gold under 75 | 73% | 10% | 17% | 220k |
+| Gold 75-199 | 71% | 18% | 11% | 337k |
+| Gold 200+ | 67% | 27% | 7% | 109k |
+
+</details>
+
+## What it does with the click
+
+### Change: the card it takes out
+
+472k cards over 472k clicks.
+
+![Change: the card it takes out](charts/living-wall-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 459k | 97 |
+| [Defend](../cards/defend.md) | 5,006 | 1 |
+| [Searing Blow](../cards/searing-blow.md) | 2,408 | 1 |
+| [Entrench](../cards/entrench.md) | 2,017 | <1 |
+| [Rupture](../cards/rupture.md) | 1,264 | <1 |
+| [Limit Break](../cards/limit-break.md) | 1,053 | <1 |
+| [Clash](../cards/clash.md) | 410 | <1 |
+| [Dual Wield](../cards/dual-wield.md) | 386 | <1 |
+
+</details>
+
+### Forget: the card it takes out
+
+113k cards over 113k clicks.
+
+![Forget: the card it takes out](charts/living-wall-picks-forget-the-card-it-takes-out.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 97k | 86 |
+| Doubt | 4,934 | 4 |
+| Pain | 3,171 | 3 |
+| Regret | 1,445 | 1 |
+| Decay | 1,132 | 1 |
+| Normality | 859 | 1 |
+| Shame | 775 | 1 |
+| Writhe | 697 | 1 |
+
+</details>
+
+### Grow: the card it upgrades
+
+79k cards over 79k clicks.
+
+![Grow: the card it upgrades](charts/living-wall-picks-grow-the-card-it-upgrades.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Blood for Blood](../cards/blood-for-blood.md) | 11k | 14 |
+| [Pommel Strike](../cards/pommel-strike.md) | 8,394 | 11 |
+| [Armaments](../cards/armaments.md) | 7,168 | 9 |
+| [Carnage](../cards/carnage.md) | 6,689 | 8 |
+| [Whirlwind](../cards/whirlwind.md) | 6,591 | 8 |
+| [Fiend Fire](../cards/fiend-fire.md) | 6,512 | 8 |
+| [Uppercut](../cards/uppercut.md) | 4,441 | 6 |
+| [Bludgeon](../cards/bludgeon.md) | 4,323 | 5 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +162,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Change | -1.54 ±0.13 | 71.0% | 665k | 94.6% |
 | Forget | +2.28 ±0.16 | 17.0% | 665k | 96.4% |
 | Grow | +0.19 ±0.17 | 12.0% | 665k | 94.6% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Change | Forget | Grow | n screens |
-|---|---:|---:|---:|---:|
-| Act 1 | 71% | 17% | 12% | 665k |
-| HP under 35% | 39% | 27% | 34% | 10k |
-| HP 35-59% | 51% | 30% | 19% | 60k |
-| HP 60-84% | 66% | 22% | 12% | 212k |
-| HP 85%+ | 78% | 12% | 10% | 382k |
-| Gold under 75 | 73% | 10% | 17% | 220k |
-| Gold 75-199 | 71% | 18% | 11% | 337k |
-| Gold 200+ | 67% | 27% | 7% | 109k |
 
 </details>
 
@@ -241,4 +334,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Battle Trance](../cards/battle-trance.md), [Berserk](../cards/berserk.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Perfected Strike](../cards/perfected-strike.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 72 guides list it in their Events table ([all cards](../cards/README.md)).

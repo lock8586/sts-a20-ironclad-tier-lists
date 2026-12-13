@@ -8,7 +8,10 @@
 
 **Where:** Act 2; needs the second half of the act.
 
-- **COWARDICE / VICTORY:** the AI presses VICTORY 98% of the time. Matched on the state, VICTORY goes with +5.74 ±0.68 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **VICTORY** 98% (415k), **COWARDICE** 2% (6,458).
+- **Does it make sense?** Yes. It almost always takes the second fight for the two relics, and backs out more often when low on HP.
 
 ## What each button does
 
@@ -31,7 +34,67 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### COWARDICE / VICTORY
+
+![COWARDICE / VICTORY](charts/the-colosseum-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| VICTORY | 415k | 98.5% |
+| COWARDICE | 6,458 | 1.5% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![COWARDICE / VICTORY](charts/the-colosseum-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | VICTORY | COWARDICE | n screens |
+|---|---:|---:|---:|
+| Act 2 | 98% | 2% | 422k |
+| HP under 35% | 82% | 18% | 8,629 |
+| HP 35-59% | 94% | 6% | 37k |
+| HP 60-84% | 98% | 2% | 105k |
+| HP 85%+ | 100% | 0% | 271k |
+| Gold under 75 | 98% | 2% | 77k |
+| Gold 75-199 | 99% | 1% | 222k |
+| Gold 200+ | 98% | 2% | 123k |
+
+</details>
+
+## What it does with the click
+
+### VICTORY: the card taken afterwards (fight rewards included)
+
+119k cards over 207k clicks.
+
+![VICTORY: the card taken afterwards (fight rewards included)](charts/the-colosseum-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Shrug It Off](../cards/shrug-it-off.md) | 9,055 | 4 |
+| [Body Slam](../cards/body-slam.md) | 7,130 | 3 |
+| [Pommel Strike](../cards/pommel-strike.md) | 6,418 | 3 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 5,822 | 3 |
+| [Dark Embrace](../cards/dark-embrace.md) | 5,287 | 3 |
+| [Second Wind](../cards/second-wind.md) | 5,115 | 2 |
+| [Shockwave](../cards/shockwave.md) | 5,064 | 2 |
+| [Burning Pact](../cards/burning-pact.md) | 5,051 | 2 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +111,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | VICTORY | +5.74 ±0.68 | 98.5% | 422k | 97.6% |
 | COWARDICE | -5.74 ±0.68 | 1.5% | 422k | 86.3% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | VICTORY | COWARDICE | n screens |
-|---|---:|---:|---:|
-| Act 2 | 98% | 2% | 422k |
-| HP under 35% | 82% | 18% | 8,629 |
-| HP 35-59% | 94% | 6% | 37k |
-| HP 60-84% | 98% | 2% | 105k |
-| HP 85%+ | 100% | 0% | 271k |
-| Gold under 75 | 98% | 2% | 77k |
-| Gold 75-199 | 99% | 1% | 222k |
-| Gold 200+ | 98% | 2% | 123k |
 
 </details>
 
@@ -174,4 +219,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blue Candle](../relics/blue-candle.md), [Bottled Flame](../relics/bottled-flame.md), [Bottled Lightning](../relics/bottled-lightning.md), [Bottled Tornado](../relics/bottled-tornado.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Kunai](../relics/kunai.md), [Letter Opener](../relics/letter-opener.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Old Coin](../relics/old-coin.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pocketwatch](../relics/pocketwatch.md), [Prayer Wheel](../relics/prayer-wheel.md), [Question Card](../relics/question-card.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shovel](../relics/shovel.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Stone Calendar](../relics/stone-calendar.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [White Beast Statue](../relics/white-beast-statue.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 58 guides list it in their Events table ([all relics](../relics/README.md)).

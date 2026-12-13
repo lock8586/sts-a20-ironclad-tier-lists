@@ -157,6 +157,9 @@ buttons were on screen, so every event screen of all 5,000,000 games was read ag
   compared with visits where X was still possible (right act, conditions met, not already had) and another event appeared,
   matched on act, floor, HP, gold and how many events the run had already had. On arrival the two groups hold nearly the
   same HP, gold, cards and relics, which is what a random draw should look like.
+- **Clicks and cards:** how often each button was pressed, and which cards left, were upgraded or came in between
+  arriving and the next floor. Omamori blocks curses and decides which curse buttons the AI will press; the button
+  comparisons do not match on it. The "does it make sense" line on each page is an AI assistant's reading of those numbers, not a measurement.
 - **Which button.** This is the AI's choice. Buttons are compared only between screens where both could be pressed, matched
   on act, half of the act, HP, gold and deck size. The AI sees more than that, so these are leads, not proof. A button it
   almost never (or almost always) presses cannot be judged.

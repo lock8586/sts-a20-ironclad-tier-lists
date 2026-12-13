@@ -8,7 +8,10 @@
 
 **Where:** Act 3.
 
-- **Leave / Open Sphere:** the AI presses Open Sphere 94% of the time. Matched on the state, Open Sphere goes with +2.05 ±0.14 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Open Sphere** 94% (1.3M), **Leave** 6% (74k).
+- **Does it make sense?** Yes. It fights for the rare relic, and leaves more often when hurt.
 
 ## What each button does
 
@@ -31,7 +34,67 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Open Sphere
+
+![Leave / Open Sphere](charts/mysterious-sphere-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Open Sphere | 1.3M | 94.5% |
+| Leave | 74k | 5.5% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Open Sphere](charts/mysterious-sphere-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Open Sphere | Leave | n screens |
+|---|---:|---:|---:|
+| Act 3 | 94% | 6% | 1.3M |
+| HP under 35% | 46% | 54% | 1,949 |
+| HP 35-59% | 67% | 33% | 12k |
+| HP 60-84% | 84% | 16% | 103k |
+| HP 85%+ | 96% | 4% | 1.2M |
+| Gold under 75 | 95% | 5% | 174k |
+| Gold 75-199 | 96% | 4% | 493k |
+| Gold 200+ | 93% | 7% | 662k |
+
+</details>
+
+## What it does with the click
+
+### Open Sphere: the card taken afterwards (fight rewards included)
+
+633k cards over 1.3M clicks.
+
+![Open Sphere: the card taken afterwards (fight rewards included)](charts/mysterious-sphere-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Shrug It Off](../cards/shrug-it-off.md) | 54k | 4 |
+| [Body Slam](../cards/body-slam.md) | 38k | 3 |
+| [Warcry](../cards/warcry.md) | 35k | 3 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 34k | 3 |
+| [Second Wind](../cards/second-wind.md) | 32k | 3 |
+| [Burning Pact](../cards/burning-pact.md) | 29k | 2 |
+| [Shockwave](../cards/shockwave.md) | 28k | 2 |
+| [Dark Embrace](../cards/dark-embrace.md) | 28k | 2 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +111,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Open Sphere | +2.05 ±0.14 | 94.5% | 1.3M | 98.0% |
 | Leave | -2.05 ±0.14 | 5.5% | 1.3M | 93.8% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Open Sphere | Leave | n screens |
-|---|---:|---:|---:|
-| Act 3 | 94% | 6% | 1.3M |
-| HP under 35% | 46% | 54% | 1,949 |
-| HP 35-59% | 67% | 33% | 12k |
-| HP 60-84% | 84% | 16% | 103k |
-| HP 85%+ | 96% | 4% | 1.2M |
-| Gold under 75 | 95% | 5% | 174k |
-| Gold 75-199 | 96% | 4% | 493k |
-| Gold 200+ | 93% | 7% | 662k |
 
 </details>
 
@@ -216,4 +261,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Bird-Faced Urn](../relics/bird-faced-urn.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Dead Branch](../relics/dead-branch.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Fossilized Helix](../relics/fossilized-helix.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Old Coin](../relics/old-coin.md), [Peace Pipe](../relics/peace-pipe.md), [Pocketwatch](../relics/pocketwatch.md), [Prayer Wheel](../relics/prayer-wheel.md), [Shovel](../relics/shovel.md), [Stone Calendar](../relics/stone-calendar.md), [Thread and Needle](../relics/thread-and-needle.md), [Torii](../relics/torii.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 28 guides list it in their Events table ([all relics](../relics/README.md)).

@@ -189,6 +189,31 @@ def versus(name: str, rows: list[tuple], columns: tuple = ("With it", "Without")
     return svg(y + 30, body + [zero(x, top, y)] + marks + footnote(y + 6, False), f"{name}: better or worse than expected")
 
 
+def stacked(names: list[str], rows: list[tuple]) -> str:
+    """One bar per state, cut by the share each button got. rows: (state, [percent per name], n)."""
+    left, right = 190, W - 80
+    shade = (1, .6, .35, .18)
+    body, y = [], 14
+    x = left
+    for name, a in zip(names, shade):  # the key
+        body += [f'<rect x="{x}" y="{y}" width="12" height="12" rx="3" style="fill:var(--pos);opacity:{a}"/>',
+                 text(x + 17, y + 11, name, "small")]
+        x += 30 + 7 * len(name)
+    body.append(text(W - 16, y + 11, "n", "head", "end"))
+    y = 40
+    for state, shares, n in rows:
+        inner, x = [text(16, y + 20, state)], float(left)
+        for share, a in zip(shares, shade):
+            w = (right - left) * share / 100
+            inner.append(f'<rect x="{x:.1f}" y="{y + 6}" width="{max(w - 1, 0):.1f}" height="18" style="fill:var(--pos);opacity:{a}"/>')
+            x += w
+        inner.append(text(W - 16, y + 20, n, "dim num", "end"))
+        tip = f"{state}: " + ", ".join(f"{m} {s}%" for m, s in zip(names, shares))
+        body.append(row(y, tip, "".join(inner)))
+        y += ROW
+    return svg(y + 8, body, "Share of clicks by state")
+
+
 def bosses(acts: list[tuple], columns: tuple = ("Boss", "HP saved in the fight", "Deaths avoided per 100"),
            title: str = "Against the bosses") -> str:
     """Two bar columns side by side. acts: (heading or "", [(label, left or None, right or None, tooltip)])."""
@@ -355,6 +380,24 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
                 out.append((plain(r[0]), "", d[0], with_[0], without[0], tip, target(r[0])))
         out.sort(key=lambda r: -r[2])
         return [("cards-after", versus(head[0], out, ("After", "Others")))] if out else []
+    if head[1:] == ["Times clicked", "Share"]:
+        data = []
+        for r in rows:
+            v = Num(float(plain(r[2]).strip("%")))
+            v.text = v.full = plain(r[2])
+            data.append((plain(r[0]), v, True, plain(r[1]), f"{plain(r[0])}: clicked {plain(r[1])} times, {plain(r[2])}", "", False))
+        return [("clicks", bars(head[0], data, "Times", what="Share of clicks"))] if data else []
+    if head[:2] == ["Card", "Times"]:
+        data = []
+        for r in rows:
+            v = Num(float(plain(r[2]).strip("<")))
+            v.text = v.full = plain(r[2])
+            data.append((plain(r[0]), v, True, plain(r[1]), f"{plain(r[0])}: {plain(r[1])} times, {plain(r[2])} {head[2].lower()}",
+                         target(r[0]), False))
+        return [("picks", bars(head[0], data, "Times", what=head[2]))] if data else []
+    if head[0] == "State" and head[-1] == "n screens":
+        return [("switch", stacked(head[1:-1], [(plain(r[0]), [int(plain(x).strip("%")) for x in r[1:-1]], plain(r[-1]))
+                                                for r in rows]))]
     if head[1:2] == ["Picked"]:
         data = []
         for r in rows:

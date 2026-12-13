@@ -8,7 +8,11 @@
 
 **Where:** Any act.
 
-- **Desecrate / Leave / Pray:** the AI presses Pray 65% of the time. Matched on the state, Pray goes with +0.29 ±0.12 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Pray** 65% (338k), **Desecrate** 35% (180k).
+- **Desecrate brings in:** Regret 100%, Parasite 0%.
+- **Does it make sense?** Mostly. It takes the big payout with its curse much more often when Omamori can block it.
 
 ## What each button does
 
@@ -32,27 +36,25 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
-
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+## What the AI clicks
 
 ### Desecrate / Leave / Pray
 
-**Desecrate / Leave / Pray:** the AI presses Pray 65% of the time. Matched on the state, Pray goes with +0.29 ±0.12 more wins per 100 than the other buttons.
-
-![Desecrate / Leave / Pray](charts/golden-shrine-by-button.svg)
+![Desecrate / Leave / Pray](charts/golden-shrine-clicks.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Pray | +0.29 ±0.12 | 65.2% | 519k | 95.7% |
-| Desecrate | -0.29 ±0.12 | 34.8% | 519k | 95.2% |
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Pray | 338k | 65.2% |
+| Desecrate | 180k | 34.8% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Desecrate / Leave / Pray](charts/golden-shrine-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -69,6 +71,46 @@ How often the AI presses each, by the state it arrived in:
 | Gold under 75 | 71% | 29% | 116k |
 | Gold 75-199 | 61% | 39% | 217k |
 | Gold 200+ | 67% | 33% | 186k |
+
+</details>
+
+- **Desecrate leans on Omamori**, a relic that blocks curses (here, Regret). The AI presses Desecrate in 89.0% of visits once it has picked up Omamori and 30.5% when it has not, so much of what Desecrate shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Desecrate: the card that comes in
+
+146k cards over 180k clicks.
+
+![Desecrate: the card that comes in](charts/golden-shrine-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Regret | 146k | 81 |
+| Parasite | 158 | <1 |
+
+</details>
+
+## Does the button matter?
+
+**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+
+### Desecrate / Leave / Pray
+
+**Desecrate / Leave / Pray:** the AI presses Pray 65% of the time. Matched on the state, Pray goes with +0.29 ±0.12 more wins per 100 than the other buttons.
+
+![Desecrate / Leave / Pray](charts/golden-shrine-by-button.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Pray | +0.29 ±0.12 | 65.2% | 519k | 95.7% |
+| Desecrate | -0.29 ±0.12 | 34.8% | 519k | 95.2% |
 
 </details>
 

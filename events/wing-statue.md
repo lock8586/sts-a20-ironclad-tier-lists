@@ -8,8 +8,12 @@
 
 **Where:** Act 1.
 
-- **Destroy / Leave / Pray:** the AI presses Pray 86% of the time. Matched on the state, Pray goes with +2.66 ±0.26 more wins per 100 than the other buttons.
-- **Leave / Pray:** the AI presses Pray 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Pray** 86% (281k), **Destroy** 14% (46k), Leave 1 times.
+- **Clicks:** **Pray** 100% (280k), Leave 1,344 times.
+- **Pray takes out:** Strike 92%, Defend 2%, Doubt 1%.
+- **Does it make sense?** Yes. It pays 7 HP to remove a Strike, and takes the gold more often when it cannot spare the HP.
 
 ## What each button does
 
@@ -34,7 +38,82 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Destroy / Leave / Pray
+
+![Destroy / Leave / Pray](charts/wing-statue-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Pray | 281k | 86.0% |
+| Destroy | 46k | 14.0% |
+| Leave | 1 | 0.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Destroy / Leave / Pray](charts/wing-statue-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Pray | Destroy | n screens |
+|---|---:|---:|---:|
+| Act 1 | 86% | 14% | 326k |
+| HP under 35% | 53% | 47% | 7,257 |
+| HP 35-59% | 81% | 19% | 41k |
+| HP 60-84% | 86% | 14% | 118k |
+| HP 85%+ | 89% | 11% | 160k |
+| Gold under 75 | 91% | 9% | 88k |
+| Gold 75-199 | 82% | 18% | 180k |
+| Gold 200+ | 89% | 11% | 58k |
+
+</details>
+
+### Leave / Pray
+
+![Leave / Pray](charts/wing-statue-clicks-leave-pray.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Pray | 280k | 99.5% |
+| Leave | 1,344 | 0.5% |
+
+</details>
+
+## What it does with the click
+
+### Pray: the card it takes out
+
+560k cards over 560k clicks.
+
+![Pray: the card it takes out](charts/wing-statue-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 517k | 92 |
+| [Defend](../cards/defend.md) | 13k | 2 |
+| Doubt | 6,814 | 1 |
+| Pain | 3,371 | 1 |
+| Parasite | 2,049 | <1 |
+| Injury | 1,843 | <1 |
+| Decay | 1,779 | <1 |
+| [Entrench](../cards/entrench.md) | 1,748 | <1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -52,24 +131,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Pray | +2.66 ±0.26 | 86.0% | 326k | 94.7% |
 | Destroy | -2.66 ±0.26 | 14.0% | 326k | 91.2% |
 | Leave | – | 0.0% | 326k | – |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Pray | Destroy | n screens |
-|---|---:|---:|---:|
-| Act 1 | 86% | 14% | 326k |
-| HP under 35% | 53% | 47% | 7,257 |
-| HP 35-59% | 81% | 19% | 41k |
-| HP 60-84% | 86% | 14% | 118k |
-| HP 85%+ | 89% | 11% | 160k |
-| Gold under 75 | 91% | 9% | 88k |
-| Gold 75-199 | 82% | 18% | 180k |
-| Gold 200+ | 89% | 11% | 58k |
 
 </details>
 

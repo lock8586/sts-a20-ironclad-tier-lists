@@ -8,13 +8,19 @@
 
 **Where:** Any act.
 
+## The short answer
+
+- **Does it make sense?** No choice to read: this is a memory game, and what you keep is mostly luck.
+
 ## What each button does
 
 A memory game: the card pairs you find go into your deck, curses included.
 
 On average a visit changes HP by 0.0, max HP by 0.0 and gold by 0 (up to the event's last button), and the deck by +0.11 cards (from arrival to the next floor). 540k visits.
 
-It never gives a choice between two buttons, so there is nothing to compare.
+## What the AI clicks
+
+There is only one thing to press here, so there is no choice to study.
 
 ## Best and worst cards to get
 

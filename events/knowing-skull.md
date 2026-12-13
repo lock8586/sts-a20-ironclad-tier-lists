@@ -8,7 +8,11 @@
 
 **Where:** Act 2; needs more than 12 HP.
 
-- **A Pick Me Up? / How do I leave? / Riches? / Success?:** the AI presses Riches? 63% of the time. Matched on the state, How do I leave? goes with +1.12 ±0.14 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Riches?** 63% (440k), **How do I leave?** 23% (162k), **A Pick Me Up?** 13% (93k), Success? 3,908 times.
+- **Success? brings in:** Deep Breath 6%, Impatience 6%, Discovery 6%.
+- **Does it make sense?** Yes. It buys gold while it has HP and leaves when it runs low.
 
 ## What each button does
 
@@ -35,7 +39,69 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### A Pick Me Up? / How do I leave? / Riches? / Success?
+
+![A Pick Me Up? / How do I leave? / Riches? / Success?](charts/knowing-skull-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Riches? | 440k | 62.9% |
+| How do I leave? | 162k | 23.2% |
+| A Pick Me Up? | 93k | 13.4% |
+| Success? | 3,908 | 0.6% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![A Pick Me Up? / How do I leave? / Riches? / Success?](charts/knowing-skull-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Riches? | How do I leave? | A Pick Me Up? | n screens |
+|---|---:|---:|---:|---:|
+| Act 2 | 63% | 23% | 13% | 699k |
+| HP under 35% | 24% | 65% | 11% | 20k |
+| HP 35-59% | 34% | 52% | 14% | 143k |
+| HP 60-84% | 65% | 20% | 14% | 346k |
+| HP 85%+ | 84% | 2% | 13% | 189k |
+| Gold under 75 | 70% | 7% | 20% | 51k |
+| Gold 75-199 | 79% | 8% | 12% | 138k |
+| Gold 200+ | 58% | 29% | 13% | 509k |
+
+</details>
+
+## What it does with the click
+
+### Success?: the card that comes in
+
+3,840 cards over 2,564 clicks.
+
+![Success?: the card that comes in](charts/knowing-skull-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Deep Breath | 220 | 9 |
+| Impatience | 216 | 8 |
+| Discovery | 213 | 8 |
+| Swift Strike | 205 | 8 |
+| Purity | 204 | 8 |
+| Bandage Up | 201 | 8 |
+| Finesse | 200 | 8 |
+| Trip | 196 | 8 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -54,24 +120,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | How do I leave? | +1.12 ±0.14 | 23.2% | 699k | 94.6% |
 | A Pick Me Up? | -0.51 ±0.14 | 13.4% | 699k | 95.1% |
 | Success? | – | 0.6% | 699k | 87.4% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Riches? | How do I leave? | A Pick Me Up? | n screens |
-|---|---:|---:|---:|---:|
-| Act 2 | 63% | 23% | 13% | 699k |
-| HP under 35% | 24% | 65% | 11% | 20k |
-| HP 35-59% | 34% | 52% | 14% | 143k |
-| HP 60-84% | 65% | 20% | 14% | 346k |
-| HP 85%+ | 84% | 2% | 13% | 189k |
-| Gold under 75 | 70% | 7% | 20% | 51k |
-| Gold 75-199 | 79% | 8% | 12% | 138k |
-| Gold 200+ | 58% | 29% | 13% | 509k |
 
 </details>
 

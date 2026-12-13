@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Smash and Grab / Stay in Line:** the AI presses Smash and Grab 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Smash and Grab** 100% (655k), Stay in Line 1,687 times.
+- **Stay in Line brings in:** Ritual Dagger 100%.
+- **Does it make sense?** Yes. It takes the gold and leaves the Ritual Dagger.
 
 ## What each button does
 
@@ -31,7 +35,40 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Smash and Grab / Stay in Line
+
+![Smash and Grab / Stay in Line](charts/the-nest-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Smash and Grab | 655k | 99.7% |
+| Stay in Line | 1,687 | 0.3% |
+
+</details>
+
+## What it does with the click
+
+### Stay in Line: the card that comes in
+
+1,687 cards over 1,687 clicks.
+
+![Stay in Line: the card that comes in](charts/the-nest-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Ritual Dagger | 1,687 | 100 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 

@@ -8,7 +8,10 @@
 
 **Where:** Act 1.
 
-- **Gather Gold / Leave It:** the AI presses Gather Gold 92% of the time. Matched on the state, Gather Gold goes with +3.56 ±0.29 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Gather Gold** 92% (556k), **Leave It** 8% (49k).
+- **Does it make sense?** Yes. It takes the gold unless it is badly hurt.
 
 ## What each button does
 
@@ -31,7 +34,43 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Gather Gold / Leave It
+
+![Gather Gold / Leave It](charts/world-of-goop-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Gather Gold | 556k | 92.0% |
+| Leave It | 49k | 8.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Gather Gold / Leave It](charts/world-of-goop-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Gather Gold | Leave It | n screens |
+|---|---:|---:|---:|
+| Act 1 | 92% | 8% | 604k |
+| HP under 35% | 45% | 55% | 9,329 |
+| HP 35-59% | 76% | 24% | 60k |
+| HP 60-84% | 90% | 10% | 206k |
+| HP 85%+ | 97% | 3% | 329k |
+| Gold under 75 | 86% | 14% | 162k |
+| Gold 75-199 | 95% | 5% | 341k |
+| Gold 200+ | 93% | 7% | 101k |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +87,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Gather Gold | +3.56 ±0.29 | 92.0% | 604k | 93.0% |
 | Leave It | -3.56 ±0.29 | 8.0% | 604k | 87.8% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Gather Gold | Leave It | n screens |
-|---|---:|---:|---:|
-| Act 1 | 92% | 8% | 604k |
-| HP under 35% | 45% | 55% | 9,329 |
-| HP 35-59% | 76% | 24% | 60k |
-| HP 60-84% | 90% | 10% | 206k |
-| HP 85%+ | 97% | 3% | 329k |
-| Gold under 75 | 86% | 14% | 162k |
-| Gold 75-199 | 95% | 5% | 341k |
-| Gold 200+ | 93% | 7% | 101k |
 
 </details>
 

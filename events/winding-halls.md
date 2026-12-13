@@ -8,7 +8,12 @@
 
 **Where:** Act 3.
 
-- **Embrace Madness / Focus / Retrace Your Steps:** the AI presses Retrace Your Steps 63% of the time. Matched on the state, Retrace Your Steps goes with +0.58 ±0.06 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Retrace Your Steps** 63% (838k), **Embrace Madness** 29% (391k), **Focus** 8% (105k).
+- **Embrace Madness brings in:** Madness 100%, Parasite 0%.
+- **Focus brings in:** Writhe 99%, Parasite 1%.
+- **Does it make sense?** Yes. It usually pays a little max HP to walk away, and takes the heal with its curse almost only when Omamori blocks it.
 
 ## What each button does
 
@@ -33,7 +38,80 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Embrace Madness / Focus / Retrace Your Steps
+
+![Embrace Madness / Focus / Retrace Your Steps](charts/winding-halls-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Retrace Your Steps | 838k | 62.8% |
+| Embrace Madness | 391k | 29.3% |
+| Focus | 105k | 7.9% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Embrace Madness / Focus / Retrace Your Steps](charts/winding-halls-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Retrace Your Steps | Embrace Madness | Focus | n screens |
+|---|---:|---:|---:|---:|
+| Act 3 | 63% | 29% | 8% | 1.3M |
+| HP under 35% | 19% | 4% | 77% | 2,472 |
+| HP 35-59% | 51% | 9% | 40% | 14k |
+| HP 60-84% | 70% | 14% | 17% | 95k |
+| HP 85%+ | 63% | 31% | 7% | 1.2M |
+| Gold under 75 | 62% | 30% | 8% | 166k |
+| Gold 75-199 | 62% | 30% | 8% | 479k |
+| Gold 200+ | 63% | 28% | 8% | 688k |
+
+</details>
+
+- **Focus leans on Omamori**, a relic that blocks curses (here, Writhe). The AI presses Focus in 56.3% of visits once it has picked up Omamori and 1.6% when it has not, so much of what Focus shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Embrace Madness: the card that comes in
+
+783k cards over 391k clicks.
+
+![Embrace Madness: the card that comes in](charts/winding-halls-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Madness | 781k | 200 |
+| Parasite | 1,070 | <1 |
+
+</details>
+
+### Focus: the card that comes in
+
+18k cards over 105k clicks.
+
+![Focus: the card that comes in](charts/winding-halls-picks-focus-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Writhe | 18k | 17 |
+| Parasite | 189 | <1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +129,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Retrace Your Steps | +0.58 ±0.06 | 62.8% | 1.3M | 97.3% |
 | Embrace Madness | -0.38 ±0.06 | 29.3% | 1.3M | 97.3% |
 | Focus | -0.82 ±0.12 | 7.9% | 1.3M | 94.6% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Retrace Your Steps | Embrace Madness | Focus | n screens |
-|---|---:|---:|---:|---:|
-| Act 3 | 63% | 29% | 8% | 1.3M |
-| HP under 35% | 19% | 4% | 77% | 2,472 |
-| HP 35-59% | 51% | 9% | 40% | 14k |
-| HP 60-84% | 70% | 14% | 17% | 95k |
-| HP 85%+ | 63% | 31% | 7% | 1.2M |
-| Gold under 75 | 62% | 30% | 8% | 166k |
-| Gold 75-199 | 62% | 30% | 8% | 479k |
-| Gold 200+ | 63% | 28% | 8% | 688k |
 
 </details>
 

@@ -8,7 +8,11 @@
 
 **Where:** Act 2 and Act 3.
 
-- **Leave / Pray:** the AI presses Pray 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Pray** 100% (354k), Leave 3 times.
+- **Pray brings in:** Feel No Pain 27%, Offering 23%, Dark Embrace 9%.
+- **Does it make sense?** Yes. It copies the cards it values most: Feel No Pain, Offering, Dark Embrace.
 
 ## What each button does
 
@@ -30,7 +34,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Pray
+
+![Leave / Pray](charts/duplicator-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Pray | 354k | 100.0% |
+| Leave | 3 | 0.0% |
+
+</details>
+
+## What it does with the click
+
+### Pray: the card that comes in
+
+355k cards over 354k clicks.
+
+![Pray: the card that comes in](charts/duplicator-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | 96k | 27 |
+| [Offering](../cards/offering.md) | 83k | 24 |
+| [Dark Embrace](../cards/dark-embrace.md) | 30k | 9 |
+| [Impervious](../cards/impervious.md) | 23k | 7 |
+| [Second Wind](../cards/second-wind.md) | 19k | 5 |
+| [Pommel Strike](../cards/pommel-strike.md) | 17k | 5 |
+| [Burning Pact](../cards/burning-pact.md) | 15k | 4 |
+| [Reaper](../cards/reaper.md) | 13k | 4 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 

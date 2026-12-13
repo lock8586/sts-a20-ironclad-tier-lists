@@ -8,7 +8,11 @@
 
 **Where:** Act 1.
 
-- **Enter / Leave:** the AI presses Enter 73% of the time. Matched on the state, Enter goes with +0.39 ±0.18 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Enter** 73% (443k), **Leave** 27% (165k).
+- **Enter upgrades:** Strike 33%, Defend 33%, Bash 8%.
+- **Does it make sense?** Yes. It takes the damage for two upgrades only when it can afford it.
 
 ## What each button does
 
@@ -31,7 +35,67 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Enter / Leave
+
+![Enter / Leave](charts/shining-light-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Enter | 443k | 72.9% |
+| Leave | 165k | 27.1% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Enter / Leave](charts/shining-light-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Enter | Leave | n screens |
+|---|---:|---:|---:|
+| Act 1 | 73% | 27% | 608k |
+| HP under 35% | 3% | 97% | 9,422 |
+| HP 35-59% | 20% | 80% | 57k |
+| HP 60-84% | 61% | 39% | 210k |
+| HP 85%+ | 92% | 8% | 331k |
+| Gold under 75 | 70% | 30% | 159k |
+| Gold 75-199 | 76% | 24% | 340k |
+| Gold 200+ | 68% | 32% | 109k |
+
+</details>
+
+## What it does with the click
+
+### Enter: the card it upgrades
+
+885k cards over 443k clicks.
+
+![Enter: the card it upgrades](charts/shining-light-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 294k | 66 |
+| [Defend](../cards/defend.md) | 288k | 65 |
+| [Bash](../cards/bash.md) | 71k | 16 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 16k | 4 |
+| [Pommel Strike](../cards/pommel-strike.md) | 15k | 3 |
+| [Headbutt](../cards/headbutt.md) | 13k | 3 |
+| [Anger](../cards/anger.md) | 11k | 2 |
+| [Battle Trance](../cards/battle-trance.md) | 7,553 | 2 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +112,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Enter | +0.39 ±0.18 | 72.9% | 608k | 93.1% |
 | Leave | -0.39 ±0.18 | 27.1% | 608k | 91.2% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Enter | Leave | n screens |
-|---|---:|---:|---:|
-| Act 1 | 73% | 27% | 608k |
-| HP under 35% | 3% | 97% | 9,422 |
-| HP 35-59% | 20% | 80% | 57k |
-| HP 60-84% | 61% | 39% | 210k |
-| HP 85%+ | 92% | 8% | 331k |
-| Gold under 75 | 70% | 30% | 159k |
-| Gold 75-199 | 76% | 24% | 340k |
-| Gold 200+ | 68% | 32% | 109k |
 
 </details>
 
@@ -221,4 +267,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Blood for Blood](../cards/blood-for-blood.md), [Body Slam](../cards/body-slam.md), [Carnage](../cards/carnage.md), [Clothesline](../cards/clothesline.md), [Dark Embrace](../cards/dark-embrace.md), [Defend](../cards/defend.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Dropkick](../cards/dropkick.md), [Evolve](../cards/evolve.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Ghostly Armor](../cards/ghostly-armor.md), [Headbutt](../cards/headbutt.md), [Hemokinesis](../cards/hemokinesis.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Strike](../cards/strike.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md).
+- **Cards:** 42 guides list it in their Events table ([all cards](../cards/README.md)).

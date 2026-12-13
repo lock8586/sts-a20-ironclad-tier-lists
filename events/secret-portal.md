@@ -8,6 +8,10 @@
 
 **Where:** Act 3.
 
+## The short answer
+
+- **Does it make sense?** No choice in these games. Only Leave ever appears.
+
 ## What each button does
 
 A shortcut.
@@ -16,7 +20,9 @@ A shortcut.
 
 On average a visit changes HP by 0.0, max HP by 0.0 and gold by 0 (up to the event's last button), and the deck by 0.00 cards (from arrival to the next floor). 198k visits.
 
-It never gives a choice between two buttons, so there is nothing to compare.
+## What the AI clicks
+
+There is only one thing to press here, so there is no choice to study.
 
 ## Running into it
 

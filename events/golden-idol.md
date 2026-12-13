@@ -8,8 +8,12 @@
 
 **Where:** Act 1.
 
-- **Leave / Take:** the AI presses Leave 90% of the time. Matched on the state, Leave goes with +4.25 ±0.25 more wins per 100 than the other buttons.
-- **Hide / Outrun / Smash:** the AI presses Hide 99% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Leave** 90% (599k), **Take** 10% (63k).
+- **Clicks:** **Hide** 99% (62k), **Outrun** 1% (777), Smash 27 times.
+- **Outrun brings in:** Injury 100%.
+- **Does it make sense?** Looks odd. It leaves the idol nine times in ten, and when it takes it, it nearly always pays max HP to escape. Leaving goes with more wins, but the runs that take it may differ in ways this cannot see. Worth testing.
 
 ## What each button does
 
@@ -37,27 +41,25 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
-
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+## What the AI clicks
 
 ### Leave / Take
 
-**Leave / Take:** the AI presses Leave 90% of the time. Matched on the state, Leave goes with +4.25 ±0.25 more wins per 100 than the other buttons.
-
-![Leave / Take](charts/golden-idol-by-button-screen-1.svg)
+![Leave / Take](charts/golden-idol-clicks.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Leave | +4.25 ±0.25 | 90.5% | 662k | 92.6% |
-| Take | -4.25 ±0.25 | 9.5% | 662k | 88.2% |
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Leave | 599k | 90.5% |
+| Take | 63k | 9.5% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Take](charts/golden-idol-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -77,20 +79,22 @@ How often the AI presses each, by the state it arrived in:
 
 ### Hide / Outrun / Smash
 
-**Hide / Outrun / Smash:** the AI presses Hide 99% of the time. The other buttons are too rare to compare.
+![Hide / Outrun / Smash](charts/golden-idol-clicks-hide-outrun-smash.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Hide | – | 98.7% | 63k | 88.2% |
-| Outrun | – | 1.2% | 63k | 88.0% |
-| Smash | – | 0.0% | 63k | – |
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Hide | 62k | 98.7% |
+| Outrun | 777 | 1.2% |
+| Smash | 27 | 0.0% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Hide / Outrun / Smash](charts/golden-idol-switch-hide-outrun-smash.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -104,6 +108,60 @@ How often the AI presses each, by the state it arrived in:
 | Gold under 75 | 99% | 1% | 18k |
 | Gold 75-199 | 98% | 2% | 35k |
 | Gold 200+ | 99% | 1% | 11k |
+
+</details>
+
+- **Outrun leans on Omamori**, a relic that blocks curses (here, Injury). The AI presses Outrun in 4.5% of visits once it has picked up Omamori and 0.0% when it has not, so much of what Outrun shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Outrun: the card that comes in
+
+282 cards over 776 clicks.
+
+![Outrun: the card that comes in](charts/golden-idol-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Injury | 282 | 36 |
+
+</details>
+
+## Does the button matter?
+
+**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+
+### Leave / Take
+
+**Leave / Take:** the AI presses Leave 90% of the time. Matched on the state, Leave goes with +4.25 ±0.25 more wins per 100 than the other buttons.
+
+![Leave / Take](charts/golden-idol-by-button-screen-1.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Leave | +4.25 ±0.25 | 90.5% | 662k | 92.6% |
+| Take | -4.25 ±0.25 | 9.5% | 662k | 88.2% |
+
+</details>
+
+### Hide / Outrun / Smash
+
+**Hide / Outrun / Smash:** the AI presses Hide 99% of the time. The other buttons are too rare to compare.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Hide | – | 98.7% | 63k | 88.2% |
+| Outrun | – | 1.2% | 63k | 88.0% |
+| Smash | – | 0.0% | 63k | – |
 
 </details>
 

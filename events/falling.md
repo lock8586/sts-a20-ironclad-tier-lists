@@ -8,7 +8,13 @@
 
 **Where:** Act 3.
 
-- **Channel / Land (Lose) / Strike:** the AI presses Strike 58% of the time. Matched on the state, Land (Lose) goes with +0.17 ±0.06 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Strike** 58% (773k), **Land (Lose)** 30% (396k), **Channel** 12% (153k).
+- **Strike takes out:** Strike 20%, Bash 17%, Headbutt 8%.
+- **Land (Lose) takes out:** Defend 51%, Shrug It Off 8%, Armaments 3%.
+- **Channel takes out:** Metallicize 18%, Inflame 17%, Fire Breathing 13%.
+- **Does it make sense?** Yes. It most often lets go of an Attack, and no button stands out on wins.
 
 ## What each button does
 
@@ -33,7 +39,112 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Channel / Land (Lose) / Strike
+
+![Channel / Land (Lose) / Strike](charts/falling-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Strike | 773k | 58.5% |
+| Land (Lose) | 396k | 30.0% |
+| Channel | 153k | 11.6% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Channel / Land (Lose) / Strike](charts/falling-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Strike | Land (Lose) | Channel | n screens |
+|---|---:|---:|---:|---:|
+| Act 3 | 58% | 30% | 12% | 1.3M |
+| HP under 35% | 63% | 24% | 13% | 2,463 |
+| HP 35-59% | 61% | 26% | 12% | 14k |
+| HP 60-84% | 60% | 28% | 12% | 109k |
+| HP 85%+ | 58% | 30% | 12% | 1.2M |
+| Gold under 75 | 58% | 30% | 12% | 166k |
+| Gold 75-199 | 58% | 30% | 12% | 474k |
+| Gold 200+ | 59% | 30% | 12% | 682k |
+
+</details>
+
+## What it does with the click
+
+### Strike: the card lost (the game offers one of each type, the AI picks the type)
+
+779k cards over 779k clicks.
+
+![Strike: the card lost (the game offers one of each type, the AI picks the type)](charts/falling-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 152k | 20 |
+| [Bash](../cards/bash.md) | 131k | 17 |
+| [Headbutt](../cards/headbutt.md) | 60k | 8 |
+| [Pommel Strike](../cards/pommel-strike.md) | 57k | 7 |
+| [Anger](../cards/anger.md) | 38k | 5 |
+| [Carnage](../cards/carnage.md) | 23k | 3 |
+| [Body Slam](../cards/body-slam.md) | 22k | 3 |
+| [Iron Wave](../cards/iron-wave.md) | 21k | 3 |
+
+</details>
+
+### Land (Lose): the card lost (the game offers one of each type, the AI picks the type)
+
+400k cards over 400k clicks.
+
+![Land (Lose): the card lost (the game offers one of each type, the AI picks the type)](charts/falling-picks-land-lose-the-card-lost-the-game-offers-one-of-each-type-the-ai-picks-the-type.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Defend](../cards/defend.md) | 204k | 51 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 32k | 8 |
+| [Armaments](../cards/armaments.md) | 12k | 3 |
+| [Warcry](../cards/warcry.md) | 11k | 3 |
+| [Battle Trance](../cards/battle-trance.md) | 10k | 3 |
+| [Disarm](../cards/disarm.md) | 9,428 | 2 |
+| [Seeing Red](../cards/seeing-red.md) | 9,240 | 2 |
+| [Havoc](../cards/havoc.md) | 8,422 | 2 |
+
+</details>
+
+### Channel: the card lost (the game offers one of each type, the AI picks the type)
+
+153k cards over 153k clicks.
+
+![Channel: the card lost (the game offers one of each type, the AI picks the type)](charts/falling-picks-channel-the-card-lost-the-game-offers-one-of-each-type-the-ai-picks-the-type.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Metallicize](../cards/metallicize.md) | 27k | 18 |
+| [Inflame](../cards/inflame.md) | 27k | 17 |
+| [Fire Breathing](../cards/fire-breathing.md) | 20k | 13 |
+| [Evolve](../cards/evolve.md) | 12k | 8 |
+| [Combust](../cards/combust.md) | 10k | 7 |
+| [Brutality](../cards/brutality.md) | 9,575 | 6 |
+| [Demon Form](../cards/demon-form.md) | 7,799 | 5 |
+| [Juggernaut](../cards/juggernaut.md) | 7,233 | 5 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +162,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Strike | -0.12 ±0.05 | 58.5% | 1.3M | 97.4% |
 | Land (Lose) | +0.17 ±0.06 | 30.0% | 1.3M | 97.6% |
 | Channel | (-0.07 ±0.09) | 11.6% | 1.3M | 97.3% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Strike | Land (Lose) | Channel | n screens |
-|---|---:|---:|---:|---:|
-| Act 3 | 58% | 30% | 12% | 1.3M |
-| HP under 35% | 63% | 24% | 13% | 2,463 |
-| HP 35-59% | 61% | 26% | 12% | 14k |
-| HP 60-84% | 60% | 28% | 12% | 109k |
-| HP 85%+ | 58% | 30% | 12% | 1.2M |
-| Gold under 75 | 58% | 30% | 12% | 166k |
-| Gold 75-199 | 58% | 30% | 12% | 474k |
-| Gold 200+ | 59% | 30% | 12% | 682k |
 
 </details>
 
@@ -257,4 +350,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Berserk](../cards/berserk.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Corruption](../cards/corruption.md), [Defend](../cards/defend.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Perfected Strike](../cards/perfected-strike.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 69 guides list it in their Events table ([all cards](../cards/README.md)).

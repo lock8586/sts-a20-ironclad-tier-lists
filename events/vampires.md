@@ -8,8 +8,15 @@
 
 **Where:** Act 2.
 
-- **Accept / Refuse:** the AI presses Refuse 94% of the time. Matched on the state, Refuse goes with +5.37 ±0.29 more wins per 100 than the other buttons.
-- **Accept / Refuse / Give the Blood Vial:** the AI presses Refuse 66% of the time. Matched on the state, Refuse goes with +2.23 ±0.47 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Refuse** 94% (572k), **Accept** 6% (38k).
+- **Clicks:** **Refuse** 66% (30k), **Give the Blood Vial** 34% (15k).
+- **Accept takes out:** Strike 100%.
+- **Accept brings in:** Bite 100%.
+- **Give the Blood Vial takes out:** Strike 100%.
+- **Give the Blood Vial brings in:** Bite 100%.
+- **Does it make sense?** Mostly. It usually keeps its Strikes. The Blood Vial trade, which costs no max HP, is taken much more often than the paid version.
 
 ## What each button does
 
@@ -34,27 +41,25 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
-
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+## What the AI clicks
 
 ### Accept / Refuse
 
-**Accept / Refuse:** the AI presses Refuse 94% of the time. Matched on the state, Refuse goes with +5.37 ±0.29 more wins per 100 than the other buttons.
-
-![Accept / Refuse](charts/vampires-by-button-screen-1.svg)
+![Accept / Refuse](charts/vampires-clicks.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Refuse | +5.37 ±0.29 | 93.7% | 611k | 95.2% |
-| Accept | -5.37 ±0.29 | 6.3% | 611k | 87.5% |
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Refuse | 572k | 93.7% |
+| Accept | 38k | 6.3% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Accept / Refuse](charts/vampires-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -74,21 +79,21 @@ How often the AI presses each, by the state it arrived in:
 
 ### Accept / Refuse / Give the Blood Vial
 
-**Accept / Refuse / Give the Blood Vial:** the AI presses Refuse 66% of the time. Matched on the state, Refuse goes with +2.23 ±0.47 more wins per 100 than the other buttons.
-
-![Accept / Refuse / Give the Blood Vial](charts/vampires-by-button-screen-2.svg)
+![Accept / Refuse / Give the Blood Vial](charts/vampires-clicks-accept-refuse-give-the-blood-vial.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Refuse | +2.23 ±0.47 | 66.2% | 45k | 95.9% |
-| Give the Blood Vial | -2.23 ±0.47 | 33.8% | 45k | 93.3% |
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Refuse | 30k | 66.2% |
+| Give the Blood Vial | 15k | 33.8% |
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Accept / Refuse / Give the Blood Vial](charts/vampires-switch-accept-refuse-give-the-blood-vial.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -102,6 +107,104 @@ How often the AI presses each, by the state it arrived in:
 | Gold under 75 | 66% | 34% | 9,936 |
 | Gold 75-199 | 72% | 28% | 18k |
 | Gold 200+ | 61% | 39% | 17k |
+
+</details>
+
+## What it does with the click
+
+### Accept: the card it takes out
+
+164k cards over 38k clicks.
+
+![Accept: the card it takes out](charts/vampires-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 164k | 428 |
+
+</details>
+
+### Accept: the card that comes in
+
+192k cards over 38k clicks.
+
+![Accept: the card that comes in](charts/vampires-picks-accept-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Bite | 192k | 500 |
+
+</details>
+
+### Give the Blood Vial: the card it takes out
+
+59k cards over 15k clicks.
+
+![Give the Blood Vial: the card it takes out](charts/vampires-picks-give-the-blood-vial-the-card-it-takes-out.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 59k | 383 |
+
+</details>
+
+### Give the Blood Vial: the card that comes in
+
+77k cards over 15k clicks.
+
+![Give the Blood Vial: the card that comes in](charts/vampires-picks-give-the-blood-vial-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Bite | 77k | 500 |
+
+</details>
+
+## Does the button matter?
+
+**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+
+### Accept / Refuse
+
+**Accept / Refuse:** the AI presses Refuse 94% of the time. Matched on the state, Refuse goes with +5.37 ±0.29 more wins per 100 than the other buttons.
+
+![Accept / Refuse](charts/vampires-by-button-screen-1.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Refuse | +5.37 ±0.29 | 93.7% | 611k | 95.2% |
+| Accept | -5.37 ±0.29 | 6.3% | 611k | 87.5% |
+
+</details>
+
+### Accept / Refuse / Give the Blood Vial
+
+**Accept / Refuse / Give the Blood Vial:** the AI presses Refuse 66% of the time. Matched on the state, Refuse goes with +2.23 ±0.47 more wins per 100 than the other buttons.
+
+![Accept / Refuse / Give the Blood Vial](charts/vampires-by-button-screen-2.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
+|---|---:|---:|---:|---:|
+| Refuse | +2.23 ±0.47 | 66.2% | 45k | 95.9% |
+| Give the Blood Vial | -2.23 ±0.47 | 33.8% | 45k | 93.3% |
 
 </details>
 

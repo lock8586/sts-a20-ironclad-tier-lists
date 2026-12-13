@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Become Test Subject / Ingest Mutagens / Test J.A.X.:** the AI presses Become Test Subject 97% of the time. Matched on the state, Test J.A.X. goes with +0.93 ±0.34 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Become Test Subject** 97% (638k), **Test J.A.X.** 2% (11k), Ingest Mutagens 6,123 times.
+- **Become Test Subject takes out:** Strike 72%, Defend 9%, Anger 2%.
+- **Does it make sense?** Yes. It nearly always transforms two cards, and the cards it gives up are mostly Strikes. The J.A.X. card and the relic are niche picks.
 
 ## What each button does
 
@@ -33,7 +37,68 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Become Test Subject / Ingest Mutagens / Test J.A.X.
+
+![Become Test Subject / Ingest Mutagens / Test J.A.X.](charts/augmenter-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Become Test Subject | 638k | 97.4% |
+| Test J.A.X. | 11k | 1.7% |
+| Ingest Mutagens | 6,123 | 0.9% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Become Test Subject / Ingest Mutagens / Test J.A.X.](charts/augmenter-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Become Test Subject | Test J.A.X. | n screens |
+|---|---:|---:|---:|
+| Act 2 | 97% | 2% | 655k |
+| HP under 35% | 99% | 1% | 8,728 |
+| HP 35-59% | 98% | 1% | 49k |
+| HP 60-84% | 98% | 2% | 195k |
+| HP 85%+ | 97% | 2% | 402k |
+| Gold under 75 | 97% | 2% | 149k |
+| Gold 75-199 | 97% | 2% | 253k |
+| Gold 200+ | 98% | 1% | 252k |
+
+</details>
+
+## What it does with the click
+
+### Become Test Subject: the card it takes out
+
+1.3M cards over 637k clicks.
+
+![Become Test Subject: the card it takes out](charts/augmenter-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 912k | 143 |
+| [Defend](../cards/defend.md) | 110k | 17 |
+| [Anger](../cards/anger.md) | 24k | 4 |
+| [Bash](../cards/bash.md) | 17k | 3 |
+| [Twin Strike](../cards/twin-strike.md) | 13k | 2 |
+| [Clothesline](../cards/clothesline.md) | 12k | 2 |
+| [Wild Strike](../cards/wild-strike.md) | 11k | 2 |
+| [Headbutt](../cards/headbutt.md) | 11k | 2 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +116,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Become Test Subject | -1.34 ±0.27 | 97.4% | 655k | 96.7% |
 | Test J.A.X. | +0.93 ±0.34 | 1.7% | 655k | 97.7% |
 | Ingest Mutagens | – | 0.9% | 655k | 99.2% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Become Test Subject | Test J.A.X. | n screens |
-|---|---:|---:|---:|
-| Act 2 | 97% | 2% | 655k |
-| HP under 35% | 99% | 1% | 8,728 |
-| HP 35-59% | 98% | 1% | 49k |
-| HP 60-84% | 98% | 2% | 195k |
-| HP 85%+ | 97% | 2% | 402k |
-| Gold under 75 | 97% | 2% | 149k |
-| Gold 75-199 | 97% | 2% | 253k |
-| Gold 200+ | 98% | 1% | 252k |
 
 </details>
 
@@ -251,4 +298,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 ## Guides that mention it
 
 - **Relics:** [Mutagenic Strength](../relics/mutagenic-strength.md).
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Berserk](../cards/berserk.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Defend](../cards/defend.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Perfected Strike](../cards/perfected-strike.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 75 guides list it in their Events table ([all cards](../cards/README.md)).

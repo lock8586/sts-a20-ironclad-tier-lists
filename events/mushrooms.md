@@ -8,7 +8,10 @@
 
 **Where:** Act 1; needs floor 7 or later.
 
-- **Eat / Stomp:** the AI presses Stomp 98% of the time. Matched on the state, Stomp goes with +7.76 ±1.10 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Stomp** 98% (252k), **Eat** 2% (4,255).
+- **Does it make sense?** Yes. It fights for the relic and only eats, taking the Parasite curse, when it is hurt.
 
 ## What each button does
 
@@ -31,7 +34,84 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Eat / Stomp
+
+![Eat / Stomp](charts/mushrooms-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Stomp | 252k | 98.3% |
+| Eat | 4,255 | 1.7% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Eat / Stomp](charts/mushrooms-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Stomp | Eat | n screens |
+|---|---:|---:|---:|
+| Act 1 | 98% | 2% | 256k |
+| HP under 35% | 72% | 28% | 9,582 |
+| HP 35-59% | 97% | 3% | 49k |
+| HP 60-84% | 100% | 0% | 111k |
+| HP 85%+ | 100% | 0% | 87k |
+| Gold under 75 | 99% | 1% | 56k |
+| Gold 75-199 | 98% | 2% | 144k |
+| Gold 200+ | 98% | 2% | 57k |
+
+</details>
+
+- **Eat leans on Omamori**, a relic that blocks curses (here, Parasite). The AI presses Eat in 4.9% of visits once it has picked up Omamori and 1.5% when it has not, so much of what Eat shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Stomp: the card taken afterwards (fight rewards included)
+
+188k cards over 251k clicks.
+
+![Stomp: the card taken afterwards (fight rewards included)](charts/mushrooms-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Shrug It Off](../cards/shrug-it-off.md) | 16k | 6 |
+| [Pommel Strike](../cards/pommel-strike.md) | 15k | 6 |
+| [Headbutt](../cards/headbutt.md) | 8,510 | 3 |
+| [Armaments](../cards/armaments.md) | 7,811 | 3 |
+| [Shockwave](../cards/shockwave.md) | 6,914 | 3 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 6,601 | 3 |
+| [Battle Trance](../cards/battle-trance.md) | 6,506 | 3 |
+| [Second Wind](../cards/second-wind.md) | 6,346 | 3 |
+
+</details>
+
+### Eat: the card taken afterwards (fight rewards included)
+
+3,638 cards over 4,239 clicks.
+
+![Eat: the card taken afterwards (fight rewards included)](charts/mushrooms-picks-eat-the-card-taken-afterwards-fight-rewards-included.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Parasite | 3,638 | 86 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +128,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Stomp | +7.76 ±1.10 | 98.3% | 256k | 94.8% |
 | Eat | -7.76 ±1.10 | 1.7% | 256k | 81.7% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Stomp | Eat | n screens |
-|---|---:|---:|---:|
-| Act 1 | 98% | 2% | 256k |
-| HP under 35% | 72% | 28% | 9,582 |
-| HP 35-59% | 97% | 3% | 49k |
-| HP 60-84% | 100% | 0% | 111k |
-| HP 85%+ | 100% | 0% | 87k |
-| Gold under 75 | 99% | 1% | 56k |
-| Gold 75-199 | 98% | 2% | 144k |
-| Gold 200+ | 98% | 2% | 57k |
 
 </details>
 

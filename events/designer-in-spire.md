@@ -8,7 +8,15 @@
 
 **Where:** Act 2 and Act 3; needs 75+ gold.
 
-- **Adjustments / Clean Up / Full Service / Punch:** the AI presses Clean Up 58% of the time. Matched on the state, Punch goes with +0.88 ±0.41 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Clean Up** 58% (168k), **Full Service** 27% (78k), **Adjustments** 14% (40k), **Punch** 2% (4,530).
+- **Clean Up takes out:** Strike 66%, Defend 6%, Anger 4%.
+- **Clean Up brings in:** Battle Trance 1%, Offering 1%, Ghostly Armor 1%.
+- **Full Service takes out:** Strike 55%, Defend 7%, Anger 4%.
+- **Full Service upgrades:** Defend 19%, Bash 6%, Strike 6%.
+- **Adjustments upgrades:** Feel No Pain 9%, Defend 8%, Dark Embrace 5%.
+- **Does it make sense?** Yes, as far as the data can tell. The services come out close to each other, and it mostly pays to lose Strikes.
 
 ## What each button does
 
@@ -35,7 +43,157 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Adjustments / Clean Up / Full Service / Punch
+
+![Adjustments / Clean Up / Full Service / Punch](charts/designer-in-spire-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Clean Up | 168k | 57.8% |
+| Full Service | 78k | 26.8% |
+| Adjustments | 40k | 13.8% |
+| Punch | 4,530 | 1.6% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Adjustments / Clean Up / Full Service / Punch](charts/designer-in-spire-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Clean Up | Full Service | Adjustments | Punch | n screens |
+|---|---:|---:|---:|---:|---:|
+| Act 2 | 62% | 30% | 8% | 0% | 124k |
+| Act 3 | 55% | 24% | 18% | 3% | 166k |
+| HP under 35% | 55% | 34% | 11% | 0% | 1,918 |
+| HP 35-59% | 57% | 35% | 8% | 0% | 11k |
+| HP 60-84% | 57% | 34% | 9% | 0% | 50k |
+| HP 85%+ | 58% | 25% | 15% | 2% | 227k |
+| Gold 75-199 | 60% | 21% | 17% | 2% | 132k |
+| Gold 200+ | 56% | 32% | 11% | 1% | 158k |
+
+</details>
+
+## What it does with the click
+
+### Clean Up: the card it takes out
+
+283k cards over 168k clicks.
+
+![Clean Up: the card it takes out](charts/designer-in-spire-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 187k | 111 |
+| [Defend](../cards/defend.md) | 18k | 11 |
+| [Anger](../cards/anger.md) | 9,934 | 6 |
+| [Headbutt](../cards/headbutt.md) | 4,625 | 3 |
+| [Twin Strike](../cards/twin-strike.md) | 4,622 | 3 |
+| [Bash](../cards/bash.md) | 4,563 | 3 |
+| [Hemokinesis](../cards/hemokinesis.md) | 3,951 | 2 |
+| [Immolate](../cards/immolate.md) | 3,852 | 2 |
+
+</details>
+
+### Clean Up: the card that comes in
+
+232k cards over 168k clicks.
+
+![Clean Up: the card that comes in](charts/designer-in-spire-picks-clean-up-the-card-that-comes-in.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Battle Trance](../cards/battle-trance.md) | 3,316 | 2 |
+| [Offering](../cards/offering.md) | 3,312 | 2 |
+| [Ghostly Armor](../cards/ghostly-armor.md) | 3,284 | 2 |
+| [Pommel Strike](../cards/pommel-strike.md) | 3,274 | 2 |
+| [Barricade](../cards/barricade.md) | 3,270 | 2 |
+| [Fire Breathing](../cards/fire-breathing.md) | 3,267 | 2 |
+| [Intimidate](../cards/intimidate.md) | 3,263 | 2 |
+| [Power Through](../cards/power-through.md) | 3,252 | 2 |
+
+</details>
+
+### Full Service: the card it takes out
+
+78k cards over 78k clicks.
+
+![Full Service: the card it takes out](charts/designer-in-spire-picks-full-service-the-card-it-takes-out.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 43k | 55 |
+| [Defend](../cards/defend.md) | 5,616 | 7 |
+| [Anger](../cards/anger.md) | 2,934 | 4 |
+| [Bash](../cards/bash.md) | 2,061 | 3 |
+| [Wild Strike](../cards/wild-strike.md) | 1,299 | 2 |
+| [Twin Strike](../cards/twin-strike.md) | 1,280 | 2 |
+| [Immolate](../cards/immolate.md) | 1,152 | 1 |
+| [Perfected Strike](../cards/perfected-strike.md) | 1,106 | 1 |
+
+</details>
+
+### Full Service: the card it upgrades
+
+78k cards over 78k clicks.
+
+![Full Service: the card it upgrades](charts/designer-in-spire-picks-full-service-the-card-it-upgrades.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Defend](../cards/defend.md) | 15k | 19 |
+| [Bash](../cards/bash.md) | 4,627 | 6 |
+| [Strike](../cards/strike.md) | 4,317 | 6 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 4,225 | 5 |
+| [Headbutt](../cards/headbutt.md) | 1,959 | 3 |
+| [Power Through](../cards/power-through.md) | 1,673 | 2 |
+| [Second Wind](../cards/second-wind.md) | 1,635 | 2 |
+| [Battle Trance](../cards/battle-trance.md) | 1,632 | 2 |
+
+</details>
+
+### Adjustments: the card it upgrades
+
+54k cards over 40k clicks.
+
+![Adjustments: the card it upgrades](charts/designer-in-spire-picks-adjustments-the-card-it-upgrades.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | 5,050 | 13 |
+| [Defend](../cards/defend.md) | 4,242 | 11 |
+| [Dark Embrace](../cards/dark-embrace.md) | 2,701 | 7 |
+| [Second Wind](../cards/second-wind.md) | 2,162 | 5 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 2,099 | 5 |
+| [Offering](../cards/offering.md) | 1,947 | 5 |
+| [Pommel Strike](../cards/pommel-strike.md) | 1,817 | 5 |
+| [Feed](../cards/feed.md) | 1,779 | 4 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -54,24 +212,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Full Service | (-0.07 ±0.16) | 26.8% | 290k | 96.2% |
 | Adjustments | +0.31 ±0.19 | 13.8% | 290k | 97.3% |
 | Punch | +0.88 ±0.41 | 1.6% | 290k | 99.0% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Clean Up | Full Service | Adjustments | Punch | n screens |
-|---|---:|---:|---:|---:|---:|
-| Act 2 | 62% | 30% | 8% | 0% | 124k |
-| Act 3 | 55% | 24% | 18% | 3% | 166k |
-| HP under 35% | 55% | 34% | 11% | 0% | 1,918 |
-| HP 35-59% | 57% | 35% | 8% | 0% | 11k |
-| HP 60-84% | 57% | 34% | 9% | 0% | 50k |
-| HP 85%+ | 58% | 25% | 15% | 2% | 227k |
-| Gold 75-199 | 60% | 21% | 17% | 2% | 132k |
-| Gold 200+ | 56% | 32% | 11% | 1% | 158k |
 
 </details>
 
@@ -162,4 +302,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Berserk](../cards/berserk.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Defend](../cards/defend.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Double Tap](../cards/double-tap.md), [Dropkick](../cards/dropkick.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Flex](../cards/flex.md), [Ghostly Armor](../cards/ghostly-armor.md), [Havoc](../cards/havoc.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Limit Break](../cards/limit-break.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Perfected Strike](../cards/perfected-strike.md), [Power Through](../cards/power-through.md), [Pummel](../cards/pummel.md), [Rage](../cards/rage.md), [Rampage](../cards/rampage.md), [Reaper](../cards/reaper.md), [Reckless Charge](../cards/reckless-charge.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Sever Soul](../cards/sever-soul.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [True Grit](../cards/true-grit.md), [Twin Strike](../cards/twin-strike.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 73 guides list it in their Events table ([all cards](../cards/README.md)).

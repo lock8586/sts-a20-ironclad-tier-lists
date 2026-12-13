@@ -8,7 +8,11 @@
 
 **Where:** Any act; needs a removable curse in the deck.
 
-- **Drink / Leave:** the AI presses Drink 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Drink** 100% (22k), Leave 4 times.
+- **Drink takes out:** Parasite 17%, Clumsy 16%, Decay 15%.
+- **Does it make sense?** Yes. Removing curses costs nothing, and it always does.
 
 ## What each button does
 
@@ -30,7 +34,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Drink / Leave
+
+![Drink / Leave](charts/the-divine-fountain-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Drink | 22k | 100.0% |
+| Leave | 4 | 0.0% |
+
+</details>
+
+## What it does with the click
+
+### Drink: the card it takes out
+
+23k cards over 22k clicks.
+
+![Drink: the card it takes out](charts/the-divine-fountain-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Parasite | 3,854 | 18 |
+| Clumsy | 3,577 | 16 |
+| Decay | 3,337 | 15 |
+| Doubt | 2,442 | 11 |
+| Pain | 2,333 | 11 |
+| Writhe | 2,133 | 10 |
+| Injury | 1,497 | 7 |
+| Shame | 1,413 | 7 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 

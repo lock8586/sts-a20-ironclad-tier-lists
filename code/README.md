@@ -200,7 +200,8 @@ environment, once per part (`index_all.py --script event_screens.py` runs many):
 ```
 python event_screens.py --part data/p00 --out work/index_events
 python event_extract.py --events work/index_events --index index --db work/offers.duckdb --out work/events --workers 2
-python event_guides.py --work work/events --cards ../cards --relics ../relics --out ../events --images ../images
+python event_picks.py --events work/index_events --index index --out work/picks.pkl
+python event_guides.py --work work/events --picks work/picks.pkl --cards ../cards --relics ../relics --out ../events --images ../images
 ```
 
 The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.

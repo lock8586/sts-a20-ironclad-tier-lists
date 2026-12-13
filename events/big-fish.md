@@ -8,7 +8,10 @@
 
 **Where:** Act 1.
 
-- **Banana / Box / Donut:** the AI presses Donut 74% of the time. Matched on the state, Donut goes with +0.87 ±0.20 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Donut** 74% (448k), **Banana** 24% (146k), **Box** 2% (11k).
+- **Does it make sense?** Yes. Max HP when healthy, the heal when hurt, and the box almost only when Omamori blocks its curse.
 
 ## What each button does
 
@@ -33,7 +36,46 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Banana / Box / Donut
+
+![Banana / Box / Donut](charts/big-fish-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Donut | 448k | 74.2% |
+| Banana | 146k | 24.1% |
+| Box | 11k | 1.7% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Banana / Box / Donut](charts/big-fish-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Donut | Banana | Box | n screens |
+|---|---:|---:|---:|---:|
+| Act 1 | 74% | 24% | 2% | 604k |
+| HP under 35% | 9% | 88% | 2% | 10k |
+| HP 35-59% | 24% | 73% | 3% | 62k |
+| HP 60-84% | 52% | 45% | 2% | 202k |
+| HP 85%+ | 99% | 0% | 1% | 331k |
+| Gold under 75 | 79% | 20% | 1% | 159k |
+| Gold 75-199 | 74% | 24% | 2% | 337k |
+| Gold 200+ | 68% | 30% | 2% | 108k |
+
+</details>
+
+- **Box leans on Omamori**, a relic that blocks curses (here, Regret). The AI presses Box in 88.0% of visits once it has picked up Omamori and 0.3% when it has not, so much of what Box shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +93,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Donut | +0.87 ±0.20 | 74.2% | 604k | 94.3% |
 | Banana | -1.01 ±0.21 | 24.1% | 604k | 93.0% |
 | Box | (+0.30 ±0.46) | 1.7% | 604k | 94.6% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Donut | Banana | Box | n screens |
-|---|---:|---:|---:|---:|
-| Act 1 | 74% | 24% | 2% | 604k |
-| HP under 35% | 9% | 88% | 2% | 10k |
-| HP 35-59% | 24% | 73% | 3% | 62k |
-| HP 60-84% | 52% | 45% | 2% | 202k |
-| HP 85%+ | 99% | 0% | 1% | 331k |
-| Gold under 75 | 79% | 20% | 1% | 159k |
-| Gold 75-199 | 74% | 24% | 2% | 337k |
-| Gold 200+ | 68% | 30% | 2% | 108k |
 
 </details>
 
@@ -165,4 +189,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Dream Catcher](../relics/dream-catcher.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Magic Flower](../relics/magic-flower.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Pocketwatch](../relics/pocketwatch.md), [Potion Belt](../relics/potion-belt.md), [Prayer Wheel](../relics/prayer-wheel.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Regal Pillow](../relics/regal-pillow.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Stone Calendar](../relics/stone-calendar.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Tiny Chest](../relics/tiny-chest.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Tungsten Rod](../relics/tungsten-rod.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md).
+- **Relics:** 79 guides list it in their Events table ([all relics](../relics/README.md)).

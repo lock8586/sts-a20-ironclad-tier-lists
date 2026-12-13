@@ -8,8 +8,11 @@
 
 **Where:** Act 3.
 
-- **Leave / Offer all gold:** the AI presses Leave 90% of the time. Matched on the state, Leave goes with +2.46 ±0.21 more wins per 100 than the other buttons.
-- **Don the Red Mask / Leave:** the AI presses Don the Red Mask 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Leave** 90% (1.0M), **Offer all gold** 10% (115k).
+- **Clicks:** **Don the Red Mask** 100% (180k).
+- **Does it make sense?** Yes. With the mask it collects the gold. Without it, it mostly gives up all its gold only when it has little to lose.
 
 ## What each button does
 
@@ -34,7 +37,56 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Offer all gold
+
+![Leave / Offer all gold](charts/tomb-of-lord-red-mask-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Leave | 1.0M | 90.0% |
+| Offer all gold | 115k | 10.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Offer all gold](charts/tomb-of-lord-red-mask-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Leave | Offer all gold | n screens |
+|---|---:|---:|---:|
+| Act 3 | 90% | 10% | 1.2M |
+| HP under 35% | 83% | 17% | 2,317 |
+| HP 35-59% | 84% | 16% | 12k |
+| HP 60-84% | 86% | 14% | 96k |
+| HP 85%+ | 90% | 10% | 1.0M |
+| Gold under 75 | 25% | 75% | 142k |
+| Gold 75-199 | 98% | 2% | 423k |
+| Gold 200+ | 100% | 0% | 585k |
+
+</details>
+
+### Don the Red Mask / Leave
+
+![Don the Red Mask / Leave](charts/tomb-of-lord-red-mask-clicks-don-the-red-mask-leave.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Don the Red Mask | 180k | 100.0% |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -51,24 +103,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Leave | +2.46 ±0.21 | 90.0% | 1.2M | 97.3% |
 | Offer all gold | -2.46 ±0.21 | 10.0% | 1.2M | 95.7% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Leave | Offer all gold | n screens |
-|---|---:|---:|---:|
-| Act 3 | 90% | 10% | 1.2M |
-| HP under 35% | 83% | 17% | 2,317 |
-| HP 35-59% | 84% | 16% | 12k |
-| HP 60-84% | 86% | 14% | 96k |
-| HP 85%+ | 90% | 10% | 1.0M |
-| Gold under 75 | 25% | 75% | 142k |
-| Gold 75-199 | 98% | 2% | 423k |
-| Gold 200+ | 100% | 0% | 585k |
 
 </details>
 

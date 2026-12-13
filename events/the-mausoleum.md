@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Leave / Open Coffin:** the AI presses Leave 87% of the time. Matched on the state, Leave goes with +1.90 ±0.17 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Leave** 87% (569k), **Open Coffin** 13% (84k).
+- **Open Coffin brings in:** Writhe 100%.
+- **Does it make sense?** Mostly. It leaves the coffin shut unless Omamori can block the curse.
 
 ## What each button does
 
@@ -31,7 +35,62 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Open Coffin
+
+![Leave / Open Coffin](charts/the-mausoleum-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Leave | 569k | 87.1% |
+| Open Coffin | 84k | 12.9% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Open Coffin](charts/the-mausoleum-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Leave | Open Coffin | n screens |
+|---|---:|---:|---:|
+| Act 2 | 87% | 13% | 653k |
+| HP under 35% | 82% | 18% | 8,184 |
+| HP 35-59% | 85% | 15% | 48k |
+| HP 60-84% | 86% | 14% | 193k |
+| HP 85%+ | 88% | 12% | 404k |
+| Gold under 75 | 89% | 11% | 148k |
+| Gold 75-199 | 88% | 12% | 253k |
+| Gold 200+ | 85% | 15% | 252k |
+
+</details>
+
+- **Open Coffin leans on Omamori**, a relic that blocks curses (here, Writhe). The AI presses Open Coffin in 96.3% of visits once it has picked up Omamori and 6.3% when it has not, so much of what Open Coffin shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Open Coffin: the card that comes in
+
+37k cards over 84k clicks.
+
+![Open Coffin: the card that comes in](charts/the-mausoleum-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Writhe | 37k | 44 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +107,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Leave | +1.90 ±0.17 | 87.1% | 653k | 94.9% |
 | Open Coffin | -1.90 ±0.17 | 12.9% | 653k | 92.6% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Leave | Open Coffin | n screens |
-|---|---:|---:|---:|
-| Act 2 | 87% | 13% | 653k |
-| HP under 35% | 82% | 18% | 8,184 |
-| HP 35-59% | 85% | 15% | 48k |
-| HP 60-84% | 86% | 14% | 193k |
-| HP 85%+ | 88% | 12% | 404k |
-| Gold under 75 | 89% | 11% | 148k |
-| Gold 75-199 | 88% | 12% | 253k |
-| Gold 200+ | 85% | 15% | 252k |
 
 </details>
 
@@ -161,4 +202,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Dream Catcher](../relics/dream-catcher.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Old Coin](../relics/old-coin.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Pocketwatch](../relics/pocketwatch.md), [Potion Belt](../relics/potion-belt.md), [Prayer Wheel](../relics/prayer-wheel.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Regal Pillow](../relics/regal-pillow.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shovel](../relics/shovel.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Stone Calendar](../relics/stone-calendar.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Tiny Chest](../relics/tiny-chest.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 87 guides list it in their Events table ([all relics](../relics/README.md)).

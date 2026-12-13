@@ -8,8 +8,11 @@
 
 **Where:** Act 3; needs holding the Golden Idol or at half HP or less.
 
-- **Jump Inside / Leave / Offer: Golden Idol:** the AI presses Offer: Golden Idol 99% of the time. The other buttons are too rare to compare.
-- **Jump Inside / Leave:** the AI presses Jump Inside 70% of the time. No button can be shown to do better than the others.
+## The short answer
+
+- **Clicks:** **Offer: Golden Idol** 99% (12k), Jump Inside 106 times, Leave 14 times.
+- **Clicks:** **Jump Inside** 70% (6,386), **Leave** 30% (2,706).
+- **Does it make sense?** Yes. With the Golden Idol in hand it takes the 333 gold almost every time.
 
 ## What each button does
 
@@ -34,7 +37,56 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Jump Inside / Leave / Offer: Golden Idol
+
+![Jump Inside / Leave / Offer: Golden Idol](charts/the-moai-head-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Offer: Golden Idol | 12k | 99.0% |
+| Jump Inside | 106 | 0.9% |
+| Leave | 14 | 0.1% |
+
+</details>
+
+### Jump Inside / Leave
+
+![Jump Inside / Leave](charts/the-moai-head-clicks-jump-inside-leave.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Jump Inside | 6,386 | 70.2% |
+| Leave | 2,706 | 29.8% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Jump Inside / Leave](charts/the-moai-head-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Jump Inside | Leave | n screens |
+|---|---:|---:|---:|
+| Act 3 | 70% | 30% | 9,092 |
+| HP under 35% | 83% | 17% | 3,039 |
+| HP 35-59% | 64% | 36% | 6,053 |
+| Gold under 75 | 73% | 27% | 1,247 |
+| Gold 75-199 | 71% | 29% | 3,106 |
+| Gold 200+ | 69% | 31% | 4,739 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -66,22 +118,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Jump Inside | (-0.88 ±1.98) | 70.2% | 9,092 | 75.5% |
 | Leave | (+0.88 ±1.98) | 29.8% | 9,092 | 77.3% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Jump Inside | Leave | n screens |
-|---|---:|---:|---:|
-| Act 3 | 70% | 30% | 9,092 |
-| HP under 35% | 83% | 17% | 3,039 |
-| HP 35-59% | 64% | 36% | 6,053 |
-| Gold under 75 | 73% | 27% | 1,247 |
-| Gold 75-199 | 71% | 29% | 3,106 |
-| Gold 200+ | 69% | 31% | 4,739 |
 
 </details>
 

@@ -8,7 +8,10 @@
 
 **Where:** Act 2; needs 2+ relics.
 
-- **Leave / Trade a relic:** the AI presses Leave 87% of the time. Matched on the state, Leave goes with +5.55 ±0.35 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Leave** 87% (140k), **Trade a relic** 13% (22k).
+- **Does it make sense?** Yes. It mostly keeps its relics.
 
 ## What each button does
 
@@ -31,7 +34,43 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Trade a relic
+
+![Leave / Trade a relic](charts/n-loth-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Leave | 140k | 86.6% |
+| Trade a relic | 22k | 13.4% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Trade a relic](charts/n-loth-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Leave | Trade a relic | n screens |
+|---|---:|---:|---:|
+| Act 2 | 87% | 13% | 162k |
+| HP under 35% | 79% | 21% | 2,165 |
+| HP 35-59% | 82% | 18% | 12k |
+| HP 60-84% | 84% | 16% | 48k |
+| HP 85%+ | 88% | 12% | 100k |
+| Gold under 75 | 83% | 17% | 38k |
+| Gold 75-199 | 86% | 14% | 63k |
+| Gold 200+ | 89% | 11% | 61k |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +87,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Leave | +5.55 ±0.35 | 86.6% | 162k | 95.1% |
 | Trade a relic | -5.55 ±0.35 | 13.4% | 162k | 88.7% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Leave | Trade a relic | n screens |
-|---|---:|---:|---:|
-| Act 2 | 87% | 13% | 162k |
-| HP under 35% | 79% | 21% | 2,165 |
-| HP 35-59% | 82% | 18% | 12k |
-| HP 60-84% | 84% | 16% | 48k |
-| HP 85%+ | 88% | 12% | 100k |
-| Gold under 75 | 83% | 17% | 38k |
-| Gold 75-199 | 86% | 14% | 63k |
-| Gold 200+ | 89% | 11% | 61k |
 
 </details>
 
@@ -152,4 +173,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Ancient Tea Set](../relics/ancient-tea-set.md), [Astrolabe](../relics/astrolabe.md), [Black Blood](../relics/black-blood.md), [Blood Vial](../relics/blood-vial.md), [Bloody Idol](../relics/bloody-idol.md), [Blue Candle](../relics/blue-candle.md), [Bottled Flame](../relics/bottled-flame.md), [Bottled Lightning](../relics/bottled-lightning.md), [Bottled Tornado](../relics/bottled-tornado.md), [Brimstone](../relics/brimstone.md), [Burning Blood](../relics/burning-blood.md), [Busted Crown](../relics/busted-crown.md), [Calling Bell](../relics/calling-bell.md), [Ceramic Fish](../relics/ceramic-fish.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dolly's Mirror](../relics/dolly-s-mirror.md), [Dream Catcher](../relics/dream-catcher.md), [Ectoplasm](../relics/ectoplasm.md), [Empty Cage](../relics/empty-cage.md), [Eternal Feather](../relics/eternal-feather.md), [Golden Idol](../relics/golden-idol.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Lee's Waffle](../relics/lee-s-waffle.md), [Lizard Tail](../relics/lizard-tail.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Molten Egg](../relics/molten-egg.md), [N'loth's Gift](../relics/n-loth-s-gift.md), [Necronomicon](../relics/necronomicon.md), [Old Coin](../relics/old-coin.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Orrery](../relics/orrery.md), [Pandora's Box](../relics/pandora-s-box.md), [Pantograph](../relics/pantograph.md), [Pear](../relics/pear.md), [Potion Belt](../relics/potion-belt.md), [Regal Pillow](../relics/regal-pillow.md), [Sacred Bark](../relics/sacred-bark.md), [Shovel](../relics/shovel.md), [Smiling Mask](../relics/smiling-mask.md), [Spirit Poop](../relics/spirit-poop.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [Tiny Chest](../relics/tiny-chest.md), [Tiny House](../relics/tiny-house.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [War Paint](../relics/war-paint.md), [Whetstone](../relics/whetstone.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 56 guides list it in their Events table ([all relics](../relics/README.md)).

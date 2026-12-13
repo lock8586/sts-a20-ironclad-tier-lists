@@ -8,8 +8,12 @@
 
 **Where:** Act 3.
 
-- **I am Awake / I am Rich / I am War:** the AI presses I am War 95% of the time. Matched on the state, I am War goes with +0.89 ±0.15 more wins per 100 than the other buttons.
-- **I am Awake / I am Healthy / I am War:** the AI presses I am War 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **I am War** 95% (734k), **I am Rich** 5% (35k), I am Awake 27 times.
+- **Clicks:** **I am War** 100% (561k), I am Healthy 828 times, I am Awake 742 times.
+- **I am Awake upgrades:** Defend 12%, Shrug It Off 7%, Bash 3%.
+- **Does it make sense?** Yes. It takes the boss fight for a rare relic. It takes the 999 gold mainly when Omamori can block the curses, and it almost never gives up healing for upgrades.
 
 ## What each button does
 
@@ -36,7 +40,138 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### I am Awake / I am Rich / I am War
+
+![I am Awake / I am Rich / I am War](charts/mind-bloom-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| I am War | 734k | 95.4% |
+| I am Rich | 35k | 4.6% |
+| I am Awake | 27 | 0.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![I am Awake / I am Rich / I am War](charts/mind-bloom-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | I am War | I am Rich | n screens |
+|---|---:|---:|---:|
+| Act 3 | 95% | 5% | 769k |
+| HP 35-59% | 95% | 5% | 6,369 |
+| HP 60-84% | 95% | 5% | 67k |
+| HP 85%+ | 95% | 5% | 695k |
+| Gold under 75 | 96% | 4% | 122k |
+| Gold 75-199 | 95% | 5% | 255k |
+| Gold 200+ | 96% | 4% | 392k |
+
+</details>
+
+### I am Awake / I am Healthy / I am War
+
+![I am Awake / I am Healthy / I am War](charts/mind-bloom-clicks-i-am-awake-i-am-healthy-i-am-war.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| I am War | 561k | 99.7% |
+| I am Healthy | 828 | 0.1% |
+| I am Awake | 742 | 0.1% |
+
+</details>
+
+- **I am Rich leans on Omamori**, a relic that blocks curses (here, Normality). The AI presses I am Rich in 21.3% of visits once it has picked up Omamori and 0.3% when it has not, so much of what I am Rich shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### I am War: the card taken afterwards (fight rewards included)
+
+664k cards over 1.3M clicks.
+
+![I am War: the card taken afterwards (fight rewards included)](charts/mind-bloom-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Shrug It Off](../cards/shrug-it-off.md) | 56k | 4 |
+| [Body Slam](../cards/body-slam.md) | 40k | 3 |
+| [Warcry](../cards/warcry.md) | 37k | 3 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 36k | 3 |
+| [Second Wind](../cards/second-wind.md) | 34k | 3 |
+| [Burning Pact](../cards/burning-pact.md) | 31k | 2 |
+| [Shockwave](../cards/shockwave.md) | 30k | 2 |
+| [Disarm](../cards/disarm.md) | 29k | 2 |
+
+</details>
+
+### I am Rich: the card taken afterwards (fight rewards included)
+
+8,204 cards over 35k clicks.
+
+![I am Rich: the card taken afterwards (fight rewards included)](charts/mind-bloom-picks-i-am-rich-the-card-taken-afterwards-fight-rewards-included.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Normality | 8,168 | 23 |
+| Parasite | 36 | <1 |
+
+</details>
+
+### I am Healthy: the card taken afterwards (fight rewards included)
+
+719 cards over 824 clicks.
+
+![I am Healthy: the card taken afterwards (fight rewards included)](charts/mind-bloom-picks-i-am-healthy-the-card-taken-afterwards-fight-rewards-included.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Doubt | 714 | 87 |
+| Parasite | 5 | 1 |
+
+</details>
+
+### I am Awake: the card it upgrades
+
+16k cards over 769 clicks.
+
+![I am Awake: the card it upgrades](charts/mind-bloom-picks-i-am-awake-the-card-it-upgrades.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Defend](../cards/defend.md) | 1,825 | 237 |
+| [Shrug It Off](../cards/shrug-it-off.md) | 1,089 | 142 |
+| [Bash](../cards/bash.md) | 535 | 70 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 521 | 68 |
+| [Burning Pact](../cards/burning-pact.md) | 489 | 64 |
+| [Impervious](../cards/impervious.md) | 485 | 63 |
+| [Dark Embrace](../cards/dark-embrace.md) | 434 | 56 |
+| [Pommel Strike](../cards/pommel-strike.md) | 425 | 55 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -54,23 +189,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | I am War | +0.89 ±0.15 | 95.4% | 769k | 98.1% |
 | I am Rich | -0.87 ±0.15 | 4.6% | 769k | 97.2% |
 | I am Awake | – | 0.0% | 769k | – |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | I am War | I am Rich | n screens |
-|---|---:|---:|---:|
-| Act 3 | 95% | 5% | 769k |
-| HP 35-59% | 95% | 5% | 6,369 |
-| HP 60-84% | 95% | 5% | 67k |
-| HP 85%+ | 95% | 5% | 695k |
-| Gold under 75 | 96% | 4% | 122k |
-| Gold 75-199 | 95% | 5% | 255k |
-| Gold 200+ | 96% | 4% | 392k |
 
 </details>
 
@@ -214,4 +332,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Bird-Faced Urn](../relics/bird-faced-urn.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Dead Branch](../relics/dead-branch.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Fossilized Helix](../relics/fossilized-helix.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Mark of the Bloom](../relics/mark-of-the-bloom.md), [Old Coin](../relics/old-coin.md), [Peace Pipe](../relics/peace-pipe.md), [Pocketwatch](../relics/pocketwatch.md), [Prayer Wheel](../relics/prayer-wheel.md), [Shovel](../relics/shovel.md), [Stone Calendar](../relics/stone-calendar.md), [Thread and Needle](../relics/thread-and-needle.md), [Torii](../relics/torii.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 29 guides list it in their Events table ([all relics](../relics/README.md)).

@@ -8,6 +8,11 @@
 
 **Where:** Any act.
 
+## The short answer
+
+- **The event takes out:** Strike 55%, Immolate 4%, Fiend Fire 4%.
+- **Does it make sense?** Yes. It mostly burns a Strike. It sometimes burns a rare attack such as Immolate or Fiend Fire, likely for the better thanks a rare card earns.
+
 ## What each button does
 
 Spirits around a fire accept one card.
@@ -16,7 +21,33 @@ Spirits around a fire accept one card.
 
 On average a visit changes HP by +6.6, max HP by +2.2 and gold by 0 (up to the event's last button), and the deck by -1.00 cards (from arrival to the next floor). 516k visits.
 
-It never gives a choice between two buttons, so there is nothing to compare.
+## What the AI clicks
+
+There is only one thing to press here, so there is no choice to study.
+
+## What it does with the click
+
+### the card it takes out
+
+515k cards over 515k visits.
+
+![the card it takes out](charts/bonfire-spirits-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 visits |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 281k | 55 |
+| [Immolate](../cards/immolate.md) | 21k | 4 |
+| [Fiend Fire](../cards/fiend-fire.md) | 19k | 4 |
+| [Defend](../cards/defend.md) | 16k | 3 |
+| [Bludgeon](../cards/bludgeon.md) | 12k | 2 |
+| [Brutality](../cards/brutality.md) | 9,560 | 2 |
+| [Double Tap](../cards/double-tap.md) | 8,814 | 2 |
+| [Anger](../cards/anger.md) | 8,809 | 2 |
+
+</details>
 
 ## Running into it
 

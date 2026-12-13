@@ -8,7 +8,10 @@
 
 **Where:** Act 2.
 
-- **Fight! / Pay:** the AI presses Fight! 98% of the time. Matched on the state, Fight! goes with +9.01 ±0.52 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Fight!** 98% (644k), **Pay** 2% (15k).
+- **Does it make sense?** Yes. It fights for the Red Mask and pays up mainly when it is hurt.
 
 ## What each button does
 
@@ -31,7 +34,67 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Fight! / Pay
+
+![Fight! / Pay](charts/masked-bandits-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Fight! | 644k | 97.7% |
+| Pay | 15k | 2.3% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Fight! / Pay](charts/masked-bandits-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Fight! | Pay | n screens |
+|---|---:|---:|---:|
+| Act 2 | 98% | 2% | 659k |
+| HP under 35% | 68% | 32% | 7,758 |
+| HP 35-59% | 89% | 11% | 47k |
+| HP 60-84% | 97% | 3% | 195k |
+| HP 85%+ | 100% | 0% | 408k |
+| Gold under 75 | 96% | 4% | 149k |
+| Gold 75-199 | 98% | 2% | 257k |
+| Gold 200+ | 98% | 2% | 252k |
+
+</details>
+
+## What it does with the click
+
+### Fight!: the card taken afterwards (fight rewards included)
+
+389k cards over 640k clicks.
+
+![Fight!: the card taken afterwards (fight rewards included)](charts/masked-bandits-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Shrug It Off](../cards/shrug-it-off.md) | 33k | 5 |
+| [Pommel Strike](../cards/pommel-strike.md) | 24k | 4 |
+| [Body Slam](../cards/body-slam.md) | 21k | 3 |
+| [Feel No Pain](../cards/feel-no-pain.md) | 18k | 3 |
+| [Warcry](../cards/warcry.md) | 17k | 3 |
+| [Dark Embrace](../cards/dark-embrace.md) | 17k | 3 |
+| [Burning Pact](../cards/burning-pact.md) | 16k | 3 |
+| [Shockwave](../cards/shockwave.md) | 16k | 2 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +111,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Fight! | +9.01 ±0.52 | 97.7% | 659k | 95.7% |
 | Pay | -9.01 ±0.52 | 2.3% | 659k | 80.3% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Fight! | Pay | n screens |
-|---|---:|---:|---:|
-| Act 2 | 98% | 2% | 659k |
-| HP under 35% | 68% | 32% | 7,758 |
-| HP 35-59% | 89% | 11% | 47k |
-| HP 60-84% | 97% | 3% | 195k |
-| HP 85%+ | 100% | 0% | 408k |
-| Gold under 75 | 96% | 4% | 149k |
-| Gold 75-199 | 98% | 2% | 257k |
-| Gold 200+ | 98% | 2% | 252k |
 
 </details>
 

@@ -8,8 +8,12 @@
 
 **Where:** Act 2.
 
-- **Leave / Offer Gold / Rob:** the AI presses Offer Gold 70% of the time. Matched on the state, Leave goes with +3.17 ±0.15 more wins per 100 than the other buttons.
-- **Leave / Rob:** the AI presses Leave 89% of the time. Matched on the state, Leave goes with +0.60 ±0.37 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Offer Gold** 70% (343k), **Leave** 21% (101k), **Rob** 10% (48k).
+- **Clicks:** **Leave** 89% (146k), **Rob** 11% (18k).
+- **Rob brings in:** Shame 100%.
+- **Does it make sense?** Looks odd. It pays 85 gold for the relic far more often than it leaves, yet leaving goes with more wins. Gold kept for a shop may be worth more. It robs the vagrant almost only with Omamori.
 
 ## What each button does
 
@@ -34,7 +38,95 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Offer Gold / Rob
+
+![Leave / Offer Gold / Rob](charts/pleading-vagrant-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Offer Gold | 343k | 69.8% |
+| Leave | 101k | 20.5% |
+| Rob | 48k | 9.7% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Offer Gold / Rob](charts/pleading-vagrant-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Offer Gold | Leave | Rob | n screens |
+|---|---:|---:|---:|---:|
+| Act 2 | 70% | 21% | 10% | 492k |
+| HP under 35% | 79% | 9% | 13% | 5,733 |
+| HP 35-59% | 78% | 11% | 11% | 35k |
+| HP 60-84% | 74% | 15% | 11% | 145k |
+| HP 85%+ | 66% | 24% | 9% | 306k |
+| Gold 75-199 | 60% | 29% | 10% | 234k |
+| Gold 200+ | 78% | 13% | 9% | 258k |
+
+</details>
+
+### Leave / Rob
+
+![Leave / Rob](charts/pleading-vagrant-clicks-leave-rob.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Leave | 146k | 88.8% |
+| Rob | 18k | 11.2% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Rob](charts/pleading-vagrant-switch-leave-rob.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Leave | Rob | n screens |
+|---|---:|---:|---:|
+| Act 2 | 89% | 11% | 164k |
+| HP under 35% | 85% | 15% | 2,428 |
+| HP 35-59% | 87% | 13% | 14k |
+| HP 60-84% | 88% | 12% | 50k |
+| HP 85%+ | 90% | 10% | 97k |
+| Gold under 75 | 89% | 11% | 145k |
+| Gold 75-199 | 88% | 12% | 19k |
+
+</details>
+
+- **Rob leans on Omamori**, a relic that blocks curses (here, Shame). The AI presses Rob in 96.4% of visits once it has picked up Omamori and 3.2% when it has not, so much of what Rob shows comes from runs that paid no curse. The comparisons below do not match on Omamori.
+
+## What it does with the click
+
+### Rob: the card that comes in
+
+18k cards over 66k clicks.
+
+![Rob: the card that comes in](charts/pleading-vagrant-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Shame | 18k | 27 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -55,23 +147,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Offer Gold | Leave | Rob | n screens |
-|---|---:|---:|---:|---:|
-| Act 2 | 70% | 21% | 10% | 492k |
-| HP under 35% | 79% | 9% | 13% | 5,733 |
-| HP 35-59% | 78% | 11% | 11% | 35k |
-| HP 60-84% | 74% | 15% | 11% | 145k |
-| HP 85%+ | 66% | 24% | 9% | 306k |
-| Gold 75-199 | 60% | 29% | 10% | 234k |
-| Gold 200+ | 78% | 13% | 9% | 258k |
-
-</details>
-
 ### Leave / Rob
 
 **Leave / Rob:** the AI presses Leave 89% of the time. Matched on the state, Leave goes with +0.60 ±0.37 more wins per 100 than the other buttons.
@@ -85,23 +160,6 @@ How often the AI presses each, by the state it arrived in:
 |---|---:|---:|---:|---:|
 | Leave | +0.60 ±0.37 | 88.8% | 164k | 94.1% |
 | Rob | -0.60 ±0.37 | 11.2% | 164k | 93.2% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Leave | Rob | n screens |
-|---|---:|---:|---:|
-| Act 2 | 89% | 11% | 164k |
-| HP under 35% | 85% | 15% | 2,428 |
-| HP 35-59% | 87% | 13% | 14k |
-| HP 60-84% | 88% | 12% | 50k |
-| HP 85%+ | 90% | 10% | 97k |
-| Gold under 75 | 89% | 11% | 145k |
-| Gold 75-199 | 88% | 12% | 19k |
 
 </details>
 
@@ -299,4 +357,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Relics:** [Akabeko](../relics/akabeko.md), [Anchor](../relics/anchor.md), [Ancient Tea Set](../relics/ancient-tea-set.md), [Art of War](../relics/art-of-war.md), [Bag of Marbles](../relics/bag-of-marbles.md), [Bag of Preparation](../relics/bag-of-preparation.md), [Bird-Faced Urn](../relics/bird-faced-urn.md), [Blood Vial](../relics/blood-vial.md), [Blue Candle](../relics/blue-candle.md), [Bronze Scales](../relics/bronze-scales.md), [Calipers](../relics/calipers.md), [Captain's Wheel](../relics/captain-s-wheel.md), [Centennial Puzzle](../relics/centennial-puzzle.md), [Ceramic Fish](../relics/ceramic-fish.md), [Champion Belt](../relics/champion-belt.md), [Charon's Ashes](../relics/charon-s-ashes.md), [Darkstone Periapt](../relics/darkstone-periapt.md), [Dead Branch](../relics/dead-branch.md), [Dream Catcher](../relics/dream-catcher.md), [Du-Vu Doll](../relics/du-vu-doll.md), [Eternal Feather](../relics/eternal-feather.md), [Fossilized Helix](../relics/fossilized-helix.md), [Frozen Egg](../relics/frozen-egg.md), [Gambling Chip](../relics/gambling-chip.md), [Ginger](../relics/ginger.md), [Girya](../relics/girya.md), [Gremlin Horn](../relics/gremlin-horn.md), [Happy Flower](../relics/happy-flower.md), [Horn Cleat](../relics/horn-cleat.md), [Ice Cream](../relics/ice-cream.md), [Incense Burner](../relics/incense-burner.md), [Ink Bottle](../relics/ink-bottle.md), [Juzu Bracelet](../relics/juzu-bracelet.md), [Kunai](../relics/kunai.md), [Lantern](../relics/lantern.md), [Letter Opener](../relics/letter-opener.md), [Lizard Tail](../relics/lizard-tail.md), [Magic Flower](../relics/magic-flower.md), [Mango](../relics/mango.md), [Matryoshka](../relics/matryoshka.md), [Maw Bank](../relics/maw-bank.md), [Meal Ticket](../relics/meal-ticket.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Molten Egg](../relics/molten-egg.md), [Mummified Hand](../relics/mummified-hand.md), [Nunchaku](../relics/nunchaku.md), [Oddly Smooth Stone](../relics/oddly-smooth-stone.md), [Old Coin](../relics/old-coin.md), [Omamori](../relics/omamori.md), [Orichalcum](../relics/orichalcum.md), [Ornamental Fan](../relics/ornamental-fan.md), [Pantograph](../relics/pantograph.md), [Paper Phrog](../relics/paper-phrog.md), [Peace Pipe](../relics/peace-pipe.md), [Pear](../relics/pear.md), [Pen Nib](../relics/pen-nib.md), [Pocketwatch](../relics/pocketwatch.md), [Potion Belt](../relics/potion-belt.md), [Prayer Wheel](../relics/prayer-wheel.md), [Preserved Insect](../relics/preserved-insect.md), [Question Card](../relics/question-card.md), [Red Skull](../relics/red-skull.md), [Regal Pillow](../relics/regal-pillow.md), [Self-Forming Clay](../relics/self-forming-clay.md), [Shovel](../relics/shovel.md), [Shuriken](../relics/shuriken.md), [Singing Bowl](../relics/singing-bowl.md), [Smiling Mask](../relics/smiling-mask.md), [Stone Calendar](../relics/stone-calendar.md), [Strawberry](../relics/strawberry.md), [Strike Dummy](../relics/strike-dummy.md), [Sundial](../relics/sundial.md), [The Boot](../relics/the-boot.md), [The Courier](../relics/the-courier.md), [Thread and Needle](../relics/thread-and-needle.md), [Tiny Chest](../relics/tiny-chest.md), [Torii](../relics/torii.md), [Toxic Egg](../relics/toxic-egg.md), [Toy Ornithopter](../relics/toy-ornithopter.md), [Tungsten Rod](../relics/tungsten-rod.md), [Turnip](../relics/turnip.md), [Unceasing Top](../relics/unceasing-top.md), [Vajra](../relics/vajra.md), [War Paint](../relics/war-paint.md), [White Beast Statue](../relics/white-beast-statue.md), [Wing Boots](../relics/wing-boots.md).
+- **Relics:** 87 guides list it in their Events table ([all relics](../relics/README.md)).

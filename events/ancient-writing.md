@@ -8,7 +8,12 @@
 
 **Where:** Act 2.
 
-- **Elegance / Simplicity:** the AI presses Elegance 65% of the time. Matched on the state, Elegance goes with +3.25 ±0.10 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Elegance** 65% (431k), **Simplicity** 35% (229k).
+- **Elegance takes out:** Strike 67%, Defend 6%, Anger 2%.
+- **Simplicity upgrades:** Defend 58%, Strike 42%.
+- **Does it make sense?** Yes. It prefers removing one card to upgrading every Strike and Defend, which fits an AI that is trying to get rid of those cards, and the preferred button also goes with more wins.
 
 ## What each button does
 
@@ -31,7 +36,83 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Elegance / Simplicity
+
+![Elegance / Simplicity](charts/ancient-writing-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Elegance | 431k | 65.3% |
+| Simplicity | 229k | 34.7% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Elegance / Simplicity](charts/ancient-writing-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Elegance | Simplicity | n screens |
+|---|---:|---:|---:|
+| Act 2 | 65% | 35% | 660k |
+| HP under 35% | 47% | 53% | 8,575 |
+| HP 35-59% | 54% | 46% | 49k |
+| HP 60-84% | 59% | 41% | 195k |
+| HP 85%+ | 70% | 30% | 407k |
+| Gold under 75 | 66% | 34% | 149k |
+| Gold 75-199 | 70% | 30% | 257k |
+| Gold 200+ | 60% | 40% | 253k |
+
+</details>
+
+## What it does with the click
+
+### Elegance: the card it takes out
+
+431k cards over 431k clicks.
+
+![Elegance: the card it takes out](charts/ancient-writing-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 287k | 67 |
+| [Defend](../cards/defend.md) | 26k | 6 |
+| [Anger](../cards/anger.md) | 10k | 2 |
+| [Perfected Strike](../cards/perfected-strike.md) | 5,712 | 1 |
+| [Wild Strike](../cards/wild-strike.md) | 5,523 | 1 |
+| [Searing Blow](../cards/searing-blow.md) | 5,347 | 1 |
+| [Bash](../cards/bash.md) | 5,328 | 1 |
+| [Clash](../cards/clash.md) | 5,142 | 1 |
+
+</details>
+
+### Simplicity: the card it upgrades
+
+1.5M cards over 228k clicks.
+
+![Simplicity: the card it upgrades](charts/ancient-writing-picks-simplicity-the-card-it-upgrades.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Defend](../cards/defend.md) | 890k | 389 |
+| [Strike](../cards/strike.md) | 652k | 285 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +129,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Elegance | +3.25 ±0.10 | 65.3% | 660k | 97.6% |
 | Simplicity | -3.25 ±0.10 | 34.7% | 660k | 94.0% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Elegance | Simplicity | n screens |
-|---|---:|---:|---:|
-| Act 2 | 65% | 35% | 660k |
-| HP under 35% | 47% | 53% | 8,575 |
-| HP 35-59% | 54% | 46% | 49k |
-| HP 60-84% | 59% | 41% | 195k |
-| HP 85%+ | 70% | 30% | 407k |
-| Gold under 75 | 66% | 34% | 149k |
-| Gold 75-199 | 70% | 30% | 257k |
-| Gold 200+ | 60% | 40% | 253k |
 
 </details>
 
@@ -161,4 +224,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Bash](../cards/bash.md), [Berserk](../cards/berserk.md), [Bludgeon](../cards/bludgeon.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Clothesline](../cards/clothesline.md), [Combust](../cards/combust.md), [Defend](../cards/defend.md), [Double Tap](../cards/double-tap.md), [Dual Wield](../cards/dual-wield.md), [Entrench](../cards/entrench.md), [Fiend Fire](../cards/fiend-fire.md), [Flex](../cards/flex.md), [Headbutt](../cards/headbutt.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Immolate](../cards/immolate.md), [Juggernaut](../cards/juggernaut.md), [Perfected Strike](../cards/perfected-strike.md), [Rampage](../cards/rampage.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Sever Soul](../cards/sever-soul.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [Twin Strike](../cards/twin-strike.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 30 guides list it in their Events table ([all cards](../cards/README.md)).

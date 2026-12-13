@@ -8,7 +8,10 @@
 
 **Where:** Act 2; needs 50+ gold.
 
-- **Murderer / Owner:** the AI presses Murderer 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Murderer** 100% (137k), Owner 445 times.
+- **Does it make sense?** Yes. It bets on the likely winner. There is no way to walk past without betting.
 
 ## What each button does
 
@@ -31,7 +34,23 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Murderer / Owner
+
+![Murderer / Owner](charts/the-joust-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Murderer | 137k | 99.7% |
+| Owner | 445 | 0.3% |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 

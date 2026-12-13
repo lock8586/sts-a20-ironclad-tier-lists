@@ -8,8 +8,12 @@
 
 **Where:** Act 1; needs 35+ gold.
 
-- **Heal / Leave / Purify:** the AI presses Purify 69% of the time. Matched on the state, Purify goes with +2.62 ±0.22 more wins per 100 than the other buttons.
-- **Heal / Leave:** the AI presses Leave 56% of the time. Matched on the state, Leave goes with +1.95 ±0.80 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Purify** 69% (344k), **Heal** 23% (114k), **Leave** 9% (44k).
+- **Clicks:** **Leave** 56% (21k), **Heal** 44% (16k).
+- **Purify takes out:** Strike 93%, Doubt 2%, Defend 1%.
+- **Does it make sense?** Yes. It buys the removal when it can afford it and healthy, and the heal when it is hurt.
 
 ## What each button does
 
@@ -34,7 +38,99 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Heal / Leave / Purify
+
+![Heal / Leave / Purify](charts/the-cleric-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 1 | Times clicked | Share |
+|---|---:|---:|
+| Purify | 344k | 68.5% |
+| Heal | 114k | 22.7% |
+| Leave | 44k | 8.8% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Heal / Leave / Purify](charts/the-cleric-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Purify | Heal | Leave | n screens |
+|---|---:|---:|---:|---:|
+| Act 1 | 69% | 23% | 9% | 502k |
+| HP under 35% | 26% | 74% | 0% | 9,241 |
+| HP 35-59% | 46% | 53% | 1% | 56k |
+| HP 60-84% | 57% | 41% | 2% | 176k |
+| HP 85%+ | 83% | 2% | 15% | 261k |
+| Gold under 75 | 0% | 47% | 53% | 50k |
+| Gold 75-199 | 77% | 19% | 4% | 341k |
+| Gold 200+ | 74% | 22% | 4% | 111k |
+
+</details>
+
+### Heal / Leave
+
+![Heal / Leave](charts/the-cleric-clicks-heal-leave.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button, screen 2 | Times clicked | Share |
+|---|---:|---:|
+| Leave | 21k | 55.9% |
+| Heal | 16k | 44.1% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Heal / Leave](charts/the-cleric-switch-heal-leave.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Leave | Heal | n screens |
+|---|---:|---:|---:|
+| Act 1 | 56% | 44% | 37k |
+| HP 35-59% | 7% | 93% | 2,674 |
+| HP 60-84% | 11% | 89% | 11k |
+| HP 85%+ | 84% | 16% | 23k |
+| Gold under 75 | 56% | 44% | 37k |
+
+</details>
+
+## What it does with the click
+
+### Purify: the card it takes out
+
+344k cards over 344k clicks.
+
+![Purify: the card it takes out](charts/the-cleric-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 319k | 93 |
+| Doubt | 5,954 | 2 |
+| [Defend](../cards/defend.md) | 3,290 | 1 |
+| Pain | 3,008 | 1 |
+| Regret | 1,607 | <1 |
+| Injury | 1,277 | <1 |
+| Decay | 1,276 | <1 |
+| Parasite | 1,251 | <1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -55,24 +151,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Purify | Heal | Leave | n screens |
-|---|---:|---:|---:|---:|
-| Act 1 | 69% | 23% | 9% | 502k |
-| HP under 35% | 26% | 74% | 0% | 9,241 |
-| HP 35-59% | 46% | 53% | 1% | 56k |
-| HP 60-84% | 57% | 41% | 2% | 176k |
-| HP 85%+ | 83% | 2% | 15% | 261k |
-| Gold under 75 | 0% | 47% | 53% | 50k |
-| Gold 75-199 | 77% | 19% | 4% | 341k |
-| Gold 200+ | 74% | 22% | 4% | 111k |
-
-</details>
-
 ### Heal / Leave
 
 **Heal / Leave:** the AI presses Leave 56% of the time. Matched on the state, Leave goes with +1.95 ±0.80 more wins per 100 than the other buttons.
@@ -86,21 +164,6 @@ How often the AI presses each, by the state it arrived in:
 |---|---:|---:|---:|---:|
 | Leave | +1.95 ±0.80 | 55.9% | 37k | 93.4% |
 | Heal | -1.95 ±0.80 | 44.1% | 37k | 91.8% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Leave | Heal | n screens |
-|---|---:|---:|---:|
-| Act 1 | 56% | 44% | 37k |
-| HP 35-59% | 7% | 93% | 2,674 |
-| HP 60-84% | 11% | 89% | 11k |
-| HP 85%+ | 84% | 16% | 23k |
-| Gold under 75 | 56% | 44% | 37k |
 
 </details>
 

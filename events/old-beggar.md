@@ -8,7 +8,11 @@
 
 **Where:** Act 2; needs 75+ gold.
 
-- **Leave / Offer Gold:** the AI presses Offer Gold 97% of the time. Matched on the state, Leave goes with +0.81 ±0.32 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Offer Gold** 97% (503k), **Leave** 3% (16k).
+- **Offer Gold takes out:** Strike 73%, Defend 5%, Anger 2%.
+- **Does it make sense?** Looks odd. It pays 75 gold to remove a card almost every time, yet the few runs that leave did a little better. The gold may be worth more at a shop. Worth testing.
 
 ## What each button does
 
@@ -31,7 +35,66 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Offer Gold
+
+![Leave / Offer Gold](charts/old-beggar-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Offer Gold | 503k | 96.9% |
+| Leave | 16k | 3.1% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Leave / Offer Gold](charts/old-beggar-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Offer Gold | Leave | n screens |
+|---|---:|---:|---:|
+| Act 2 | 97% | 3% | 519k |
+| HP under 35% | 97% | 3% | 6,341 |
+| HP 35-59% | 98% | 2% | 37k |
+| HP 60-84% | 97% | 3% | 153k |
+| HP 85%+ | 96% | 4% | 322k |
+| Gold 75-199 | 96% | 4% | 260k |
+| Gold 200+ | 98% | 2% | 259k |
+
+</details>
+
+## What it does with the click
+
+### Offer Gold: the card it takes out
+
+502k cards over 502k clicks.
+
+![Offer Gold: the card it takes out](charts/old-beggar-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Strike](../cards/strike.md) | 369k | 73 |
+| [Defend](../cards/defend.md) | 27k | 5 |
+| [Anger](../cards/anger.md) | 12k | 2 |
+| [Perfected Strike](../cards/perfected-strike.md) | 6,600 | 1 |
+| [Wild Strike](../cards/wild-strike.md) | 5,579 | 1 |
+| [Clash](../cards/clash.md) | 5,217 | 1 |
+| [Searing Blow](../cards/searing-blow.md) | 5,095 | 1 |
+| [Twin Strike](../cards/twin-strike.md) | 4,499 | 1 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,23 +111,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Offer Gold | -0.81 ±0.32 | 96.9% | 519k | 95.3% |
 | Leave | +0.81 ±0.32 | 3.1% | 519k | 96.7% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Offer Gold | Leave | n screens |
-|---|---:|---:|---:|
-| Act 2 | 97% | 3% | 519k |
-| HP under 35% | 97% | 3% | 6,341 |
-| HP 35-59% | 98% | 2% | 37k |
-| HP 60-84% | 97% | 3% | 153k |
-| HP 85%+ | 96% | 4% | 322k |
-| Gold 75-199 | 96% | 4% | 260k |
-| Gold 200+ | 98% | 2% | 259k |
 
 </details>
 
@@ -157,4 +203,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Anger](../cards/anger.md), [Bash](../cards/bash.md), [Berserk](../cards/berserk.md), [Bludgeon](../cards/bludgeon.md), [Clash](../cards/clash.md), [Cleave](../cards/cleave.md), [Combust](../cards/combust.md), [Defend](../cards/defend.md), [Double Tap](../cards/double-tap.md), [Dual Wield](../cards/dual-wield.md), [Flex](../cards/flex.md), [Heavy Blade](../cards/heavy-blade.md), [Hemokinesis](../cards/hemokinesis.md), [Limit Break](../cards/limit-break.md), [Perfected Strike](../cards/perfected-strike.md), [Pummel](../cards/pummel.md), [Rampage](../cards/rampage.md), [Rupture](../cards/rupture.md), [Searing Blow](../cards/searing-blow.md), [Strike](../cards/strike.md), [Sword Boomerang](../cards/sword-boomerang.md), [Thunderclap](../cards/thunderclap.md), [Whirlwind](../cards/whirlwind.md), [Wild Strike](../cards/wild-strike.md).
+- **Cards:** 24 guides list it in their Events table ([all cards](../cards/README.md)).

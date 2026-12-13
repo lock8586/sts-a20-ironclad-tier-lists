@@ -8,7 +8,10 @@
 
 **Where:** Any act; needs 50+ gold.
 
-- **Buy 1 Potion / Buy 2 Potions / Buy 3 Potions / Leave (Take):** the AI presses Buy 3 Potions 51% of the time. Matched on the state, Buy 2 Potions goes with +1.94 ±0.23 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Buy 3 Potions** 51% (229k), **Leave (Take)** 32% (145k), **Buy 1 Potion** 9% (38k), **Buy 2 Potions** 8% (37k).
+- **Does it make sense?** Looks odd. It buys all three potions half the time, though buying fewer, or even taking the punch, goes with more wins. Worth testing.
 
 ## What each button does
 
@@ -35,7 +38,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Buy 1 Potion / Buy 2 Potions / Buy 3 Potions / Leave (Take)
+
+![Buy 1 Potion / Buy 2 Potions / Buy 3 Potions / Leave (Take)](charts/the-woman-in-blue-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Buy 3 Potions | 229k | 50.9% |
+| Leave (Take) | 145k | 32.3% |
+| Buy 1 Potion | 38k | 8.5% |
+| Buy 2 Potions | 37k | 8.3% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Buy 1 Potion / Buy 2 Potions / Buy 3 Potions / Leave (Take)](charts/the-woman-in-blue-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Buy 3 Potions | Leave (Take) | Buy 1 Potion | Buy 2 Potions | n screens |
+|---|---:|---:|---:|---:|---:|
+| Act 1 | 77% | 8% | 4% | 10% | 146k |
+| Act 2 | 50% | 28% | 14% | 8% | 132k |
+| Act 3 | 29% | 56% | 8% | 7% | 171k |
+| HP under 35% | 91% | 1% | 6% | 2% | 4,906 |
+| HP 35-59% | 83% | 4% | 8% | 5% | 30k |
+| HP 60-84% | 73% | 9% | 11% | 6% | 117k |
+| HP 85%+ | 38% | 45% | 8% | 10% | 297k |
+| Gold under 75 | 49% | 30% | 11% | 10% | 36k |
+| Gold 75-199 | 51% | 31% | 9% | 10% | 228k |
+| Gold 200+ | 51% | 34% | 8% | 6% | 185k |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -54,26 +97,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 | Leave (Take) | +1.15 ±0.14 | 32.3% | 449k | 97.6% |
 | Buy 1 Potion | +1.21 ±0.24 | 8.5% | 449k | 95.7% |
 | Buy 2 Potions | +1.94 ±0.23 | 8.3% | 449k | 97.1% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Buy 3 Potions | Leave (Take) | Buy 1 Potion | Buy 2 Potions | n screens |
-|---|---:|---:|---:|---:|---:|
-| Act 1 | 77% | 8% | 4% | 10% | 146k |
-| Act 2 | 50% | 28% | 14% | 8% | 132k |
-| Act 3 | 29% | 56% | 8% | 7% | 171k |
-| HP under 35% | 91% | 1% | 6% | 2% | 4,906 |
-| HP 35-59% | 83% | 4% | 8% | 5% | 30k |
-| HP 60-84% | 73% | 9% | 11% | 6% | 117k |
-| HP 85%+ | 38% | 45% | 8% | 10% | 297k |
-| Gold under 75 | 49% | 30% | 11% | 10% | 36k |
-| Gold 75-199 | 51% | 31% | 9% | 10% | 228k |
-| Gold 200+ | 51% | 34% | 8% | 6% | 185k |
 
 </details>
 

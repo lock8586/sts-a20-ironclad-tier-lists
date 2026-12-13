@@ -8,7 +8,11 @@
 
 **Where:** Act 2.
 
-- **Accept (Receive 3 Apparition) / Refuse:** the AI presses Refuse 86% of the time. Matched on the state, Refuse goes with +5.86 ±0.21 more wins per 100 than the other buttons.
+## The short answer
+
+- **Clicks:** **Refuse** 86% (563k), **Accept (Receive 3 Apparition)** 14% (92k).
+- **Accept (Receive 3 Apparition) brings in:** Apparition 100%.
+- **Does it make sense?** Mostly. It usually keeps its max HP. It accepts far more often when already low, when halving max HP costs little.
 
 ## What each button does
 
@@ -31,7 +35,60 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Accept (Receive 3 Apparition) / Refuse
+
+![Accept (Receive 3 Apparition) / Refuse](charts/council-of-ghosts-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Refuse | 563k | 86.0% |
+| Accept (Receive 3 Apparition) | 92k | 14.0% |
+
+</details>
+
+**When does it switch?** The share of clicks by the state it arrived in:
+
+![Accept (Receive 3 Apparition) / Refuse](charts/council-of-ghosts-switch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Refuse | Accept (Receive 3 Apparition) | n screens |
+|---|---:|---:|---:|
+| Act 2 | 86% | 14% | 655k |
+| HP under 35% | 28% | 72% | 8,573 |
+| HP 35-59% | 47% | 53% | 50k |
+| HP 60-84% | 78% | 22% | 197k |
+| HP 85%+ | 96% | 4% | 399k |
+| Gold under 75 | 83% | 17% | 147k |
+| Gold 75-199 | 86% | 14% | 254k |
+| Gold 200+ | 87% | 13% | 253k |
+
+</details>
+
+## What it does with the click
+
+### Accept (Receive 3 Apparition): the card that comes in
+
+275k cards over 92k clicks.
+
+![Accept (Receive 3 Apparition): the card that comes in](charts/council-of-ghosts-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| Apparition | 275k | 300 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -48,24 +105,6 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 |---|---:|---:|---:|---:|
 | Refuse | +5.86 ±0.21 | 86.0% | 655k | 96.0% |
 | Accept (Receive 3 Apparition) | -5.86 ±0.21 | 14.0% | 655k | 87.7% |
-
-</details>
-
-How often the AI presses each, by the state it arrived in:
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| State | Refuse | Accept (Receive 3 Apparition) | n screens |
-|---|---:|---:|---:|
-| Act 2 | 86% | 14% | 655k |
-| HP under 35% | 28% | 72% | 8,573 |
-| HP 35-59% | 47% | 53% | 50k |
-| HP 60-84% | 78% | 22% | 197k |
-| HP 85%+ | 96% | 4% | 399k |
-| Gold under 75 | 83% | 17% | 147k |
-| Gold 75-199 | 86% | 14% | 254k |
-| Gold 200+ | 87% | 13% | 253k |
 
 </details>
 

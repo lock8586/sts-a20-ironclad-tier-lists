@@ -8,7 +8,11 @@
 
 **Where:** Any act.
 
-- **Leave / Pray:** the AI presses Pray 100% of the time. The other buttons are too rare to compare.
+## The short answer
+
+- **Clicks:** **Pray** 100% (536k), Leave 14 times.
+- **Pray upgrades:** Feel No Pain 10%, Pommel Strike 10%, Dark Embrace 6%.
+- **Does it make sense?** Yes. A free upgrade, always taken.
 
 ## What each button does
 
@@ -30,7 +34,47 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Which button, and when
+## What the AI clicks
+
+### Leave / Pray
+
+![Leave / Pray](charts/upgrade-shrine-clicks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Button | Times clicked | Share |
+|---|---:|---:|
+| Pray | 536k | 100.0% |
+| Leave | 14 | 0.0% |
+
+</details>
+
+## What it does with the click
+
+### Pray: the card it upgrades
+
+535k cards over 535k clicks.
+
+![Pray: the card it upgrades](charts/upgrade-shrine-picks.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Times | Per 100 clicks |
+|---|---:|---:|
+| [Feel No Pain](../cards/feel-no-pain.md) | 53k | 10 |
+| [Pommel Strike](../cards/pommel-strike.md) | 51k | 10 |
+| [Dark Embrace](../cards/dark-embrace.md) | 32k | 6 |
+| [Offering](../cards/offering.md) | 30k | 6 |
+| [Armaments](../cards/armaments.md) | 28k | 5 |
+| [Second Wind](../cards/second-wind.md) | 22k | 4 |
+| [Shockwave](../cards/shockwave.md) | 21k | 4 |
+| [Corruption](../cards/corruption.md) | 17k | 3 |
+
+</details>
+
+## Does the button matter?
 
 **The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
 
@@ -166,4 +210,4 @@ The act's boss after drawing this event, against runs that could have drawn it. 
 
 ## Guides that mention it
 
-- **Cards:** [Armaments](../cards/armaments.md), [Barricade](../cards/barricade.md), [Bash](../cards/bash.md), [Battle Trance](../cards/battle-trance.md), [Blood for Blood](../cards/blood-for-blood.md), [Bloodletting](../cards/bloodletting.md), [Bludgeon](../cards/bludgeon.md), [Body Slam](../cards/body-slam.md), [Brutality](../cards/brutality.md), [Burning Pact](../cards/burning-pact.md), [Carnage](../cards/carnage.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md), [Demon Form](../cards/demon-form.md), [Disarm](../cards/disarm.md), [Evolve](../cards/evolve.md), [Exhume](../cards/exhume.md), [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md), [Fiend Fire](../cards/fiend-fire.md), [Fire Breathing](../cards/fire-breathing.md), [Flame Barrier](../cards/flame-barrier.md), [Havoc](../cards/havoc.md), [Immolate](../cards/immolate.md), [Impervious](../cards/impervious.md), [Infernal Blade](../cards/infernal-blade.md), [Inflame](../cards/inflame.md), [Intimidate](../cards/intimidate.md), [Iron Wave](../cards/iron-wave.md), [Juggernaut](../cards/juggernaut.md), [Metallicize](../cards/metallicize.md), [Offering](../cards/offering.md), [Pommel Strike](../cards/pommel-strike.md), [Power Through](../cards/power-through.md), [Rage](../cards/rage.md), [Rupture](../cards/rupture.md), [Second Wind](../cards/second-wind.md), [Seeing Red](../cards/seeing-red.md), [Sentinel](../cards/sentinel.md), [Shockwave](../cards/shockwave.md), [Shrug It Off](../cards/shrug-it-off.md), [Spot Weakness](../cards/spot-weakness.md), [True Grit](../cards/true-grit.md), [Uppercut](../cards/uppercut.md), [Warcry](../cards/warcry.md), [Whirlwind](../cards/whirlwind.md).
+- **Cards:** 46 guides list it in their Events table ([all cards](../cards/README.md)).
