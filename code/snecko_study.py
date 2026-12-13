@@ -1,7 +1,9 @@
 """STS-71, the ad-hoc study "Snecko Eye: the draw or the random costs?".
 
     # on the machine with the games (needs polars, sts_env and sts_trace): every number on the page
-    python snecko_study.py sums --fights work/fights --runs work/runs --screens work/screens.parquet --data data --out work/snecko.json
+    python snecko_games.py find --data data --index index --out work/sites_took --parts 20 --took work/screens.parquet
+python snecko_games.py run --sites work/sites_took --out work/took_runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
+python snecko_study.py sums --fights work/fights --runs work/runs --took work/took_runs --screens work/screens.parquet --data data --out work/snecko.json
     # anywhere (standard library): the page into studies/ and docs/studies/ of a clone of the public repo
     python snecko_study.py build <clone> --sums work/snecko.json
 
@@ -350,8 +352,8 @@ def build(a) -> None:
     if not preliminary:
         lines += ["## Runs where the AI picked Snecko Eye", "",
                   "The positions above are all from runs that did **not** pick Snecko Eye there: it was either not offered, or "
-                  "offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) were left out, and they are "
-                  "the ones where the AI thought it fit best.", ""]
+                  "offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) are the ones where the AI "
+                  "thought it fit best, so here they get the same test, rebuilt at the screen where it picked.", ""]
         if not took:
             lines += ["The same four-way test on exactly those runs is running now and will be added here.", ""]
         for fork, label in FORKS.items():
@@ -469,7 +471,9 @@ python snecko_games.py find --data data --index index --out work/sites --parts 2
 python snecko_games.py run --sites work/sites --out work/fights --mode fight --n 4000 --ckpt pi3c10.pt
 python snecko_games.py run --sites work/sites --out work/runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
 python snecko_data.py --db apotheosis.duckdb --out work/screens.parquet
-python snecko_study.py sums --fights work/fights --runs work/runs --screens work/screens.parquet --out work/snecko.json
+python snecko_games.py find --data data --index index --out work/sites_took --parts 20 --took work/screens.parquet
+python snecko_games.py run --sites work/sites_took --out work/took_runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
+python snecko_study.py sums --fights work/fights --runs work/runs --took work/took_runs --screens work/screens.parquet --out work/snecko.json
 python snecko_study.py build .. --sums work/snecko.json
 ```
 

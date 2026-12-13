@@ -8,21 +8,21 @@ Snecko Eye does two things: you draw 2 more cards each turn, and every card you 
 
 **The draw is the good half, by a wide margin. The random costs are the price you pay for it.**
 
-Whole runs, with the half handed out after the Act 1 boss and the AI drafting from then on:
+Heart win rate when the half is handed out after the Act 1 boss and the AI drafts from then on, in runs where the AI really picked Snecko Eye there and in runs where it did not:
 
-| After the Act 1 boss | Heart win rate |
-|---|---:|
-| +2 draw only | 98.3% |
-| Snecko Eye (both) | 93.2% |
-| Nothing | 78.8% |
-| Random costs only | 30.8% |
+| Added after the Act 1 boss | Runs that picked it | Runs that did not |
+|---|---:|---:|
+| +2 draw only | 97.9% | 98.3% |
+| Snecko Eye (both) | 96.6% | 93.2% |
+| Nothing | 76.6% | 78.8% |
+| Random costs only | 37.7% | 30.8% |
 
-- **Split fairly between the two halves,** the draw is worth +41 wins per 100 runs and the random costs -27, for Snecko Eye's +14.
-- **They rescue each other.** Added separately they would come to -29. Together they make +14: with more cards in hand, a bad roll matters less, because you have other cards to play.
-- **Taken late it is different.** After the Act 2 boss, on a deck built without it: draw only +6, random costs only -44, Snecko Eye -7.
-- **Deck cost matters, mostly through the random costs.** After Act 1, Snecko Eye adds 1 win per 100 to the cheapest quarter of decks and 19 to the most expensive.
-- **In single fights,** with the same deck and no time to draft for it: draw only saves 5.5 HP, random costs only lose 13.8, both lose 2.3.
-- **In the 5,000,000 real games** the AI takes it mostly with expensive decks. Being offered it after the Act 1 boss adds 1.3 Heart wins per 100 runs, from -0.8 with the cheapest decks to +3.0 with the most expensive.
+- **It holds either way.** Split fairly between the halves, in runs that picked it the draw is worth +40 wins per 100 and the random costs -20. In runs that did not: +41 and -27.
+- **The AI picks well.** Its decks lose less to the random costs, so the whole relic adds +20 there against +14.
+- **They rescue each other.** With more cards in hand, a bad roll matters less, because you have other cards to play. Added separately, the two halves would come to far less than they do together.
+- **Taken after the Act 2 boss** it depends on the deck. In runs that picked it then, Snecko Eye adds +8 (draw +21, random costs -13). On decks that did not want it, it costs -7.
+- **In single fights,** on decks built without it and with no time to draft for it: draw only saves 5.5 HP, random costs only lose 13.8, both lose 2.3.
+- **In the 5,000,000 real games,** being offered it after the Act 1 boss adds 1.3 Heart wins per 100 runs, from -0.8 with the cheapest decks to +3.0 with the most expensive.
 
 ## How the test works
 
@@ -147,9 +147,47 @@ Split between the two halves: the draw +21.5 ±0.9, the random costs -28.2 ±1.1
 
 ## Runs where the AI picked Snecko Eye
 
-The positions above are all from runs that did **not** pick Snecko Eye there: it was either not offered, or offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) were left out, and they are the ones where the AI thought it fit best.
+The positions above are all from runs that did **not** pick Snecko Eye there: it was either not offered, or offered and passed. The runs that picked it (about 7% after Act 1, 5% after Act 2) are the ones where the AI thought it fit best, so here they get the same test, rebuilt at the screen where it picked.
 
-The same four-way test on exactly those runs is running now and will be added here.
+### Picked it after the act 1 boss
+
+4,000 runs, rebuilt at the screen where the AI picked it. With no boss relic here it won 76.5% of them.
+
+![Picked it after the act 1 boss](charts/snecko-eye-took-relic1.svg)
+
+Split between the two halves: the draw +40.1 ±1.1, the random costs -20.1 ±0.9.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Added | Win rate: runs that picked it | Win rate: runs that did not |
+|---|---:|---:|
+| Nothing | 76.5% | 78.8% |
+| +2 draw only | 97.9% | 98.3% |
+| Random costs only | 37.6% | 30.8% |
+| Snecko Eye | 96.6% | 93.2% |
+
+</details>
+
+### Picked it after the act 2 boss
+
+4,000 runs, rebuilt at the screen where the AI picked it. With no boss relic here it won 88.7% of them.
+
+![Picked it after the act 2 boss](charts/snecko-eye-took-relic2.svg)
+
+Split between the two halves: the draw +21.1 ±1.0, the random costs -12.8 ±0.8.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Added | Win rate: runs that picked it | Win rate: runs that did not |
+|---|---:|---:|
+| Nothing | 88.7% | 92.8% |
+| +2 draw only | 98.8% | 98.9% |
+| Random costs only | 64.9% | 49.2% |
+| Snecko Eye | 97.0% | 86.2% |
+
+</details>
 
 ## By the deck's average card cost
 

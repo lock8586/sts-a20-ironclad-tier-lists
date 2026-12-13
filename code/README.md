@@ -178,7 +178,9 @@ python snecko_games.py find --data data --index index --out work/sites --parts 2
 python snecko_games.py run --sites work/sites --out work/fights --mode fight --n 4000 --ckpt pi3c10.pt
 python snecko_games.py run --sites work/sites --out work/runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
 python snecko_data.py --db apotheosis.duckdb --out work/screens.parquet
-python snecko_study.py sums --fights work/fights --runs work/runs --screens work/screens.parquet --out work/snecko.json
+python snecko_games.py find --data data --index index --out work/sites_took --parts 20 --took work/screens.parquet
+python snecko_games.py run --sites work/sites_took --out work/took_runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
+python snecko_study.py sums --fights work/fights --runs work/runs --took work/took_runs --screens work/screens.parquet --out work/snecko.json
 python snecko_study.py build .. --sums work/snecko.json
 ```
 
