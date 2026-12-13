@@ -9,6 +9,7 @@
 - **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Demon Form](demon-form.md), [Necronomicon](../relics/necronomicon.md), [Spot Weakness](spot-weakness.md), [Limit Break](limit-break.md).
 - **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Philosopher's Stone](../relics/philosopher-s-stone.md), [Barricade](barricade.md), [Body Slam](body-slam.md).
+- **Upgrade:** tier F (rank 73 of 75), picked <0.1% of the times it could be at a campfire. Damage 4 → 5. [Details](#upgrade).
 
 ## By act
 
@@ -111,6 +112,95 @@ The table's last column, "against the first copy", is taken against passed (anot
 </details>
 
 None of the build-around cards and relics checked clearly changes this.
+
+## Upgrade
+
+- **Now** (2 energy): Deal 4 damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust.
+- **Upgraded** (2 energy): Deal 5 damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust.
+- **Changes:** Damage 4 → 5.
+
+**Upgrade tier F**, ranked 73 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it about as often in every act.
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/reaper-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | <0.1% | 7.4M |
+| Events | <0.1% | 221k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/reaper-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | <0.1% | F | 747k |
+| Act 2 | <0.1% | F | 2.7M |
+| Act 3 | <0.1% | F | 2.5M |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/reaper-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | <0.1% | 253k |
+| Act 1: The Guardian | <0.1% | 244k |
+| Act 1: Hexaghost | <0.1% | 249k |
+| Act 2: Bronze Automaton | <0.1% | 880k |
+| Act 2: The Champ | <0.1% | 886k |
+| Act 2: The Collector | <0.1% | 891k |
+| Act 3: Awakened One | <0.1% | 829k |
+| Act 3: Time Eater | <0.1% | 829k |
+| Act 3: Donu and Deca | <0.1% | 832k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/reaper-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (-0.01 ±0.17) | 59k |
+| Offered already upgraded (per offer) | -0.53 ±0.46 | 4,072 |
+| Smithed it, not another card (correlation only) | (+0.05 ±0.39) | 3,000 |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 76% when upgraded, 66% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+Nothing the run holds moves how often it is picked by much (a quarter more or less, and 3 points).
 
 ## Synergies and anti-synergies
 

@@ -9,6 +9,7 @@
 - **Timing:** picked most in Act 3 (31%), least in Act 1 (8%).
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt. **With Corruption**, extra copies are worth more (-0.03 wins per 100 against -0.18 without it, still no better than an average offer); taking more does not go steadily worse, as it does without it.
 - **Loses value with:** [Dark Embrace](dark-embrace.md), [Runic Pyramid](../relics/runic-pyramid.md), [Feed](feed.md).
+- **Upgrade:** tier S (rank 2 of 75), picked 41% of the times it could be at a campfire. Block 7 → 9. [Details](#upgrade).
 
 ## By act
 
@@ -127,6 +128,113 @@ The table's last column, "against the first copy", is taken against passed (anot
 | Fourth | (-0.08 ±0.31) | -0.43 ±0.38 | 34% / 27% | 6,047 |
 
 </details>
+
+## Upgrade
+
+- **Now** (1 energy): Gain 7 Block. Exhaust 1 card at random.
+- **Upgraded** (1 energy): Gain 9 Block. Exhaust 1 card.
+- **Changes:** Block 7 → 9.
+
+**Upgrade tier S**, ranked 2 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it most in Act 3 (46%), least in Act 1 (33%).
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/true-grit-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | 41% | 1.7M |
+| Events | 35% | 51k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/true-grit-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | 33% | A | 366k |
+| Act 2 | 38% | A | 728k |
+| Act 3 | 46% | S | 426k |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/true-grit-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | 28% | 86k |
+| Act 1: The Guardian | 39% | 200k |
+| Act 1: Hexaghost | 27% | 80k |
+| Act 2: Bronze Automaton | 37% | 239k |
+| Act 2: The Champ | 41% | 262k |
+| Act 2: The Collector | 35% | 224k |
+| Act 3: Awakened One | 46% | 143k |
+| Act 3: Time Eater | 46% | 142k |
+| Act 3: Donu and Deca | 46% | 141k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/true-grit-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (+0.48 ±0.48) | 9,881 |
+| Offered already upgraded (per offer) | (0.00 ±0.03) | 1.2M |
+| Smithed it, not another card (correlation only) | +0.15 ±0.06 | 694k |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 63% when upgraded, 14% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+**Upgraded more often when the run also holds:**
+
+| Also held | Picked with it | Expected | n with it |
+|---|---:|---:|---:|
+| [Dead Branch](../relics/dead-branch.md) | 58% | 41% | 132k |
+| [Dark Embrace](dark-embrace.md) | 47% | 34% | 949k |
+| [Runic Pyramid](../relics/runic-pyramid.md) | 56% | 42% | 228k |
+| [Frozen Egg](../relics/frozen-egg.md) | 56% | 42% | 111k |
+
+**Upgraded less often when it holds:**
+
+| Also held | Picked with it | Expected | n with it |
+|---|---:|---:|---:|
+| Apotheosis | 28% | 47% | 202k |
+| [Pandora's Box](../relics/pandora-s-box.md) | 29% | 48% | 339k |
+| [Second Wind](second-wind.md) | 32% | 49% | 533k |
+| [Burning Pact](burning-pact.md) | 35% | 48% | 488k |
+
+"Expected" = how often it is picked in the same acts without that card or relic. This is what the AI does, not a measured gain. A card that is itself a top upgrade takes picks away just by being there.
 
 ## Synergies and anti-synergies
 

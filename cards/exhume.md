@@ -9,6 +9,7 @@
 - **Timing:** picked most in Act 3 (84%), least in Act 1 (33%).
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Corruption](corruption.md), [Feed](feed.md), [Feel No Pain](feel-no-pain.md).
+- **Upgrade:** tier C (rank 51 of 75), picked 1.7% of the times it could be at a campfire. Cost 1 → 0. [Details](#upgrade).
 
 ## By act
 
@@ -111,6 +112,95 @@ The table's last column, "against the first copy", is taken against passed (anot
 </details>
 
 None of the build-around cards and relics checked clearly changes this.
+
+## Upgrade
+
+- **Now** (1 energy): Put a card from your exhaust pile into your hand. Exhaust.
+- **Upgraded** (0 energy): Put a card from your exhaust pile into your hand. Exhaust.
+- **Changes:** Cost 1 → 0.
+
+**Upgrade tier C**, ranked 51 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it about as often in every act.
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/exhume-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | 1.7% | 4.0M |
+| Events | 1.8% | 128k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/exhume-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | 1.1% | D | 289k |
+| Act 2 | 1.0% | C | 1.3M |
+| Act 3 | 1.7% | C | 1.5M |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/exhume-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | 1.4% | 98k |
+| Act 1: The Guardian | 0.9% | 100k |
+| Act 1: Hexaghost | 0.9% | 91k |
+| Act 2: Bronze Automaton | 0.9% | 412k |
+| Act 2: The Champ | 0.9% | 419k |
+| Act 2: The Collector | 1.1% | 418k |
+| Act 3: Awakened One | 1.7% | 509k |
+| Act 3: Time Eater | 1.7% | 510k |
+| Act 3: Donu and Deca | 1.7% | 514k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/exhume-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (-0.16 ±0.25) | 23k |
+| Offered already upgraded (per offer) | (+0.30 ±0.49) | 4,396 |
+| Smithed it, not another card (correlation only) | -0.21 ±0.09 | 68k |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 84% when upgraded, 64% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+Nothing the run holds moves how often it is picked by much (a quarter more or less, and 3 points).
 
 ## Synergies and anti-synergies
 

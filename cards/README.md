@@ -16,6 +16,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - **Card it lifts most** = the card reward whose value rises the most once you hold this card. – = no card passes the bar used in the guides' synergy tables.
 - **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).
 - Upgraded and plain copies count together unless a table says otherwise.
+- Which cards to upgrade first: the [upgrade tier list](../tier-lists/upgrades.md), and the Upgrade section of each guide.
 
 ## Card rewards
 ![Card rewards](charts/README-card-rewards.svg)

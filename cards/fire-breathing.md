@@ -10,6 +10,7 @@
 - **How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Wild Strike](wild-strike.md), [Reckless Charge](reckless-charge.md), [Power Through](power-through.md).
 - **Loses value with:** [Anger](anger.md).
+- **Upgrade:** tier B (rank 34 of 75), picked 8.2% of the times it could be at a campfire. Upgraded it reads: "Whenever you draw a Status or Curse card, deal 10 damage to ALL enemies." [Details](#upgrade).
 
 ## By act
 
@@ -112,6 +113,114 @@ The table's last column, "against the first copy", is taken against passed (anot
 </details>
 
 None of the build-around cards and relics checked clearly changes this.
+
+## Upgrade
+
+- **Now** (1 energy): Whenever you draw a Status or Curse card, deal 6 damage to ALL enemies.
+- **Upgraded** (1 energy): Whenever you draw a Status or Curse card, deal 10 damage to ALL enemies.
+
+**Upgrade tier B**, ranked 34 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it most in Act 1 (14%), least in Act 3 (4.9%).
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/fire-breathing-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | 8.2% | 3.4M |
+| Events | 6.3% | 98k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/fire-breathing-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | 14% | B | 1.0M |
+| Act 2 | 5.5% | B | 1.2M |
+| Act 3 | 4.9% | B | 789k |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/fire-breathing-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | 13% | 511k |
+| Act 1: The Guardian | 13% | 150k |
+| Act 1: Hexaghost | 18% | 368k |
+| Act 2: Bronze Automaton | 5.6% | 396k |
+| Act 2: The Champ | 5.0% | 392k |
+| Act 2: The Collector | 6.0% | 402k |
+| Act 3: Awakened One | 5.0% | 263k |
+| Act 3: Time Eater | 4.8% | 263k |
+| Act 3: Donu and Deca | 4.8% | 263k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/fire-breathing-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (+0.15 ±0.69) | 5,249 |
+| Offered already upgraded (per offer) | (+0.03 ±0.06) | 398k |
+| Smithed it, not another card (correlation only) | -1.44 ±0.07 | 282k |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 26% when upgraded, 13% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+**Upgraded more often when the run also holds:**
+
+| Also held | Picked with it | Expected | n with it |
+|---|---:|---:|---:|
+| [Power Through](power-through.md) | 12% | 5% | 1.3M |
+| [Wild Strike](wild-strike.md) | 18% | 7% | 341k |
+| [Snecko Eye](../relics/snecko-eye.md) | 11% | 5% | 184k |
+| [Toxic Egg](../relics/toxic-egg.md) | 12% | 6% | 245k |
+| [Velvet Choker](../relics/velvet-choker.md) | 10% | 5% | 64k |
+| [Busted Crown](../relics/busted-crown.md) | 9% | 5% | 34k |
+
+**Upgraded less often when it holds:**
+
+| Also held | Picked with it | Expected | n with it |
+|---|---:|---:|---:|
+| [Runic Pyramid](../relics/runic-pyramid.md) | 2% | 6% | 432k |
+| [Dead Branch](../relics/dead-branch.md) | 2% | 7% | 105k |
+| [Limit Break](limit-break.md) | 3% | 6% | 124k |
+| [Body Slam](body-slam.md) | 4% | 8% | 1.3M |
+
+"Expected" = how often it is picked in the same acts without that card or relic. This is what the AI does, not a measured gain. A card that is itself a top upgrade takes picks away just by being there.
 
 ## Synergies and anti-synergies
 

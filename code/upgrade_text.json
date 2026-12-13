@@ -1,0 +1,694 @@
+{
+ "Anger": {
+  "changes": [
+   "Damage 6 → 8"
+  ],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Deal 6 damage. Add a copy of this card into your discard pile.",
+  "text_up": "Deal 8 damage. Add a copy of this card into your discard pile.",
+  "type": "Attack"
+ },
+ "Armaments": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 5 Block. Upgrade a card in your hand for the rest of combat.",
+  "text_up": "Gain 5 Block. Upgrade all cards in your hand for the rest of combat.",
+  "type": "Skill"
+ },
+ "Barricade": {
+  "changes": [
+   "Cost 3 → 2"
+  ],
+  "cost": 3,
+  "cost_up": 2,
+  "text": "Block is not removed at the start of your turn.",
+  "text_up": "Block is not removed at the start of your turn.",
+  "type": "Power"
+ },
+ "Bash": {
+  "changes": [
+   "Damage 8 → 10"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 8 damage. Apply 2 Vulnerable.",
+  "text_up": "Deal 10 damage. Apply 3 Vulnerable.",
+  "type": "Attack"
+ },
+ "Battle Trance": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Draw 3 cards. You cannot draw additional cards this turn.",
+  "text_up": "Draw 4 cards. You cannot draw additional cards this turn.",
+  "type": "Skill"
+ },
+ "Berserk": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Gain 2 Vulnerable. At the start of your turn, gain [Energy].",
+  "text_up": "Gain 1 Vulnerable. At the start of your turn, gain [Energy].",
+  "type": "Power"
+ },
+ "Blood for Blood": {
+  "changes": [
+   "Cost 4 → 3",
+   "Damage 18 → 22"
+  ],
+  "cost": 4,
+  "cost_up": 3,
+  "text": "Costs 1 less [Energy] for each time you lose HP this combat. Deal 18 damage.",
+  "text_up": "Costs 1 less [Energy] for each time you lose HP this combat. Deal 22 damage.",
+  "type": "Attack"
+ },
+ "Bloodletting": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Lose 3 HP. Gain [Energy] [Energy].",
+  "text_up": "Lose 3 HP. Gain [Energy] [Energy] [Energy].",
+  "type": "Skill"
+ },
+ "Bludgeon": {
+  "changes": [
+   "Damage 32 → 42"
+  ],
+  "cost": 3,
+  "cost_up": 3,
+  "text": "Deal 32 damage.",
+  "text_up": "Deal 42 damage.",
+  "type": "Attack"
+ },
+ "Body Slam": {
+  "changes": [
+   "Cost 1 → 0"
+  ],
+  "cost": 1,
+  "cost_up": 0,
+  "text": "Deal damage equal to your Block.",
+  "text_up": "Deal damage equal to your Block.",
+  "type": "Attack"
+ },
+ "Brutality": {
+  "changes": [
+   "Gains Innate"
+  ],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "At the start of your turn, lose 1 HP and draw 1 card.",
+  "text_up": "Innate. At the start of your turn, lose 1 HP and draw 1 card.",
+  "type": "Power"
+ },
+ "Burning Pact": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Exhaust 1 card. Draw 2 cards.",
+  "text_up": "Exhaust 1 card. Draw 3 cards.",
+  "type": "Skill"
+ },
+ "Carnage": {
+  "changes": [
+   "Damage 20 → 28"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Ethereal. Deal 20 damage.",
+  "text_up": "Ethereal. Deal 28 damage.",
+  "type": "Attack"
+ },
+ "Clash": {
+  "changes": [
+   "Damage 14 → 18"
+  ],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Can only be played if every card in your hand is an Attack. Deal 14 damage.",
+  "text_up": "Can only be played if every card in your hand is an Attack. Deal 18 damage.",
+  "type": "Attack"
+ },
+ "Cleave": {
+  "changes": [
+   "Damage 8 → 11"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 8 damage to ALL enemies.",
+  "text_up": "Deal 11 damage to ALL enemies.",
+  "type": "Attack"
+ },
+ "Clothesline": {
+  "changes": [
+   "Damage 12 → 14"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 12 damage. Apply 2 Weak.",
+  "text_up": "Deal 14 damage. Apply 3 Weak.",
+  "type": "Attack"
+ },
+ "Combust": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "At the end of your turn, lose 1 HP and deal 5 damage to ALL enemies.",
+  "text_up": "At the end of your turn, lose 1 HP and deal 7 damage to ALL enemies.",
+  "type": "Power"
+ },
+ "Corruption": {
+  "changes": [
+   "Cost 3 → 2"
+  ],
+  "cost": 3,
+  "cost_up": 2,
+  "text": "Skills cost 0. Whenever you play a Skill, Exhaust it.",
+  "text_up": "Skills cost 0. Whenever you play a Skill, Exhaust it.",
+  "type": "Power"
+ },
+ "Dark Embrace": {
+  "changes": [
+   "Cost 2 → 1"
+  ],
+  "cost": 2,
+  "cost_up": 1,
+  "text": "Whenever a card is Exhausted, draw 1 card.",
+  "text_up": "Whenever a card is Exhausted, draw 1 card.",
+  "type": "Power"
+ },
+ "Defend": {
+  "changes": [
+   "Block 5 → 8"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 5 Block.",
+  "text_up": "Gain 8 Block.",
+  "type": "Skill"
+ },
+ "Demon Form": {
+  "changes": [],
+  "cost": 3,
+  "cost_up": 3,
+  "text": "At the start of your turn, gain 2 Strength.",
+  "text_up": "At the start of your turn, gain 3 Strength.",
+  "type": "Power"
+ },
+ "Disarm": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Enemy loses 2 Strength. Exhaust.",
+  "text_up": "Enemy loses 3 Strength. Exhaust.",
+  "type": "Skill"
+ },
+ "Double Tap": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "This turn, your next Attack is played twice.",
+  "text_up": "This turn, your next 2 Attacks are played twice.",
+  "type": "Skill"
+ },
+ "Dropkick": {
+  "changes": [
+   "Damage 5 → 8"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 5 damage. If the enemy has Vulnerable, gain [Energy] and draw 1 card.",
+  "text_up": "Deal 8 damage. If the enemy has Vulnerable, gain [Energy] and draw 1 card.",
+  "type": "Attack"
+ },
+ "Dual Wield": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Choose an Attack or Power card. Add a copy of that card into your hand.",
+  "text_up": "Choose an Attack or Power card. Add 2 copies of that card into your hand.",
+  "type": "Skill"
+ },
+ "Entrench": {
+  "changes": [
+   "Cost 2 → 1"
+  ],
+  "cost": 2,
+  "cost_up": 1,
+  "text": "Double your Block.",
+  "text_up": "Double your Block.",
+  "type": "Skill"
+ },
+ "Evolve": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Whenever you draw a Status card, draw 1 card.",
+  "text_up": "Whenever you draw a Status card, draw 2 cards.",
+  "type": "Power"
+ },
+ "Exhume": {
+  "changes": [
+   "Cost 1 → 0"
+  ],
+  "cost": 1,
+  "cost_up": 0,
+  "text": "Put a card from your exhaust pile into your hand. Exhaust.",
+  "text_up": "Put a card from your exhaust pile into your hand. Exhaust.",
+  "type": "Skill"
+ },
+ "Feed": {
+  "changes": [
+   "Damage 10 → 12"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 10 damage. If Fatal, raise your Max HP by 3. Exhaust.",
+  "text_up": "Deal 12 damage. If Fatal, raise your Max HP by 4. Exhaust.",
+  "type": "Attack"
+ },
+ "Feel No Pain": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Whenever a card is Exhausted, gain 3 Block.",
+  "text_up": "Whenever a card is Exhausted, gain 4 Block.",
+  "type": "Power"
+ },
+ "Fiend Fire": {
+  "changes": [
+   "Damage 7 → 10"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Exhaust your hand. Deal 7 damage for each card Exhausted. Exhaust.",
+  "text_up": "Exhaust your hand. Deal 10 damage for each card Exhausted. Exhaust.",
+  "type": "Attack"
+ },
+ "Fire Breathing": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Whenever you draw a Status or Curse card, deal 6 damage to ALL enemies.",
+  "text_up": "Whenever you draw a Status or Curse card, deal 10 damage to ALL enemies.",
+  "type": "Power"
+ },
+ "Flame Barrier": {
+  "changes": [
+   "Block 12 → 16"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Gain 12 Block. Whenever you are attacked this turn, deal 4 damage back.",
+  "text_up": "Gain 16 Block. Whenever you are attacked this turn, deal 6 damage back.",
+  "type": "Skill"
+ },
+ "Flex": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Gain 2 Strength. At the end of this turn, lose 2 Strength.",
+  "text_up": "Gain 4 Strength. At the end of this turn, lose 4 Strength.",
+  "type": "Skill"
+ },
+ "Ghostly Armor": {
+  "changes": [
+   "Block 10 → 13"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Ethereal. Gain 10 Block.",
+  "text_up": "Ethereal. Gain 13 Block.",
+  "type": "Skill"
+ },
+ "Havoc": {
+  "changes": [
+   "Cost 1 → 0"
+  ],
+  "cost": 1,
+  "cost_up": 0,
+  "text": "Play the top card of your draw pile and Exhaust it.",
+  "text_up": "Play the top card of your draw pile and Exhaust it.",
+  "type": "Skill"
+ },
+ "Headbutt": {
+  "changes": [
+   "Damage 9 → 12"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 9 damage. Put a card from your discard pile on top of your draw pile.",
+  "text_up": "Deal 12 damage. Put a card from your discard pile on top of your draw pile.",
+  "type": "Attack"
+ },
+ "Heavy Blade": {
+  "changes": [],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 14 damage. Strength affects this card 3 times.",
+  "text_up": "Deal 14 damage. Strength affects this card 5 times.",
+  "type": "Attack"
+ },
+ "Hemokinesis": {
+  "changes": [
+   "Damage 15 → 20"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Lose 2 HP. Deal 15 damage.",
+  "text_up": "Lose 2 HP. Deal 20 damage.",
+  "type": "Attack"
+ },
+ "Immolate": {
+  "changes": [
+   "Damage 21 → 28"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 21 damage to ALL enemies. Add a Burn into your discard pile.",
+  "text_up": "Deal 28 damage to ALL enemies. Add a Burn into your discard pile.",
+  "type": "Attack"
+ },
+ "Impervious": {
+  "changes": [
+   "Block 30 → 40"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Gain 30 Block. Exhaust.",
+  "text_up": "Gain 40 Block. Exhaust.",
+  "type": "Skill"
+ },
+ "Infernal Blade": {
+  "changes": [
+   "Cost 1 → 0"
+  ],
+  "cost": 1,
+  "cost_up": 0,
+  "text": "Add a random Attack into your hand. It costs 0 this turn. Exhaust.",
+  "text_up": "Add a random Attack into your hand. It costs 0 this turn. Exhaust.",
+  "type": "Skill"
+ },
+ "Inflame": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 2 Strength.",
+  "text_up": "Gain 3 Strength.",
+  "type": "Power"
+ },
+ "Intimidate": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Apply 1 Weak to ALL enemies. Exhaust.",
+  "text_up": "Apply 2 Weak to ALL enemies. Exhaust.",
+  "type": "Skill"
+ },
+ "Iron Wave": {
+  "changes": [
+   "Damage 5 → 7",
+   "Block 5 → 7"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 5 Block. Deal 5 damage.",
+  "text_up": "Gain 7 Block. Deal 7 damage.",
+  "type": "Attack"
+ },
+ "Juggernaut": {
+  "changes": [],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Whenever you gain Block, deal 5 damage to a random enemy.",
+  "text_up": "Whenever you gain Block, deal 7 damage to a random enemy.",
+  "type": "Power"
+ },
+ "Limit Break": {
+  "changes": [
+   "No longer has Exhaust"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Double your Strength. Exhaust.",
+  "text_up": "Double your Strength.",
+  "type": "Skill"
+ },
+ "Metallicize": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "At the end of your turn, gain 3 Block.",
+  "text_up": "At the end of your turn, gain 4 Block.",
+  "type": "Power"
+ },
+ "Offering": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Lose 6 HP. Gain [Energy] [Energy]. Draw 3 cards. Exhaust.",
+  "text_up": "Lose 6 HP. Gain [Energy] [Energy]. Draw 5 cards. Exhaust.",
+  "type": "Skill"
+ },
+ "Perfected Strike": {
+  "changes": [],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing \"Strike\".",
+  "text_up": "Deal 6 damage. Deals 3 additional damage for ALL your cards containing \"Strike\".",
+  "type": "Attack"
+ },
+ "Pommel Strike": {
+  "changes": [
+   "Damage 9 → 10"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 9 damage. Draw 1 card.",
+  "text_up": "Deal 10 damage. Draw 2 cards.",
+  "type": "Attack"
+ },
+ "Power Through": {
+  "changes": [
+   "Block 15 → 20"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Add 2 Wounds into your hand. Gain 15 Block.",
+  "text_up": "Add 2 Wounds into your hand. Gain 20 Block.",
+  "type": "Skill"
+ },
+ "Pummel": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 2 damage 4 times. Exhaust.",
+  "text_up": "Deal 2 damage 5 times. Exhaust.",
+  "type": "Attack"
+ },
+ "Rage": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Whenever you play an Attack this turn, gain 3 Block.",
+  "text_up": "Whenever you play an Attack this turn, gain 5 Block.",
+  "type": "Skill"
+ },
+ "Rampage": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 8 damage. Increase this card's damage by 5 this combat.",
+  "text_up": "Deal 8 damage. Increase this card's damage by 8 this combat.",
+  "type": "Attack"
+ },
+ "Reaper": {
+  "changes": [
+   "Damage 4 → 5"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 4 damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust.",
+  "text_up": "Deal 5 damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust.",
+  "type": "Attack"
+ },
+ "Reckless Charge": {
+  "changes": [
+   "Damage 7 → 10"
+  ],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Deal 7 damage. Shuffle a Dazed into your draw pile.",
+  "text_up": "Deal 10 damage. Shuffle a Dazed into your draw pile.",
+  "type": "Attack"
+ },
+ "Rupture": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Whenever you lose HP from a card, gain 1 Strength.",
+  "text_up": "Whenever you lose HP from a card, gain 2 Strength.",
+  "type": "Power"
+ },
+ "Searing Blow": {
+  "changes": [
+   "Damage 12 → 16"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 12 damage. Can be Upgraded any number of times.",
+  "text_up": "Deal 16 damage. Can be Upgraded any number of times.",
+  "type": "Attack"
+ },
+ "Second Wind": {
+  "changes": [
+   "Block 5 → 7"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Exhaust all non-Attack cards in your hand. Gain 5 Block for each card Exhausted.",
+  "text_up": "Exhaust all non-Attack cards in your hand. Gain 7 Block for each card Exhausted.",
+  "type": "Skill"
+ },
+ "Seeing Red": {
+  "changes": [
+   "Cost 1 → 0"
+  ],
+  "cost": 1,
+  "cost_up": 0,
+  "text": "Gain [Energy] [Energy]. Exhaust.",
+  "text_up": "Gain [Energy] [Energy]. Exhaust.",
+  "type": "Skill"
+ },
+ "Sentinel": {
+  "changes": [
+   "Block 5 → 8"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 5 Block. If this card is Exhausted, gain [Energy] [Energy].",
+  "text_up": "Gain 8 Block. If this card is Exhausted, gain [Energy] [Energy] [Energy].",
+  "type": "Skill"
+ },
+ "Sever Soul": {
+  "changes": [
+   "Damage 16 → 22"
+  ],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Exhaust all non-Attack cards in your hand. Deal 16 damage.",
+  "text_up": "Exhaust all non-Attack cards in your hand. Deal 22 damage.",
+  "type": "Attack"
+ },
+ "Shockwave": {
+  "changes": [],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Apply 3 Weak and Vulnerable to ALL enemies. Exhaust.",
+  "text_up": "Apply 5 Weak and Vulnerable to ALL enemies. Exhaust.",
+  "type": "Skill"
+ },
+ "Shrug It Off": {
+  "changes": [
+   "Block 8 → 11"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 8 Block. Draw 1 card.",
+  "text_up": "Gain 11 Block. Draw 1 card.",
+  "type": "Skill"
+ },
+ "Spot Weakness": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "If the enemy intends to attack, gain 3 Strength.",
+  "text_up": "If the enemy intends to attack, gain 4 Strength.",
+  "type": "Skill"
+ },
+ "Strike": {
+  "changes": [
+   "Damage 6 → 9"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 6 damage.",
+  "text_up": "Deal 9 damage.",
+  "type": "Attack"
+ },
+ "Sword Boomerang": {
+  "changes": [],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 3 damage to a random enemy 3 times.",
+  "text_up": "Deal 3 damage to a random enemy 4 times.",
+  "type": "Attack"
+ },
+ "Thunderclap": {
+  "changes": [
+   "Damage 4 → 7"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 4 damage and apply 1 Vulnerable to ALL enemies.",
+  "text_up": "Deal 7 damage and apply 1 Vulnerable to ALL enemies.",
+  "type": "Attack"
+ },
+ "True Grit": {
+  "changes": [
+   "Block 7 → 9"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Gain 7 Block. Exhaust 1 card at random.",
+  "text_up": "Gain 9 Block. Exhaust 1 card.",
+  "type": "Skill"
+ },
+ "Twin Strike": {
+  "changes": [
+   "Damage 5 → 7"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 5 damage twice.",
+  "text_up": "Deal 7 damage twice.",
+  "type": "Attack"
+ },
+ "Uppercut": {
+  "changes": [],
+  "cost": 2,
+  "cost_up": 2,
+  "text": "Deal 13 damage. Apply 1 Weak. Apply 1 Vulnerable.",
+  "text_up": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable.",
+  "type": "Attack"
+ },
+ "Warcry": {
+  "changes": [],
+  "cost": 0,
+  "cost_up": 0,
+  "text": "Draw 1 card. Put a card from your hand onto the top of your draw pile. Exhaust.",
+  "text_up": "Draw 2 cards. Put a card from your hand onto the top of your draw pile. Exhaust.",
+  "type": "Skill"
+ },
+ "Whirlwind": {
+  "changes": [
+   "Damage 5 → 8"
+  ],
+  "cost": -1,
+  "cost_up": -1,
+  "text": "Deal 5 damage to ALL enemies X times.",
+  "text_up": "Deal 8 damage to ALL enemies X times.",
+  "type": "Attack"
+ },
+ "Wild Strike": {
+  "changes": [
+   "Damage 12 → 17"
+  ],
+  "cost": 1,
+  "cost_up": 1,
+  "text": "Deal 12 damage. Shuffle a Wound into your draw pile.",
+  "text_up": "Deal 17 damage. Shuffle a Wound into your draw pile.",
+  "type": "Attack"
+ }
+}

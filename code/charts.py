@@ -356,7 +356,7 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
 
 def count(head) -> str:
     """The sample-size column (event pages count visits, not offers)."""
-    return "n offered" if "n offered" in head else "n visits"
+    return next((h for h in ("n offered", "n") if h in head), "n visits")
 
 
 def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[str, str]]:
@@ -631,7 +631,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
                 used.add(suffix)
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
         head = [plain(h) for h in cells(lines[0])]
-        shown = head[0] == "Enemy" or head[1:2] == ["Drunk there"]  # (read as they are)
+        shown = head[0] in ("Enemy", "Also held") or head[1:2] == ["Drunk there"]  # (read as they are)
         out += lines if shown else details(lines)
     return out
 
@@ -800,7 +800,7 @@ def main() -> None:
                  "[StS-Apotheosis](https://sts-apotheosis.github.io/).", "",
                  "**These are an AI's results, not a human's.** The AI wins 93.7% of these runs, so \"good\" here means good "
                  "for how it plays.", "",
-                 f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
+                 f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, upgrades, relics, potions and shops at a glance, by act.",
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
                  *potions, *neow, *events, *enemies,

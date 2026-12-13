@@ -215,6 +215,28 @@ The pages in [enemies/](enemies/README.md) rate a fight by how often it kills.
   floor and deck size, using the HP still missing after the fight. This is correlation: the AI chose what it holds. For a
   fairer test of a card or relic against a boss, use the boss tables on its own page (offered against not offered).
 
+<!-- upgrade-method -->
+## Upgrades
+
+The [upgrade tier list](tier-lists/upgrades.md) and the Upgrade section of each card page.
+
+- **Priority:** at every campfire upgrade, event upgrade and Neow upgrade, the deck is rebuilt and the cards that could
+  have been upgraded are listed. "Picked" is the share of those screens where the card was the one. The tier list fits one
+  strength per card so that P(picked) = strength / sum of strengths on offer (a Plackett-Luce model, every 10th game), so
+  a card is not marked down for sharing decks with better upgrades. Tiers cut the log strength at the same standard
+  deviations as the other lists. It is the AI's preference, not a measured gain.
+- **Random upgrades** (War Paint, Whetstone, Tiny House, Shining Light): among runs that got one, which cards it hit is
+  random. A card hit is compared with another card hit instead (not with no upgrade). Compared within the same source, floor band, number of cards it could have hit and copies held. Events where the
+  number of upgrades seen on that floor does not match (the run ended first, or something else upgraded too) are dropped.
+- **Offered upgraded:** card rewards with the card upgraded against plain, same act, room and floor. Runs holding the Egg
+  that upgrades that card type are left out. Acts 2 to 4 only; Act 1 rewards are never upgraded.
+- **Smithed:** runs that upgraded the card against runs that upgraded something else while it was available, same act,
+  floor and HP band. The choice is the AI's, so this is correlation.
+- A number needs 3,000+ cases and a range no wider than ±1.0, or it reads "too few runs".
+- Code: `upgrade_extract.py`, `upgrade_stats.py`, `upgrade_pages.py`, `upgrade_text.py` (card text from the game).
+
+<!-- /upgrade-method -->
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

@@ -8,6 +8,7 @@
 
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer, and the AI takes it only 9% of the time.
 - **Pairs well with:** [Bronze Scales](../relics/bronze-scales.md), [Pen Nib](../relics/pen-nib.md), [Battle Trance](battle-trance.md).
+- **Upgrade:** tier D (rank 53 of 75), picked 1.4% of the times it could be at a campfire. Upgraded it reads: "Deal 8 damage. Increase this card's damage by 8 this combat." [Details](#upgrade).
 
 ## By act
 
@@ -110,6 +111,94 @@ The table's last column, "against the first copy", is taken against passed (anot
 </details>
 
 None of the build-around cards and relics checked clearly changes this.
+
+## Upgrade
+
+- **Now** (1 energy): Deal 8 damage. Increase this card's damage by 5 this combat.
+- **Upgraded** (1 energy): Deal 8 damage. Increase this card's damage by 8 this combat.
+
+**Upgrade tier D**, ranked 53 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it about as often in every act.
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/rampage-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | 1.4% | 1.5M |
+| Events | 1.2% | 44k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/rampage-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | 0.7% | D | 427k |
+| Act 2 | 1.4% | C | 530k |
+| Act 3 | 2.2% | C | 327k |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/rampage-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | 0.5% | 127k |
+| Act 1: The Guardian | 0.5% | 145k |
+| Act 1: Hexaghost | 1.0% | 154k |
+| Act 2: Bronze Automaton | 1.3% | 173k |
+| Act 2: The Champ | 1.5% | 185k |
+| Act 2: The Collector | 1.4% | 171k |
+| Act 3: Awakened One | 2.3% | 109k |
+| Act 3: Time Eater | 2.1% | 109k |
+| Act 3: Donu and Deca | 2.1% | 109k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/rampage-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (-0.42 ±0.48) | 13k |
+| Offered already upgraded (per offer) | (+0.03 ±0.06) | 330k |
+| Smithed it, not another card (correlation only) | -0.54 ±0.22 | 20k |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 9% when upgraded, 4% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+Nothing the run holds moves how often it is picked by much (a quarter more or less, and 3 points).
 
 ## Synergies and anti-synergies
 

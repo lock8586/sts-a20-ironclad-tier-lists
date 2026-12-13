@@ -8,6 +8,7 @@
 ## Contents
 
 - [Card rewards](#card-rewards)
+- [Upgrades](#upgrades)
 - [Elite and chest relics](#elite-and-chest-relics)
 - [Boss relics](#boss-relics)
 - [Shop cards](#shop-cards)
@@ -52,6 +53,33 @@ Cards offered after a fight. [One page per card](../cards/README.md).
 ![Card rewards, act 4](../images/cards-act4.jpg)
 
 </details>
+
+<!-- upgrades -->
+## Upgrades
+
+Which cards are the premium upgrades: what the AI upgrades first at a campfire. It ranks the AI's choices, not a measured gain. [Full table with ranks and the two randomized tests](upgrades.md).
+
+![Upgrades, all acts](../images/upgrades-all.jpg)
+
+<details><summary>Upgrades: Act 1</summary>
+
+![Upgrades, act 1](../images/upgrades-act1.jpg)
+
+</details>
+
+<details><summary>Upgrades: Act 2</summary>
+
+![Upgrades, act 2](../images/upgrades-act2.jpg)
+
+</details>
+
+<details><summary>Upgrades: Act 3</summary>
+
+![Upgrades, act 3](../images/upgrades-act3.jpg)
+
+</details>
+
+<!-- /upgrades -->
 
 ## Elite and chest relics
 

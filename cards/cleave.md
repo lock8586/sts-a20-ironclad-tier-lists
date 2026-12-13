@@ -8,6 +8,7 @@
 
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer, and the AI takes it only 2% of the time.
 - **Pairs well with:** [Warped Tongs](../relics/warped-tongs.md), [Immolate](immolate.md), [Cursed Key](../relics/cursed-key.md), [Havoc](havoc.md).
+- **Upgrade:** tier D (rank 55 of 75), picked 1.1% of the times it could be at a campfire. Damage 8 → 11. [Details](#upgrade).
 
 ## By act
 
@@ -110,6 +111,95 @@ The table's last column, "against the first copy", is taken against passed (anot
 </details>
 
 None of the build-around cards and relics checked clearly changes this.
+
+## Upgrade
+
+- **Now** (1 energy): Deal 8 damage to ALL enemies.
+- **Upgraded** (1 energy): Deal 11 damage to ALL enemies.
+- **Changes:** Damage 8 → 11.
+
+**Upgrade tier D**, ranked 55 of 75 in the [upgrade tier list](../tier-lists/upgrades.md). The AI upgrades it most in Act 1 (2.8%), least in Act 3 (<0.1%).
+
+### How often the AI upgrades it
+
+![How often the AI upgrades it](charts/cleave-picked.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Where | Picked | n |
+|---|---:|---:|
+| Campfire (smith) | 1.1% | 801k |
+| Events | 2.7% | 27k |
+
+</details>
+
+Of the times this card could have been the upgrade, how often it was. Relics that upgrade (War Paint, Whetstone and Tiny House, like the Shining Light event) pick at random, so they are not in this count.
+
+**By act**
+
+At campfires. Shares tend to fall later partly because there is more to choose from.
+
+![By act](charts/cleave-picked-by-act.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act | Picked | Upgrade tier | n |
+|---|---:|---:|---:|
+| Act 1 | 2.8% | C | 300k |
+| Act 2 | <0.1% | D | 319k |
+| Act 3 | <0.1% | F | 122k |
+
+</details>
+
+**By act boss**
+
+At campfires. The boss is random and shown on the map from the start of the act.
+
+![By act boss](charts/cleave-picked-by-act-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Act boss | Picked | n |
+|---|---:|---:|
+| Act 1: Slime Boss | 3.9% | 124k |
+| Act 1: The Guardian | 2.8% | 92k |
+| Act 1: Hexaghost | 1.1% | 84k |
+| Act 2: Bronze Automaton | <0.1% | 106k |
+| Act 2: The Champ | <0.1% | 105k |
+| Act 2: The Collector | 0.1% | 108k |
+| Act 3: Awakened One | <0.1% | 40k |
+| Act 3: Time Eater | <0.1% | 41k |
+| Act 3: Donu and Deca | <0.1% | 40k |
+
+</details>
+
+### What the upgrade is worth
+
+![What the upgrade is worth](charts/cleave-by-test.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Test | Wins per 100 | n |
+|---|---:|---:|
+| A random upgrade hit this card, not another (per copy) | (+0.34 ±0.69) | 7,421 |
+| Offered already upgraded (per offer) | (0.00 ±0.04) | 898k |
+| Smithed it, not another card (correlation only) | -3.76 ±0.56 | 8,819 |
+
+</details>
+
+Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+
+- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so runs where they hit this card can be compared fairly with runs where they hit others. It says how good a target this card is compared with the deck's other upgradable cards, not what an upgrade is worth against none: a minus means the upgrade would have done more somewhere else. The cleanest test here, but only runs that got one of those.
+- **Offered upgraded:** whether a card reward arrives upgraded is random (Acts 2 and 3; runs holding the matching Egg are left out). It is per offer, so a card the AI rarely takes scores near zero however good the upgrade is. Taken 1% when upgraded, 0% when plain.
+- **Smithed:** same campfire floor, act and HP, both runs could upgrade this card. The AI chose which, for reasons such as its deck and the fight ahead, so this is a correlation and can point the wrong way.
+
+### What it goes with
+
+Nothing the run holds moves how often it is picked by much (a quarter more or less, and 3 points).
 
 ## Synergies and anti-synergies
 
