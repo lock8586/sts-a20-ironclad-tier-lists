@@ -8,7 +8,9 @@ public repo. Does not commit or push.
 
 Neow has two sources of colorless cards, each a "choose 1 of 3" screen: "choose a colorless card" (uncommon cards, no
 drawback) and "choose a rare colorless card" (rare cards, with a drawback). The three cards are random, so among runs that
-took an option, the runs shown card X are compared with the runs not shown it.
+took an option, the runs shown card X are compared with the runs not shown it. Those numbers are against an average card of
+the same option, so they cannot be merged into one list. The combined list uses Runs.picked(): the chance of beating the
+Heart after picking the card, drawback included.
 """
 from __future__ import annotations
 
@@ -21,6 +23,7 @@ HERE = Path(__file__).resolve().parent
 OPTIONS = {"choose a colorless card": "uncommon", "choose a rare colorless card": "rare"}
 COSTS = ("lose 10% max HP", "take 30% damage", "lose all gold", "a curse")
 NAME = "neow-colorless"
+MIN_TAKE = .05  # picked less often than this: no value for picking it can be estimated
 
 
 def rows(a) -> None:
@@ -68,6 +71,44 @@ class Runs:
         import numpy as np
         return np.array([card in o for o in self.offered])
 
+    def picked(self, option: str, boss: str | None = None) -> dict[str, dict]:
+        """card -> {win: Heart wins per 100 runs after picking it from this option, se}. The drawback paid for the option is
+        in the number, so cards of both options are on one scale. The three cards shown are random, so they serve as
+        instruments for which one was picked (two-stage least squares within drawback and Act 1 boss); this takes out the
+        difference between the screens a card is picked from."""
+        import numpy as np
+
+        on = self.took == option
+        if boss:
+            on &= self.boss == boss
+        i = np.flatnonzero(on)
+        cards = sorted(set().union(*(self.offered[k] for k in i)))
+        Z = np.array([[c in self.offered[k] for c in cards] for k in i], float)
+        choice = self.runs["choice"]
+        D = np.array([[choice[k] == c and c in self.offered[k] for c in cards] for k in i], float)
+        keep = np.flatnonzero(D.sum(0) >= MIN_TAKE * Z.sum(0))
+        _, s = np.unique(np.char.add(self.dr[i], self.boss[i]), return_inverse=True)
+        picks, y_all, xbar = D.sum(0), self.win[i], D[:, keep].mean(0)
+
+        def within(M):
+            mean = np.zeros((s.max() + 1, M.shape[1]))
+            np.add.at(mean, s, M)
+            return M - (mean / np.bincount(s)[:, None])[s]
+
+        # (one card column is dropped: every screen shows three, so they add up to a constant)
+        Z, X, y = within(Z)[:, :-1], within(D[:, keep]), within(self.win[i][:, None])[:, 0]
+        fit = Z @ np.linalg.solve(Z.T @ Z, Z.T @ X)
+        Q = np.linalg.inv(fit.T @ X)
+        b = Q @ (fit.T @ y)
+        e = y - X @ b
+        V = Q @ ((fit * e[:, None] ** 2).T @ fit) @ Q.T
+        out = {}
+        for k, j in enumerate(keep):
+            d = np.eye(len(keep))[k] - xbar  # from the average run of this option to a run that picked this card
+            out[cards[j]] = dict(item=cards[j], win=100 * (y_all.mean() + d @ b), se=100 * (y_all.var() / len(i) + d @ V @ d) ** .5,
+                                 offered=float(picks[j]))
+        return out
+
     def by_cost(self, card: str, cost: str) -> dict | None:
         """Extra Heart wins per 100 runs shown the card, among runs that paid this drawback (same Act 1 boss)."""
         on = (self.took == "choose a rare colorless card") & (self.dr == cost)
@@ -113,7 +154,8 @@ def number(x: float, se: float, digits: int = 2):
     return v
 
 
-def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: int = 2) -> str:
+def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: int = 2,
+         note: str = "Blue = better, red = worse, darker = bigger. Grey = may be no effect.") -> str:
     """One coloured box per card and column. lines: (card, [result or None per column]). Grey = may be no effect."""
     import charts
     from guidelib import plus
@@ -139,11 +181,87 @@ def grid(name: str, columns: list[str], lines: list[tuple], what: str, digits: i
                         f'width="{cw - 4:.1f}" height="24" rx="4" opacity="{alpha:.2f}"/>'
                         + charts.text(x + cw / 2, y + 19, plus(r["extra"], digits), "num", "middle") + "</g>")
         y += 28
-    body += [charts.text(16, y + 22, "Blue = better, red = worse, darker = bigger. Grey = may be no effect.", "dim small")]
+    body += [charts.text(16, y + 22, note, "dim small")]
     return charts.svg(y + 34, body, f"{name}: {what}")
 
 
 # ---- pages ----
+
+def combined(D, R: Runs, clone: Path, save, data: dict) -> tuple[list[str], list[dict]]:
+    """The one list of all cards: page lines and the ranked rows."""
+    import charts
+    import tierdraw
+    from guidelib import CUTS, num, plus, signed, table
+    from neow_guides import BOSSES, took
+
+    average = 100 * D.rate  # of all games
+    ranked, skipped = [], []
+    for option, rarity in OPTIONS.items():
+        value = R.picked(option)
+        for r in data[option][0]:
+            if r["item"] in value:
+                ranked.append(dict(value[r["item"]], rarity=rarity, take=r["take"]))
+            else:
+                skipped.append(dict(item=r["item"], rarity=rarity, take=r["take"]))
+    assert len(ranked) + len(skipped) == 35
+    for r in ranked:
+        r["extra"] = r["win"] - average
+    ranked.sort(key=lambda r: -r["extra"])
+    xs = [r["extra"] for r in ranked]
+    mean = sum(xs) / len(xs)
+    sd = (sum((x - mean) ** 2 for x in xs) / len(xs)) ** .5
+    for r in ranked:
+        r["tier"] = next(t for t, c in CUTS if (r["extra"] - mean) / sd > c)
+
+    image = f"study-{NAME}.jpg"
+    chip = lambda r: (r["item"], f"{r['rarity']} · wins {r['win']:.1f}%", False)
+    rows = [(t, [chip(r) for r in ranked if r["tier"] == t]) for t, _ in CUTS]
+    rows = [(t, c) for t, c in rows if c]
+    rows.append(("Skip", [(r["item"], f"{r['rarity']} · {took(r['take'])}", True) for r in skipped]))
+    tierdraw.draw(str(clone / "images" / image), "Neow: every colorless card, uncommon and rare",
+                  "Ranked by how often runs that pick it go on to beat the Heart. A20 Ironclad.", rows,
+                  [f"Win rate after picking it, drawback included (rare cards cost one). An average run wins {average:.1f}%.",
+                   "Skip = the AI picks it under 5% of the time, so its win rate cannot be measured.", tierdraw.CREDIT], chip_w=206)
+
+    bar_rows, points = [], []
+    for r in ranked:
+        v, sure = number(r["extra"], r["se"]), abs(r["extra"]) >= 2 * r["se"]
+        label = r["item"] + (" (rare)" if r["rarity"] == "rare" else "")
+        tip = (f"{label}: wins {r['win']:.1f}% ±{2 * r['se']:.1f} after picking it, {v.full} against an average run. "
+               f"Picked {took(r['take'])} of the time, {num(r['offered'])} picks")
+        bar_rows.append((label, v, sure, f"{r['win']:.1f}%", tip, "", False))
+        points.append((r["item"], 100 * r["take"], v, sure, tip, ""))
+    by_boss = {b: {} for b in BOSSES[1]}
+    for b in by_boss:
+        usual = 100 * D.w[D.boss1 == b].sum() / D.n[D.boss1 == b].sum()
+        for option in OPTIONS:
+            by_boss[b].update({c: dict(r, extra=r["win"] - usual) for c, r in R.picked(option, b).items()})
+    boss_grid = [(r["item"], [by_boss[b].get(r["item"]) for b in BOSSES[1]]) for r in ranked]
+    body = [[r["item"], r["rarity"], r["tier"], f"{r['win']:.1f}%", signed(r["extra"], r["se"]), took(r["take"]),
+             num(r["offered"])] for r in ranked]
+    body += [[r["item"], r["rarity"], "Skip", "–", "–", took(r["take"]), "–"] for r in skipped]
+    lines = ["## The tier list: all 35 cards together", "",
+             f"![All colorless cards from Neow](../images/{image})", "",
+             "Uncommon and rare cards are ranked by the same thing: **of the runs that pick this card from Neow, how many beat "
+             "the Heart.** A rare card's number already includes the drawback paid to get it, so it has to be good enough to "
+             "make up for that.", "",
+             "### Ranking", "",
+             f"Bars show the difference from an average run, which wins {average:.1f}%. Cards not marked (rare) are uncommon.",
+             "", f"![Ranking of all cards]({save('all-ranking', charts.bars('Card', bar_rows, 'Win rate', what='Against an average run, per 100'))})", "",
+             *charts.details(table(["Card", "Rarity", "Tier", "Win rate", "Against average", "Picked", "Times picked"], body).split("\n")), "",
+             "The [detail by rarity](#detail-by-rarity) asks a different question, what being *shown* a card is worth, so its "
+             "order differs.", "",
+             "### Value against how often it is picked", "",
+             f"![All cards: value and pick rate]({save('all-taken', charts.scatter('All cards', points, 'takes', True).replace('>Extra wins per 100 runs<', '>Against an average run, per 100<'))})", "",
+             "### By the Act 1 boss on the map", "",
+             "You can see the boss while you choose. Each column uses a third of the runs, so it is much less certain than the "
+             "ranking.", "",
+             f"![All cards by Act 1 boss]({save('all-act1-boss', grid('All cards', list(BOSSES[1]), boss_grid, 'Against an average run with that boss', 1, 'Blue = above average, red = below, darker = bigger. Grey = may be average.'))})", "",
+             *charts.details(table(["Card", *BOSSES[1]],
+                                   [[c, *[signed(x["extra"], x["se"], 1) if x else "–" for x in cells]]
+                                    for c, cells in boss_grid]).split("\n")), ""]
+    return lines, ranked
+
 
 def study(D, R: Runs, clone: Path, save) -> list[str]:
     """The study page as markdown lines; save(name, svg) -> image path."""
@@ -167,17 +285,17 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
     pick = lambda o, good: [r["item"] for r in sorted(data[o][0], key=lambda r: -r["extra"] if good else r["extra"])
                             if (r["extra"] > 0) == good and abs(r["extra"]) >= 2 * r["se"]][:3]
     link = lambda o: f"(../neow/{slug(o)}.md)"
-
+    together, ranked = combined(D, R, clone, save, data)
     lines = ["# Which colorless card from Neow?", "",
              "[All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human", "",
-             f"A tier list of all 35 colorless cards Neow can offer on floor 1, from {num(D.games)} games by the Apotheosis AI "
-             f"(it wins {100 * D.rate:.1f}% of them). These are that AI's results, not a human's.", "",
+             f"One tier list of all the colorless cards, uncommon and rare, that Neow can offer on floor 1, from {num(D.games)} "
+             f"games by the Apotheosis AI (it wins {100 * D.rate:.1f}% of them). These are that AI's results, not a human's.", "",
              "## The short answer", "",
-             f"- **Best uncommon:** {', '.join(pick('choose a colorless card', True))}.",
-             f"- **Best rare:** {', '.join(pick('choose a rare colorless card', True))}.",
-             f"- **Worst rare to be shown:** {', '.join(pick('choose a rare colorless card', False))}.",
-             "- The rare cards sit behind a drawback, and on average that trade came out slightly behind the other drawback "
-             "bonuses ([below](#what-the-drawback-costs)).", "",
+             f"- **Best five:** " + ", ".join(f"{r['item']}{' (rare)' if r['rarity'] == 'rare' else ''} {r['win']:.1f}%"
+                                             for r in ranked[:5]) + ".",
+             f"- An average run wins {100 * D.rate:.1f}%. The percentages are how often runs win after picking the card.",
+             "- Rare cards cost a drawback, and most of them do not make up for it. Apotheosis does by a wide margin.", "",
+             *together,
              "## Where these cards come from", "",
              table(["Neow option", "Cards", "What you pay", "AI takes it", "Offering it, wins per 100", "Runs that took it"],
                    [[f"[{o[0].upper() + o[1:]}]{link(o)}", f"{len(data[o][0])} {OPTIONS[o]}",
@@ -186,7 +304,11 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
              "Both show 3 random cards and you pick 1 or none. \"Offering it\" compares the option with other options in the same "
              "place on Neow's screen, so the two rows have different baselines. They cannot be subtracted from each other.", "",
              "## How to read the numbers", "",
-             "- **Wins per 100** = extra Heart kills per 100 runs *shown* the card, against runs that took the same option and "
+             "- **Win rate** (the combined list): Heart kills per 100 runs that picked the card from Neow, drawback included. It "
+             "is corrected for which other cards were on the screen (the three are random), which changes the popular cards by "
+             "very little.",
+             "- Whether to take the colorless option at all was the AI's choice, made before seeing the cards.",
+             "- **Wins per 100** in the detail by rarity = extra Heart kills per 100 runs *shown* the card, against runs that took the same option and "
              "were shown other cards. The cards are random, so this is a fair comparison.",
              "- 0 is an average card from that option. A minus means worse than the other cards, not worse than nothing.",
              "- It counts every run shown the card, whether or not the AI picked it. A card it never picks ends up below "
@@ -194,16 +316,12 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
              "- **Taken** = how often the AI picked the card when it was one of the three.",
              "- ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.", ""]
 
+    lines += ["## Detail by rarity", "",
+              "Here each card is compared with the other cards of its own rarity, counting every run that was shown it. The ranges "
+              "are much smaller, but the two rarities cannot be compared with each other.", ""]
     for option, rarity in OPTIONS.items():
         found, T = data[option]
         Rarity = rarity.title()
-        image = f"study-{NAME}-{rarity}.jpg"
-        chip = lambda r: (r["item"], f"{plus(r['extra'])} ±{2 * r['se']:.2f} · {took(r['take'])}")
-        tierdraw.draw(str(clone / "images" / image), f"Neow: {rarity} colorless cards",
-                      f"Choose 1 of 3 on floor 1{', paid for with a drawback' if rarity == 'rare' else ''}. A20 Ironclad.",
-                      tierdraw.tiers(found, chip),
-                      ["Extra Heart kills per 100 runs shown the card, then how often the AI took it.",
-                       "0 = an average card from this option. Tier C is close to average.", tierdraw.CREDIT], chip_w=206)
         ranked = sorted(found, key=lambda r: -r["extra"])
         bar_rows = []
         points = []
@@ -215,27 +333,26 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
         by_boss = {b: {r["item"]: r for r in D.inside("offered", option, b)} for b in BOSSES[1]}
         boss_grid = [(r["item"], [by_boss[b].get(r["item"]) for b in BOSSES[1]]) for r in ranked]
         fights = [(r["item"], [R.deaths(option, r["item"], act) for act in (1, 2, 3, 4)]) for r in ranked]
-        lines += [f"## {Rarity} cards", "",
+        lines += [f"### {Rarity} cards", "",
                   f"From [{option[0].upper() + option[1:]}]{link(option)}: {len(found)} cards, {num(ran[option])} runs. The AI took "
                   f"none of the three {100 * R.skipped[R.took == option].mean():.0f}% of the time.", "",
-                  f"![{Rarity} tier list](../images/{image})", "",
-                  "### Ranking", "",
+                  f"#### {Rarity}: ranking", "",
                   f"![{Rarity} ranking]({save(rarity + '-ranking', charts.bars('Card', bar_rows, 'Taken'))})", "",
                   *charts.details(table(["Card", "Tier", "Wins per 100", "Taken", "n shown"],
                                         [[r["item"], T[r["item"]], signed(r["extra"], r["se"]), took(r["take"]), num(r["offered"])]
                                          for r in found]).split("\n")), "",
-                  "### Value against how often it is taken", "",
+                  f"#### {Rarity}: value against how often it is taken", "",
                   "The AI's favourites should sit top right. A card taken often but scoring low is one it may overrate.", "",
                   f"![{Rarity}: value and take rate]({save(rarity + '-taken', charts.scatter(Rarity + ' cards', points, 'takes', True))})", "",
-                  "### By the Act 1 boss on the map", "",
-                  "You can see the boss while you choose. Each column uses only runs with that boss, so it is about 1.7 times less "
+                  f"#### {Rarity}: by the Act 1 boss", "",
+                  "Each column uses only runs with that boss, so it is about 1.7 times less "
                   "certain than the ranking.", "",
                   f"![{Rarity} by Act 1 boss]({save(rarity + '-act1-boss', grid(Rarity + ' cards', list(BOSSES[1]), boss_grid, 'Wins per 100, by Act 1 boss'))})", "",
                   *charts.details(table(["Card", *BOSSES[1], "n shown"],
                                         [[c, *[signed(x["extra"], x["se"]) if x else "–" for x in cells],
                                           num(next(r["offered"] for r in ranked if r["item"] == c))]
                                          for c, cells in boss_grid]).split("\n")), "",
-                  "### In the boss fights", "",
+                  f"#### {Rarity}: in the boss fights", "",
                   "Deaths avoided per 100 boss fights when shown the card, among runs that reached that fight. Plus is good.", "",
                   f"![{Rarity} boss fights]({save(rarity + '-boss-fights', grid(Rarity + ' cards', ['Act 1', 'Act 2', 'Act 3', 'Heart'], fights, 'Deaths avoided per 100 fights'))})", "",
                   *charts.details(table(["Card", "Act 1", "Act 2", "Act 3", "Heart"],
@@ -274,11 +391,16 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
               "## Limits", "",
               "- Which option to take was the AI's choice. The comparisons are only between runs that made the same choice, so "
               "they hold for how this AI plays, after taking that option.",
-              "- A card's number mixes how often it is picked with what it does when picked.",
+              "- The combined list's correction assumes a card left on the screen does nothing and that a pick is worth the same "
+              "whatever the other two cards were. The uncommon cards fit that well, the rare ones a little less.",
+              "- A card picked only when the other two are bad (a low pick rate) is measured on those screens only.",
+              "- In the detail by rarity, a card's number mixes how often it is picked with what it does when picked.",
               "- With 35 cards and several splits, a few small differences will be luck.",
               "- Colorless cards bought in shops have their [own tier list](../tier-lists/README.md#colorless-cards): a different "
               "question (paying gold later in the run).", "",
               "## How this was counted", "",
+              "The combined list is a two-stage least squares estimate: the cards shown are the instruments, the card picked "
+              "(or none) is what they move. "
               "Neow's four options and the three cards on the colorless screen were rebuilt for every game by replaying it from "
               "its seed. Comparisons are matched on the drawback and on the Act 1 boss shown on the map. As a check, adding the "
               "first two fights to the matching moves no card's value by more than 0.02. Code: "
@@ -288,8 +410,8 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
 
 INDEX = ["# Ad-hoc studies: A20 Ironclad", "", "[Main page](../README.md)", "",
          "One-off questions, answered from the same 5,000,000 games. These are an AI's results, not a human's.", "",
-         f"- **[Which colorless card from Neow?]({NAME}.md)**: tier lists of the 20 uncommon and 15 rare colorless cards Neow "
-         "can offer on floor 1, with take rates, bosses and what the drawback costs."]
+         f"- **[Which colorless card from Neow?]({NAME}.md)**: one tier list of all the uncommon and rare colorless cards "
+         "Neow can offer on floor 1, with pick rates, bosses and what the drawback costs."]
 
 
 def edit(path: Path, old: str, new: str, mark: str) -> None:
@@ -306,6 +428,8 @@ def build(a) -> None:
 
     clone = Path(a.clone)
     D, R = Data(a.sums, a.subs, str(clone / "cards")), Runs(a.rows)
+    for f in (clone / "images").glob(f"study-{NAME}*.jpg"):
+        f.unlink()
     for d in (clone / "studies" / "charts", clone / "docs" / "studies"):
         shutil.rmtree(d, ignore_errors=True)  # all of it is made here
 
@@ -334,6 +458,7 @@ def build(a) -> None:
                 line = (clone / "studies" / line[line.index("](") + 2:-1]).read_text(encoding="utf-8")
             html_lines.append(line)
         page = charts.to_html(html_lines, href, lines[0].lstrip("# "))
+        page = page.replace("<h2>Detail by rarity", '<h2 id="detail-by-rarity">Detail by rarity')
         page = page.replace("<h2>What the drawback costs", '<h2 id="what-the-drawback-costs">What the drawback costs')
         charts.write(clone / "docs" / "studies" / f"{name}.html", page)
 

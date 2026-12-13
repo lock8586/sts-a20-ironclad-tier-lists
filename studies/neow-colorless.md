@@ -2,14 +2,109 @@
 
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
-A tier list of all 35 colorless cards Neow can offer on floor 1, from 5.0M games by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
+One tier list of all the colorless cards, uncommon and rare, that Neow can offer on floor 1, from 5.0M games by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
 
 ## The short answer
 
-- **Best uncommon:** Discovery, Dramatic Entrance, Panic Button.
-- **Best rare:** Apotheosis, Hand of Greed, Master of Strategy.
-- **Worst rare to be shown:** Mayhem, Chrysalis, The Bomb.
-- The rare cards sit behind a drawback, and on average that trade came out slightly behind the other drawback bonuses ([below](#what-the-drawback-costs)).
+- **Best five:** Apotheosis (rare) 97.3%, Discovery 94.8%, Hand of Greed (rare) 94.5%, Dramatic Entrance 94.3%, Panic Button 94.0%.
+- An average run wins 93.7%. The percentages are how often runs win after picking the card.
+- Rare cards cost a drawback, and most of them do not make up for it. Apotheosis does by a wide margin.
+
+## The tier list: all 35 cards together
+
+![All colorless cards from Neow](../images/study-neow-colorless.jpg)
+
+Uncommon and rare cards are ranked by the same thing: **of the runs that pick this card from Neow, how many beat the Heart.** A rare card's number already includes the drawback paid to get it, so it has to be good enough to make up for that.
+
+### Ranking
+
+Bars show the difference from an average run, which wins 93.7%. Cards not marked (rare) are uncommon.
+
+![Ranking of all cards](charts/neow-colorless-all-ranking.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | Rarity | Tier | Win rate | Against average | Picked | Times picked |
+|---|---:|---:|---:|---:|---:|---:|
+| Apotheosis | rare | S | 97.3% | +3.64 ±0.31 | 100% | 21k |
+| Discovery | uncommon | A | 94.8% | +1.09 ±0.37 | 100% | 15k |
+| Hand of Greed | rare | A | 94.5% | +0.77 ±0.55 | 79% | 8,596 |
+| Dramatic Entrance | uncommon | A | 94.3% | +0.58 ±0.19 | 94% | 69k |
+| Panic Button | uncommon | A | 94.0% | (+0.27 ±0.52) | 86% | 9,661 |
+| Flash of Steel | uncommon | A | 93.8% | (+0.15 ±0.32) | 83% | 27k |
+| Dark Shackles | uncommon | B | 93.6% | (-0.11 ±0.30) | 74% | 36k |
+| Swift Strike | uncommon | B | 92.8% | -0.88 ±0.37 | 63% | 28k |
+| Bandage Up | uncommon | B | 92.8% | -0.91 ±0.39 | 68% | 23k |
+| Master of Strategy | rare | B | 92.6% | -1.09 ±0.66 | 71% | 7,649 |
+| Good Instincts | uncommon | B | 92.4% | -1.28 ±0.78 | 31% | 14k |
+| Finesse | uncommon | C | 92.1% | -1.56 ±0.42 | 45% | 32k |
+| Blind | uncommon | C | 91.9% | -1.78 ±0.58 | 38% | 20k |
+| Trip | uncommon | C | 91.4% | -2.33 ±0.80 | 28% | 15k |
+| Thinking Ahead | rare | D | 90.4% | -3.31 ±1.19 | 31% | 6,472 |
+| Metamorphosis | rare | D | 90.2% | -3.48 ±0.69 | 59% | 9,884 |
+| Secret Technique | rare | D | 89.5% | -4.20 ±2.04 | 21% | 3,437 |
+| Magnetism | rare | F | 88.8% | -4.91 ±0.83 | 38% | 10k |
+| Purity | uncommon | F | 87.8% | -5.86 ±1.85 | 12% | 8,811 |
+| Violence | rare | F | 87.8% | -5.87 ±1.69 | 45% | 2,503 |
+| The Bomb | rare | F | 87.7% | -6.04 ±1.28 | 59% | 3,308 |
+| Mind Blast | uncommon | Skip | – | – | never | – |
+| Madness | uncommon | Skip | – | – | never | – |
+| Impatience | uncommon | Skip | – | – | never | – |
+| Panacea | uncommon | Skip | – | – | never | – |
+| Deep Breath | uncommon | Skip | – | – | never | – |
+| Enlightenment | uncommon | Skip | – | – | never | – |
+| Forethought | uncommon | Skip | – | – | never | – |
+| Jack of All Trades | uncommon | Skip | – | – | under 1% | – |
+| Transmutation | rare | Skip | – | – | never | – |
+| Sadistic Nature | rare | Skip | – | – | 1% | – |
+| Panache | rare | Skip | – | – | never | – |
+| Secret Weapon | rare | Skip | – | – | under 1% | – |
+| Chrysalis | rare | Skip | – | – | never | – |
+| Mayhem | rare | Skip | – | – | under 1% | – |
+
+</details>
+
+The [detail by rarity](#detail-by-rarity) asks a different question, what being *shown* a card is worth, so its order differs.
+
+### Value against how often it is picked
+
+![All cards: value and pick rate](charts/neow-colorless-all-taken.svg)
+
+### By the Act 1 boss on the map
+
+You can see the boss while you choose. Each column uses a third of the runs, so it is much less certain than the ranking.
+
+![All cards by Act 1 boss](charts/neow-colorless-all-act1-boss.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | The Guardian | Hexaghost | Slime Boss |
+|---|---:|---:|---:|
+| Apotheosis | +3.5 ±0.8 | +4.2 ±0.5 | +3.6 ±0.4 |
+| Discovery | +0.9 ±0.6 | +1.4 ±0.6 | +1.0 ±0.7 |
+| Hand of Greed | (+0.6 ±1.6) | +1.1 ±0.8 | (+0.7 ±0.9) |
+| Dramatic Entrance | +0.6 ±0.3 | +0.6 ±0.4 | +0.7 ±0.3 |
+| Panic Button | (+0.1 ±0.9) | (0.0 ±0.9) | (+0.9 ±1.0) |
+| Flash of Steel | (0.0 ±0.6) | (+0.1 ±0.5) | (+0.4 ±0.6) |
+| Dark Shackles | (-0.3 ±0.5) | (+0.1 ±0.5) | (0.0 ±0.5) |
+| Swift Strike | -1.2 ±0.6 | (-0.1 ±0.6) | -1.3 ±0.6 |
+| Bandage Up | -1.3 ±0.7 | -0.9 ±0.7 | (-0.4 ±0.7) |
+| Master of Strategy | (-0.2 ±1.2) | -1.5 ±1.1 | (-0.7 ±1.0) |
+| Good Instincts | -2.0 ±1.2 | (-0.9 ±1.5) | (-0.8 ±1.4) |
+| Finesse | -1.1 ±0.7 | -1.7 ±0.8 | -1.8 ±0.7 |
+| Blind | (-1.0 ±1.1) | -2.1 ±0.9 | -2.1 ±1.1 |
+| Trip | -1.9 ±1.6 | -2.4 ±1.2 | -2.4 ±1.4 |
+| Thinking Ahead | -3.8 ±1.7 | -2.3 ±2.2 | -3.4 ±1.9 |
+| Metamorphosis | -4.7 ±2.6 | -3.3 ±1.0 | -3.1 ±1.0 |
+| Secret Technique | (-3.1 ±3.2) | -5.8 ±3.7 | (-3.1 ±3.3) |
+| Magnetism | -3.9 ±2.1 | -4.8 ±1.2 | -4.9 ±1.3 |
+| Purity | -4.4 ±1.9 | – | -6.4 ±2.2 |
+| Violence | -6.2 ±2.7 | -7.7 ±3.6 | -3.8 ±2.4 |
+| The Bomb | -5.5 ±2.8 | -7.1 ±2.4 | -5.0 ±1.7 |
+
+</details>
 
 ## Where these cards come from
 
@@ -22,19 +117,23 @@ Both show 3 random cards and you pick 1 or none. "Offering it" compares the opti
 
 ## How to read the numbers
 
-- **Wins per 100** = extra Heart kills per 100 runs *shown* the card, against runs that took the same option and were shown other cards. The cards are random, so this is a fair comparison.
+- **Win rate** (the combined list): Heart kills per 100 runs that picked the card from Neow, drawback included. It is corrected for which other cards were on the screen (the three are random), which changes the popular cards by very little.
+- Whether to take the colorless option at all was the AI's choice, made before seeing the cards.
+- **Wins per 100** in the detail by rarity = extra Heart kills per 100 runs *shown* the card, against runs that took the same option and were shown other cards. The cards are random, so this is a fair comparison.
 - 0 is an average card from that option. A minus means worse than the other cards, not worse than nothing.
 - It counts every run shown the card, whether or not the AI picked it. A card it never picks ends up below average because it wasted one of the three places. That says nothing about how good the card would be if picked.
 - **Taken** = how often the AI picked the card when it was one of the three.
 - ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.
 
-## Uncommon cards
+## Detail by rarity
+
+Here each card is compared with the other cards of its own rarity, counting every run that was shown it. The ranges are much smaller, but the two rarities cannot be compared with each other.
+
+### Uncommon cards
 
 From [Choose a colorless card](../neow/choose-a-colorless-card.md): 20 cards, 321k runs. The AI took none of the three 7% of the time.
 
-![Uncommon tier list](../images/study-neow-colorless-uncommon.jpg)
-
-### Ranking
+#### Uncommon: ranking
 
 ![Uncommon ranking](charts/neow-colorless-uncommon-ranking.svg)
 
@@ -66,15 +165,15 @@ From [Choose a colorless card](../neow/choose-a-colorless-card.md): 20 cards, 32
 
 </details>
 
-### Value against how often it is taken
+#### Uncommon: value against how often it is taken
 
 The AI's favourites should sit top right. A card taken often but scoring low is one it may overrate.
 
 ![Uncommon: value and take rate](charts/neow-colorless-uncommon-taken.svg)
 
-### By the Act 1 boss on the map
+#### Uncommon: by the Act 1 boss
 
-You can see the boss while you choose. Each column uses only runs with that boss, so it is about 1.7 times less certain than the ranking.
+Each column uses only runs with that boss, so it is about 1.7 times less certain than the ranking.
 
 ![Uncommon by Act 1 boss](charts/neow-colorless-uncommon-act1-boss.svg)
 
@@ -106,7 +205,7 @@ You can see the boss while you choose. Each column uses only runs with that boss
 
 </details>
 
-### In the boss fights
+#### Uncommon: in the boss fights
 
 Deaths avoided per 100 boss fights when shown the card, among runs that reached that fight. Plus is good.
 
@@ -140,13 +239,11 @@ Deaths avoided per 100 boss fights when shown the card, among runs that reached 
 
 </details>
 
-## Rare cards
+### Rare cards
 
 From [Choose a rare colorless card](../neow/choose-a-rare-colorless-card.md): 15 cards, 77k runs. The AI took none of the three 4% of the time.
 
-![Rare tier list](../images/study-neow-colorless-rare.jpg)
-
-### Ranking
+#### Rare: ranking
 
 ![Rare ranking](charts/neow-colorless-rare-ranking.svg)
 
@@ -173,15 +270,15 @@ From [Choose a rare colorless card](../neow/choose-a-rare-colorless-card.md): 15
 
 </details>
 
-### Value against how often it is taken
+#### Rare: value against how often it is taken
 
 The AI's favourites should sit top right. A card taken often but scoring low is one it may overrate.
 
 ![Rare: value and take rate](charts/neow-colorless-rare-taken.svg)
 
-### By the Act 1 boss on the map
+#### Rare: by the Act 1 boss
 
-You can see the boss while you choose. Each column uses only runs with that boss, so it is about 1.7 times less certain than the ranking.
+Each column uses only runs with that boss, so it is about 1.7 times less certain than the ranking.
 
 ![Rare by Act 1 boss](charts/neow-colorless-rare-act1-boss.svg)
 
@@ -208,7 +305,7 @@ You can see the boss while you choose. Each column uses only runs with that boss
 
 </details>
 
-### In the boss fights
+#### Rare: in the boss fights
 
 Deaths avoided per 100 boss fights when shown the card, among runs that reached that fight. Plus is good.
 
@@ -287,10 +384,12 @@ Does a good card stay good whatever you paid? Each card against the other rare c
 ## Limits
 
 - Which option to take was the AI's choice. The comparisons are only between runs that made the same choice, so they hold for how this AI plays, after taking that option.
-- A card's number mixes how often it is picked with what it does when picked.
+- The combined list's correction assumes a card left on the screen does nothing and that a pick is worth the same whatever the other two cards were. The uncommon cards fit that well, the rare ones a little less.
+- A card picked only when the other two are bad (a low pick rate) is measured on those screens only.
+- In the detail by rarity, a card's number mixes how often it is picked with what it does when picked.
 - With 35 cards and several splits, a few small differences will be luck.
 - Colorless cards bought in shops have their [own tier list](../tier-lists/README.md#colorless-cards): a different question (paying gold later in the run).
 
 ## How this was counted
 
-Neow's four options and the three cards on the colorless screen were rebuilt for every game by replaying it from its seed. Comparisons are matched on the drawback and on the Act 1 boss shown on the map. As a check, adding the first two fights to the matching moves no card's value by more than 0.02. Code: [colorless_study.py](../code/colorless_study.py).
+The combined list is a two-stage least squares estimate: the cards shown are the instruments, the card picked (or none) is what they move. Neow's four options and the three cards on the colorless screen were rebuilt for every game by replaying it from its seed. Comparisons are matched on the drawback and on the Act 1 boss shown on the map. As a check, adding the first two fights to the matching moves no card's value by more than 0.02. Code: [colorless_study.py](../code/colorless_study.py).
