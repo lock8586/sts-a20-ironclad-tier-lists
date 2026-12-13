@@ -26,11 +26,10 @@ ROOM = {"MONSTER": "hallway", "ELITE": "elite", "BOSS": "boss", "EVENT": "event 
 HEADING = "### Fights where it stands out"
 BEFORE = "## Synergies and anti-synergies"
 NEVER = {
-    "Smoke Bomb": "The AI throws it in the first hallway or elite fight it carries it into, whatever the enemy (99 to "
-                  "100% of the time almost everywhere), and it cannot be used against a boss. What the escape is worth "
+    "Smoke Bomb": "The AI throws it in the first hallway or elite fight it carries it into, whatever the enemy (97 to "
+                  "100% of the time in every hallway fight), and it cannot be used against a boss. What the escape is worth "
                   "cannot be measured with HP lost or deaths, because the fight is skipped.",
     "Fairy in a Bottle": "It is never drunk: it goes off by itself when the run would die.",
-    "Fruit Juice": "It raises max HP, and the AI drinks it straight away, wherever it is.",
 }
 
 
@@ -136,10 +135,13 @@ def section(S: Sums, potion: str) -> list[str]:
                      f"{100 * r['exp']:.0f}%", f"+{100 * (r['seen'] - r['exp']):.0f} ±{max(200 * r['se'], 1):.0f}",
                      num(r["n"]), signed(*r["hp"]), signed(*r["deaths"], 3), verdict(r["hp"], r["deaths"])])
     good = sum(verdict(r["hp"], r["deaths"]) == "Yes" for r in rows)
-    what = "1 fight stands out" if len(rows) == 1 else f"{len(rows)} fights stand out"
-    out = [HEADING, "",
-           f"**{what}** as places the AI turns to it; in {good} of them, runs holding it also did better there than runs "
-           "holding other potions.", "",
+    if len(rows) == 1:
+        lead = ("**1 fight stands out** as a place the AI turns to it; runs holding it "
+                + ("also did" if good else "did not clearly do") + " better there than runs holding other potions.")
+    else:
+        lead = (f"**{len(rows)} fights stand out** as places the AI turns to it; in {good} of them, runs holding it also did "
+                "better there than runs holding other potions.")
+    out = [HEADING, "", lead, "",
            table(["Fight", "Drunk there", "Expected", "Difference", "n", "HP saved", "Deaths avoided per 100", "Beats other potions there?"],
                  body), "",
            "- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against "

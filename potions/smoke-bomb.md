@@ -128,7 +128,7 @@ How often a fight entered with it in a slot saw it drunk:
 
 ### Fights where it stands out
 
-**No fight stands out.** The AI throws it in the first hallway or elite fight it carries it into, whatever the enemy (99 to 100% of the time almost everywhere), and it cannot be used against a boss. What the escape is worth cannot be measured with HP lost or deaths, because the fight is skipped.
+**No fight stands out.** The AI throws it in the first hallway or elite fight it carries it into, whatever the enemy (97 to 100% of the time in every hallway fight), and it cannot be used against a boss. What the escape is worth cannot be measured with HP lost or deaths, because the fight is skipped.
 
 ## Synergies and anti-synergies
 
