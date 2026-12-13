@@ -165,6 +165,21 @@ python removal_games.py run --data data --sites work/sites --ckpt pi3c10.pt --ou
 python removal_study.py build .. --curses curses.json --sites work/sites --pairs work/pairs
 ```
 
+## Ad-hoc study: Snecko Eye's two halves
+
+Needs the [Apotheosis repo](https://github.com/StS-Apotheosis/Apotheosis) at v1.2.0, a Rust toolchain and a GPU. The
+engine is changed in a copy, only to hand out one half of the relic.
+
+```
+python patch_snecko_study.py <copy of Apotheosis>      # then build it: cargo build --release -p sts-py --features rng-fix
+python snecko_games.py find --data data --index index --out work/sites --parts 20
+python snecko_games.py run --sites work/sites --out work/fights --mode fight --n 4000 --ckpt pi3c10.pt
+python snecko_games.py run --sites work/sites --out work/runs --mode run --n 4000 --arms none,draw,confuse,full --ckpt pi3c10.pt
+python snecko_data.py --db apotheosis.duckdb --out work/screens.parquet
+python snecko_study.py sums --fights work/fights --runs work/runs --screens work/screens.parquet --out work/snecko.json
+python snecko_study.py build .. --sums work/snecko.json
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in
