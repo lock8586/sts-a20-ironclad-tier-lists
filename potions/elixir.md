@@ -123,6 +123,32 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (22%), Shield and Spear (8%), Lagavulin (6%), Gremlin Nob (5%), Book of Stabbing (4%).
 - **Thrown away instead:** 30% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**8 fights stand out** as places the AI turns to it; in 2 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 69% | 12% | +58 ±1 | 355k | +1.98 ±0.07 | +0.140 ±0.036 | Yes |
+| [Lagavulin (event fight)](../enemies/lagavulin-event.md) (Act 1 event fight) | 47% | 11% | +36 ±2 | 1,991 | -2.53 ±0.80 | -0.473 ±0.436 | No, worse |
+| [Lagavulin](../enemies/lagavulin.md) (Act 1 elite) | 45% | 21% | +24 ±1 | 152k | -0.84 ±0.08 | -0.062 ±0.016 | No, worse |
+| [Gremlin Nob (event fight)](../enemies/gremlin-nob-event.md) (Act 1 event fight) | 31% | 12% | +19 ±1 | 2,809 | -4.38 ±0.66 | -0.354 ±0.213 | No, worse |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 20% | 7% | +14 ±1 | 83k | (-0.07 ±0.09) | (+0.005 ±0.025) | Not shown |
+| [Shield and Spear](../enemies/shield-and-spear.md) (Act 4 elite) | 22% | 10% | +12 ±1 | 419k | +0.43 ±0.04 | (-0.003 ±0.009) | Yes |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 22% | 13% | +9 ±1 | 31k | -2.28 ±0.17 | -0.223 ±0.055 | No, worse |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 14% | 8% | +6 ±1 | 253k | -0.41 ±0.05 | -0.081 ±0.019 | No, worse |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+- **Shield and Spear** is set against the Act 3 elites.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

@@ -11,6 +11,7 @@ How good each potion is, from 5,000,000 games played by the Apotheosis AI (it wi
 - **Wins per 100** = extra Heart kills per 100 runs whose fight dropped this potion, against runs whose drop in the same spot was a different potion. Which potion drops is random, so this is close to an experiment. [Method](../METHOD.md#potion-guides).
 - It is relative to the average potion: below zero means worse than the potion you would otherwise have got, not worse than an empty slot.
 - **Bought** = how often the AI buys it in a shop when it can pay.
+- **Fights where it stands out** (on each page) = the enemies the AI drinks it against far more than usual, and whether it beats holding another potion there.
 - **n** is the number of drops behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.
 
 ## Potion tiers

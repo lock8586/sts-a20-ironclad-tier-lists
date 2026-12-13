@@ -123,6 +123,38 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (19%), Shield and Spear (9%), 3 Sentries (5%), Lagavulin (5%), Gremlin Nob (4%).
 - **Thrown away instead:** <1% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**14 fights stand out** as places the AI turns to it; in 11 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 80% | 16% | +64 ±1 | 343k | +3.96 ±0.07 | -0.300 ±0.033 | Mixed |
+| [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 54% | 29% | +25 ±1 | 17k | +5.31 ±0.22 | (-0.005 ±0.043) | Yes |
+| [Exordium Thugs](../enemies/exordium-thugs.md) (Act 1 hallway) | 53% | 28% | +25 ±1 | 24k | +6.29 ±0.16 | (+0.012 ±0.016) | Yes |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 35% | 10% | +25 ±1 | 46k | +1.20 ±0.12 | (-0.017 ±0.031) | Yes |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) (Act 1 hallway) | 50% | 29% | +21 ±1 | 14k | +6.41 ±0.16 | (+0.004 ±0.011) | Yes |
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 64% | 44% | +20 ±1 | 78k | +4.01 ±0.11 | -0.066 ±0.035 | Mixed |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 53% | 34% | +19 ±1 | 14k | +3.58 ±0.24 | (+0.008 ±0.054) | Yes |
+| [Shell Parasite](../enemies/shell-parasite.md) (Act 2 hallway) | 54% | 36% | +17 ±1 | 44k | +6.05 ±0.09 | (+0.002 ±0.005) | Yes |
+| [2 Thieves](../enemies/2-thieves.md) (Act 2 hallway) | 54% | 36% | +17 ±1 | 44k | +5.89 ±0.09 | (+0.002 ±0.004) | Yes |
+| [Large Slime](../enemies/large-slime.md) (Act 1 hallway) | 45% | 29% | +16 ±1 | 27k | +5.84 ±0.12 | (+0.003 ±0.007) | Yes |
+| [Shield and Spear](../enemies/shield-and-spear.md) (Act 4 elite) | 30% | 16% | +15 ±1 | 426k | +1.30 ±0.04 | (-0.004 ±0.008) | Yes |
+| [Hexaghost](../enemies/hexaghost.md) (Act 1 boss) | 68% | 55% | +13 ±1 | 35k | +6.24 ±0.21 | +0.315 ±0.106 | Yes |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 25% | 14% | +11 ±1 | 157k | +0.60 ±0.06 | -0.095 ±0.020 | Mixed |
+| [Exordium Wildlife](../enemies/exordium-wildlife.md) (Act 1 hallway) | 40% | 29% | +11 ±1 | 24k | +4.97 ±0.13 | (+0.006 ±0.010) | Yes |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+- **Shield and Spear** is set against the Act 3 elites.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

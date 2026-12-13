@@ -105,6 +105,10 @@ It is never drunk: it goes off by itself when the run would die.
 
 Thrown away to make room 5,680 times.
 
+### Fights where it stands out
+
+**No fight stands out.** It is never drunk: it goes off by itself when the run would die.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

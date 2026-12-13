@@ -2,6 +2,8 @@
 
     python potion_guides.py --db offers/offers.duckdb --work work/potions --cards <repo>/cards --out potions
 
+Then potion_fights.py adds each page's "Fights where it stands out".
+
 --db from build_offers.py (for the shop figures); --work from potion_extract.py; --cards is the folder of card guides,
 whose "while holding this potion" rows are turned around. Needs duckdb + numpy.
 """
@@ -405,6 +407,8 @@ def index_page(D: Data) -> str:
              "- It is relative to the average potion: below zero means worse than the potion you would otherwise have got, not "
              "worse than an empty slot.",
              "- **Bought** = how often the AI buys it in a shop when it can pay.",
+             "- **Fights where it stands out** (on each page) = the enemies the AI drinks it against far more than usual, and "
+             "whether it beats holding another potion there.",
              "- **n** is the number of drops behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range "
              "includes zero.", "",
              "## Potion tiers", "", "![Potion tiers](../images/potions.jpg)", "",  # (potion_picture.py draws it)

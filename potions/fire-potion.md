@@ -123,6 +123,42 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** Gremlin Nob (10%), Slavers (10%), 3 Sentries (8%), Gremlin Leader (7%), Reptomancer (6%).
 - **Thrown away instead:** 25% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**19 fights stand out** as places the AI turns to it; in 15 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 53% | 9% | +44 ±1 | 148k | -1.61 ±0.10 | -0.132 ±0.058 | No, worse |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 39% | 6% | +32 ±1 | 241k | +0.62 ±0.05 | +0.021 ±0.020 | Yes |
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 59% | 28% | +31 ±1 | 273k | +1.38 ±0.06 | +0.167 ±0.025 | Yes |
+| [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 38% | 10% | +29 ±1 | 51k | +3.82 ±0.12 | +0.176 ±0.039 | Yes |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 54% | 27% | +27 ±1 | 48k | +1.83 ±0.14 | +0.100 ±0.043 | Yes |
+| [The Guardian](../enemies/the-guardian.md) (Act 1 boss) | 45% | 20% | +25 ±1 | 99k | +2.72 ±0.11 | +0.158 ±0.042 | Yes |
+| [Gremlin Nob](../enemies/gremlin-nob.md) (Act 1 elite) | 65% | 43% | +22 ±1 | 251k | +3.91 ±0.08 | +0.109 ±0.019 | Yes |
+| [Exordium Thugs](../enemies/exordium-thugs.md) (Act 1 hallway) | 30% | 9% | +20 ±1 | 74k | +2.00 ±0.09 | +0.073 ±0.024 | Yes |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 22% | 7% | +16 ±1 | 88k | -0.29 ±0.09 | -0.027 ±0.026 | No, worse |
+| [3 Byrds](../enemies/3-byrds.md) (Act 2 hallway) | 27% | 12% | +15 ±1 | 133k | +1.40 ±0.06 | +0.027 ±0.010 | Yes |
+| [Gremlin Nob (event fight)](../enemies/gremlin-nob-event.md) (Act 1 event fight) | 59% | 45% | +14 ±2 | 4,145 | +3.61 ±0.55 | (+0.138 ±0.182) | Yes |
+| [2 Thieves](../enemies/2-thieves.md) (Act 2 hallway) | 25% | 12% | +13 ±1 | 133k | +0.20 ±0.05 | (+0.003 ±0.004) | Yes |
+| [Transient](../enemies/transient.md) (Act 3 hallway) | 21% | 8% | +13 ±1 | 140k | +0.72 ±0.04 | (+0.006 ±0.009) | Yes |
+| [The Collector](../enemies/the-collector.md) (Act 2 boss) | 22% | 12% | +11 ±1 | 110k | (+0.01 ±0.11) | -0.101 ±0.059 | No, worse |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) (Act 1 hallway) | 20% | 11% | +9 ±1 | 46k | +0.92 ±0.09 | +0.024 ±0.016 | Yes |
+| [Awakened One](../enemies/awakened-one.md) (Act 3 boss) | 15% | 6% | +9 ±1 | 149k | +0.28 ±0.06 | -0.064 ±0.023 | Mixed |
+| [Spheric Guardian](../enemies/spheric-guardian.md) (Act 2 hallway) | 21% | 13% | +8 ±1 | 133k | +0.66 ±0.05 | (+0.003 ±0.004) | Yes |
+| [4 Shapes](../enemies/4-shapes.md) (Act 3 hallway) | 15% | 9% | +6 ±1 | 126k | +0.27 ±0.03 | (+0.002 ±0.006) | Yes |
+| [Exordium Wildlife](../enemies/exordium-wildlife.md) (Act 1 hallway) | 16% | 10% | +6 ±1 | 73k | +1.02 ±0.08 | +0.021 ±0.014 | Yes |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

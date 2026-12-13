@@ -19,7 +19,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
 | `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
 | `event_screens.py`, `event_extract.py`, `event_guides.py` | the event guides in `events/` and their image |
-| `potion_extract.py`, `potion_guides.py` | the potion guides in `potions/` |
+| `potion_extract.py`, `potion_guides.py`, `potion_fight_extract.py`, `potion_fights.py` | the potion guides in `potions/` |
 | `colorless_study.py` | study: Neow's colorless cards |
 | `removal_curses.py`, `removal_games.py`, `removal_study.py` | study: Clumsy or a Strike |
 | `patch_snecko_study.py`, `snecko_games.py`, `snecko_data.py`, `snecko_study.py` | study: Snecko Eye |
@@ -150,6 +150,13 @@ python potion_guides.py --db work/offers.duckdb --work work/potions --cards ../c
 ```
 
 Set `OPENBLAS_NUM_THREADS=1`. About 5 minutes and under 1 GB per worker for all 500 parts.
+
+The "Fights where it stands out" sections come after (about 6 minutes), before `charts.py`:
+
+```
+python potion_fight_extract.py --index index --out work/potion_fights --workers 2
+python potion_fights.py .. --work work/potion_fights
+```
 
 ## 10. Card + relic and relic + relic pairs
 

@@ -124,6 +124,10 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (37%), 3 Darklings (4%), Snake Plant (4%), Centurion and Healer (4%), Snecko (3%).
 - **Thrown away instead:** <1% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**No fight stands out.** It raises max HP, and the AI drinks it straight away, wherever it is.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

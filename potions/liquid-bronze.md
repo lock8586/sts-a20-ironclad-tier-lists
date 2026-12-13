@@ -123,6 +123,39 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (16%), Hexaghost (9%), 3 Byrds (7%), Slavers (7%), Gremlin Nob (5%).
 - **Thrown away instead:** 40% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**16 fights stand out** as places the AI turns to it; in 2 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 90% | 6% | +85 ±1 | 138k | -1.18 ±0.11 | (+0.052 ±0.061) | No, worse |
+| [3 Byrds](../enemies/3-byrds.md) (Act 2 hallway) | 71% | 8% | +64 ±1 | 82k | +2.76 ±0.08 | +0.028 ±0.013 | Yes |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 65% | 21% | +44 ±1 | 22k | -2.14 ±0.20 | -0.128 ±0.063 | No, worse |
+| [Hexaghost](../enemies/hexaghost.md) (Act 1 boss) | 59% | 22% | +37 ±1 | 123k | -0.40 ±0.11 | +0.265 ±0.064 | Mixed |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 34% | 5% | +29 ±1 | 96k | -1.16 ±0.08 | -0.152 ±0.031 | No, worse |
+| [Chosen and Byrds](../enemies/chosen-and-byrds.md) (Act 2 hallway) | 40% | 12% | +28 ±1 | 41k | +0.72 ±0.10 | (+0.022 ±0.025) | Yes |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 35% | 8% | +27 ±1 | 36k | -1.32 ±0.13 | -0.073 ±0.039 | No, worse |
+| [Bronze Automaton](../enemies/bronze-automaton.md) (Act 2 boss) | 52% | 34% | +19 ±1 | 58k | -0.59 ±0.14 | -0.154 ±0.069 | No, worse |
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 51% | 34% | +17 ±1 | 106k | -3.13 ±0.10 | -0.078 ±0.036 | No, worse |
+| [The Collector](../enemies/the-collector.md) (Act 2 boss) | 51% | 34% | +17 ±1 | 58k | -1.22 ±0.15 | -0.298 ±0.079 | No, worse |
+| [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 18% | 2% | +16 ±1 | 43k | -2.11 ±0.13 | -0.144 ±0.041 | No, worse |
+| [Lagavulin (event fight)](../enemies/lagavulin-event.md) (Act 1 event fight) | 41% | 25% | +16 ±2 | 2,156 | -4.33 ±0.77 | (-0.085 ±0.408) | No, worse |
+| [Gremlin Nob](../enemies/gremlin-nob.md) (Act 1 elite) | 25% | 12% | +13 ±1 | 161k | -6.25 ±0.09 | -0.210 ±0.022 | No, worse |
+| [Awakened One](../enemies/awakened-one.md) (Act 3 boss) | 10% | 3% | +6 ±1 | 103k | -0.27 ±0.07 | -0.070 ±0.029 | No, worse |
+| [Orb Walker](../enemies/orb-walker.md) (Act 3 hallway) | 11% | 6% | +6 ±1 | 92k | -0.20 ±0.03 | (-0.001 ±0.001) | No, worse |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) (Act 1 hallway) | 8% | 2% | +5 ±1 | 40k | -1.12 ±0.10 | (-0.008 ±0.016) | No, worse |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

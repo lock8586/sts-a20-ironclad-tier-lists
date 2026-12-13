@@ -123,6 +123,39 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** Slavers (12%), Gremlin Nob (11%), 3 Sentries (8%), The Heart (6%), Gremlin Leader (6%).
 - **Thrown away instead:** 17% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**16 fights stand out** as places the AI turns to it; in 11 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 72% | 30% | +42 ±1 | 334k | +2.66 ±0.06 | +0.186 ±0.023 | Yes |
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 42% | 9% | +33 ±1 | 261k | -0.87 ±0.08 | -0.269 ±0.041 | No, worse |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 57% | 32% | +26 ±1 | 56k | +2.47 ±0.13 | +0.107 ±0.042 | Yes |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 35% | 9% | +26 ±1 | 291k | +0.53 ±0.05 | +0.034 ±0.018 | Yes |
+| [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 29% | 4% | +26 ±1 | 56k | +2.11 ±0.12 | +0.174 ±0.038 | Yes |
+| [Gremlin Nob](../enemies/gremlin-nob.md) (Act 1 elite) | 69% | 44% | +25 ±1 | 308k | +6.86 ±0.07 | +0.153 ±0.019 | Yes |
+| [Gremlin Nob (event fight)](../enemies/gremlin-nob-event.md) (Act 1 event fight) | 60% | 38% | +22 ±2 | 4,757 | +5.50 ±0.51 | +0.202 ±0.183 | Yes |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 35% | 14% | +22 ±1 | 102k | +0.27 ±0.08 | (+0.024 ±0.024) | Yes |
+| [Lagavulin (event fight)](../enemies/lagavulin-event.md) (Act 1 event fight) | 61% | 39% | +22 ±2 | 3,647 | +1.01 ±0.60 | (+0.036 ±0.335) | Yes |
+| [Exordium Thugs](../enemies/exordium-thugs.md) (Act 1 hallway) | 15% | 4% | +11 ±1 | 80k | +0.24 ±0.09 | +0.084 ±0.024 | Yes |
+| [The Collector](../enemies/the-collector.md) (Act 2 boss) | 29% | 18% | +10 ±1 | 124k | -0.43 ±0.11 | -0.143 ±0.057 | No, worse |
+| [The Guardian](../enemies/the-guardian.md) (Act 1 boss) | 34% | 25% | +9 ±1 | 102k | +1.42 ±0.11 | +0.119 ±0.042 | Yes |
+| [2 Thieves](../enemies/2-thieves.md) (Act 2 hallway) | 20% | 11% | +9 ±1 | 154k | (-0.05 ±0.05) | (+0.003 ±0.004) | Not shown |
+| [Transient](../enemies/transient.md) (Act 3 hallway) | 17% | 8% | +9 ±1 | 162k | +0.42 ±0.04 | (+0.001 ±0.008) | Yes |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) (Act 1 hallway) | 12% | 4% | +7 ±1 | 51k | -0.25 ±0.09 | +0.028 ±0.016 | Mixed |
+| [Jaw Worm Horde](../enemies/jaw-worm-horde.md) (Act 3 hallway) | 14% | 8% | +6 ±1 | 162k | (-0.02 ±0.04) | (-0.002 ±0.006) | Not shown |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

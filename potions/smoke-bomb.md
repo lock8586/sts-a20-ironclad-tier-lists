@@ -126,6 +126,10 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** 3 Darklings (5%), Orb Walker (4%), 3 Shapes (4%), 3 Sentries (3%), Gremlin Nob (3%).
 - **Thrown away instead:** 20% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**No fight stands out.** The AI throws it in the first hallway or elite fight it carries it into, whatever the enemy (99 to 100% of the time almost everywhere), and it cannot be used against a boss. What the escape is worth cannot be measured with HP lost or deaths, because the fight is skipped.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

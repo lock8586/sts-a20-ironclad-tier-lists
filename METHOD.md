@@ -189,6 +189,12 @@ and whether a potion slot was free. That gives 875k to 2.3M drops per potion, fa
 - **Shops:** the same offered-vs-not comparison as the shop potion images. **Buying and drinking** are plain counts of
   what the AI did, not a comparison.
 
+- **Fights where it stands out:** of the fights entered with the potion in a slot, the share in which it was drunk,
+  against that share in the other fights of the same act and type (act 4 against act 3), matched on HP going in. Listed
+  only with 1,000+ such fights, 5+ points more, 1.5 times the odds and 4.5 standard errors (about 1,800 pairs are tested).
+  Whether it beats another potion there compares runs holding it with runs holding other potions, matched on HP, floor,
+  deck size and the number of slots filled.
+
 ## Enemy guides
 
 The pages in [enemies/](enemies/README.md) rate a fight by how often it kills.

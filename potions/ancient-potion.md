@@ -124,6 +124,42 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (14%), Gremlin Nob (14%), Snecko (4%), Spire Growth (4%), Slavers (4%).
 - **Thrown away instead:** 43% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**19 fights stand out** as places the AI turns to it; in 5 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 99% | 13% | +86 ±1 | 106k | +0.74 ±0.12 | -0.076 ±0.073 | Mixed |
+| [Lagavulin (event fight)](../enemies/lagavulin-event.md) (Act 1 event fight) | 96% | 19% | +78 ±2 | 1,885 | -1.17 ±0.82 | -0.732 ±0.445 | No, worse |
+| [Gremlin Nob](../enemies/gremlin-nob.md) (Act 1 elite) | 71% | 13% | +58 ±1 | 149k | (+0.07 ±0.10) | +0.121 ±0.025 | Yes |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 79% | 30% | +49 ±1 | 20k | +0.47 ±0.22 | (-0.039 ±0.072) | Yes |
+| [Spire Growth](../enemies/spire-growth.md) (Act 3 hallway) | 59% | 11% | +48 ±1 | 56k | +1.12 ±0.05 | +0.017 ±0.011 | Yes |
+| [Gremlin Nob (event fight)](../enemies/gremlin-nob-event.md) (Act 1 event fight) | 66% | 21% | +45 ±2 | 2,509 | (-0.17 ±0.69) | (+0.080 ±0.228) | Not shown |
+| [The Collector](../enemies/the-collector.md) (Act 2 boss) | 58% | 26% | +32 ±1 | 46k | -0.89 ±0.17 | (+0.001 ±0.091) | No, worse |
+| [Snecko](../enemies/snecko.md) (Act 2 hallway) | 48% | 22% | +26 ±1 | 70k | +0.89 ±0.07 | (+0.016 ±0.019) | Yes |
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 34% | 9% | +25 ±1 | 87k | -2.93 ±0.11 | -0.103 ±0.041 | No, worse |
+| [Spheric Guardian](../enemies/spheric-guardian.md) (Act 2 hallway) | 41% | 21% | +20 ±1 | 70k | -0.19 ±0.07 | -0.006 ±0.006 | No, worse |
+| [Time Eater](../enemies/time-eater.md) (Act 3 boss) | 25% | 7% | +19 ±1 | 79k | -0.37 ±0.08 | -0.074 ±0.039 | No, worse |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 21% | 6% | +15 ±1 | 82k | -1.54 ±0.09 | -0.225 ±0.035 | No, worse |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 24% | 12% | +12 ±1 | 31k | -2.05 ±0.14 | -0.183 ±0.044 | No, worse |
+| [Cultist and Chosen](../enemies/cultist-and-chosen.md) (Act 2 hallway) | 34% | 23% | +11 ±1 | 51k | +0.29 ±0.09 | (+0.019 ±0.026) | Yes |
+| [Maw](../enemies/maw.md) (Act 3 hallway) | 24% | 14% | +10 ±1 | 55k | +0.07 ±0.05 | -0.010 ±0.009 | Mixed |
+| [Sentry and Sphere](../enemies/sentry-and-sphere.md) (Act 2 hallway) | 33% | 24% | +10 ±1 | 36k | -0.11 ±0.11 | -0.034 ±0.027 | No, worse |
+| [Gremlin Gang](../enemies/gremlin-gang.md) (Act 1 hallway) | 12% | 3% | +9 ±1 | 33k | -2.69 ±0.15 | -0.321 ±0.048 | No, worse |
+| [Exordium Thugs](../enemies/exordium-thugs.md) (Act 1 hallway) | 11% | 2% | +9 ±1 | 49k | -1.64 ±0.11 | -0.093 ±0.029 | No, worse |
+| [Slime Boss](../enemies/slime-boss.md) (Act 1 boss) | 14% | 7% | +7 ±1 | 59k | -2.24 ±0.16 | -0.556 ±0.063 | No, worse |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold

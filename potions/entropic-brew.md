@@ -125,6 +125,32 @@ How often a fight entered with it in a slot saw it drunk:
 - **Most often in:** The Heart (14%), Slavers (11%), Gremlin Nob (9%), 3 Sentries (7%), Gremlin Leader (7%).
 - **Thrown away instead:** <1% of the times it left a slot by drinking or discarding.
 
+### Fights where it stands out
+
+**9 fights stand out** as places the AI turns to it; in 4 of them, runs holding it also did better there than runs holding other potions.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight | Drunk there | Expected | Difference | n | HP saved | Deaths avoided per 100 | Beats other potions there? |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [The Heart](../enemies/the-heart.md) (Act 4 boss) | 86% | 10% | +76 ±1 | 43k | -2.08 ±0.19 | -0.862 ±0.116 | No, worse |
+| [2 Orb Walkers](../enemies/2-orb-walkers.md) (Act 3 event fight) | 35% | 8% | +27 ±1 | 7,010 | -1.49 ±0.30 | (-0.063 ±0.096) | No, worse |
+| [Slavers](../enemies/slavers.md) (Act 2 elite) | 72% | 45% | +27 ±1 | 42k | +2.41 ±0.16 | +0.144 ±0.067 | Yes |
+| [Masked Bandits](../enemies/masked-bandits.md) (Act 2 event fight) | 55% | 35% | +20 ±2 | 7,103 | +1.91 ±0.36 | (+0.056 ±0.111) | Yes |
+| [Reptomancer](../enemies/reptomancer.md) (Act 3 elite) | 29% | 10% | +19 ±1 | 23k | -1.26 ±0.17 | (-0.059 ±0.069) | No, worse |
+| [Gremlin Nob](../enemies/gremlin-nob.md) (Act 1 elite) | 62% | 45% | +16 ±1 | 40k | +2.74 ±0.18 | +0.059 ±0.045 | Yes |
+| [Hexaghost](../enemies/hexaghost.md) (Act 1 boss) | 65% | 54% | +11 ±1 | 26k | +2.55 ±0.22 | +0.348 ±0.134 | Yes |
+| [Shelled Parasite and Fungi](../enemies/shelled-parasite-and-fungi.md) (Act 2 hallway) | 13% | 7% | +6 ±1 | 17k | -1.05 ±0.18 | (+0.015 ±0.059) | No, worse |
+| [Awakened One](../enemies/awakened-one.md) (Act 3 boss) | 13% | 8% | +5 ±1 | 19k | -3.08 ±0.17 | (-0.046 ±0.076) | No, worse |
+
+</details>
+
+- **Drunk there / Expected:** of the fights entered with it in a slot, the share in which it was drunk, against its share in the other fights of that act and type at the same HP going in. Difference is in percentage points.
+- **HP saved** (points of max HP, healing counted) and **deaths avoided:** runs holding it in that fight against runs holding other potions, at the same HP, floor, deck size and number of potions. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero.
+- **Beats other potions there?** Yes = better on HP or deaths and worse on neither; Mixed = better on one and worse on the other; No, worse = the AI reaches for it, yet another potion would have served better. Not shown = neither number can be told from zero. This is not a test against an empty slot.
+- **The Heart** is set against the Act 3 bosses. It is the last fight, so there is nothing left to save a potion for.
+
 ## Synergies and anti-synergies
 
 ### Getting it, given what you already hold
