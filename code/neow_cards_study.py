@@ -7,9 +7,10 @@ clone of the public repo. Does not commit or push.
     python neow_cards_study.py build <clone> --rows work/neowcards --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 
 Neow has three sources of red cards: "choose a card" (1 of 3 common or uncommon, no drawback), "choose a rare card"
-(1 of 3 rare, with a drawback) and "a random rare card" (given, no choice, no drawback). The list ranks them by one
-number, the runs that beat the Heart after getting the card from that source. A rare card therefore appears once per
-source: merging the two would charge the drawback to the rares the AI picks and not to the ones it never picks.
+(1 of 3 rare, with a drawback) and "a random rare card" (given, no choice, no drawback). The list has one entry per card,
+ranked by the runs that beat the Heart after getting it for free: commons and uncommons from "choose a card", rares from
+"a random rare card", so all 16 rares are measured alike, also those the AI never picks. What a rare did when picked with a
+drawback is in a side table: averaging the two would charge the drawback only to the rares the AI picks.
 Transform results are left out (the card comes with losing another one, which the AI chose).
 
 Runs after colorless_study.py: it adds itself to the studies index without removing the other studies.
@@ -119,13 +120,13 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
     assert rares == {r["item"] for r in data[RANDOM][0]} and not rares & set(rarity)
     rarity.update({c: "rare" for c in rares})
 
-    how = {CHOOSE: "", RARE: "drawback", RANDOM: "random"}
-    label = lambda r: r["item"] + (f" ({how[r['source']]})" if how[r["source"]] else "")
-    kind = lambda r: rarity[r["item"]] + (f", {how[r['source']]}" if how[r["source"]] else "")
+    label = lambda r: r["item"] + (" (rare)" if r["item"] in rares else "")
+    kind = lambda r: rarity[r["item"]]
     name = lambda c: f"[{c}](../cards/{slug(c)}.md)" if slug(c) in D.cards_dir else c
 
+    listed = (CHOOSE, RANDOM)  # one entry per card, both free
     ranked, unsure, skipped = [], [], []
-    for o in SOURCES:
+    for o in listed:
         value = R.picked(o)
         for r in data[o][0]:
             e = dict(item=r["item"], source=o, take=None if o == RANDOM else r["take"])
@@ -135,7 +136,8 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
             else:
                 e.update(win=v["win"], se=v["se"], offered=v["offered"], extra=v["win"] - average)
                 (ranked if 2 * e["se"] <= WIDEST else unsure).append(e)
-    assert len(ranked) + len(unsure) + len(skipped) == 56 + 16 + 16
+    assert len(ranked) + len(unsure) + len(skipped) == 56 + 16
+    assert rares <= {r["item"] for r in ranked}
     ranked.sort(key=lambda r: -r["extra"])
     unsure.sort(key=lambda r: -r["extra"])
     skipped.sort(key=lambda r: r["item"])
@@ -152,11 +154,16 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
     lines_of.append(("Too few\nto rank", [(r["item"], f"{kind(r)} · {r['win']:.0f}% ±{2 * r['se']:.0f}", True) for r in unsure]))
     lines_of.append(("Skip", [(r["item"], f"{kind(r)} · {took(r['take'])} picked", True) for r in skipped]))
     tierdraw.COL["Too few\nto rank"] = "#aaaaaa"
-    tierdraw.draw(str(clone / "images" / image), "Neow: every Ironclad card, from all sources",
-                  "Ranked by how often runs that get it from Neow go on to beat the Heart. A20 Ironclad.", lines_of,
+    free = {r["item"]: r for r in ranked if r["source"] == RANDOM}
+    paid_for = R.picked(RARE)  # rares picked from "choose a rare card", the drawback in the number
+    gaps = [free[c]["win"] - v["win"] for c, v in paid_for.items()]
+    assert min(gaps) > 0
+    span = f"{min(gaps):.1f} to {max(gaps):.1f}"
+    tierdraw.draw(str(clone / "images" / image), "Neow: every Ironclad card, one entry each",
+                  "Ranked by how often runs that get it from Neow for free go on to beat the Heart. A20 Ironclad.", lines_of,
                   [f"Win rate after getting it from Neow. An average run wins {average:.1f}%.",
-                   "drawback = picked from 'choose a rare card', drawback included in the number. random = 'a random rare card', free.",
-                   "Common and uncommon cards come from 'choose a card', free. Rares can show up twice, once per source.",
+                   "Common and uncommon: picked from 'choose a card'. Rare: from 'a random rare card'. Neither costs anything.",
+                   f"A rare picked from 'choose a rare card' costs a drawback and scored {span} points lower (see the page).",
                    f"Too few to rank = the range is wider than ±{WIDEST}. Skip = the AI picks it under 5% of the time.",
                    tierdraw.CREDIT], chip_w=206)
 
@@ -167,13 +174,13 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
         tip = (f"{label(r)}: wins {r['win']:.1f}% ±{2 * r['se']:.1f}, {v.full} against an average run, {num(r['offered'])} "
                f"runs.{picks}")
         bar_rows.append((label(r), v, sure, f"{r['win']:.1f}%", tip, "", False))
-        if r["take"] is not None:
+        if r["source"] == CHOOSE:
             points.append((label(r), 100 * r["take"], v, sure, tip, ""))
 
     by_boss = {b: {} for b in BOSSES[1]}
     for b in by_boss:
         usual = 100 * D.w[D.boss1 == b].sum() / D.n[D.boss1 == b].sum()
-        for o in SOURCES:
+        for o in listed:
             by_boss[b].update({(c, o): dict(r, extra=r["win"] - usual) for c, r in R.picked(o, b).items()})
     boss_grid = [(label(r), [by_boss[b].get((r["item"], r["source"])) for b in BOSSES[1]]) for r in ranked]
 
@@ -183,42 +190,52 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
               num(r["offered"])] for r in unsure]
     body += [[name(r["item"]), kind(r), "Skip", "–", "–", took(r["take"]), "–"] for r in skipped]
 
-    best = lambda rs, n: ", ".join(f"{label(r)} {r['win']:.1f}%" for r in rs[:n])
+    best = lambda rs, n: ", ".join(f"{r['item']} {r['win']:.1f}%" for r in rs[:n])
     plain = [r for r in ranked if r["source"] == CHOOSE]
-    drawn = [r for r in ranked if r["source"] == RARE]
-    win = {(r["item"], r["source"]): r["win"] for r in ranked}
-    gaps = [win[c, RANDOM] - win[c, RARE] for c in rares if (c, RARE) in win and (c, RANDOM) in win]
+    rare_first = [r for r in ranked if r["source"] == RANDOM]
+    takes = {r["item"]: r["take"] for r in data[RARE][0]}
+    side = []
+    for r in rare_first:
+        v = paid_for.get(r["item"])
+        side.append([name(r["item"]), f"{r['win']:.1f}% ±{2 * r['se']:.1f}",
+                     f"{v['win']:.1f}% ±{2 * v['se']:.1f}" if v else "–",
+                     f"{v['win'] - r['win']:+.1f}" if v else "–", took(takes[r["item"]])])
+    drawn = sorted(paid_for.values(), key=lambda v: -v["win"])
     whole = {o: D.rating(o) for o in SOURCES}
 
     lines = [f"# {TITLE}", "",
              "[All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human", "",
-             f"One tier list of all the Ironclad cards Neow can give on floor 1, from {num(D.games)} games by the Apotheosis AI "
-             f"(it wins {100 * D.rate:.1f}% of them). These are that AI's results, not a human's.", "",
+             f"One tier list of all the Ironclad cards Neow can give on floor 1, one entry per card, from {num(D.games)} games by "
+             f"the Apotheosis AI (it wins {100 * D.rate:.1f}% of them). These are that AI's results, not a human's.", "",
              "## The short answer", "",
-             f"- **Best five on the list:** {best(ranked, 5)}.",
-             f"- **Best from the free \"choose a card\":** {best(plain, 5)}.",
-             f"- **Best to pick from \"choose a rare card\"** (drawback already counted): {best(drawn, 4)}.",
+             f"- **Best five:** " + ", ".join(f"{label(r)} {r['win']:.1f}%" for r in ranked[:5]) + ".",
+             f"- **Best common or uncommon:** {best(plain, 5)}.",
+             f"- **Paying a drawback for a rare** (\"choose a rare card\"): {best(drawn, 3)}. The same cards did {span} points "
+             "[better when given free](#rare-cards-picked-with-a-drawback).",
              f"- An average run wins {100 * D.rate:.1f}%. The percentages are how often runs win after getting the card.", "",
-             "## The tier list: all sources together", "",
+             "## The tier list", "",
              f"![All Ironclad cards from Neow](../images/{image})", "",
-             "Every entry is ranked by the same thing: **of the runs that get this card from Neow this way, how many beat the "
-             "Heart.** Neow has three ways to give a red card:", "",
-             table(["Source", "Cards", "You pay", "You get"],
-                   [["Choose a card", "56 common, uncommon", "nothing", "pick 1 of 3, or none"],
-                    ["Choose a rare card", "16 rare", "a drawback", "pick 1 of 3, or none"],
-                    ["A random rare card", "16 rare", "nothing", "1, no choice"]]), "",
-             f"So a rare card can be on the list twice. Picked with a drawback it mostly does worse than the same card given "
-             f"free (the free one is {min(gaps):+.1f} to {max(gaps):+.1f} points against the picked one). They are not merged into one "
-             "number: that would charge a drawback only to the rares the AI picks, and not to the ones it never picks.", "",
+             "Every card is ranked by the same thing: **of the runs that get it from Neow without paying anything, how many beat "
+             "the Heart.**", "",
+             table(["Cards", "Neow option", "How the card is decided"],
+                   [["56 common and uncommon", "Choose a card", "pick 1 of 3, or none"],
+                    ["16 rare", "A random rare card", "given to you"]]), "",
+             "Commons and uncommons are cards the AI chose to take, while a random rare card is forced on it, so the two groups "
+             "are not measured in quite the same way.", "",
              "### Ranking", "",
-             f"Bars show the difference from an average run, which wins {average:.1f}%. No mark = from \"choose a card\".", "",
+             f"Bars show the difference from an average run, which wins {average:.1f}%.", "",
              f"![Ranking of all cards]({save('all-ranking', charts.bars('Card', bar_rows, 'Win rate', what='Against an average run, per 100'))})", "",
-             *charts.details(table(["Card", "Rarity and source", "Tier", "Win rate", "Against average", "Picked", "Runs that got it"], body).split("\n")), "",
+             *charts.details(table(["Card", "Rarity", "Tier", "Win rate", "Against average", "Picked", "Runs that got it"], body).split("\n")), "",
+             "### Rare cards picked with a drawback", "",
+             "\"Choose a rare card\" lets you pick 1 of 3 rares, but costs a drawback. The same card usually comes out lower that "
+             "way. The two numbers come from different runs, so the gap may not be the drawback alone.", "",
+             table(["Card", "Free (on the list)", "Picked, with drawback", "Difference", "AI picks it"], side), "",
+             "The AI never or almost never picks the cards with a dash.", "",
              "The [detail by source](#detail-by-source) asks a different question, what being *shown* a card is worth, so its "
              "order differs.", "",
              "### Value against how often it is picked", "",
-             "Only the two sources where you pick.", "",
-             f"![Value and pick rate]({save('all-taken', charts.scatter('Cards you pick', points, 'takes', True).replace('>Extra wins per 100 runs<', '>Against an average run, per 100<'))})", "",
+             "Common and uncommon cards. Rares have their pick rate in the table above.", "",
+             f"![Value and pick rate]({save('all-taken', charts.scatter('Common and uncommon cards', points, 'takes', True).replace('>Extra wins per 100 runs<', '>Against an average run, per 100<'))})", "",
              "### By the Act 1 boss on the map", "",
              "You can see the boss while you choose. Each column uses a third of the runs, so it is much less certain than the "
              "ranking.", "",
@@ -235,9 +252,9 @@ def study(D, R: Cards, clone: Path, save) -> list[str]:
              "\"a random rare card\" share a place; \"choose a rare card\" is in another, so its number cannot be subtracted "
              "from theirs.", "",
              "## How to read the numbers", "",
-             "- **Win rate** (the combined list): Heart kills per 100 runs that got the card from that source, drawback included. "
-             "For the two \"choose\" sources it is corrected for which other cards were on the screen (the three are random). "
-             "The random card needs no correction.",
+             "- **Win rate** (the list and the side table): Heart kills per 100 runs that got the card from that Neow option, any "
+             "drawback included. Where you pick from three it is corrected for which other cards were on the screen (the three "
+             "are random). The random card needs no correction.",
              "- Whether to take that option at all was the AI's choice, made before seeing the cards.",
              "- **Wins per 100** in the detail by source = extra Heart kills per 100 runs *shown* (or given) the card, against "
              "runs that took the same option and saw other cards. The cards are random, so this is a fair comparison.",
@@ -375,8 +392,10 @@ def build(a) -> None:
             line = (clone / "studies" / line[line.index("](") + 2:-1]).read_text(encoding="utf-8")
         html_lines.append(line)
     page = charts.to_html(html_lines, href, TITLE)
-    for head, ident in (("Detail by source", "detail-by-source"),):
-        page = page.replace(f"<h2>{head}", f'<h2 id="{ident}">{head}')
+    for head, ident in (("Detail by source", "detail-by-source"),
+                        ("Rare cards picked with a drawback", "rare-cards-picked-with-a-drawback"),):
+        for h in ("h2", "h3"):
+            page = page.replace(f"<{h}>{head}<", f'<{h} id="{ident}">{head}<')
     charts.write(clone / "docs" / "studies" / f"{NAME}.html", page)
 
     # the lists of studies and the front pages: add this one, keep the others as they are
@@ -389,8 +408,8 @@ def build(a) -> None:
     edit(clone / "README.md", "First: which colorless card to take from Neow.",
          f"First: which colorless card to take from Neow. Also: [which Ironclad card](studies/{NAME}.md) Neow can give is best.",
          f"studies/{NAME}.md")
-    edit(clone / "docs" / "index.html", "which colorless card to take from Neow.",
-         f'which colorless card to take from Neow, or <a href="studies/{NAME}.html">which Ironclad card</a> is best.',
+    edit(clone / "docs" / "index.html", "which colorless card to take from Neow",
+         f'which colorless card to take from Neow, <a href="studies/{NAME}.html">which Ironclad card from Neow is best</a>',
          f"studies/{NAME}.html")
     shutil.copyfile(HERE / "neow_cards_study.py", clone / "code" / "neow_cards_study.py")
     edit(clone / "code" / "README.md", "## Differences from the images in this repo", """## Ad-hoc study: Neow's Ironclad cards

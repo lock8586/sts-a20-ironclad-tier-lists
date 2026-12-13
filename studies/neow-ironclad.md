@@ -2,91 +2,80 @@
 
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
-One tier list of all the Ironclad cards Neow can give on floor 1, from 5.0M games by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
+One tier list of all the Ironclad cards Neow can give on floor 1, one entry per card, from 5.0M games by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.
 
 ## The short answer
 
-- **Best five on the list:** Feed (random) 96.1%, Feed (drawback) 95.9%, Offering (random) 95.8%, Fiend Fire (random) 95.5%, Battle Trance 95.4%.
-- **Best from the free "choose a card":** Battle Trance 95.4%, Inflame 95.2%, Feel No Pain 95.1%, Shockwave 93.8%, Power Through 93.6%.
-- **Best to pick from "choose a rare card"** (drawback already counted): Feed (drawback) 95.9%, Offering (drawback) 94.9%, Fiend Fire (drawback) 93.8%, Immolate (drawback) 93.5%.
+- **Best five:** Feed (rare) 96.1%, Offering (rare) 95.8%, Fiend Fire (rare) 95.5%, Battle Trance 95.4%, Inflame 95.2%.
+- **Best common or uncommon:** Battle Trance 95.4%, Inflame 95.2%, Feel No Pain 95.1%, Shockwave 93.8%, Power Through 93.6%.
+- **Paying a drawback for a rare** ("choose a rare card"): Feed 95.9%, Offering 94.9%, Fiend Fire 93.8%. The same cards did 0.2 to 3.3 points [better when given free](#rare-cards-picked-with-a-drawback).
 - An average run wins 93.7%. The percentages are how often runs win after getting the card.
 
-## The tier list: all sources together
+## The tier list
 
 ![All Ironclad cards from Neow](../images/study-neow-ironclad.jpg)
 
-Every entry is ranked by the same thing: **of the runs that get this card from Neow this way, how many beat the Heart.** Neow has three ways to give a red card:
+Every card is ranked by the same thing: **of the runs that get it from Neow without paying anything, how many beat the Heart.**
 
-| Source | Cards | You pay | You get |
-|---|---:|---:|---:|
-| Choose a card | 56 common, uncommon | nothing | pick 1 of 3, or none |
-| Choose a rare card | 16 rare | a drawback | pick 1 of 3, or none |
-| A random rare card | 16 rare | nothing | 1, no choice |
+| Cards | Neow option | How the card is decided |
+|---|---:|---:|
+| 56 common and uncommon | Choose a card | pick 1 of 3, or none |
+| 16 rare | A random rare card | given to you |
 
-So a rare card can be on the list twice. Picked with a drawback it mostly does worse than the same card given free (the free one is +0.2 to +3.3 points against the picked one). They are not merged into one number: that would charge a drawback only to the rares the AI picks, and not to the ones it never picks.
+Commons and uncommons are cards the AI chose to take, while a random rare card is forced on it, so the two groups are not measured in quite the same way.
 
 ### Ranking
 
-Bars show the difference from an average run, which wins 93.7%. No mark = from "choose a card".
+Bars show the difference from an average run, which wins 93.7%.
 
 ![Ranking of all cards](charts/neow-ironclad-all-ranking.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Rarity and source | Tier | Win rate | Against average | Picked | Runs that got it |
+| Card | Rarity | Tier | Win rate | Against average | Picked | Runs that got it |
 |---|---:|---:|---:|---:|---:|---:|
-| [Feed](../cards/feed.md) | rare, random | S | 96.1% | +2.43 ±0.73 | – | 2,822 |
-| [Feed](../cards/feed.md) | rare, drawback | S | 95.9% | +2.20 ±0.20 | 100% | 49k |
-| [Offering](../cards/offering.md) | rare, random | S | 95.8% | +2.13 ±0.76 | – | 2,798 |
-| [Fiend Fire](../cards/fiend-fire.md) | rare, random | S | 95.5% | +1.85 ±0.80 | – | 2,692 |
-| [Battle Trance](../cards/battle-trance.md) | uncommon | A | 95.4% | +1.73 ±1.41 | 99% | 926 |
+| [Feed](../cards/feed.md) | rare | S | 96.1% | +2.43 ±0.73 | – | 2,822 |
+| [Offering](../cards/offering.md) | rare | S | 95.8% | +2.13 ±0.76 | – | 2,798 |
+| [Fiend Fire](../cards/fiend-fire.md) | rare | S | 95.5% | +1.85 ±0.80 | – | 2,692 |
+| [Battle Trance](../cards/battle-trance.md) | uncommon | S | 95.4% | +1.73 ±1.41 | 99% | 926 |
 | [Inflame](../cards/inflame.md) | uncommon | A | 95.2% | (+1.53 ±2.22) | 67% | 667 |
-| [Reaper](../cards/reaper.md) | rare, random | A | 95.2% | +1.47 ±0.81 | – | 2,798 |
+| [Reaper](../cards/reaper.md) | rare | A | 95.2% | +1.47 ±0.81 | – | 2,798 |
 | [Feel No Pain](../cards/feel-no-pain.md) | uncommon | A | 95.1% | (+1.41 ±1.59) | 92% | 846 |
-| [Offering](../cards/offering.md) | rare, drawback | A | 94.9% | +1.22 ±0.24 | 86% | 42k |
-| [Bludgeon](../cards/bludgeon.md) | rare, random | A | 94.2% | (+0.48 ±0.88) | – | 2,788 |
-| [Immolate](../cards/immolate.md) | rare, random | A | 94.1% | (+0.38 ±0.91) | – | 2,682 |
-| [Impervious](../cards/impervious.md) | rare, random | A | 93.8% | (+0.15 ±0.92) | – | 2,734 |
-| [Fiend Fire](../cards/fiend-fire.md) | rare, drawback | A | 93.8% | (+0.13 ±0.33) | 63% | 31k |
+| [Bludgeon](../cards/bludgeon.md) | rare | A | 94.2% | (+0.48 ±0.88) | – | 2,788 |
+| [Immolate](../cards/immolate.md) | rare | A | 94.1% | (+0.38 ±0.91) | – | 2,682 |
+| [Impervious](../cards/impervious.md) | rare | A | 93.8% | (+0.15 ±0.92) | – | 2,734 |
 | [Shockwave](../cards/shockwave.md) | uncommon | A | 93.8% | (+0.07 ±1.54) | 99% | 997 |
-| [Power Through](../cards/power-through.md) | uncommon | B | 93.6% | (-0.10 ±1.82) | 86% | 853 |
-| [Immolate](../cards/immolate.md) | rare, drawback | B | 93.5% | (-0.22 ±0.31) | 68% | 33k |
-| [Reaper](../cards/reaper.md) | rare, drawback | B | 93.5% | (-0.23 ±0.36) | 58% | 29k |
-| [Corruption](../cards/corruption.md) | rare, random | B | 93.0% | (-0.70 ±0.97) | – | 2,755 |
+| [Power Through](../cards/power-through.md) | uncommon | A | 93.6% | (-0.10 ±1.82) | 86% | 853 |
+| [Corruption](../cards/corruption.md) | rare | B | 93.0% | (-0.70 ±0.97) | – | 2,755 |
 | [Uppercut](../cards/uppercut.md) | uncommon | B | 92.9% | (-0.81 ±1.90) | 87% | 841 |
 | [Pommel Strike](../cards/pommel-strike.md) | common | B | 92.7% | -1.02 ±0.93 | 95% | 3,303 |
 | [Anger](../cards/anger.md) | common | B | 92.4% | -1.32 ±1.28 | 69% | 2,456 |
-| [Headbutt](../cards/headbutt.md) | common | C | 92.3% | -1.42 ±1.22 | 74% | 2,539 |
+| [Headbutt](../cards/headbutt.md) | common | B | 92.3% | -1.42 ±1.22 | 74% | 2,539 |
 | [Armaments](../cards/armaments.md) | common | C | 92.1% | -1.57 ±1.44 | 63% | 2,153 |
-| [Demon Form](../cards/demon-form.md) | rare, random | C | 92.1% | -1.59 ±1.02 | – | 2,779 |
+| [Demon Form](../cards/demon-form.md) | rare | C | 92.1% | -1.59 ±1.02 | – | 2,779 |
 | [Spot Weakness](../cards/spot-weakness.md) | uncommon | C | 92.0% | (-1.73 ±2.83) | 62% | 580 |
-| [Bludgeon](../cards/bludgeon.md) | rare, drawback | C | 91.9% | -1.77 ±0.52 | 42% | 21k |
 | [Shrug It Off](../cards/shrug-it-off.md) | common | C | 91.7% | -2.00 ±1.24 | 73% | 2,560 |
 | [Infernal Blade](../cards/infernal-blade.md) | uncommon | C | 91.7% | (-2.03 ±3.61) | 48% | 472 |
 | [Blood for Blood](../cards/blood-for-blood.md) | uncommon | C | 91.6% | (-2.05 ±2.63) | 67% | 635 |
 | [Carnage](../cards/carnage.md) | uncommon | C | 91.4% | -2.33 ±1.99 | 90% | 862 |
 | [Twin Strike](../cards/twin-strike.md) | common | C | 91.3% | (-2.44 ±2.98) | 31% | 1,090 |
 | [Clothesline](../cards/clothesline.md) | common | C | 91.1% | (-2.59 ±2.63) | 34% | 1,255 |
-| [Impervious](../cards/impervious.md) | rare, drawback | D | 90.9% | -2.77 ±0.72 | 32% | 16k |
 | [Second Wind](../cards/second-wind.md) | uncommon | D | 90.8% | -2.85 ±2.65 | 67% | 645 |
 | [Iron Wave](../cards/iron-wave.md) | common | D | 90.8% | -2.90 ±2.42 | 39% | 1,359 |
 | [Burning Pact](../cards/burning-pact.md) | uncommon | D | 90.7% | (-2.99 ±3.92) | 46% | 441 |
-| [Juggernaut](../cards/juggernaut.md) | rare, random | D | 90.6% | -3.06 ±1.12 | – | 2,708 |
-| [Corruption](../cards/corruption.md) | rare, drawback | D | 90.1% | -3.55 ±0.80 | 29% | 14k |
+| [Juggernaut](../cards/juggernaut.md) | rare | D | 90.6% | -3.06 ±1.12 | – | 2,708 |
 | [Flame Barrier](../cards/flame-barrier.md) | uncommon | D | 90.1% | (-3.56 ±3.92) | 48% | 435 |
-| [Brutality](../cards/brutality.md) | rare, random | D | 90.1% | -3.64 ±1.14 | – | 2,727 |
+| [Brutality](../cards/brutality.md) | rare | D | 90.1% | -3.64 ±1.14 | – | 2,727 |
 | [Reckless Charge](../cards/reckless-charge.md) | uncommon | D | 89.9% | -3.81 ±3.62 | 50% | 491 |
-| [Demon Form](../cards/demon-form.md) | rare, drawback | D | 89.6% | -4.12 ±1.09 | 21% | 10k |
 | [Metallicize](../cards/metallicize.md) | uncommon | D | 89.4% | -4.26 ±2.88 | 66% | 615 |
 | [Hemokinesis](../cards/hemokinesis.md) | uncommon | F | 89.2% | -4.55 ±3.74 | 50% | 475 |
 | [Sever Soul](../cards/sever-soul.md) | uncommon | F | 89.0% | -4.72 ±3.99 | 47% | 442 |
-| [Barricade](../cards/barricade.md) | rare, random | F | 88.9% | -4.77 ±1.23 | – | 2,605 |
-| [Berserk](../cards/berserk.md) | rare, random | F | 88.7% | -5.02 ±1.22 | – | 2,707 |
-| [Exhume](../cards/exhume.md) | rare, random | F | 88.3% | -5.41 ±1.24 | – | 2,703 |
-| [Double Tap](../cards/double-tap.md) | rare, random | F | 88.1% | -5.63 ±1.25 | – | 2,706 |
-| [Juggernaut](../cards/juggernaut.md) | rare, drawback | F | 87.4% | -6.34 ±1.80 | 13% | 6,546 |
-| [Limit Break](../cards/limit-break.md) | rare, random | F | 87.2% | -6.46 ±1.28 | – | 2,710 |
+| [Barricade](../cards/barricade.md) | rare | F | 88.9% | -4.77 ±1.23 | – | 2,605 |
+| [Berserk](../cards/berserk.md) | rare | F | 88.7% | -5.02 ±1.22 | – | 2,707 |
+| [Exhume](../cards/exhume.md) | rare | F | 88.3% | -5.41 ±1.24 | – | 2,703 |
+| [Double Tap](../cards/double-tap.md) | rare | F | 88.1% | -5.63 ±1.25 | – | 2,706 |
+| [Limit Break](../cards/limit-break.md) | rare | F | 87.2% | -6.46 ±1.28 | – | 2,710 |
 | [Seeing Red](../cards/seeing-red.md) | uncommon | Too few | 99.0% | (+5.27 ±5.57) | 28% | 275 |
 | [Dropkick](../cards/dropkick.md) | uncommon | Too few | 96.3% | (+2.64 ±5.81) | 29% | 266 |
 | [Fire Breathing](../cards/fire-breathing.md) | uncommon | Too few | 93.5% | (-0.22 ±4.51) | 37% | 373 |
@@ -101,21 +90,15 @@ Bars show the difference from an average run, which wins 93.7%. No mark = from "
 | [Rage](../cards/rage.md) | uncommon | Too few | 84.7% | -8.98 ±7.19 | 27% | 262 |
 | [Pummel](../cards/pummel.md) | uncommon | Too few | 82.7% | -10.98 ±9.57 | 20% | 198 |
 | [Combust](../cards/combust.md) | uncommon | Too few | 68.8% | (-24.89 ±31.73) | 6% | 62 |
-| [Barricade](../cards/barricade.md) | rare, drawback | Skip | – | – | never | – |
-| [Berserk](../cards/berserk.md) | rare, drawback | Skip | – | – | never | – |
 | [Bloodletting](../cards/bloodletting.md) | uncommon | Skip | – | – | 1% | – |
 | [Body Slam](../cards/body-slam.md) | common | Skip | – | – | never | – |
-| [Brutality](../cards/brutality.md) | rare, drawback | Skip | – | – | never | – |
 | [Clash](../cards/clash.md) | common | Skip | – | – | never | – |
 | [Cleave](../cards/cleave.md) | common | Skip | – | – | 5% | – |
-| [Double Tap](../cards/double-tap.md) | rare, drawback | Skip | – | – | under 1% | – |
 | [Dual Wield](../cards/dual-wield.md) | uncommon | Skip | – | – | never | – |
 | [Entrench](../cards/entrench.md) | uncommon | Skip | – | – | never | – |
-| [Exhume](../cards/exhume.md) | rare, drawback | Skip | – | – | never | – |
 | [Flex](../cards/flex.md) | common | Skip | – | – | never | – |
 | [Havoc](../cards/havoc.md) | common | Skip | – | – | never | – |
 | [Heavy Blade](../cards/heavy-blade.md) | common | Skip | – | – | never | – |
-| [Limit Break](../cards/limit-break.md) | rare, drawback | Skip | – | – | never | – |
 | [Perfected Strike](../cards/perfected-strike.md) | common | Skip | – | – | under 1% | – |
 | [Rupture](../cards/rupture.md) | uncommon | Skip | – | – | never | – |
 | [Searing Blow](../cards/searing-blow.md) | uncommon | Skip | – | – | never | – |
@@ -127,11 +110,36 @@ Bars show the difference from an average run, which wins 93.7%. No mark = from "
 
 </details>
 
+### Rare cards picked with a drawback
+
+"Choose a rare card" lets you pick 1 of 3 rares, but costs a drawback. The same card usually comes out lower that way. The two numbers come from different runs, so the gap may not be the drawback alone.
+
+| Card | Free (on the list) | Picked, with drawback | Difference | AI picks it |
+|---|---:|---:|---:|---:|
+| [Feed](../cards/feed.md) | 96.1% ±0.7 | 95.9% ±0.2 | -0.2 | 100% |
+| [Offering](../cards/offering.md) | 95.8% ±0.8 | 94.9% ±0.2 | -0.9 | 86% |
+| [Fiend Fire](../cards/fiend-fire.md) | 95.5% ±0.8 | 93.8% ±0.3 | -1.7 | 63% |
+| [Reaper](../cards/reaper.md) | 95.2% ±0.8 | 93.5% ±0.4 | -1.7 | 58% |
+| [Bludgeon](../cards/bludgeon.md) | 94.2% ±0.9 | 91.9% ±0.5 | -2.3 | 42% |
+| [Immolate](../cards/immolate.md) | 94.1% ±0.9 | 93.5% ±0.3 | -0.6 | 68% |
+| [Impervious](../cards/impervious.md) | 93.8% ±0.9 | 90.9% ±0.7 | -2.9 | 32% |
+| [Corruption](../cards/corruption.md) | 93.0% ±1.0 | 90.1% ±0.8 | -2.9 | 29% |
+| [Demon Form](../cards/demon-form.md) | 92.1% ±1.0 | 89.6% ±1.1 | -2.5 | 21% |
+| [Juggernaut](../cards/juggernaut.md) | 90.6% ±1.1 | 87.4% ±1.8 | -3.3 | 13% |
+| [Brutality](../cards/brutality.md) | 90.1% ±1.1 | – | – | never |
+| [Barricade](../cards/barricade.md) | 88.9% ±1.2 | – | – | never |
+| [Berserk](../cards/berserk.md) | 88.7% ±1.2 | – | – | never |
+| [Exhume](../cards/exhume.md) | 88.3% ±1.2 | – | – | never |
+| [Double Tap](../cards/double-tap.md) | 88.1% ±1.2 | – | – | under 1% |
+| [Limit Break](../cards/limit-break.md) | 87.2% ±1.3 | – | – | never |
+
+The AI never or almost never picks the cards with a dash.
+
 The [detail by source](#detail-by-source) asks a different question, what being *shown* a card is worth, so its order differs.
 
 ### Value against how often it is picked
 
-Only the two sources where you pick.
+Common and uncommon cards. Rares have their pick rate in the table above.
 
 ![Value and pick rate](charts/neow-ironclad-all-taken.svg)
 
@@ -146,57 +154,47 @@ You can see the boss while you choose. Each column uses a third of the runs, so 
 
 | Card | The Guardian | Hexaghost | Slime Boss |
 |---|---:|---:|---:|
-| Feed (random) | +1.8 ±1.4 | +2.7 ±1.4 | +2.6 ±1.0 |
-| Feed (drawback) | +2.2 ±0.3 | +2.2 ±0.4 | +2.1 ±0.3 |
-| Offering (random) | (+1.1 ±1.6) | +3.3 ±1.4 | +2.0 ±1.1 |
-| Fiend Fire (random) | (+1.1 ±1.7) | +1.9 ±1.6 | +2.2 ±1.1 |
+| Feed (rare) | +1.8 ±1.4 | +2.7 ±1.4 | +2.6 ±1.0 |
+| Offering (rare) | (+1.1 ±1.6) | +3.3 ±1.4 | +2.0 ±1.1 |
+| Fiend Fire (rare) | (+1.1 ±1.7) | +1.9 ±1.6 | +2.2 ±1.1 |
 | Battle Trance | +2.5 ±2.0 | (+1.1 ±2.7) | (+1.6 ±2.5) |
 | Inflame | (-0.3 ±4.3) | (+1.4 ±3.6) | (+3.0 ±3.5) |
-| Reaper (random) | (+1.2 ±1.6) | +1.9 ±1.6 | +1.3 ±1.2 |
+| Reaper (rare) | (+1.2 ±1.6) | +1.9 ±1.6 | +1.3 ±1.2 |
 | Feel No Pain | (+0.3 ±2.7) | +3.3 ±2.7 | (+0.7 ±2.8) |
-| Offering (drawback) | +1.1 ±0.4 | +1.3 ±0.5 | +1.2 ±0.4 |
-| Bludgeon (random) | (+0.6 ±1.7) | (-0.3 ±1.8) | (+1.0 ±1.3) |
-| Immolate (random) | (0.0 ±1.8) | (-0.5 ±1.9) | (+1.2 ±1.3) |
-| Impervious (random) | (-1.3 ±2.0) | (+0.8 ±1.7) | (+0.5 ±1.3) |
-| Fiend Fire (drawback) | (-0.6 ±0.7) | (-0.1 ±0.6) | +0.5 ±0.5 |
+| Bludgeon (rare) | (+0.6 ±1.7) | (-0.3 ±1.8) | (+1.0 ±1.3) |
+| Immolate (rare) | (0.0 ±1.8) | (-0.5 ±1.9) | (+1.2 ±1.3) |
+| Impervious (rare) | (-1.3 ±2.0) | (+0.8 ±1.7) | (+0.5 ±1.3) |
 | Shockwave | (+0.8 ±2.3) | (-1.5 ±3.2) | (+0.8 ±2.5) |
 | Power Through | (+0.9 ±2.8) | (-1.8 ±3.9) | (+0.4 ±2.8) |
-| Immolate (drawback) | (-0.4 ±0.5) | -1.2 ±0.8 | (+0.4 ±0.4) |
-| Reaper (drawback) | (-0.3 ±0.6) | -0.8 ±0.7 | (+0.1 ±0.6) |
-| Corruption (random) | (-1.2 ±2.0) | (-1.0 ±1.9) | (-0.2 ±1.4) |
+| Corruption (rare) | (-1.2 ±2.0) | (-1.0 ±1.9) | (-0.2 ±1.4) |
 | Uppercut | (+1.0 ±3.0) | (-1.2 ±3.2) | (-2.1 ±3.5) |
 | Pommel Strike | (-0.9 ±1.5) | -1.9 ±1.7 | (-0.1 ±1.6) |
 | Anger | (-2.2 ±2.5) | (-1.3 ±2.1) | (-0.8 ±2.1) |
 | Headbutt | (-1.9 ±2.2) | (-0.1 ±2.2) | -2.4 ±2.0 |
 | Armaments | (-1.0 ±1.9) | (-1.9 ±3.0) | (-1.9 ±2.6) |
-| Demon Form (random) | -2.6 ±2.1 | (-1.6 ±2.0) | (-1.0 ±1.4) |
+| Demon Form (rare) | -2.6 ±2.1 | (-1.6 ±2.0) | (-1.0 ±1.4) |
 | Spot Weakness | (-4.3 ±5.3) | (-0.7 ±3.7) | (-0.3 ±6.7) |
-| Bludgeon (drawback) | -1.4 ±0.9 | -3.0 ±1.1 | -1.2 ±0.8 |
 | Shrug It Off | (+0.3 ±1.6) | -5.7 ±2.8 | (-1.5 ±2.1) |
 | Infernal Blade | (-2.0 ±5.8) | (-0.5 ±6.5) | (-3.2 ±6.5) |
 | Blood for Blood | (-3.5 ±4.6) | (-0.2 ±3.5) | (-3.5 ±6.2) |
 | Carnage | (-1.4 ±3.2) | (-2.6 ±3.6) | (-2.9 ±3.5) |
 | Twin Strike | (+0.6 ±5.6) | -6.0 ±5.7 | (-2.0 ±4.2) |
 | Clothesline | (-1.8 ±4.1) | (-1.4 ±4.3) | (-5.2 ±5.3) |
-| Impervious (drawback) | -2.2 ±1.1 | -3.8 ±1.5 | -2.6 ±1.1 |
 | Second Wind | (-0.6 ±4.0) | -8.0 ±6.2 | (-1.1 ±3.8) |
 | Iron Wave | (-0.7 ±3.6) | -4.6 ±4.4 | (-3.8 ±4.5) |
 | Burning Pact | (-0.9 ±4.8) | -9.1 ±9.0 | (+0.1 ±7.2) |
-| Juggernaut (random) | -2.9 ±2.2 | -3.2 ±2.1 | -3.1 ±1.6 |
-| Corruption (drawback) | -3.9 ±1.5 | -4.2 ±1.7 | -2.9 ±1.1 |
+| Juggernaut (rare) | -2.9 ±2.2 | -3.2 ±2.1 | -3.1 ±1.6 |
 | Flame Barrier | (-3.6 ±5.8) | (-4.1 ±7.0) | (-2.7 ±7.8) |
-| Brutality (random) | -5.1 ±2.3 | -4.4 ±2.2 | -2.3 ±1.6 |
+| Brutality (rare) | -5.1 ±2.3 | -4.4 ±2.2 | -2.3 ±1.6 |
 | Reckless Charge | -7.0 ±6.3 | (+3.4 ±5.3) | -7.7 ±7.1 |
-| Demon Form (drawback) | -3.9 ±2.0 | -4.3 ±1.9 | -4.2 ±1.7 |
 | Metallicize | (-0.8 ±4.3) | (-4.9 ±5.0) | -7.2 ±5.4 |
 | Hemokinesis | (-4.9 ±6.0) | (-2.0 ±6.4) | (-6.2 ±7.0) |
 | Sever Soul | (-7.3 ±7.9) | (-2.0 ±6.7) | (-4.7 ±6.2) |
-| Barricade (random) | -3.2 ±2.3 | -5.4 ±2.3 | -5.1 ±1.8 |
-| Berserk (random) | -4.8 ±2.4 | -6.1 ±2.4 | -4.4 ±1.8 |
-| Exhume (random) | -4.3 ±2.3 | -7.9 ±2.6 | -4.3 ±1.7 |
-| Double Tap (random) | -5.5 ±2.5 | -5.6 ±2.3 | -5.7 ±1.8 |
-| Juggernaut (drawback) | -5.5 ±3.2 | -6.9 ±4.2 | -6.3 ±2.5 |
-| Limit Break (random) | -4.6 ±2.4 | -7.2 ±2.4 | -7.0 ±1.9 |
+| Barricade (rare) | -3.2 ±2.3 | -5.4 ±2.3 | -5.1 ±1.8 |
+| Berserk (rare) | -4.8 ±2.4 | -6.1 ±2.4 | -4.4 ±1.8 |
+| Exhume (rare) | -4.3 ±2.3 | -7.9 ±2.6 | -4.3 ±1.7 |
+| Double Tap (rare) | -5.5 ±2.5 | -5.6 ±2.3 | -5.7 ±1.8 |
+| Limit Break (rare) | -4.6 ±2.4 | -7.2 ±2.4 | -7.0 ±1.9 |
 
 </details>
 
@@ -212,7 +210,7 @@ You can see the boss while you choose. Each column uses a third of the runs, so 
 
 ## How to read the numbers
 
-- **Win rate** (the combined list): Heart kills per 100 runs that got the card from that source, drawback included. For the two "choose" sources it is corrected for which other cards were on the screen (the three are random). The random card needs no correction.
+- **Win rate** (the list and the side table): Heart kills per 100 runs that got the card from that Neow option, any drawback included. Where you pick from three it is corrected for which other cards were on the screen (the three are random). The random card needs no correction.
 - Whether to take that option at all was the AI's choice, made before seeing the cards.
 - **Wins per 100** in the detail by source = extra Heart kills per 100 runs *shown* (or given) the card, against runs that took the same option and saw other cards. The cards are random, so this is a fair comparison.
 - 0 is an average card from that source. A minus means worse than the other cards, not worse than nothing.
