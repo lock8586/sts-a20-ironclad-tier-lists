@@ -588,16 +588,7 @@ def index_page(D: Data) -> str:
              "- **Buttons** are compared on each event's page. Those were the AI's choices, so they are weaker evidence.",
              "- **n** is the number of visits behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that "
              "range includes zero; those are tier C.", "",
-             "## By the boss on the map", "",
-             "The map shows each act's boss from the start of the act, so each boss has its own tier list:", ""]
-    for act, bosses in BOSSES.items():
-        lines += [f"- **Act {act}:** " + ", ".join(f"[{b}]({boss_slug(b)}.md)" for b in bosses)]
-    from event_extract import SUB
-
-    lines += ["", "## What you want to get", "", "These pages also rank what the event hands out at random:", ""]
-    lines += [f"- [{title(e)}]({slug(title(e))}.md): {noun(e)[1].lower()}" for e in sorted(SUB) if len(items(D, e)) >= 4]
-    lines += ["", "![Event tiers](../images/events.jpg)", "",
-             "## Event tiers", ""]
+             "## Event tiers", "", "![Event tiers](../images/events.jpg)", ""]
     for t in TIER_ORDER:
         group = [e for e in D.order if D.tiers[e] == t]
         if not group:
@@ -605,6 +596,15 @@ def index_page(D: Data) -> str:
         rows = [[f"[{title(e)}]({slug(title(e))}.md)", signed(*D.value[e][:2]), rule_text(e).split(";")[0],
                  num(D.value[e][2])] for e in group]
         lines += [f"### Tier {t}", "", table(["Event", "Wins per 100", "Where", "n visits"], rows), ""]
+    lines += ["## By the boss on the map", "",
+              "The map shows each act's boss from the start of the act, so each boss has its own tier list:", ""]
+    for act, bosses in BOSSES.items():
+        lines += [f"- **Act {act}:** " + ", ".join(f"[{b}]({boss_slug(b)}.md)" for b in bosses)]
+    from event_extract import SUB
+
+    lines += ["", "## What you want to get", "", "These pages also rank what the event hands out at random:", ""]
+    lines += [f"- [{title(e)}]({slug(title(e))}.md): {noun(e)[1].lower()}" for e in sorted(SUB) if len(items(D, e)) >= 4]
+    lines += [""]
     rest = [e for e in D.events if e in D.strata and e not in D.tiers]
     if rest:
         lines += ["## Not ranked", "", "Too rare to rate: " +

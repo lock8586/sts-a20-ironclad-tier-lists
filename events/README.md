@@ -14,35 +14,9 @@ Every event a ? room can turn into, from 5,000,000 games played by the Apotheosi
 - **Buttons** are compared on each event's page. Those were the AI's choices, so they are weaker evidence.
 - **n** is the number of visits behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero; those are tier C.
 
-## By the boss on the map
-
-The map shows each act's boss from the start of the act, so each boss has its own tier list:
-
-- **Act 1:** [The Guardian](boss-the-guardian.md), [Hexaghost](boss-hexaghost.md), [Slime Boss](boss-slime-boss.md)
-- **Act 2:** [The Champ](boss-the-champ.md), [The Collector](boss-the-collector.md), [Bronze Automaton](boss-bronze-automaton.md)
-- **Act 3:** [Awakened One](boss-awakened-one.md), [Time Eater](boss-time-eater.md), [Donu and Deca](boss-donu-and-deca.md)
-
-## What you want to get
-
-These pages also rank what the event hands out at random:
-
-- [Augmenter](augmenter.md): best and worst cards to get
-- [Dead Adventurer](dead-adventurer.md): best and worst relics to get
-- [Falling](falling.md): best and worst cards to lose
-- [Living Wall](living-wall.md): best and worst cards to get
-- [Match and Keep!](match-and-keep.md): best and worst cards to get
-- [Mind Bloom](mind-bloom.md): best and worst relics to get
-- [Mysterious Sphere](mysterious-sphere.md): best and worst relics to get
-- [Pleading Vagrant](pleading-vagrant.md): best and worst relics to get
-- [Scrap Ooze](scrap-ooze.md): best and worst relics to get
-- [Shining Light](shining-light.md): best and worst cards to have upgraded
-- [Transmogrifier](transmogrifier.md): best and worst cards to get
-- [We Meet Again!](we-meet-again.md): best and worst relics to get
-- [Wheel of Change](wheel-of-change.md): best and worst prizes
+## Event tiers
 
 ![Event tiers](../images/events.jpg)
-
-## Event tiers
 
 ### Tier S
 
@@ -177,3 +151,29 @@ These pages also rank what the event hands out at random:
 | [Forgotten Altar](forgotten-altar.md) | -1.92 ±0.05 | Act 2 | 656k |
 
 </details>
+
+## By the boss on the map
+
+The map shows each act's boss from the start of the act, so each boss has its own tier list:
+
+- **Act 1:** [The Guardian](boss-the-guardian.md), [Hexaghost](boss-hexaghost.md), [Slime Boss](boss-slime-boss.md)
+- **Act 2:** [The Champ](boss-the-champ.md), [The Collector](boss-the-collector.md), [Bronze Automaton](boss-bronze-automaton.md)
+- **Act 3:** [Awakened One](boss-awakened-one.md), [Time Eater](boss-time-eater.md), [Donu and Deca](boss-donu-and-deca.md)
+
+## What you want to get
+
+These pages also rank what the event hands out at random:
+
+- [Augmenter](augmenter.md): best and worst cards to get
+- [Dead Adventurer](dead-adventurer.md): best and worst relics to get
+- [Falling](falling.md): best and worst cards to lose
+- [Living Wall](living-wall.md): best and worst cards to get
+- [Match and Keep!](match-and-keep.md): best and worst cards to get
+- [Mind Bloom](mind-bloom.md): best and worst relics to get
+- [Mysterious Sphere](mysterious-sphere.md): best and worst relics to get
+- [Pleading Vagrant](pleading-vagrant.md): best and worst relics to get
+- [Scrap Ooze](scrap-ooze.md): best and worst relics to get
+- [Shining Light](shining-light.md): best and worst cards to have upgraded
+- [Transmogrifier](transmogrifier.md): best and worst cards to get
+- [We Meet Again!](we-meet-again.md): best and worst relics to get
+- [Wheel of Change](wheel-of-change.md): best and worst prizes
