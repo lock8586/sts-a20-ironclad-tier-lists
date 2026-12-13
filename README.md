@@ -29,6 +29,10 @@ How to value each potion.
 One page per Neow bonus and drawback with its tier, how it depends on the drawback and the other options on screen, and how
 it does against each boss.
 
+## [Ad-hoc Studies](studies/README.md)
+
+One-off questions answered from the same games. First: which colorless card to take from Neow.
+
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.

@@ -630,7 +630,7 @@ def main() -> None:
     built = set(pages)
     if not a.out:
         assert not a.pages, "rewriting the clone does every page; give an out folder to preview some"
-        for d in (*(repo / f / "charts" for f in FOLDERS), site):
+        for d in (*(repo / f / "charts" for f in FOLDERS), *(site / f for f in FOLDERS)):  # not docs/studies
             shutil.rmtree(d, ignore_errors=True)  # all of it is made here
     for name in pages:
         folder, stem = name.split("/")
@@ -671,7 +671,9 @@ def main() -> None:
                  f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
-                 *neow, "",
+                 *neow,
+                 *(["- **[Ad-hoc studies](studies/README.html)**: one-off questions, such as which colorless card to take "
+                    "from Neow."] if (repo / "studies").is_dir() else []), "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))
     print(f"{len(pages)} pages -> {md_root} and {site}")

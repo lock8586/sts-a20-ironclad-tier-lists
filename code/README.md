@@ -137,6 +137,16 @@ python combo_lists.py  --db work/offers.duckdb --cards work/guides --relics work
 python combo_images.py work/pairs.json ../images
 ```
 
+## 8. Ad-hoc study: Neow's colorless cards
+
+Needs steps 2 and 7.
+
+```
+python colorless_study.py rows --options work/neow --index index --out work/colorless
+python neow_extract.py subs --options work/neow --index index --out work/neow_subs.pkl
+python colorless_study.py build .. --rows work/colorless --sums work/neow_sums.pkl --subs work/neow_subs.pkl
+```
+
 ## Differences from the images in this repo
 
 `make_tiers.py` gives the same numbers as the posted images (checked over 2,058 values; largest difference 0.0005). The
