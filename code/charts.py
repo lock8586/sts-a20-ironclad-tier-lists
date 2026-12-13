@@ -20,7 +20,7 @@ from pathlib import Path
 W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
 RAW = "https://raw.githubusercontent.com/lock8586/sts-a20-ironclad-tier-lists/main/"  # docs/ cannot see images/
-FOLDERS = ("cards", "relics", "potions", "neow", "events")
+FOLDERS = ("cards", "relics", "potions", "neow", "events", "enemies")
 TWIN = "**[Interactive version of this page]("
 OPEN = "<sub>Open a guide: "
 # blue / red diverging pair on a neutral surface
@@ -368,6 +368,36 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
         m = re.search(r"\]\(([^)]+)\)", cell)
         return href(m[1]) if m and href else ""
 
+    if (head[0] in ("HP going in", "Floor") and head[1] == "Deaths per 100") or head[1:2] == ["Fights it was drunk in"]:
+        drunk = head[1] != "Deaths per 100"  # (enemy guides)
+        at = 2 if drunk else 1
+        data = []
+        for r in rows:
+            shown = plain(r[at])
+            v = Num(float(shown.strip("<%")))
+            v.text = v.full = shown
+            label = f"Floor {plain(r[0])}" if head[0] == "Floor" else plain(r[0])
+            data.append((label, v, True, plain(r[1] if drunk else r[-1]),
+                         f"{label}: {shown} {'of fights' if drunk else 'deaths per 100'}, n {plain(r[1] if drunk else r[-1])}",
+                         target(r[0]), False))
+        what = "Share of fights it was drunk in" if drunk else "Deaths per 100 fights"
+        suffix = "drunk-here" if drunk else "by-" + slugify(head[0])
+        return [(suffix, bars(head[0], data, "n", what=what))]
+    if head[1:3] == ["HP lost", "Deaths per 100"] and head[0] in ("Card", "Relic", "Potion"):  # (enemy guides)
+        data = []
+        for r in rows:
+            lost, sure = value(r[1])
+            v = Num(-float(lost))
+            v.text, v.err = plus_(-float(lost)), lost.err
+            v.full = f"{v.text} ±{v.err:.2f}"
+            data.append((plain(r[0]), v, sure, "", f"{plain(r[0])}: HP saved {v.full}, n {plain(r[-1])}",
+                         target(r[0]), False))
+        if not data:
+            return []
+        suffix = f"{slugify(head[0])}-{'saves' if data[0][1] > 0 else 'costs'}"
+        return [(suffix, bars(head[0], data, "", what="HP saved, % of max"))]
+    if head[0] == "Enemy":  # the enemy lists stay as tables
+        return []
     if head == ["Wins per 100", "Taken", "n offered"]:  # one row, already said in the first line of the page
         return []
     if "Value after taking it" in col:
@@ -489,6 +519,10 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
     return []
 
 
+def plus_(x: float) -> str:
+    return f"{x:+.2f}"
+
+
 def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -589,7 +623,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
                     suffix += "-" + slugify(heading)
                 used.add(suffix)
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
-        out += details(lines)
+        out += lines if plain(cells(lines[0])[0]) == "Enemy" else details(lines)  # (enemy lists are read as they are)
     return out
 
 
@@ -750,6 +784,8 @@ def main() -> None:
                 if (repo / "neow").is_dir() else [])
         events = (["- **[Event guides](events/README.html)**: how good each ? room event is to run into, and what each button does."]
                   if (repo / "events").is_dir() else [])
+        enemies = (["- **[Enemy guides](enemies/README.html)**: how deadly each fight is, and what goes with doing well against it."]
+                   if (repo / "enemies").is_dir() else [])
         start = ["# Slay the Spire: A20 Ironclad guides", "",
                  "For **Ascension 20 Ironclad, through the Heart**, counted from 5,000,000 games published by "
                  "[StS-Apotheosis](https://sts-apotheosis.github.io/).", "",
@@ -758,7 +794,7 @@ def main() -> None:
                  f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
-                 *potions, *neow, *events,
+                 *potions, *neow, *events, *enemies,
                  *studies(repo), "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))

@@ -189,6 +189,18 @@ and whether a potion slot was free. That gives 875k to 2.3M drops per potion, fa
 - **Shops:** the same offered-vs-not comparison as the shop potion images. **Buying and drinking** are plain counts of
   what the AI did, not a comparison.
 
+## Enemy guides
+
+The pages in [enemies/](enemies/README.md) rate a fight by how often it kills.
+
+- **Deadliness** is deaths per 100 fights at equal HP: the death rate at each of four levels of HP going in, averaged
+  with the same weights for every fight. It does not make runs equal in any other way, so compare within an act and
+  fight type.
+- **HP lost** is HP going in minus the lowest point of the fight, as a share of max HP. A death counts as all of it.
+- **Cards, relics and potions** are compared by what the run held going in, against runs that did not, matched on HP,
+  floor and deck size, using the HP still missing after the fight. This is correlation: the AI chose what it holds. For a
+  fairer test of a card or relic against a boss, use the boss tables on its own page (offered against not offered).
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

@@ -24,6 +24,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `patch_snecko_study.py`, `snecko_games.py`, `snecko_data.py`, `snecko_study.py` | study: Snecko Eye |
 | `neow_cards_study.py` | study: Neow's Ironclad cards |
 | `dagger_extract.py`, `dagger_stats.py`, `dagger_study.py` | study: Ritual Dagger |
+| `encounter_extract.py`, `encounter_guides.py` | the enemy guides in `enemies/` |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -234,6 +235,17 @@ python -I dagger_extract.py gids.csv work/dagger
 python dagger_stats.py apotheosis.duckdb work/dagger work/dagger/stats.json
 python dagger_study.py build .. --stats work/dagger/stats.json
 ```
+
+## 10. Enemy guides
+
+After `index_all.py` and `index_potions.py` (step 5):
+
+```
+python encounter_extract.py --index index --out work/enemies --workers 3
+python encounter_guides.py --work work/enemies --clone .. --out ../enemies --images ../images
+```
+
+About 8 minutes for all 500 parts.
 
 ## Differences from the images in this repo
 

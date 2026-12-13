@@ -30,6 +30,11 @@ with and against, and how it does against each boss.
 One page per Neow bonus and drawback with its tier, how it depends on the drawback and the other options on screen, and how
 it does against each boss.
 
+## [Enemy Guides](enemies/README.md)
+
+A tier list of how deadly every fight is, and one page per enemy: how often it kills and how much HP it takes, how that
+depends on the HP you go in with, and which cards, relics and potions go with doing better or worse.
+
 ## [Ad-hoc Studies](studies/README.md)
 
 One-off questions answered from the same games:
