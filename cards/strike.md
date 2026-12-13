@@ -15,16 +15,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | – | 2.3M | 646k | 30k | 60 | 5.0M |
-| Augmenter | – | – | 912k | – | 172 | 531k |
-| Living Wall | – | 97k | 459k | 210 | 84 | 665k |
-| Wing Statue | – | 517k | – | – | 85 | 607k |
-| Ancient Writing | – | 287k | – | 212k | 95 | 527k |
-| Transmogrifier | – | – | 371k | – | 93 | 399k |
-| Old Beggar | – | 369k | – | – | 89 | 416k |
-| Purifier | – | 365k | – | – | 90 | 404k |
-| The Cleric | – | 319k | – | – | 59 | 540k |
-| Shining Light | – | – | – | 250k | 41 | 607k |
+| [Neow](../neow/README.md) | – | 2.3M | 646k | 30k | 60 | 5.0M |
+| [Augmenter](../events/augmenter.md) | – | – | 912k | – | 172 | 531k |
+| [Living Wall](../events/living-wall.md) | – | 97k | 459k | 210 | 84 | 665k |
+| [Wing Statue](../events/wing-statue.md) | – | 517k | – | – | 85 | 607k |
+| [Ancient Writing](../events/ancient-writing.md) | – | 287k | – | 212k | 95 | 527k |
+| [Transmogrifier](../events/transmogrifier.md) | – | – | 371k | – | 93 | 399k |
+| [Old Beggar](../events/old-beggar.md) | – | 369k | – | – | 89 | 416k |
+| [Purifier](../events/purifier.md) | – | 365k | – | – | 90 | 404k |
+| [The Cleric](../events/the-cleric.md) | – | 319k | – | – | 59 | 540k |
+| [Shining Light](../events/shining-light.md) | – | – | – | 250k | 41 | 607k |
 
 </details>
 

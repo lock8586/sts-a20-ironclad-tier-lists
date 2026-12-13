@@ -20,7 +20,7 @@ from pathlib import Path
 W = 648
 REPO = "https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/"
 RAW = "https://raw.githubusercontent.com/lock8586/sts-a20-ironclad-tier-lists/main/"  # docs/ cannot see images/
-FOLDERS = ("cards", "relics", "neow")
+FOLDERS = ("cards", "relics", "neow", "events")
 TWIN = "**[Interactive version of this page]("
 OPEN = "<sub>Open a guide: "
 # blue / red diverging pair on a neutral surface
@@ -329,6 +329,11 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
 
 # ---- which chart a table gets ----
 
+def count(head) -> str:
+    """The sample-size column (event pages count visits, not offers)."""
+    return "n offered" if "n offered" in head else "n visits"
+
+
 def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[str, str]]:
     """-> [(file suffix, svg)] for one table of an item page; [] leaves it as a table only."""
     head = [plain(h) for h in head]
@@ -374,9 +379,9 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
                 tip = (f"{label}: {with_[0].full} wins per 100 with it, {without[0].full} without. "
                        f"{d[0].full} against expected. n with it {n}")
                 m = re.search(r"\]\(([^)]+)\)", r[0])
-                out.append((label, "relic" if head[1] == "" and plain(r[1]) == "relic" else "", d[0], with_[0], without[0], tip,
+                out.append((label, plain(r[1]) if head[1] == "" and plain(r[1]) in ("relic", "potion") else "", d[0], with_[0], without[0], tip,
                             href(m[1]) if m and href else ""))
-        out.sort(key=lambda r: (r[2] < 0, -abs(r[2])))  # one order, biggest first (the table lists cards, then relics)
+        out.sort(key=lambda r: (r[2] < 0, -abs(r[2])))  # one order, biggest first (the table lists cards, then relics, then potions)
         name = head[0]
         suffix = "cards-once-held" if name == "Card" else "with-" + ("higher" if out and out[0][2] > 0 else "lower")
         return [(suffix, versus(name, out))] if out else []
@@ -395,17 +400,18 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
         return [("bosses", bosses([(f"{act}, taken {span(takes[act])}" if act in takes else act, r)
                                    for act, r in acts.items()]))] if acts else []
     if "Wins per 100" in col:
-        take = "Bought" if "Bought" in col else "Taken"
+        take = "Bought" if "Bought" in col else "Taken" if "Taken" in col else ""
         data = []
         for r in rows:
             v = value(r[col["Wins per 100"]])
             if not v:
                 continue
             label = plain(r[0]) if head[1] != "Act" else f"{plain(r[0])}, {plain(r[1])}"
-            share = plain(r[col[take]])
+            share = plain(r[col[take]]) if take else ""
             verb = "bought" if take == "Bought" or "bought" in share else "taken"
             share = share.replace(" bought", "")
-            tip = f"{label}: {plain(r[col['Wins per 100']])} wins per 100, {verb} {share}, n {plain(r[col['n offered']])}"
+            taken = f" {verb} {share}," if take else ""
+            tip = f"{label}: {plain(r[col['Wins per 100']])} wins per 100,{taken} n {plain(r[col[count(col)]])}"
             shop = label.startswith("Shop (")  # its own baseline: keep it apart
             data.append((label, v[0], v[1], f"{share} bought" if verb == "bought" and take != "Bought" else share, tip,
                          target(r[0]), shop))
@@ -442,7 +448,8 @@ def index_domains(page: str) -> dict[str, list[float]]:
 def tier_chart(table: list[str], domain: list[float], href, clickable: bool) -> tuple[str, list[str]]:
     """One tier of an index page -> (chart, [markdown links to its guides])."""
     head = [plain(h) for h in cells(table[0])]
-    take = "Bought" if "Bought" in head else "Taken"
+    take = "Bought" if "Bought" in head else "Taken" if "Taken" in head else ""
+    n = count(head)
     data, links = [], []
     for line in table[2:]:
         r = cells(line)
@@ -451,8 +458,9 @@ def tier_chart(table: list[str], domain: list[float], href, clickable: bool) -> 
         if m:
             links.append(f"[{plain(r[0])}]({m[1]})")
         if v:
-            share = plain(r[head.index(take)])
-            tip = f"{plain(r[0])}: {v[0].full} wins per 100, {take.lower()} {share}, n {plain(r[head.index('n offered')])}"
+            share = plain(r[head.index(take)]) if take else ""
+            taken = f" {take.lower()} {share}," if take else ""
+            tip = f"{plain(r[0])}: {v[0].full} wins per 100,{taken} n {plain(r[head.index(n)])}"
             data.append((plain(r[0]), v[0], v[1], share, tip, href(m[1]) if m and clickable else "", False))
     return bars(head[0], data, take, domain), links
 
@@ -481,7 +489,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
     """The page with charts in front of each table and the table collapsed. save(name, svg) -> image path."""
     out: list[str] = []
     heading = section = ""
-    is_index = page.startswith("# Card guides") or page.startswith("# Relic guides")
+    is_index = page.startswith(("# Card guides", "# Relic guides", "# Event guides"))
     domains = index_domains(page) if is_index else {}
     is_neow = page.startswith("# Neow guides")  # its tier lists are pictures already; it only gets the scatter
     spread = index_points(page, (lambda t: "") if static else href) if is_index or is_neow else {}
@@ -663,6 +671,8 @@ def main() -> None:
         write(site / ".nojekyll", "")
         neow = (["- **[Neow guides](neow/README.html)**: what to take at the start of the run, and how that changes with the Act 1 boss."]
                 if (repo / "neow").is_dir() else [])
+        events = (["- **[Event guides](events/README.html)**: how good each ? room event is to run into, and what each button does."]
+                  if (repo / "events").is_dir() else [])
         start = ["# Slay the Spire: A20 Ironclad guides", "",
                  "For **Ascension 20 Ironclad, through the Heart**, counted from 5,000,000 games published by "
                  "[StS-Apotheosis](https://sts-apotheosis.github.io/).", "",
@@ -671,7 +681,7 @@ def main() -> None:
                  f"- **[Tier lists]({REPO}tier-lists/README.md)**: cards, relics, potions and shops at a glance, by act.",
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
-                 *neow,
+                 *neow, *events,
                  *(["- **[Ad-hoc studies](studies/README.html)**: one-off questions, such as which colorless card to take "
                     "from Neow."] if (repo / "studies").is_dir() else []), "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]

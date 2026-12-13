@@ -18,6 +18,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `relic_extract.py`, `relic_guides.py` | the relic guides in `relics/` |
 | `charts.py` | the charts and collapsed tables on the guide pages, and the HTML versions in `docs/` |
 | `neow_extract.py`, `neow_guides.py` | the Neow guides in `neow/` and their images |
+| `event_screens.py`, `event_extract.py`, `event_guides.py` | the event guides in `events/` and their image |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -189,6 +190,19 @@ python neow_cards_study.py rows --options work/neow --index index --out work/neo
 python neow_extract.py subs --options work/neow --index index --out work/neow_subs.pkl
 python neow_cards_study.py build .. --rows work/neowcards --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 ```
+
+## 8. Event guides
+
+Needs the raw parts as well as `index` (step 2) and `work/offers` (step 3). `event_screens.py` runs in sts-trace's
+environment, once per part (`index_all.py --script event_screens.py` runs many):
+
+```
+python event_screens.py --part data/p00 --out work/index_events
+python event_extract.py --events work/index_events --index index --db work/offers.duckdb --out work/events --workers 2
+python event_guides.py --work work/events --cards ../cards --relics ../relics --out ../events --images ../images
+```
+
+The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.
 
 ## Differences from the images in this repo
 

@@ -148,6 +148,27 @@ from their seeds; the replayed choice matches the recorded one in every game.
   count too) and matches the boss fought in every run that got there. The lists are the same comparisons on one boss's games.
 - **The boss relic swap** is on every screen and the AI never took it, so it has no rating.
 
+## Event guides
+
+The pages in [events/](events/README.md) answer two questions and keep them apart. The data set does not record which
+buttons were on screen, so every event screen of all 5,000,000 games was read again by replaying the games.
+
+- **How good is it to run into (the tiers).** Which event a ? room becomes is random. Visits that became event X are
+  compared with visits where X was still possible (right act, conditions met, not already had) and another event appeared,
+  matched on act, floor, HP, gold and how many events the run had already had. On arrival the two groups hold nearly the
+  same HP, gold, cards and relics, which is what a random draw should look like.
+- **Which button.** This is the AI's choice. Buttons are compared only between screens where both could be pressed, matched
+  on act, half of the act, HP, gold and deck size. The AI sees more than that, so these are leads, not proof. A button it
+  almost never (or almost always) presses cannot be judged.
+- **Synergies:** the draw comparison again, among runs holding a card or relic and among runs not holding it. Only clear
+  cases are listed: 4 standard errors, the same direction in both halves of the games, and enough visits.
+- **What you get:** where the game picks the card or relic (transforms, relic boxes, the wheel), each result is compared
+  with the other results of the same event.
+- **By boss:** the map shows the act's boss from the start, and the event tiers are counted again for each one.
+- **Bosses:** HP lost and deaths in the act's boss fight after drawing the event, against drawing another one. Only runs
+  that reached the boss count.
+- **Neow** and the Heart's doorway are not events here; see the [Neow guides](neow/README.md).
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

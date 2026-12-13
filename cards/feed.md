@@ -163,16 +163,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | 80k | – | – | – | – | – |
-| Augmenter | 18k | – | 1 | – | <1 | 154k |
-| Upgrade Shrine | – | – | – | 16k | 13 | 127k |
-| Falling | – | 16k | – | – | 3 | 553k |
-| Ominous Forge | – | – | – | 11k | 10 | 118k |
-| The Library | 11k | – | – | – | – | 155k |
-| Transmogrifier | 7,293 | – | 61 | – | <1 | 126k |
-| Living Wall | 6,540 | – | – | 779 | 4 | 21k |
-| Designer In-Spire | 3,223 | 1 | – | 3,195 | 3 | 97k |
-| Shining Light | – | – | – | 1,516 | 7 | 20k |
+| [Neow](../neow/README.md) | 80k | – | – | – | – | – |
+| [Augmenter](../events/augmenter.md) | 18k | – | 1 | – | <1 | 154k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 16k | 13 | 127k |
+| [Falling](../events/falling.md) | – | 16k | – | – | 3 | 553k |
+| [Ominous Forge](../events/ominous-forge.md) | – | – | – | 11k | 10 | 118k |
+| [The Library](../events/the-library.md) | 11k | – | – | – | – | 155k |
+| [Transmogrifier](../events/transmogrifier.md) | 7,293 | – | 61 | – | <1 | 126k |
+| [Living Wall](../events/living-wall.md) | 6,540 | – | – | 779 | 4 | 21k |
+| [Designer In-Spire](../events/designer-in-spire.md) | 3,223 | 1 | – | 3,195 | 3 | 97k |
+| [Shining Light](../events/shining-light.md) | – | – | – | 1,516 | 7 | 20k |
 
 </details>
 

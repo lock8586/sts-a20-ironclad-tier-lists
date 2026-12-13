@@ -15,16 +15,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Falling | – | 131k | – | – | 10 | 1.3M |
-| Shining Light | – | – | – | 71k | 12 | 608k |
-| Neow | – | – | – | 20k | <1 | 5.0M |
-| Augmenter | – | – | 17k | – | 3 | 652k |
-| Designer In-Spire | – | 6,624 | – | 6,208 | 5 | 282k |
-| Transmogrifier | – | – | 9,285 | – | 2 | 520k |
-| Purifier | – | 6,119 | – | – | 1 | 524k |
-| Ancient Writing | – | 5,328 | – | – | <1 | 657k |
-| Upgrade Shrine | – | – | – | 4,662 | <1 | 525k |
-| Old Beggar | – | 3,472 | – | – | <1 | 517k |
+| [Falling](../events/falling.md) | – | 131k | – | – | 10 | 1.3M |
+| [Shining Light](../events/shining-light.md) | – | – | – | 71k | 12 | 608k |
+| [Neow](../neow/README.md) | – | – | – | 20k | <1 | 5.0M |
+| [Augmenter](../events/augmenter.md) | – | – | 17k | – | 3 | 652k |
+| [Designer In-Spire](../events/designer-in-spire.md) | – | 6,624 | – | 6,208 | 5 | 282k |
+| [Transmogrifier](../events/transmogrifier.md) | – | – | 9,285 | – | 2 | 520k |
+| [Purifier](../events/purifier.md) | – | 6,119 | – | – | 1 | 524k |
+| [Ancient Writing](../events/ancient-writing.md) | – | 5,328 | – | – | <1 | 657k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 4,662 | <1 | 525k |
+| [Old Beggar](../events/old-beggar.md) | – | 3,472 | – | – | <1 | 517k |
 
 </details>
 

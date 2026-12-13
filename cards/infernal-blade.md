@@ -141,16 +141,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | 29k | – | – | – | – | – |
-| Augmenter | 18k | – | 906 | 1 | 1 | 88k |
-| Falling | – | 8,229 | – | – | 4 | 195k |
-| Transmogrifier | 7,354 | – | 833 | – | 1 | 60k |
-| Living Wall | 6,648 | – | – | 289 | <1 | 33k |
-| Designer In-Spire | 3,212 | 508 | – | 781 | 3 | 40k |
-| We Meet Again! | – | 3,772 | – | 158 | 7 | 56k |
-| Upgrade Shrine | – | – | – | 2,942 | 5 | 61k |
-| Shining Light | – | – | – | 2,909 | 9 | 31k |
-| Purifier | – | 756 | – | – | 1 | 59k |
+| [Neow](../neow/README.md) | 29k | – | – | – | – | – |
+| [Augmenter](../events/augmenter.md) | 18k | – | 906 | 1 | 1 | 88k |
+| [Falling](../events/falling.md) | – | 8,229 | – | – | 4 | 195k |
+| [Transmogrifier](../events/transmogrifier.md) | 7,354 | – | 833 | – | 1 | 60k |
+| [Living Wall](../events/living-wall.md) | 6,648 | – | – | 289 | <1 | 33k |
+| [Designer In-Spire](../events/designer-in-spire.md) | 3,212 | 508 | – | 781 | 3 | 40k |
+| [We Meet Again!](../events/we-meet-again.md) | – | 3,772 | – | 158 | 7 | 56k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 2,942 | 5 | 61k |
+| [Shining Light](../events/shining-light.md) | – | – | – | 2,909 | 9 | 31k |
+| [Purifier](../events/purifier.md) | – | 756 | – | – | 1 | 59k |
 
 </details>
 

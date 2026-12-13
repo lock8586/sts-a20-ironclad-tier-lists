@@ -13,8 +13,8 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Forgotten Altar | 5,341 | 0.8 | – | – | 656k |
-| N'loth | – | – | 4 | – | 162k |
+| [Forgotten Altar](../events/forgotten-altar.md) | 5,341 | 0.8 | – | – | 656k |
+| [N'loth](../events/n-loth.md) | – | – | 4 | – | 162k |
 
 </details>
 

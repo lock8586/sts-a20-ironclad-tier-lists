@@ -13,7 +13,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| N'loth | 22k | 13.4 | – | – | 162k |
+| [N'loth](../events/n-loth.md) | 22k | 13.4 | – | – | 162k |
 
 </details>
 

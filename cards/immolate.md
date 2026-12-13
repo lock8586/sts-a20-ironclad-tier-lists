@@ -151,16 +151,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | 64k | – | – | – | – | – |
-| Augmenter | 18k | – | 4,033 | – | 5 | 74k |
-| Falling | – | 16k | – | – | 11 | 147k |
-| Transmogrifier | 7,280 | – | 7,091 | – | 16 | 45k |
-| Living Wall | 6,571 | – | – | 3,456 | 17 | 20k |
-| Designer In-Spire | 3,165 | 4,994 | – | 440 | 17 | 32k |
-| Purifier | – | 5,754 | – | – | 12 | 46k |
-| Upgrade Shrine | – | – | – | 3,975 | 9 | 46k |
-| We Meet Again! | – | 2,002 | – | – | 5 | 43k |
-| Ancient Writing | – | 1,935 | – | – | 3 | 75k |
+| [Neow](../neow/README.md) | 64k | – | – | – | – | – |
+| [Augmenter](../events/augmenter.md) | 18k | – | 4,033 | – | 5 | 74k |
+| [Falling](../events/falling.md) | – | 16k | – | – | 11 | 147k |
+| [Transmogrifier](../events/transmogrifier.md) | 7,280 | – | 7,091 | – | 16 | 45k |
+| [Living Wall](../events/living-wall.md) | 6,571 | – | – | 3,456 | 17 | 20k |
+| [Designer In-Spire](../events/designer-in-spire.md) | 3,165 | 4,994 | – | 440 | 17 | 32k |
+| [Purifier](../events/purifier.md) | – | 5,754 | – | – | 12 | 46k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 3,975 | 9 | 46k |
+| [We Meet Again!](../events/we-meet-again.md) | – | 2,002 | – | – | 5 | 43k |
+| [Ancient Writing](../events/ancient-writing.md) | – | 1,935 | – | – | 3 | 75k |
 
 </details>
 

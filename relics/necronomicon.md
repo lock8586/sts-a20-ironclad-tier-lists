@@ -141,8 +141,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Cursed Tome | 114k | 17.4 | – | – | 658k |
-| N'loth | – | – | 47 | 2 | 162k |
+| [Cursed Tome](../events/cursed-tome.md) | 114k | 17.4 | – | – | 658k |
+| [N'loth](../events/n-loth.md) | – | – | 47 | 2 | 162k |
 
 </details>
 

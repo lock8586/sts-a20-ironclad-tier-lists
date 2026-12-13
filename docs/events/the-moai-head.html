@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Moai Head</title><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#191919;--ink2:#666;--line:#e4e4e4;--link:#1b64be}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--link:#6aabf1}}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
+a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:15px;line-height:1.3;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
+th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{cursor:pointer}
+</style></head><body>
+<h1>The Moai Head</h1>
+<p><a href="README.html">All event guides</a> · A20 Ironclad · played by an AI, not a human</p>
+<p><strong>Tier C</strong>, ranked 18 of 50. Running into it is worth (+0.42 ±0.44) Heart wins per 100 runs, against running into another event (21k visits).</p>
+<p><strong>Where:</strong> Act 3; needs holding the Golden Idol or at half HP or less.</p>
+<ul><li><strong>Jump Inside / Leave / Offer: Golden Idol:</strong> the AI presses Offer: Golden Idol 99% of the time. The other buttons are too rare to compare.</li><li><strong>Jump Inside / Leave:</strong> the AI presses Jump Inside 70% of the time. No button can be shown to do better than the others.</li></ul>
+<h2>What each button does</h2>
+<p>A great stone head.</p>
+<ul><li><strong>Jump Inside:</strong> Lose max HP, then heal to full.</li><li><strong>Offer: Golden Idol:</strong> Trade the Golden Idol for 333 gold.</li><li><strong>Leave:</strong> Nothing.</li></ul>
+<p>On average a visit changes HP by +12.9, max HP by -5.1 and gold by +187 (up to the event's last button), and the deck by 0.00 cards (from arrival to the next floor). 21k visits.</p>
+<p>Measured averages for each button. HP, max HP and gold are read right after the press. Cards (the net change in deck size; a transform or upgrade counts as 0) and relics gained cover the whole visit, from arrival to the next floor, in visits where the button was pressed.</p>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Button</th><th>HP</th><th>Max HP</th><th>Gold</th><th>Cards</th><th>Relics</th><th>Died in the fight it started</th><th>n presses</th></tr></thead><tbody><tr><td>Offer: Golden Idol</td><td>0.0</td><td>0.0</td><td>+328</td><td>0.00</td><td>0.00</td><td>–</td><td>12k</td></tr><tr><td>Jump Inside</td><td>+42.8</td><td>-17.0</td><td>0</td><td>0.00</td><td>0.00</td><td>–</td><td>6,492</td></tr><tr><td>Leave</td><td>0.0</td><td>0.0</td><td>0</td><td>+0.01</td><td>0.00</td><td>–</td><td>2,720</td></tr></tbody></table></div>
+</details>
+<h2>Which button, and when</h2>
+<p><strong>The AI chose these, they were not dealt at random.</strong> Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.</p>
+<h3>Jump Inside / Leave / Offer: Golden Idol</h3>
+<p><strong>Jump Inside / Leave / Offer: Golden Idol:</strong> the AI presses Offer: Golden Idol 99% of the time. The other buttons are too rare to compare.</p>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Button, screen 1</th><th>Wins per 100</th><th>Taken</th><th>n offered</th><th>Heart kills</th></tr></thead><tbody><tr><td>Offer: Golden Idol</td><td>–</td><td>99.0%</td><td>12k</td><td>97.4%</td></tr><tr><td>Jump Inside</td><td>–</td><td>0.9%</td><td>12k</td><td>–</td></tr><tr><td>Leave</td><td>–</td><td>0.1%</td><td>12k</td><td>–</td></tr></tbody></table></div>
+</details>
+<h3>Jump Inside / Leave</h3>
+<p><strong>Jump Inside / Leave:</strong> the AI presses Jump Inside 70% of the time. No button can be shown to do better than the others.</p>
+<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 134" width="648" role="img" aria-label="Button, screen 2: extra wins per 100 runs"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="134" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">Button, screen 2</text><text x="373.0" y="24.0" class="head" text-anchor="middle">Extra wins per 100 runs</text><text x="632.0" y="24.0" class="head" text-anchor="end">Taken</text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="373.0" x2="373.0" y1="44" y2="104"/><g class="mark"><title>Jump Inside: (-0.88 ±1.98) wins per 100, taken 70.2%, n 9,092</title><rect class="hit" x="4" y="44" width="640" height="30"/><text x="16.0" y="64.0" class="" text-anchor="start">Jump Inside</text><path class="unsure" d="M373.0,50h-36.3q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h36.3z"/><path class="ci" d="M242.0,59H423.4M242.0,54v10M423.4,54v10"/><text x="235.0" y="64.0" class="dim" text-anchor="end">-0.88</text><text x="632.0" y="64.0" class="dim num" text-anchor="end">70.2%</text></g><g class="mark"><title>Leave: (+0.88 ±1.98) wins per 100, taken 29.8%, n 9,092</title><rect class="hit" x="4" y="74" width="640" height="30"/><text x="16.0" y="94.0" class="" text-anchor="start">Leave</text><path class="unsure" d="M373.0,80h36.3q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-36.3z"/><path class="ci" d="M322.6,89H504.0M322.6,84v10M504.0,84v10"/><text x="511.0" y="94.0" class="dim" text-anchor="start">+0.88</text><text x="632.0" y="94.0" class="dim num" text-anchor="end">29.8%</text></g><path class="ci" d="M17,119H41M17,114v10M41,114v10"/><text x="48.0" y="124.0" class="dim small" text-anchor="start">Likely range (95%)</text><rect class="unsure" x="180" y="113" width="12" height="12" rx="3"/><text x="198.0" y="124.0" class="dim small" text-anchor="start">Grey: the range includes zero, so it may be no effect</text></svg>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Button, screen 2</th><th>Wins per 100</th><th>Taken</th><th>n offered</th><th>Heart kills</th></tr></thead><tbody><tr><td>Jump Inside</td><td>(-0.88 ±1.98)</td><td>70.2%</td><td>9,092</td><td>75.5%</td></tr><tr><td>Leave</td><td>(+0.88 ±1.98)</td><td>29.8%</td><td>9,092</td><td>77.3%</td></tr></tbody></table></div>
+</details>
+<p>How often the AI presses each, by the state it arrived in:</p>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>State</th><th>Jump Inside</th><th>Leave</th><th>n screens</th></tr></thead><tbody><tr><td>Act 3</td><td>70%</td><td>30%</td><td>9,092</td></tr><tr><td>HP under 35%</td><td>83%</td><td>17%</td><td>3,039</td></tr><tr><td>HP 35-59%</td><td>64%</td><td>36%</td><td>6,053</td></tr><tr><td>Gold under 75</td><td>73%</td><td>27%</td><td>1,247</td></tr><tr><td>Gold 75-199</td><td>71%</td><td>29%</td><td>3,106</td></tr><tr><td>Gold 200+</td><td>69%</td><td>31%</td><td>4,739</td></tr></tbody></table></div>
+</details>
+<h2>Running into it</h2>
+<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 344" width="648" role="img" aria-label="State: extra wins per 100 runs"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="344" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">State</text><text x="338.8" y="24.0" class="head" text-anchor="middle">Extra wins per 100 runs</text><text x="632.0" y="24.0" class="head" text-anchor="end"></text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="338.8" x2="338.8" y1="44" y2="314"/><g class="mark"><title>All: (+0.42 ±0.44) wins per 100, n 21k</title><rect class="hit" x="4" y="44" width="640" height="30"/><text x="16.0" y="64.0" class="" text-anchor="start">All</text><path class="unsure" d="M338.8,50h9.0q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-9.0z"/><path class="ci" d="M338.2,59H365.4M338.2,54v10M365.4,54v10"/><text x="372.4" y="64.0" class="dim" text-anchor="start">+0.42</text><text x="632.0" y="64.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>First half of the act: (+0.32 ±0.52) wins per 100, n 13k</title><rect class="hit" x="4" y="74" width="640" height="30"/><text x="16.0" y="94.0" class="" text-anchor="start">First half of the act</text><path class="unsure" d="M338.8,80h5.9q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-5.9z"/><path class="ci" d="M332.6,89H364.8M332.6,84v10M364.8,84v10"/><text x="371.8" y="94.0" class="dim" text-anchor="start">+0.32</text><text x="632.0" y="94.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>Second half of the act: (+0.59 ±0.78) wins per 100, n 8,349</title><rect class="hit" x="4" y="104" width="640" height="30"/><text x="16.0" y="124.0" class="" text-anchor="start">Second half of the act</text><path class="unsure" d="M338.8,110h14.3q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-14.3z"/><path class="ci" d="M332.9,119H381.2M332.9,114v10M381.2,114v10"/><text x="388.2" y="124.0" class="dim" text-anchor="start">+0.59</text><text x="632.0" y="124.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>HP under 35%: +3.56 ±1.78 wins per 100, n 3,022</title><rect class="hit" x="4" y="134" width="640" height="30"/><text x="16.0" y="154.0" class="" text-anchor="start">HP under 35%</text><path class="pos" d="M338.8,140h106.1q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-106.1z"/><path class="ci" d="M393.9,149H504.0M393.9,144v10M504.0,144v10"/><text x="511.0" y="154.0" class="num" text-anchor="start">+3.56</text><text x="632.0" y="154.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>HP 35-59%: -2.04 ±1.09 wins per 100, n 6,189</title><rect class="hit" x="4" y="164" width="640" height="30"/><text x="16.0" y="184.0" class="" text-anchor="start">HP 35-59%</text><path class="neg" d="M338.8,170h-59.1q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h59.1z"/><path class="ci" d="M242.0,179H309.4M242.0,174v10M309.4,174v10"/><text x="235.0" y="184.0" class="num" text-anchor="end">-2.04</text><text x="632.0" y="184.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>HP 85%+: +0.85 ±0.33 wins per 100, n 11k</title><rect class="hit" x="4" y="194" width="640" height="30"/><text x="16.0" y="214.0" class="" text-anchor="start">HP 85%+</text><path class="pos" d="M338.8,200h22.3q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-22.3z"/><path class="ci" d="M354.9,209H375.3M354.9,204v10M375.3,204v10"/><text x="382.3" y="214.0" class="num" text-anchor="start">+0.85</text><text x="632.0" y="214.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>Gold 75-149: (+1.08 ±1.11) wins per 100, n 3,686</title><rect class="hit" x="4" y="224" width="640" height="30"/><text x="16.0" y="244.0" class="" text-anchor="start">Gold 75-149</text><path class="unsure" d="M338.8,230h29.4q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-29.4z"/><path class="ci" d="M337.9,239H406.6M337.9,234v10M406.6,234v10"/><text x="413.6" y="244.0" class="dim" text-anchor="start">+1.08</text><text x="632.0" y="244.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>Gold 150-299: (+0.04 ±0.69) wins per 100, n 8,616</title><rect class="hit" x="4" y="254" width="640" height="30"/><text x="16.0" y="274.0" class="" text-anchor="start">Gold 150-299</text><path class="unsure" d="M338.8,260h0.0q1.2,0 1.2,1.2v15.5q0,1.2 -1.2,1.2h-0.0z"/><path class="ci" d="M318.7,269H361.4M318.7,264v10M361.4,264v10"/><text x="368.4" y="274.0" class="dim" text-anchor="start">+0.04</text><text x="632.0" y="274.0" class="dim num" text-anchor="end"></text></g><g class="mark"><title>Gold 300+: (+0.74 ±0.75) wins per 100, n 6,448</title><rect class="hit" x="4" y="284" width="640" height="30"/><text x="16.0" y="304.0" class="" text-anchor="start">Gold 300+</text><path class="unsure" d="M338.8,290h18.9q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-18.9z"/><path class="ci" d="M338.5,299H384.9M338.5,294v10M384.9,294v10"/><text x="391.9" y="304.0" class="dim" text-anchor="start">+0.74</text><text x="632.0" y="304.0" class="dim num" text-anchor="end"></text></g><path class="ci" d="M17,329H41M17,324v10M41,324v10"/><text x="48.0" y="334.0" class="dim small" text-anchor="start">Likely range (95%)</text><rect class="unsure" x="180" y="323" width="12" height="12" rx="3"/><text x="198.0" y="334.0" class="dim small" text-anchor="start">Grey: the range includes zero, so it may be no effect</text></svg>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>State</th><th>Tier</th><th>Wins per 100</th><th>n visits</th></tr></thead><tbody><tr><td>All</td><td>C</td><td>(+0.42 ±0.44)</td><td>21k</td></tr><tr><td>First half of the act</td><td>–</td><td>(+0.32 ±0.52)</td><td>13k</td></tr><tr><td>Second half of the act</td><td>–</td><td>(+0.59 ±0.78)</td><td>8,349</td></tr><tr><td>HP under 35%</td><td>–</td><td>+3.56 ±1.78</td><td>3,022</td></tr><tr><td>HP 35-59%</td><td>–</td><td>-2.04 ±1.09</td><td>6,189</td></tr><tr><td>HP 85%+</td><td>–</td><td>+0.85 ±0.33</td><td>11k</td></tr><tr><td>Gold 75-149</td><td>–</td><td>(+1.08 ±1.11)</td><td>3,686</td></tr><tr><td>Gold 150-299</td><td>–</td><td>(+0.04 ±0.69)</td><td>8,616</td></tr><tr><td>Gold 300+</td><td>–</td><td>(+0.74 ±0.75)</td><td>6,448</td></tr></tbody></table></div>
+</details>
+<p>Wins per 100 = extra Heart kills per 100 runs whose ? room became this event, against runs where it was still possible and became another one. It includes whatever the AI then presses. ± = 2 standard errors. (Brackets) = cannot be told from zero.</p>
+<h2>By the boss on the map</h2>
+<p>The map shows the act's boss from the start of the act. This is the same value, counted only among runs facing that boss. <strong>Differs: yes</strong> means the boss changes it, within its act, by more than luck would usually explain.</p>
+<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 164" width="648" role="img" aria-label="Boss on the map: extra wins per 100 runs"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="164" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">Boss on the map</text><text x="316.9" y="24.0" class="head" text-anchor="start">Extra wins per 100 runs</text><text x="632.0" y="24.0" class="head" text-anchor="end"></text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="316.9" x2="316.9" y1="44" y2="134"/><a href="boss-awakened-one.html"><g class="mark"><title>Awakened One: (+0.46 ±0.76) wins per 100, n 7,139</title><rect class="hit" x="4" y="44" width="640" height="30"/><text x="16.0" y="64.0" class="link" text-anchor="start">Awakened One</text><path class="unsure" d="M316.9,50h59.8q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-59.8z"/><path class="ci" d="M275.3,59H486.0M275.3,54v10M486.0,54v10"/><text x="493.0" y="64.0" class="dim" text-anchor="start">+0.46</text><text x="632.0" y="64.0" class="dim num" text-anchor="end"></text></g></a><a href="boss-time-eater.html"><g class="mark"><title>Time Eater: (+0.22 ±0.76) wins per 100, n 7,128</title><rect class="hit" x="4" y="74" width="640" height="30"/><text x="16.0" y="94.0" class="link" text-anchor="start">Time Eater</text><path class="unsure" d="M316.9,80h26.5q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-26.5z"/><path class="ci" d="M242.0,89H452.7M242.0,84v10M452.7,84v10"/><text x="459.7" y="94.0" class="dim" text-anchor="start">+0.22</text><text x="632.0" y="94.0" class="dim num" text-anchor="end"></text></g></a><a href="boss-donu-and-deca.html"><g class="mark"><title>Donu and Deca: (+0.59 ±0.76) wins per 100, n 6,998</title><rect class="hit" x="4" y="104" width="640" height="30"/><text x="16.0" y="124.0" class="link" text-anchor="start">Donu and Deca</text><path class="unsure" d="M316.9,110h77.8q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-77.8z"/><path class="ci" d="M293.3,119H504.0M293.3,114v10M504.0,114v10"/><text x="511.0" y="124.0" class="dim" text-anchor="start">+0.59</text><text x="632.0" y="124.0" class="dim num" text-anchor="end"></text></g></a><path class="ci" d="M17,149H41M17,144v10M41,144v10"/><text x="48.0" y="154.0" class="dim small" text-anchor="start">Likely range (95%)</text><rect class="unsure" x="180" y="143" width="12" height="12" rx="3"/><text x="198.0" y="154.0" class="dim small" text-anchor="start">Grey: the range includes zero, so it may be no effect</text></svg>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Boss on the map</th><th>Wins per 100</th><th>n visits</th><th>Differs</th></tr></thead><tbody><tr><td><a href="boss-awakened-one.html">Awakened One</a></td><td>(+0.46 ±0.76)</td><td>7,139</td><td></td></tr><tr><td><a href="boss-time-eater.html">Time Eater</a></td><td>(+0.22 ±0.76)</td><td>7,128</td><td></td></tr><tr><td><a href="boss-donu-and-deca.html">Donu and Deca</a></td><td>(+0.59 ±0.76)</td><td>6,998</td><td></td></tr></tbody></table></div>
+</details>
+<h2>Synergies and anti-synergies</h2>
+<p><strong>Is it better or worse to run into with what you already hold?</strong> Numbers are extra Heart wins per 100 visits.</p>
+<ul><li><strong>With it:</strong> what drawing this event is worth to runs already holding that card or relic.</li><li><strong>Without:</strong> what it is worth to runs not holding it.</li><li><strong>Better or worse than expected</strong> ("Difference" in the table): how far "With it" is from what you would expect if the two did not interact. Plus is a synergy, minus is a clash.</li></ul>
+<p>"Expected" is not the same as "Without", because runs that lose more often have more to gain. These are strong hints, not proof (<a href="https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/METHOD.md#event-guides">how they are picked</a>).</p>
+<p><strong>Better with</strong></p>
+<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 104" width="648" role="img" aria-label="Already held: better or worse than expected"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="104" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">Already held</text><text x="333.0" y="24.0" class="head" text-anchor="middle">Better or worse than expected</text><text x="546.0" y="24.0" class="head" text-anchor="end">With it</text><text x="632.0" y="24.0" class="head" text-anchor="end">Without</text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="198.0" x2="198.0" y1="44" y2="74"/><a href="../relics/golden-idol.html"><g class="mark"><title>Golden Idol: +1.08 ±0.36 wins per 100 with it, -0.40 ±0.95 without. +1.14 ±0.39 against expected. n with it 12k</title><rect class="hit" x="4" y="44" width="640" height="30"/><text x="16" y="64" class="link">Golden Idol<tspan class="dim small"> relic</tspan></text><path class="pos" d="M198.0,50h159.9q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-159.9z"/><path class="ci" d="M305.8,59H418.0M305.8,54v10M418.0,54v10"/><text x="425.0" y="64.0" class="num" text-anchor="start">+1.14</text><text x="546.0" y="64.0" class="num" text-anchor="end">+1.08</text><text x="632.0" y="64.0" class="dim num" text-anchor="end">-0.40</text></g></a><path class="ci" d="M17,89H41M17,84v10M41,84v10"/><text x="48.0" y="94.0" class="dim small" text-anchor="start">Likely range (95%)</text></svg>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Already held</th><th></th><th>Value with it</th><th>Expected</th><th>Difference</th><th>Value without it</th><th>n with it</th></tr></thead><tbody><tr><td><a href="../relics/golden-idol.html">Golden Idol</a></td><td>relic</td><td>+1.08 ±0.36</td><td>-0.06</td><td>+1.14 ±0.39</td><td>-0.40 ±0.95</td><td>12k</td></tr></tbody></table></div>
+</details>
+<p><strong>Worse with</strong></p>
+<p>No card or relic passes the bar.</p>
+<p>Runs holding something can also differ in other ways (a bigger deck, another plan).</p>
+<h2>Against the bosses</h2>
+<p>The act's boss after drawing this event, against runs that could have drawn it. Which boss a run meets is random. Positive is good. Only runs that reached the boss count.</p>
+<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 190" width="648" role="img" aria-label="Against the bosses"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
+@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
+.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
+.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
+.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
+.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
+.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
+.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
+.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
+.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="190" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">Boss</text><text x="295.0" y="24.0" class="head" text-anchor="middle">HP saved in the fight</text><text x="526.0" y="24.0" class="head" text-anchor="middle">Deaths avoided per 100</text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="334.8" x2="334.8" y1="70" y2="160"/><line class="zero" x1="482.0" x2="482.0" y1="70" y2="160"/><text x="16.0" y="62.0" class="head" text-anchor="start">Act 3</text><g class="mark"><title>Awakened One: HP saved -0.4 ±0.3, deaths avoided per 100 (+0.18 ±0.27), n 14k</title><rect class="hit" x="4" y="70" width="640" height="30"/><text x="16.0" y="90.0" class="" text-anchor="start">Awakened One</text><path class="neg" d="M334.8,76h-49.0q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h49.0z"/><path class="ci" d="M242.0,85H321.5M242.0,80v10M321.5,80v10"/><text x="235.0" y="90.0" class="num" text-anchor="end">-0.4</text><path class="unsure" d="M482.0,76h16.0q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-16.0z"/><path class="ci" d="M472.0,85H532.1M472.0,80v10M532.1,80v10"/><text x="539.1" y="90.0" class="dim" text-anchor="start">+0.18</text></g><g class="mark"><title>Time Eater: HP saved -0.4 ±0.3, deaths avoided per 100 +0.59 ±0.29, n 14k</title><rect class="hit" x="4" y="100" width="640" height="30"/><text x="16.0" y="120.0" class="" text-anchor="start">Time Eater</text><path class="neg" d="M334.8,106h-49.0q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h49.0z"/><path class="ci" d="M242.0,115H321.5M242.0,110v10M321.5,110v10"/><text x="235.0" y="120.0" class="num" text-anchor="end">-0.4</text><path class="pos" d="M482.0,106h61.7q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-61.7z"/><path class="ci" d="M515.4,115H580.0M515.4,110v10M580.0,110v10"/><text x="587.0" y="120.0" class="num" text-anchor="start">+0.59</text></g><g class="mark"><title>Donu and Deca: HP saved (-0.2 ±0.3), deaths avoided per 100 +0.52 ±0.23, n 14k</title><rect class="hit" x="4" y="130" width="640" height="30"/><text x="16.0" y="150.0" class="" text-anchor="start">Donu and Deca</text><path class="unsure" d="M334.8,136h-22.5q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h22.5z"/><path class="ci" d="M268.5,145H348.0M268.5,140v10M348.0,140v10"/><text x="261.5" y="150.0" class="dim" text-anchor="end">-0.2</text><path class="pos" d="M482.0,136h53.9q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-53.9z"/><path class="ci" d="M514.3,145H565.5M514.3,140v10M565.5,140v10"/><text x="572.5" y="150.0" class="num" text-anchor="start">+0.52</text></g><path class="ci" d="M17,175H41M17,170v10M41,170v10"/><text x="48.0" y="180.0" class="dim small" text-anchor="start">Likely range (95%)</text><rect class="unsure" x="180" y="169" width="12" height="12" rx="3"/><text x="198.0" y="180.0" class="dim small" text-anchor="start">Grey: the range includes zero, so it may be no effect</text></svg>
+<details>
+<summary title="Show the table">▦ Table</summary>
+<div class="scroll"><table><thead><tr><th>Boss</th><th>HP saved</th><th>Deaths avoided per 100</th><th>n visits</th></tr></thead><tbody><tr><td>Act 3: Awakened One</td><td>-0.4 ±0.3</td><td>(+0.18 ±0.27)</td><td>14k</td></tr><tr><td>Act 3: Time Eater</td><td>-0.4 ±0.3</td><td>+0.59 ±0.29</td><td>14k</td></tr><tr><td>Act 3: Donu and Deca</td><td>(-0.2 ±0.3)</td><td>+0.52 ±0.23</td><td>14k</td></tr></tbody></table></div>
+</details>
+<h2>Guides that mention it</h2>
+<ul><li><strong>Relics:</strong> <a href="../relics/golden-idol.html">Golden Idol</a>.</li></ul>
+<div id="tip"></div>
+<script>
+// instant tooltip on hover or tap (the built-in <title> one is slow and missing on phones)
+const tip = document.getElementById('tip');
+document.querySelectorAll('svg g.mark').forEach(g => {
+  const t = g.querySelector('title'), text = t.textContent;
+  t.remove();
+  g.setAttribute('aria-label', text);
+  const show = e => {
+    tip.textContent = text;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 6) + 'px';
+    tip.style.top = Math.max(6, e.clientY - tip.offsetHeight - 10) + 'px';
+  };
+  g.addEventListener('pointermove', show);
+  g.addEventListener('pointerdown', show);
+  g.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tip.style.display = 'none'; });
+});
+document.addEventListener('pointerdown', e => { if (!e.target.closest('g.mark')) tip.style.display = 'none'; });
+addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
+// click a column header to sort
+document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
+  const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
+  th.dataset.dir = dir;
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+<]/g, '');
+  const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
+  [...body.rows].sort((a, b) => {
+    const x = key(a), y = key(b), p = num(x), q = num(y);
+    return dir * (isNaN(p) || isNaN(q) ? x.localeCompare(y) : p - q);
+  }).forEach(r => body.appendChild(r));
+}));
+</script></body></html>

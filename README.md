@@ -33,6 +33,11 @@ it does against each boss.
 
 One-off questions answered from the same games. First: which colorless card to take from Neow. Also: [which Ironclad card](studies/neow-ironclad.md) Neow can give is best.
 
+## [Event Guides](events/README.md)
+
+A tier list of the events a ? room can turn into, and one page per event: what each button does, what the AI presses and
+when, what it is worth, and how it does against each boss.
+
 ## How the numbers are made
 
 Full write-up: **[METHOD.md](METHOD.md)**. Code to reproduce them: **[code/](code/README.md)**.

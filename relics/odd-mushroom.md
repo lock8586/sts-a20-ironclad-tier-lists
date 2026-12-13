@@ -113,7 +113,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Mushrooms | 250k | 97.6 | – | – | 256k |
+| [Mushrooms](../events/mushrooms.md) | 250k | 97.6 | – | – | 256k |
 
 </details>
 

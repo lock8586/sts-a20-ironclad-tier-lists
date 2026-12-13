@@ -13,7 +13,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Augmenter | 6,119 | 0.9 | – | – | 655k |
+| [Augmenter](../events/augmenter.md) | 6,119 | 0.9 | – | – | 655k |
 
 </details>
 

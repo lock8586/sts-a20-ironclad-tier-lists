@@ -13,7 +13,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Ominous Forge | 188k | 36.8 | – | – | 510k |
+| [Ominous Forge](../events/ominous-forge.md) | 188k | 36.8 | – | – | 510k |
 
 </details>
 

@@ -163,16 +163,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | 62k | – | – | – | – | – |
-| Augmenter | 18k | – | 3,027 | 1 | 3 | 121k |
-| Falling | – | 20k | – | – | 6 | 318k |
-| Living Wall | 6,587 | – | – | 6,512 | 29 | 22k |
-| Transmogrifier | 7,222 | – | 2,895 | – | 4 | 83k |
-| Designer In-Spire | 3,143 | 1,648 | – | 1,162 | 4 | 63k |
-| Upgrade Shrine | – | – | – | 5,054 | 6 | 84k |
-| Purifier | – | 4,224 | – | – | 5 | 84k |
-| Ancient Writing | – | 2,048 | – | – | 2 | 122k |
-| The Library | 1,812 | – | – | – | – | 123k |
+| [Neow](../neow/README.md) | 62k | – | – | – | – | – |
+| [Augmenter](../events/augmenter.md) | 18k | – | 3,027 | 1 | 3 | 121k |
+| [Falling](../events/falling.md) | – | 20k | – | – | 6 | 318k |
+| [Living Wall](../events/living-wall.md) | 6,587 | – | – | 6,512 | 29 | 22k |
+| [Transmogrifier](../events/transmogrifier.md) | 7,222 | – | 2,895 | – | 4 | 83k |
+| [Designer In-Spire](../events/designer-in-spire.md) | 3,143 | 1,648 | – | 1,162 | 4 | 63k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 5,054 | 6 | 84k |
+| [Purifier](../events/purifier.md) | – | 4,224 | – | – | 5 | 84k |
+| [Ancient Writing](../events/ancient-writing.md) | – | 2,048 | – | – | 2 | 122k |
+| [The Library](../events/the-library.md) | 1,812 | – | – | – | – | 123k |
 
 </details>
 

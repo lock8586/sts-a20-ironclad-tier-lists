@@ -13,7 +13,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Mind Bloom | 769 | <0.1 | – | – | 1.3M |
+| [Mind Bloom](../events/mind-bloom.md) | 769 | <0.1 | – | – | 1.3M |
 
 </details>
 

@@ -137,16 +137,16 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Mind Bloom | 47k | 3.5 | – | – | 1.3M |
-| Mysterious Sphere | 46k | 3.4 | – | – | 1.3M |
-| Neow | 10k | 0.2 | – | – | 5.0M |
-| The Colosseum | 7,249 | 3.4 | – | – | 214k |
-| Scrap Ooze | 3,141 | 0.5 | – | – | 605k |
-| We Meet Again! | 2,841 | 0.6 | – | – | 505k |
-| Pleading Vagrant | 2,520 | 0.4 | – | – | 656k |
-| Dead Adventurer | 1,273 | 0.5 | – | – | 257k |
-| The Mausoleum | 510 | <0.1 | – | – | 653k |
-| Big Fish | 45 | <0.1 | – | – | 604k |
+| [Mind Bloom](../events/mind-bloom.md) | 47k | 3.5 | – | – | 1.3M |
+| [Mysterious Sphere](../events/mysterious-sphere.md) | 46k | 3.4 | – | – | 1.3M |
+| [Neow](../neow/README.md) | 10k | 0.2 | – | – | 5.0M |
+| [The Colosseum](../events/the-colosseum.md) | 7,249 | 3.4 | – | – | 214k |
+| [Scrap Ooze](../events/scrap-ooze.md) | 3,141 | 0.5 | – | – | 605k |
+| [We Meet Again!](../events/we-meet-again.md) | 2,841 | 0.6 | – | – | 505k |
+| [Pleading Vagrant](../events/pleading-vagrant.md) | 2,520 | 0.4 | – | – | 656k |
+| [Dead Adventurer](../events/dead-adventurer.md) | 1,273 | 0.5 | – | – | 257k |
+| [The Mausoleum](../events/the-mausoleum.md) | 510 | <0.1 | – | – | 653k |
+| [Big Fish](../events/big-fish.md) | 45 | <0.1 | – | – | 604k |
 
 </details>
 

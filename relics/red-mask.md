@@ -149,8 +149,8 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Masked Bandits | 637k | 96.7 | – | – | 659k |
-| Tomb of Lord Red Mask | 115k | 8.6 | – | – | 1.3M |
+| [Masked Bandits](../events/masked-bandits.md) | 637k | 96.7 | – | – | 659k |
+| [Tomb of Lord Red Mask](../events/tomb-of-lord-red-mask.md) | 115k | 8.6 | – | – | 1.3M |
 
 </details>
 

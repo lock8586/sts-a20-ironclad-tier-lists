@@ -13,10 +13,10 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Golden Idol | 63k | 9.5 | – | – | 662k |
-| The Moai Head | – | – | 12k | 99 | 21k |
-| Forgotten Altar | – | – | 5,340 | 64 | 656k |
-| N'loth | – | – | 39 | 2 | 162k |
+| [Golden Idol](../events/golden-idol.md) | 63k | 9.5 | – | – | 662k |
+| [The Moai Head](../events/the-moai-head.md) | – | – | 12k | 99 | 21k |
+| [Forgotten Altar](../events/forgotten-altar.md) | – | – | 5,340 | 64 | 656k |
+| [N'loth](../events/n-loth.md) | – | – | 39 | 2 | 162k |
 
 </details>
 

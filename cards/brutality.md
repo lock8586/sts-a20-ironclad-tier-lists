@@ -157,16 +157,16 @@ What events (Neow included) did to copies of this card across all 5M games (Neow
 
 | Event | Added | Removed | Transformed | Upgraded | Changed per 100 visits holding it | Visits holding it |
 |---|---:|---:|---:|---:|---:|---:|
-| Neow | 31k | – | – | – | – | – |
-| Augmenter | 17k | – | 815 | – | 1 | 70k |
-| Falling | – | 9,575 | – | – | 4 | 262k |
-| Upgrade Shrine | – | – | – | 9,112 | 15 | 59k |
-| Transmogrifier | 7,243 | – | 411 | – | <1 | 60k |
-| Ominous Forge | – | – | – | 7,191 | 13 | 55k |
-| Living Wall | 6,728 | 1 | 1 | 7 | <1 | 8,743 |
-| Designer In-Spire | 3,198 | 417 | – | 1,553 | 4 | 46k |
-| The Library | 2,964 | – | – | – | – | 70k |
-| We Meet Again! | – | 1,105 | – | – | 2 | 56k |
+| [Neow](../neow/README.md) | 31k | – | – | – | – | – |
+| [Augmenter](../events/augmenter.md) | 17k | – | 815 | – | 1 | 70k |
+| [Falling](../events/falling.md) | – | 9,575 | – | – | 4 | 262k |
+| [Upgrade Shrine](../events/upgrade-shrine.md) | – | – | – | 9,112 | 15 | 59k |
+| [Transmogrifier](../events/transmogrifier.md) | 7,243 | – | 411 | – | <1 | 60k |
+| [Ominous Forge](../events/ominous-forge.md) | – | – | – | 7,191 | 13 | 55k |
+| [Living Wall](../events/living-wall.md) | 6,728 | 1 | 1 | 7 | <1 | 8,743 |
+| [Designer In-Spire](../events/designer-in-spire.md) | 3,198 | 417 | – | 1,553 | 4 | 46k |
+| [The Library](../events/the-library.md) | 2,964 | – | – | – | – | 70k |
+| [We Meet Again!](../events/we-meet-again.md) | – | 1,105 | – | – | 2 | 56k |
 
 </details>
 

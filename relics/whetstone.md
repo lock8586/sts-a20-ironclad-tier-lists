@@ -148,9 +148,9 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Neow | 17k | 0.3 | – | – | 5.0M |
-| Dead Adventurer | 2,212 | 0.9 | – | – | 257k |
-| N'loth | – | – | 1,308 | 12 | 162k |
+| [Neow](../neow/README.md) | 17k | 0.3 | – | – | 5.0M |
+| [Dead Adventurer](../events/dead-adventurer.md) | 2,212 | 0.9 | – | – | 257k |
+| [N'loth](../events/n-loth.md) | – | – | 1,308 | 12 | 162k |
 
 </details>
 

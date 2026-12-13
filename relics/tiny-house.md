@@ -100,7 +100,7 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| N'loth | – | – | 626 | 24 | 162k |
+| [N'loth](../events/n-loth.md) | – | – | 626 | 24 | 162k |
 
 </details>
 

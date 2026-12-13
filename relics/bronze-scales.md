@@ -164,14 +164,14 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| Neow | 17k | 0.3 | – | – | 5.0M |
-| Scrap Ooze | 8,179 | 1.4 | – | – | 605k |
-| We Meet Again! | 7,426 | 1.5 | – | – | 505k |
-| Pleading Vagrant | 6,366 | 1.0 | – | – | 656k |
-| Dead Adventurer | 3,233 | 1.3 | – | – | 257k |
-| The Mausoleum | 1,301 | 0.2 | – | – | 653k |
-| Big Fish | 167 | <0.1 | – | – | 604k |
-| Wheel of Change | 47 | 0.3 | – | – | 18k |
+| [Neow](../neow/README.md) | 17k | 0.3 | – | – | 5.0M |
+| [Scrap Ooze](../events/scrap-ooze.md) | 8,179 | 1.4 | – | – | 605k |
+| [We Meet Again!](../events/we-meet-again.md) | 7,426 | 1.5 | – | – | 505k |
+| [Pleading Vagrant](../events/pleading-vagrant.md) | 6,366 | 1.0 | – | – | 656k |
+| [Dead Adventurer](../events/dead-adventurer.md) | 3,233 | 1.3 | – | – | 257k |
+| [The Mausoleum](../events/the-mausoleum.md) | 1,301 | 0.2 | – | – | 653k |
+| [Big Fish](../events/big-fish.md) | 167 | <0.1 | – | – | 604k |
+| [Wheel of Change](../events/wheel-of-change.md) | 47 | 0.3 | – | – | 18k |
 
 </details>
 

@@ -164,9 +164,9 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| The Colosseum | 6,805 | 3.2 | – | – | 214k |
-| Dead Adventurer | 1,195 | 0.5 | – | – | 257k |
-| N'loth | – | – | 69 | 1 | 162k |
+| [The Colosseum](../events/the-colosseum.md) | 6,805 | 3.2 | – | – | 214k |
+| [Dead Adventurer](../events/dead-adventurer.md) | 1,195 | 0.5 | – | – | 257k |
+| [N'loth](../events/n-loth.md) | – | – | 69 | 1 | 162k |
 
 </details>
 
