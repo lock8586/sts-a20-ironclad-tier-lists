@@ -104,9 +104,9 @@ def build(clone: Path, work: Path, numbers: Path) -> None:
         "[potion_fight_extract.py](../code/potion_fight_extract.py).",
     ]
 
-    md = list(lines)
-    start = md.index("## By enemy") + 2  # the long table is folded away
-    md[start:start + 1] = charts.details(md[start].split("\n"))
+    md = []  # the tables are folded away: the first repeats the chart, the second is long
+    for l in lines:
+        md += charts.details(l.split("\n")) if l.startswith("|") else [l]
     (clone / "studies" / "charts").mkdir(parents=True, exist_ok=True)
     charts.write(clone / "studies" / "charts" / f"{PAGE}-fights.svg", pic)
     charts.write(clone / "studies" / f"{PAGE}.md", "\n".join(md) + "\n")
@@ -119,7 +119,9 @@ def build(clone: Path, work: Path, numbers: Path) -> None:
             return target.replace(".md", ".html")
         return charts.REPO + target[3:]
 
-    flat = "\n".join(pic if l.startswith("![") else l for l in md).split("\n")
+    flat = []  # one line each, except the chart: to_html passes it through only as a single piece
+    for l in md:
+        flat += [pic] if l.startswith("![") else l.split("\n")
     charts.write(clone / "docs" / "studies" / f"{PAGE}.html", charts.to_html(flat, href, TITLE))
 
     index = clone / "studies" / "README.md"

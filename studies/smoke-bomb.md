@@ -10,12 +10,17 @@
 
 ![How often it was thrown](charts/smoke-bomb-fights.svg)
 
+<details>
+<summary title="Show the table">▦ Table</summary>
+
 | Fight entered holding it | Fights | Thrown |
 |---|---:|---:|
 | Hallway | 403k | 99.7% |
 | Elite | 119k | 99.8% |
 | Event fight | 13k | 72.4% |
 | Boss | 92k | 0% |
+
+</details>
 
 - **On turn 1:** 98.6% of 536k throws.
 - **Not as a rescue:** 92% of throws are at 60% HP or more, and 0.7% under 30%.
