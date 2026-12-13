@@ -411,7 +411,9 @@ def study(D, R: Runs, clone: Path, save) -> list[str]:
 INDEX = ["# Ad-hoc studies: A20 Ironclad", "", "[Main page](../README.md)", "",
          "One-off questions, answered from the same 5,000,000 games. These are an AI's results, not a human's.", "",
          f"- **[Which colorless card from Neow?]({NAME}.md)**: one tier list of all the uncommon and rare colorless cards "
-         "Neow can offer on floor 1, with pick rates, bosses and what the drawback costs."]
+         "Neow can offer on floor 1, with pick rates, bosses and what the drawback costs.",
+         "- **[Clumsy or a Strike: which should you remove?](clumsy-or-strike.md)**: what the AI removes when it holds "
+         "Clumsy, by act, against every other curse."]
 
 
 def edit(path: Path, old: str, new: str, mark: str) -> None:
@@ -430,8 +432,8 @@ def build(a) -> None:
     D, R = Data(a.sums, a.subs, str(clone / "cards")), Runs(a.rows)
     for f in (clone / "images").glob(f"study-{NAME}*.jpg"):
         f.unlink()
-    for d in (clone / "studies" / "charts", clone / "docs" / "studies"):
-        shutil.rmtree(d, ignore_errors=True)  # all of it is made here
+    for f in (clone / "studies" / "charts").glob(f"{NAME}-*"):  # this study's own files: other studies share the folders
+        f.unlink()
 
     def save(suffix: str, pic: str) -> str:
         charts.write(clone / "studies" / "charts" / f"{NAME}-{suffix}.svg", pic)

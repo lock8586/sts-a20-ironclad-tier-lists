@@ -147,6 +147,24 @@ python neow_extract.py subs --options work/neow --index index --out work/neow_su
 python colorless_study.py build .. --rows work/colorless --sums work/neow_sums.pkl --subs work/neow_subs.pkl
 ```
 
+## 9. Ad-hoc study: Clumsy or a Strike
+
+The counts need steps 1 and 2 (the raw games and their index).
+
+```
+python removal_curses.py index > curses.json
+python removal_study.py build .. --curses curses.json
+```
+
+The forced test also needs a GPU, PyTorch and `python/` from the
+[Apotheosis repository](https://github.com/StS-Apotheosis/Apotheosis) at v1.2.0 with its `pi3c10.pt` network.
+
+```
+python removal_games.py find --data data --index index --out work/sites
+python removal_games.py run --data data --sites work/sites --ckpt pi3c10.pt --out work/pairs
+python removal_study.py build .. --curses curses.json --sites work/sites --pairs work/pairs
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in
