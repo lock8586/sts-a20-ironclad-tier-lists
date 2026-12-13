@@ -6,6 +6,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 |---|---|
 | `download.py` | fetches the dataset and verifies checksums |
 | `index_part.py`, `index_all.py` | replays each part (10,000 games) into small parquet tables |
+| `fix_events.py` | after `event_screens.py` and `neow_extract.py`: rebuilds the `events` table so that events with one-button screens are complete (the file in the shared database) |
 | `build_offers.py` | one row per item offered, plus saved totals in `offers.duckdb` |
 | `make_tiers.py` | card, relic, potion and copy-count images |
 | `shop_relics.py` | shop-only relic images, with the Situational row |

@@ -162,9 +162,9 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | [Pleading Vagrant](../events/pleading-vagrant.md) | 6,321 | 1.0 | – | – | 656k |
 | [Dead Adventurer](../events/dead-adventurer.md) | 3,271 | 1.3 | – | – | 257k |
 | [The Mausoleum](../events/the-mausoleum.md) | 1,293 | 0.2 | – | – | 653k |
+| [Wheel of Change](../events/wheel-of-change.md) | 1,139 | 0.2 | – | – | 520k |
 | [N'loth](../events/n-loth.md) | – | – | 563 | 5 | 162k |
 | [Big Fish](../events/big-fish.md) | 185 | <0.1 | – | – | 604k |
-| [Wheel of Change](../events/wheel-of-change.md) | 40 | 0.2 | – | – | 18k |
 
 </details>
 

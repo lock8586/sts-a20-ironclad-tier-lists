@@ -168,9 +168,9 @@ This assumes that seeing the relic without taking it changes nothing. It only co
 | [We Meet Again!](../events/we-meet-again.md) | 5,747 | 1.1 | – | – | 505k |
 | [Pleading Vagrant](../events/pleading-vagrant.md) | 4,945 | 0.8 | – | – | 656k |
 | [Dead Adventurer](../events/dead-adventurer.md) | 2,420 | 0.9 | – | – | 257k |
+| [Wheel of Change](../events/wheel-of-change.md) | 1,116 | 0.2 | – | – | 520k |
 | [The Mausoleum](../events/the-mausoleum.md) | 1,056 | 0.2 | – | – | 653k |
 | [Big Fish](../events/big-fish.md) | 127 | <0.1 | – | – | 604k |
-| [Wheel of Change](../events/wheel-of-change.md) | 44 | 0.2 | – | – | 18k |
 
 </details>
 

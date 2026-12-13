@@ -13,7 +13,7 @@ Only comes from events. It is never offered at random the way reward, boss and s
 
 | Event | Gave it | Per 100 visits | Took it away | Per 100 visits holding it | Visits |
 |---|---:|---:|---:|---:|---:|
-| [Bonfire Spirits](../events/bonfire-spirits.md) | 360 | 2.3 | – | – | 16k |
+| [Bonfire Spirits](../events/bonfire-spirits.md) | 11k | 2.2 | – | – | 516k |
 | [N'loth](../events/n-loth.md) | – | – | 4 | 2 | 162k |
 
 </details>
