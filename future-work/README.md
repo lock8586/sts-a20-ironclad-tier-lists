@@ -4,7 +4,7 @@
 
 ## Test Conventional Wisdom
 
-Popular Slay the Spire sayings, written as tickets to check against the 5,000,000 games. **None has been tested yet.**
+Popular Slay the Spire sayings, written as tickets to check against the 5,000,000 games. **Tested so far: CW-12.**
 Some contradict each other on purpose: the data gets to settle it.
 
 - **Testable:** *Yes* = how games turned out can speak to it. *Partly* = needs a stand-in measure or careful controls.
@@ -37,7 +37,7 @@ Some contradict each other on purpose: the data gets to settle it.
 
 | Ticket | Claim | From | Testable | Status |
 |---|---|---|---|---|
-| **CW-12** | With Corruption you cannot have too many Shrug It Offs (also in Baalorlord's card tier list) | Project's own list; Baalorlord | Yes | Open |
+| **CW-12** | With Corruption you cannot have too many Shrug It Offs (also in Baalorlord's card tier list) | Project's own list; Baalorlord | Yes | [Holds for this AI](../studies/shrug-it-off-corruption.md) |
 | **CW-13** | Offering is good in nearly every Ironclad deck | Steam forums and guides | Yes | Open |
 | **CW-14** | Corruption + Dead Branch wins on its own<br>**Test idea:** Give the AI Corruption and Dead Branch at the start (or Dead Branch as an added Act 1 boss relic choice, which the normal game does not offer), then allow **no other relics** for the rest of the run. | Common saying | Yes | Open |
 | **CW-15** | Corruption decks struggle against the Heart's Beat of Death | Steam forums and guides | Yes | Open |

@@ -269,6 +269,19 @@ python long_act4_study.py rows --index index --plays work/plays --long 110 --out
 python long_act4_study.py build .. --sums work/long_act4.npz --cards work/long_act4_cards.npz
 ```
 
+## Ad-hoc study: Shrug It Off with Corruption
+
+Needs the index (step 5), the [Apotheosis repo](https://github.com/StS-Apotheosis/Apotheosis) at v1.2.0 and a GPU.
+
+```
+python shrug_cells.py cells --index index --out work/cells
+python shrug_games.py find --data <dataset parts> --index index --out work/sites --parts 40
+python shrug_games.py run --data <dataset parts> --sites work/sites --out work/runs --ckpt pi3c10.pt
+python shrug_study.py games --runs work/runs --out shrug_games.json
+python shrug_study.py cells --cells work/cells --out shrug_cells.json
+python shrug_study.py build ..
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in

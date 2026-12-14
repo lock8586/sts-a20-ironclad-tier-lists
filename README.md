@@ -46,6 +46,7 @@ One-off questions answered from the same games:
 - [Is Ritual Dagger worth it?](studies/ritual-dagger.md)
 - [Which combos make the Act 4 fights long?](studies/long-act4-fights.md)
 - [Does the AI really throw Smoke Bomb at once?](studies/smoke-bomb.md)
+- [Shrug It Off with Corruption: can you have too many?](studies/shrug-it-off-corruption.md)
 
 ## [Why did the AI play that?](https://lock8586.github.io/sts-a20-ironclad-tier-lists/why/index.html)
 
