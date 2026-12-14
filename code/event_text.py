@@ -29,14 +29,14 @@ READS: dict[str, str] = {
     'Dead Adventurer': 'Yes. Whether to start is decided mostly by HP: it walks past when hurt and searches when healthy. Once it has started it nearly always keeps going.',
     'Duplicator': 'Yes. It copies the cards it values most: Feel No Pain, Offering, Dark Embrace.',
     'The Moai Head': 'Yes. With the Golden Idol in hand it takes the 333 gold almost every time.',
-    'Sensory Stone': 'Looks odd. It takes all three card rewards almost every time and pays HP for them, while taking just one goes with more wins. The runs that take one are few and often hurt, so this is worth testing rather than trusting.',
+    'Sensory Stone': 'Mostly. It takes all three card rewards unless it is low on HP.',
     'Upgrade Shrine': 'Yes. A free upgrade, always taken.',
     'Mysterious Sphere': 'Yes. It fights for the rare relic, and leaves more often when hurt.',
     'We Meet Again!': 'Mostly. It hands over a potion or a card far more often than gold. Attack, which does nothing, goes with more wins than giving, which may mean the trade often is not worth it.',
     'Masked Bandits': 'Yes. It fights for the Red Mask and pays up mainly when it is hurt.',
     'Designer In-Spire': 'Yes, as far as the data can tell. The services come out close to each other, and it mostly pays to lose Strikes.',
     'Golden Shrine': 'Mostly. It takes the big payout with its curse much more often when Omamori can block it.',
-    'Old Beggar': 'Looks odd. It pays 75 gold to remove a card almost every time, yet the few runs that leave did a little better. The gold may be worth more at a shop. Worth testing.',
+    'Old Beggar': 'Mostly. It pays to remove a card almost every time, usually a Strike, and walks away mainly when no Strikes are left.',
     'Falling': 'Yes. It most often lets go of an Attack, and no button stands out on wins.',
     'Lab': 'No choice. You take the potions.',
     'The Nest': 'Yes. It takes the gold and leaves the Ritual Dagger.',
@@ -174,4 +174,25 @@ EVENTS: dict[str, tuple[str, dict[str, str]]] = {
         "Pray": "Gain 50 gold.", "Desecrate": "Gain 275 gold and the Regret curse.", "Leave": "Nothing."}),
     "Wheel of Change": ("A wheel decides: gold, a relic, a heal, a curse, a removal or damage.", {}),
     "Match and Keep!": ("A memory game: the card pairs you find go into your deck, curses included.", {}),
+}
+
+# (STS-84) events where one button is pressed nearly always: no win comparison between buttons (the AI leaves its usual button
+# for reasons the matching cannot see, so the rare one looked better), only when it picks something else. Counted from the
+# 5,000,000 games; "about as well" for J.A.X. is augmenter_games.py's forced-button replay.
+WHEN = {
+    'Augmenter': [
+        '**Transform is the default** (97% of visits). The other two buttons are situational.',
+        '',
+        '- **Test J.A.X.** (1.7%) is mostly taken with Runic Cube: 63% of the runs that take it hold the relic, against 7% of those that transform. Replayed from those same positions, it does about as well as transforming.',
+        '- **Ingest Mutagens** (0.9%) is rare, and mostly taken when there are few Strikes or Defends left to transform.',
+    ],
+    'Cursed Tome': [
+        '**Read is the default** (94% of visits). **Leave is situational** (6%), mostly when hurt: below 35% HP the AI leaves 68% of the time, at 85% HP or more only 1%.',
+    ],
+    'Old Beggar': [
+        '**Offer Gold is the default** (97% of visits). **Leave is situational** (3%), mostly when there is little worth removing: 63% of the runs that leave have no Strikes left, against 18% of those that pay. Membership Card, which makes gold go further at shops, is also more common among them (18% against 3%).',
+    ],
+    'Sensory Stone': [
+        '**Taking all three card rewards is the default** (99% of visits). **Taking one is situational** (1.1%), mostly when hurt, since it costs no HP: below 35% HP the AI takes one 46% of the time, at 85% HP or more only 1%. Taking two is almost never done (0.1%).',
+    ],
 }

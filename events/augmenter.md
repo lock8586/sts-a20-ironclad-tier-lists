@@ -98,26 +98,12 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Does the button matter?
+## When does it press something else?
 
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
+**Transform is the default** (97% of visits). The other two buttons are situational.
 
-### Become Test Subject / Ingest Mutagens / Test J.A.X.
-
-**Become Test Subject / Ingest Mutagens / Test J.A.X.:** the AI presses Become Test Subject 97% of the time. Matched on the state, Test J.A.X. goes with +0.93 ±0.34 more wins per 100 than the other buttons.
-
-![Become Test Subject / Ingest Mutagens / Test J.A.X.](charts/augmenter-by-button.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Become Test Subject | -1.34 ±0.27 | 97.4% | 655k | 96.7% |
-| Test J.A.X. | +0.93 ±0.34 | 1.7% | 655k | 97.7% |
-| Ingest Mutagens | – | 0.9% | 655k | 99.2% |
-
-</details>
+- **Test J.A.X.** (1.7%) is mostly taken with Runic Cube: 63% of the runs that take it hold the relic, against 7% of those that transform. Replayed from those same positions, it does about as well as transforming.
+- **Ingest Mutagens** (0.9%) is rare, and mostly taken when there are few Strikes or Defends left to transform.
 
 ## Best and worst cards to get
 

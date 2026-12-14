@@ -122,39 +122,9 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Does the button matter?
+## When does it press something else?
 
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
-
-### Leave / Read
-
-**Leave / Read:** the AI presses Read 94% of the time. Matched on the state, Leave goes with +0.99 ±0.29 more wins per 100 than the other buttons.
-
-![Leave / Read](charts/cursed-tome-by-button-screen-1.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Read | -0.99 ±0.29 | 94.1% | 658k | 96.5% |
-| Leave | +0.99 ±0.29 | 5.9% | 658k | 91.6% |
-
-</details>
-
-### Stop / Take
-
-**Stop / Take:** the AI presses Take 100% of the time. The other buttons are too rare to compare.
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Take | – | 100.0% | 619k | 96.5% |
-| Stop | – | 0.0% | 619k | – |
-
-</details>
+**Read is the default** (94% of visits). **Leave is situational** (6%), mostly when hurt: below 35% HP the AI leaves 68% of the time, at 85% HP or more only 1%.
 
 ## Running into it
 

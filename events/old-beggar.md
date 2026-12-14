@@ -12,7 +12,7 @@
 
 - **Clicks:** **Offer Gold** 97% (503k), **Leave** 3% (16k).
 - **Offer Gold takes out:** Strike 73%, Defend 5%, Anger 2%.
-- **Does it make sense?** Looks odd. It pays 75 gold to remove a card almost every time, yet the few runs that leave did a little better. The gold may be worth more at a shop. Worth testing.
+- **Does it make sense?** Mostly. It pays to remove a card almost every time, usually a Strike, and walks away mainly when no Strikes are left.
 
 ## What each button does
 
@@ -94,25 +94,9 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Does the button matter?
+## When does it press something else?
 
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
-
-### Leave / Offer Gold
-
-**Leave / Offer Gold:** the AI presses Offer Gold 97% of the time. Matched on the state, Leave goes with +0.81 ±0.32 more wins per 100 than the other buttons.
-
-![Leave / Offer Gold](charts/old-beggar-by-button.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Offer Gold | -0.81 ±0.32 | 96.9% | 519k | 95.3% |
-| Leave | +0.81 ±0.32 | 3.1% | 519k | 96.7% |
-
-</details>
+**Offer Gold is the default** (97% of visits). **Leave is situational** (3%), mostly when there is little worth removing: 63% of the runs that leave have no Strikes left, against 18% of those that pay. Membership Card, which makes gold go further at shops, is also more common among them (18% against 3%).
 
 ## Running into it
 

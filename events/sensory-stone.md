@@ -14,7 +14,7 @@
 - **Recall (Add 3 Colorless cards) brings in:** Dark Shackles 14%, Purity 10%, Master of Strategy 8%.
 - **Recall (Add 1 Colorless card) brings in:** Dark Shackles 15%, Master of Strategy 10%, Bandage Up 10%.
 - **Recall (Add 2 Colorless cards) brings in:** Dark Shackles 19%, Master of Strategy 13%, Bandage Up 8%.
-- **Does it make sense?** Looks odd. It takes all three card rewards almost every time and pays HP for them, while taking just one goes with more wins. The runs that take one are few and often hurt, so this is worth testing rather than trusting.
+- **Does it make sense?** Mostly. It takes all three card rewards unless it is low on HP.
 
 ## What each button does
 
@@ -144,26 +144,9 @@ Measured averages for each button. HP, max HP and gold are read right after the 
 
 </details>
 
-## Does the button matter?
+## When does it press something else?
 
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
-
-### Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards)
-
-**Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards):** the AI presses Recall (Add 3 Colorless cards) 99% of the time. Matched on the state, Recall (Add 1 Colorless card) goes with +2.99 ±0.37 more wins per 100 than the other buttons.
-
-![Recall (Add 1 Colorless card) / Recall (Add 2 Colorless cards) / Recall (Add 3 Colorless cards)](charts/sensory-stone-by-button.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Recall (Add 3 Colorless cards) | -2.81 ±0.34 | 98.8% | 1.3M | 97.8% |
-| Recall (Add 1 Colorless card) | +2.99 ±0.37 | 1.1% | 1.3M | 96.2% |
-| Recall (Add 2 Colorless cards) | – | 0.1% | 1.3M | 98.2% |
-
-</details>
+**Taking all three card rewards is the default** (99% of visits). **Taking one is situational** (1.1%), mostly when hurt, since it costs no HP: below 35% HP the AI takes one 46% of the time, at 85% HP or more only 1%. Taking two is almost never done (0.1%).
 
 ## Running into it
 

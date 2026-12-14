@@ -106,30 +106,8 @@ td:first-child,th:first-child{text-align:left}th{cursor:pointer}
 <summary title="Show the table">▦ Table</summary>
 <div class="scroll"><table><thead><tr><th>Card</th><th>Times</th><th>Per 100 clicks</th></tr></thead><tbody><tr><td>Necronomicurse</td><td>104k</td><td>17</td></tr></tbody></table></div>
 </details>
-<h2>Does the button matter?</h2>
-<p><strong>The AI chose these, they were not dealt at random.</strong> Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.</p>
-<h3>Leave / Read</h3>
-<p><strong>Leave / Read:</strong> the AI presses Read 94% of the time. Matched on the state, Leave goes with +0.99 ±0.29 more wins per 100 than the other buttons.</p>
-<svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 134" width="648" role="img" aria-label="Button, screen 1: extra wins per 100 runs"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
-@media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}
-.viz text{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:var(--ink)}
-.viz .dim,.viz .dim tspan{fill:var(--ink2)}.viz .small{font-size:12px}.viz .num{font-variant-numeric:tabular-nums}
-.viz .head{font-size:13px;font-weight:600}.viz a text.link{fill:var(--pos)}
-.viz .bg{fill:var(--bg)}.viz .rule{stroke:var(--rule);stroke-width:1}.viz .zero{stroke:var(--ref);stroke-width:1}
-.viz .pos{fill:var(--pos)}.viz .neg{fill:var(--neg)}.viz .unsure{fill:var(--noise)}
-.viz path.ci{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.75}
-.viz .hit{fill:transparent}.viz .ring{stroke:var(--bg);stroke-width:1.5}.viz .leader{stroke:var(--ref);stroke-width:1}
-.viz text.halo{stroke:var(--bg);stroke-width:4;paint-order:stroke;font-size:13px}.viz g.mark:hover .hit{fill:var(--rule);opacity:.55}</style><rect class="bg" width="648" height="134" rx="8"/><text x="16.0" y="24.0" class="head" text-anchor="start">Button, screen 1</text><text x="373.0" y="24.0" class="head" text-anchor="middle">Extra wins per 100 runs</text><text x="632.0" y="24.0" class="head" text-anchor="end">Taken</text><line class="rule" x1="16" x2="632" y1="36" y2="36"/><line class="zero" x1="373.0" x2="373.0" y1="44" y2="104"/><g class="mark"><title>Read: -0.99 ±0.29 wins per 100, taken 94.1%, n 658k</title><rect class="hit" x="4" y="44" width="640" height="30"/><text x="16.0" y="64.0" class="" text-anchor="start">Read</text><path class="neg" d="M373.0,50h-97.3q-4.0,0 -4.0,4.0v10.0q0,4.0 4.0,4.0h97.3z"/><path class="ci" d="M242.0,59H301.4M242.0,54v10M301.4,54v10"/><text x="235.0" y="64.0" class="num" text-anchor="end">-0.99</text><text x="632.0" y="64.0" class="dim num" text-anchor="end">94.1%</text></g><g class="mark"><title>Leave: +0.99 ±0.29 wins per 100, taken 5.9%, n 658k</title><rect class="hit" x="4" y="74" width="640" height="30"/><text x="16.0" y="94.0" class="" text-anchor="start">Leave</text><path class="pos" d="M373.0,80h97.3q4.0,0 4.0,4.0v10.0q0,4.0 -4.0,4.0h-97.3z"/><path class="ci" d="M444.6,89H504.0M444.6,84v10M504.0,84v10"/><text x="511.0" y="94.0" class="num" text-anchor="start">+0.99</text><text x="632.0" y="94.0" class="dim num" text-anchor="end">5.9%</text></g><path class="ci" d="M17,119H41M17,114v10M41,114v10"/><text x="48.0" y="124.0" class="dim small" text-anchor="start">Likely range (95%)</text></svg>
-<details>
-<summary title="Show the table">▦ Table</summary>
-<div class="scroll"><table><thead><tr><th>Button, screen 1</th><th>Wins per 100</th><th>Taken</th><th>n offered</th><th>Heart kills</th></tr></thead><tbody><tr><td>Read</td><td>-0.99 ±0.29</td><td>94.1%</td><td>658k</td><td>96.5%</td></tr><tr><td>Leave</td><td>+0.99 ±0.29</td><td>5.9%</td><td>658k</td><td>91.6%</td></tr></tbody></table></div>
-</details>
-<h3>Stop / Take</h3>
-<p><strong>Stop / Take:</strong> the AI presses Take 100% of the time. The other buttons are too rare to compare.</p>
-<details>
-<summary title="Show the table">▦ Table</summary>
-<div class="scroll"><table><thead><tr><th>Button, screen 2</th><th>Wins per 100</th><th>Taken</th><th>n offered</th><th>Heart kills</th></tr></thead><tbody><tr><td>Take</td><td>–</td><td>100.0%</td><td>619k</td><td>96.5%</td></tr><tr><td>Stop</td><td>–</td><td>0.0%</td><td>619k</td><td>–</td></tr></tbody></table></div>
-</details>
+<h2>When does it press something else?</h2>
+<p><strong>Read is the default</strong> (94% of visits). <strong>Leave is situational</strong> (6%), mostly when hurt: below 35% HP the AI leaves 68% of the time, at 85% HP or more only 1%.</p>
 <h2>Running into it</h2>
 <svg xmlns="http://www.w3.org/2000/svg" class="viz" viewBox="0 0 648 464" width="648" role="img" aria-label="State: extra wins per 100 runs"><style>.viz{--bg:#ffffff;--ink:#191919;--ink2:#5f5f5f;--rule:#e4e4e4;--pos:#257de0;--neg:#ec4647;--ref:#8a8a8a;--noise:#c4c4c4}
 @media (prefers-color-scheme:dark){.viz{--bg:#191919;--ink:#efefef;--ink2:#a6a6a6;--rule:#333333;--pos:#338ced;--neg:#eb6263;--ref:#7d7d7d;--noise:#585858}}

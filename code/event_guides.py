@@ -23,7 +23,7 @@ import numpy as np
 import event_repeat
 import tierdraw
 from event_text import EVENTS as TEXT
-from event_text import LABELS, READS, TITLES
+from event_text import LABELS, READS, TITLES, WHEN
 from guidelib import TIER_ORDER, effect, num, plus, signed, slug, table, tiers
 
 BOSSES = {1: ("The Guardian", "Hexaghost", "Slime Boss"), 2: ("The Champ", "The Collector", "Bronze Automaton"),
@@ -435,6 +435,8 @@ def options_section(D: Data, e: str) -> tuple[list[str], list[str]]:
             "deck size; a transform or upgrade counts as 0) and relics gained cover the whole visit, from arrival to the next "
             "floor, in visits where the button was pressed.", "",
             table(["Button", "HP", "Max HP", "Gold", "Cards", "Relics", "Died in the fight it started", "n presses"], rows), ""]
+    if e in WHEN:
+        return out, ["## When does it press something else?", ""] + WHEN[e] + [""]
     what, out = out, ["## Does the button matter?", "",
             "**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and "
             "deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.", ""]
