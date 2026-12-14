@@ -11,10 +11,10 @@
 - **It kills 0.58 per 100 fights** at equal HP (0.52 as actually fought, 17k deaths in 3.2M fights).
 - **It takes 20.6% of max HP** on average, over 4.7 turns. The AI drinks 0.85 potions per fight (65% of fights use one or more).
 - **HP going in:** under 35% HP it kills 16.81 per 100; at 85%+ it kills 0.23.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md).
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), [Offering](../cards/offering.md), J.A.X..
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Preserved Insect](../relics/preserved-insect.md), [Necronomicon](../relics/necronomicon.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Distilled Chaos](../potions/distilled-chaos.md), [Regen Potion](../potions/regen-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Metamorphosis +2.7, Magnetism +2.5, Blind +1.9.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Rampage](../cards/rampage.md) +2.8, [Searing Blow](../cards/searing-blow.md) +2.3, [Clash](../cards/clash.md) +1.5.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Slavers twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,50 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Metamorphosis | +2.71 ±0.41 | +0.611 ±0.194 | 6,135 |
-| Magnetism | +2.54 ±0.35 | +0.500 ±0.155 | 8,394 |
-| Blind | +1.95 ±0.20 | +0.240 ±0.093 | 25k |
-| [Clash](../cards/clash.md) | +1.91 ±0.18 | +0.528 ±0.085 | 34k |
-| [Brutality](../cards/brutality.md) | +1.88 ±0.06 | +0.071 ±0.025 | 354k |
-| [Searing Blow](../cards/searing-blow.md) | +1.51 ±0.19 | +0.308 ±0.090 | 27k |
-| Finesse | +1.40 ±0.20 | +0.146 ±0.094 | 26k |
-| [Berserk](../cards/berserk.md) | +1.39 ±0.10 | +0.214 ±0.045 | 96k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Rampage](../cards/rampage.md) | +2.82 ±1.12 | (+0.500 ±0.774) | +1.36 ±1.16 | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +2.28 ±1.18 | (-0.200 ±0.749) | (+0.98 ±1.21) | 1,000 |
+| [Clash](../cards/clash.md) | +1.49 ±1.09 | (+0.300 ±0.775) | (+0.02 ±1.12) | 1,000 |
+| [Wild Strike](../cards/wild-strike.md) | +1.34 ±1.07 | (-0.200 ±0.633) | (+1.09 ±1.11) | 1,000 |
+| Bite | +1.26 ±1.25 | (+0.100 ±0.825) | (+0.28 ±1.33) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/slavers-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -8.81 ±1.07 | (-0.200 ±0.490) | -3.18 ±1.06 | 1,000 |
+| [Offering](../cards/offering.md) | -6.30 ±1.07 | (-0.500 ±0.528) | -2.67 ±1.15 | 1,000 |
+| J.A.X. | -6.05 ±1.23 | (-0.400 ±0.800) | (-0.34 ±1.27) | 1,000 |
+| Apotheosis | -5.49 ±1.24 | -1.100 ±0.718 | (+1.18 ±1.24) | 1,000 |
+| Master of Strategy | -5.36 ±1.16 | -1.200 ±0.689 | (-1.17 ±1.22) | 1,000 |
+| [Corruption](../cards/corruption.md) | -4.60 ±1.03 | (+0.100 ±0.447) | +1.85 ±1.10 | 1,000 |
+| [Shockwave](../cards/shockwave.md) | -4.58 ±1.07 | -0.500 ±0.446 | (-0.98 ±1.08) | 1,000 |
+| [Immolate](../cards/immolate.md) | -4.53 ±1.10 | -0.700 ±0.662 | -3.01 ±1.15 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.95 ±0.95 | (+0.100 ±0.600) | (-0.63 ±1.06) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.82 ±1.02) | (+0.200 ±0.693) | (-0.07 ±1.13) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.66 ±0.93) | (+0.100 ±0.600) | (-0.11 ±1.02) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -118,25 +146,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/slavers-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -5.87 ±0.04 | -0.024 ±0.016 | 885k |
-| [Shockwave](../cards/shockwave.md) | -1.80 ±0.04 | -0.267 ±0.016 | 1.4M |
-| [Offering](../cards/offering.md) | -1.78 ±0.04 | -0.314 ±0.017 | 1.1M |
-| [Bash](../cards/bash.md) | -1.42 ±0.22 | -0.166 ±0.098 | 3.2M |
-| Dramatic Entrance | -1.38 ±0.10 | -0.176 ±0.044 | 111k |
-| [Battle Trance](../cards/battle-trance.md) | -1.21 ±0.04 | -0.159 ±0.016 | 1.3M |
-| [Feed](../cards/feed.md) | -1.07 ±0.04 | -0.187 ±0.018 | 825k |
-| [Body Slam](../cards/body-slam.md) | -1.05 ±0.04 | -0.080 ±0.017 | 987k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

@@ -11,10 +11,10 @@
 - **It kills 0.19 per 100 fights** at equal HP (0.08 as actually fought, 2,705 deaths in 3.5M fights).
 - **It takes 7.9% of max HP** on average, over 5.3 turns. The AI drinks 0.12 potions per fight (11% of fights use one or more).
 - **HP going in:** under 35% HP it kills 6.26 per 100; at 85%+ it kills 0.03.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Madness, Chrysalis.
+- **Cards that help most here (tested):** [Corruption](../cards/corruption.md), [Feed](../cards/feed.md), Apotheosis.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Brimstone](../relics/brimstone.md), [Sozu](../relics/sozu.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Energy Potion](../potions/energy-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.1, [Perfected Strike](../cards/perfected-strike.md) +1.0, [Immolate](../cards/immolate.md) +0.7.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Perfected Strike](../cards/perfected-strike.md) +1.0, [Cleave](../cards/cleave.md) +0.7, [Hemokinesis](../cards/hemokinesis.md) +0.6.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Giant Head twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,52 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.10 ±0.10 | +0.215 ±0.047 | 24k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.98 ±0.06 | +0.113 ±0.027 | 51k |
-| [Immolate](../cards/immolate.md) | +0.67 ±0.02 | +0.047 ±0.010 | 374k |
-| [Strike](../cards/strike.md) | +0.63 ±0.02 | +0.042 ±0.006 | 1.7M |
-| [Cleave](../cards/cleave.md) | +0.59 ±0.04 | +0.062 ±0.019 | 112k |
-| [Clothesline](../cards/clothesline.md) | +0.54 ±0.02 | +0.041 ±0.008 | 645k |
-| [Wild Strike](../cards/wild-strike.md) | +0.52 ±0.03 | +0.065 ±0.015 | 176k |
-| [Searing Blow](../cards/searing-blow.md) | +0.52 ±0.09 | +0.063 ±0.036 | 29k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +1.02 ±0.51 | (+0.100 ±0.200) | (+0.34 ±0.76) | 1,000 |
+| [Cleave](../cards/cleave.md) | +0.73 ±0.50 | +0.400 ±0.399 | (+0.23 ±0.77) | 1,000 |
+| [Hemokinesis](../cards/hemokinesis.md) | +0.64 ±0.47 | (+0.100 ±0.347) | (0.00 ±0.65) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +0.59 ±0.54 | (+0.100 ±0.448) | (+0.09 ±0.69) | 999 |
+| Dramatic Entrance | +0.49 ±0.35 | (+0.100 ±0.200) | +1.05 ±0.58 | 1,000 |
+| Hand of Greed | +0.47 ±0.35 | 0.000 ±0.000 | (+0.09 ±0.62) | 1,000 |
+| [Thunderclap](../cards/thunderclap.md) | +0.40 ±0.38 | 0.000 ±0.000 | (+0.18 ±0.63) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/giant-head-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | -3.15 ±0.68 | (-0.300 ±0.346) | (+0.08 ±0.82) | 1,000 |
+| [Feed](../cards/feed.md) | -2.55 ±0.37 | (-0.100 ±0.200) | -0.87 ±0.65 | 1,000 |
+| Apotheosis | -2.07 ±0.50 | (-0.200 ±0.283) | (+0.25 ±0.72) | 1,000 |
+| [Reaper](../cards/reaper.md) | -1.87 ±0.46 | 0.000 ±0.000 | +1.71 ±0.70 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -1.70 ±0.50 | (-0.200 ±0.283) | (+0.52 ±0.76) | 1,000 |
+| Magnetism | -1.64 ±0.59 | (-0.400 ±0.489) | -1.07 ±0.85 | 1,000 |
+| J.A.X. | -1.64 ±0.56 | -0.400 ±0.399 | (+0.04 ±0.67) | 1,000 |
+| [Barricade](../cards/barricade.md) | -1.52 ±0.48 | 0.000 ±0.000 | -0.67 ±0.67 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.61 ±0.37 | (+0.100 ±0.200) | (-0.41 ±0.66) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.26 ±0.41) | (+0.100 ±0.200) | (-0.59 ±0.65) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.01 ±0.40) | (-0.100 ±0.200) | -1.02 ±0.70 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -122,25 +152,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/giant-head-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | -2.29 ±0.02 | -0.013 ±0.006 | 1.5M |
-| Madness | -1.50 ±0.04 | -0.054 ±0.013 | 225k |
-| Chrysalis | -1.37 ±0.09 | (-0.018 ±0.032) | 24k |
-| [Dark Embrace](../cards/dark-embrace.md) | -1.12 ±0.02 | -0.075 ±0.006 | 2.1M |
-| Secret Technique | -0.92 ±0.05 | -0.028 ±0.019 | 88k |
-| Bandage Up | -0.92 ±0.03 | -0.013 ±0.013 | 189k |
-| Violence | -0.86 ±0.06 | -0.032 ±0.023 | 63k |
-| Purity | -0.84 ±0.03 | -0.029 ±0.011 | 237k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

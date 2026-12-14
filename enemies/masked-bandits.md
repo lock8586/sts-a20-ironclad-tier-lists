@@ -13,10 +13,8 @@
 - **It kills 0.35 per 100 fights** at equal HP (0.40 as actually fought, 2,593 deaths in 644k fights).
 - **It takes 16.0% of max HP** on average, over 4.0 turns. The AI drinks 0.69 potions per fight (56% of fights use one or more).
 - **HP going in:** under 35% HP it kills 7.82 per 100; at 85%+ it kills 0.08.
-- **Goes with less HP lost (cards):** [Immolate](../cards/immolate.md), Dramatic Entrance, [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Charon's Ashes](../relics/charon-s-ashes.md), [Dead Branch](../relics/dead-branch.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md), [Entropic Brew](../potions/entropic-brew.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Defend](../cards/defend.md) +2.8, Finesse +2.0, [Strike](../cards/strike.md) +1.9.
 
 ## HP going in
 
@@ -80,63 +78,13 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight.
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/masked-bandits-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Defend](../cards/defend.md) | +2.84 ±0.12 | +0.189 ±0.047 | 570k |
-| Finesse | +1.97 ±0.42 | +0.189 ±0.183 | 5,206 |
-| [Strike](../cards/strike.md) | +1.89 ±0.09 | +0.098 ±0.037 | 511k |
-| Apparition | +1.84 ±0.37 | +0.769 ±0.110 | 6,156 |
-| [Juggernaut](../cards/juggernaut.md) | +1.72 ±0.15 | (+0.045 ±0.059) | 42k |
-| [Barricade](../cards/barricade.md) | +1.41 ±0.13 | +0.077 ±0.050 | 61k |
-| [Fire Breathing](../cards/fire-breathing.md) | +1.35 ±0.10 | +0.103 ±0.042 | 99k |
-| [Evolve](../cards/evolve.md) | +1.30 ±0.09 | (+0.032 ±0.035) | 154k |
-
-</details>
-
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Curse | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Curse of the Bell | +2.89 ±0.25 | +0.578 ±0.122 | 14k |
-| Necronomicurse | -4.36 ±0.37 | -0.268 ±0.213 | 7,467 |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/masked-bandits-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Immolate](../cards/immolate.md) | -4.05 ±0.12 | -0.145 ±0.052 | 74k |
-| Dramatic Entrance | -3.45 ±0.21 | -0.206 ±0.093 | 20k |
-| [Reaper](../cards/reaper.md) | -3.44 ±0.08 | (-0.004 ±0.033) | 164k |
-| [Whirlwind](../cards/whirlwind.md) | -3.13 ±0.15 | -0.135 ±0.064 | 45k |
-| [Offering](../cards/offering.md) | -2.05 ±0.08 | -0.258 ±0.033 | 197k |
-| [Shockwave](../cards/shockwave.md) | -1.87 ±0.08 | -0.223 ±0.031 | 231k |
-| [Feed](../cards/feed.md) | -1.80 ±0.09 | -0.118 ±0.038 | 150k |
-| [Battle Trance](../cards/battle-trance.md) | -1.71 ±0.08 | -0.178 ±0.031 | 227k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

@@ -11,10 +11,10 @@
 - **It kills 0.86 per 100 fights** at equal HP (0.32 as actually fought, 10k deaths in 3.2M fights).
 - **It takes 16.0% of max HP** on average, over 8.1 turns. The AI drinks 0.18 potions per fight (16% of fights use one or more).
 - **HP going in:** under 35% HP it kills 28.61 per 100; at 85%+ it kills 0.08.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feel No Pain](../cards/feel-no-pain.md), [Feed](../cards/feed.md).
+- **Cards that help most here (tested):** Apotheosis, [Reaper](../cards/reaper.md), [Barricade](../cards/barricade.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Dead Branch](../relics/dead-branch.md).
 - **Goes with less HP lost (potions):** [Duplication Potion](../potions/duplication-potion.md), [Block Potion](../potions/block-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Deep Breath +3.5, [Clash](../cards/clash.md) +3.3, Jack of All Trades +3.1.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Clash](../cards/clash.md) +1.6, [Whirlwind](../cards/whirlwind.md) +1.5, [Wild Strike](../cards/wild-strike.md) +1.3.
 
 ## HP going in
 
@@ -68,11 +68,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Time Eater twice: as they were, and with one copy of the card taken out, played by the same AI (500 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -81,20 +79,50 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Deep Breath | +3.51 ±0.23 | +0.588 ±0.144 | 10k |
-| [Clash](../cards/clash.md) | +3.26 ±0.19 | +0.492 ±0.129 | 14k |
-| Jack of All Trades | +3.06 ±0.17 | +0.378 ±0.105 | 19k |
-| Finesse | +2.59 ±0.09 | +0.335 ±0.055 | 58k |
-| Panacea | +2.14 ±0.22 | +0.161 ±0.126 | 11k |
-| Secret Weapon | +1.95 ±0.14 | +0.109 ±0.076 | 27k |
-| [Havoc](../cards/havoc.md) | +1.73 ±0.03 | +0.169 ±0.014 | 873k |
-| Apparition | +1.65 ±0.09 | +0.546 ±0.047 | 56k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.58 ±1.17 | (+0.398 ±0.563) | (-0.26 ±1.23) | 502 |
+| [Whirlwind](../cards/whirlwind.md) | +1.45 ±0.98 | (0.000 ±0.558) | (+0.29 ±1.14) | 507 |
+| [Wild Strike](../cards/wild-strike.md) | +1.31 ±1.05 | 0.000 ±0.000 | (+0.12 ±1.14) | 497 |
+| Swift Strike | +1.05 ±0.95 | 0.000 ±0.000 | (+0.31 ±1.04) | 502 |
+| [Immolate](../cards/immolate.md) | +1.01 ±0.97 | (+0.398 ±0.563) | (+0.35 ±1.00) | 502 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/time-eater-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -4.66 ±1.28 | -1.163 ±0.945 | (-1.19 ±1.30) | 516 |
+| [Reaper](../cards/reaper.md) | -4.37 ±1.17 | 0.000 ±0.000 | (+0.60 ±1.19) | 481 |
+| [Barricade](../cards/barricade.md) | -4.00 ±1.21 | (-0.396 ±0.560) | -2.72 ±1.16 | 505 |
+| [Corruption](../cards/corruption.md) | -3.35 ±1.11 | (-0.208 ±0.417) | (-0.38 ±1.10) | 480 |
+| [Limit Break](../cards/limit-break.md) | -3.17 ±1.29 | (-0.596 ±0.687) | -1.98 ±1.24 | 503 |
+| [Dark Embrace](../cards/dark-embrace.md) | -3.02 ±1.12 | 0.000 ±0.000 | -1.13 ±1.13 | 496 |
+| [Demon Form](../cards/demon-form.md) | -2.97 ±1.11 | 0.000 ±0.000 | -2.34 ±1.11 | 507 |
+| [Feel No Pain](../cards/feel-no-pain.md) | -2.49 ±1.03 | (-0.416 ±0.587) | -1.15 ±1.15 | 481 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.39 ±0.91 | 0.000 ±0.000 | (+0.36 ±1.06) | 484 |
+| [Bash](../cards/bash.md) | +1.37 ±0.89 | (-0.202 ±0.404) | +1.12 ±0.98 | 495 |
+| [Defend](../cards/defend.md) | +1.05 ±0.87 | (-0.399 ±0.564) | +0.93 ±0.90 | 501 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -116,25 +144,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/time-eater-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -3.03 ±0.02 | +0.061 ±0.010 | 1.4M |
-| [Feel No Pain](../cards/feel-no-pain.md) | -2.49 ±0.03 | -0.282 ±0.014 | 2.3M |
-| [Feed](../cards/feed.md) | -2.22 ±0.02 | -0.167 ±0.012 | 1.5M |
-| [Second Wind](../cards/second-wind.md) | -1.65 ±0.03 | -0.147 ±0.013 | 1.9M |
-| [Demon Form](../cards/demon-form.md) | -1.56 ±0.03 | -0.087 ±0.015 | 549k |
-| [Dark Embrace](../cards/dark-embrace.md) | -1.53 ±0.03 | -0.217 ±0.014 | 2.1M |
-| J.A.X. | -1.40 ±0.25 | (-0.015 ±0.093) | 7,151 |
-| [Barricade](../cards/barricade.md) | -1.39 ±0.03 | -0.206 ±0.015 | 729k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

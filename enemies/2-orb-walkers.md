@@ -13,10 +13,8 @@
 - **It kills 0.44 per 100 fights** at equal HP (0.17 as actually fought, 2,098 deaths in 1.3M fights).
 - **It takes 16.0% of max HP** on average, over 4.0 turns. The AI drinks 0.51 potions per fight (43% of fights use one or more).
 - **HP going in:** under 35% HP it kills 10.32 per 100; at 85%+ it kills 0.11.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), Madness, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Brimstone](../relics/brimstone.md), [Bag of Preparation](../relics/bag-of-preparation.md).
 - **Goes with less HP lost (potions):** [Distilled Chaos](../potions/distilled-chaos.md), [Gambler's Brew](../potions/gambler-s-brew.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Bite +2.4, [Clash](../cards/clash.md) +2.2, [Searing Blow](../cards/searing-blow.md) +1.5.
 
 ## HP going in
 
@@ -80,70 +78,13 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight.
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/2-orb-walkers-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Bite | +2.36 ±0.22 | +0.455 ±0.069 | 12k |
-| [Clash](../cards/clash.md) | +2.17 ±0.23 | +0.140 ±0.086 | 12k |
-| [Searing Blow](../cards/searing-blow.md) | +1.46 ±0.22 | (+0.063 ±0.080) | 13k |
-| [Cleave](../cards/cleave.md) | +1.45 ±0.12 | +0.107 ±0.043 | 44k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.36 ±0.17 | +0.089 ±0.062 | 21k |
-| [Metallicize](../cards/metallicize.md) | +1.24 ±0.05 | +0.069 ±0.018 | 264k |
-| [Barricade](../cards/barricade.md) | +1.21 ±0.05 | +0.057 ±0.018 | 249k |
-| [Strike](../cards/strike.md) | +1.18 ±0.05 | +0.030 ±0.015 | 633k |
-
-</details>
-
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Curse | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Writhe | +3.54 ±0.28 | +0.156 ±0.100 | 8,689 |
-| Decay | +2.56 ±0.23 | +0.147 ±0.076 | 13k |
-| Pain | +2.24 ±0.33 | (+0.031 ±0.105) | 5,773 |
-| Shame | +2.04 ±0.33 | +0.132 ±0.102 | 5,688 |
-| Curse of the Bell | +1.94 ±0.11 | +0.152 ±0.039 | 53k |
-| Parasite | +1.44 ±0.18 | (+0.010 ±0.053) | 20k |
-| Injury | +0.98 ±0.34 | (-0.003 ±0.101) | 5,287 |
-| Clumsy | +0.38 ±0.23 | (+0.010 ±0.070) | 12k |
-| Necronomicurse | +0.21 ±0.15 | +0.071 ±0.053 | 27k |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/2-orb-walkers-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -2.45 ±0.04 | +0.015 ±0.014 | 531k |
-| Madness | -2.42 ±0.12 | (-0.034 ±0.043) | 58k |
-| [Feed](../cards/feed.md) | -1.90 ±0.05 | -0.089 ±0.015 | 512k |
-| Secret Technique | -1.86 ±0.16 | (-0.035 ±0.051) | 24k |
-| Chrysalis | -1.66 ±0.32 | (-0.030 ±0.097) | 6,087 |
-| [Offering](../cards/offering.md) | -1.53 ±0.04 | -0.142 ±0.015 | 629k |
-| Master of Strategy | -1.40 ±0.11 | -0.053 ±0.035 | 55k |
-| [Second Wind](../cards/second-wind.md) | -1.39 ±0.04 | -0.058 ±0.015 | 656k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

@@ -10,10 +10,10 @@
 
 - **It kills 0.72 per 100 fights** at equal HP (0.08 as actually fought, 3,864 deaths in 4.8M fights).
 - **It takes 17.9% of max HP** on average, over 5.0 turns. The AI drinks 0.38 potions per fight (32% of fights use one or more).
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., [Feed](../cards/feed.md).
+- **Cards that help most here (tested):** [Corruption](../cards/corruption.md), [Reaper](../cards/reaper.md), [Dark Embrace](../cards/dark-embrace.md).
 - **Goes with less HP lost (relics):** [Mutagenic Strength](../relics/mutagenic-strength.md), [Dead Branch](../relics/dead-branch.md), [Gambling Chip](../relics/gambling-chip.md).
 - **Goes with less HP lost (potions):** [Gambler's Brew](../potions/gambler-s-brew.md), [Blood Potion](../potions/blood-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +4.5, Jack of All Trades +2.9, Deep Breath +2.8.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Cleave](../cards/cleave.md) +1.9, [Twin Strike](../cards/twin-strike.md) +1.7, [Clash](../cards/clash.md) +1.7.
 
 ## HP going in
 
@@ -53,11 +53,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
-
-### Cards
+Real decks from the published games fought Shield and Spear twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking.
 
 **Cards to watch out for**
 
@@ -66,20 +64,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Decks tested |
 |---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +4.45 ±0.22 | +0.403 ±0.061 | 9,898 |
-| Jack of All Trades | +2.86 ±0.13 | +0.152 ±0.034 | 30k |
-| Deep Breath | +2.83 ±0.18 | +0.139 ±0.047 | 16k |
-| [Cleave](../cards/cleave.md) | +2.43 ±0.09 | +0.190 ±0.023 | 65k |
-| [Immolate](../cards/immolate.md) | +2.07 ±0.04 | +0.107 ±0.011 | 275k |
-| Panacea | +2.06 ±0.16 | (+0.037 ±0.041) | 20k |
-| Finesse | +2.03 ±0.07 | +0.067 ±0.020 | 90k |
-| [Searing Blow](../cards/searing-blow.md) | +1.88 ±0.16 | +0.165 ±0.043 | 18k |
+| [Cleave](../cards/cleave.md) | +1.89 ±0.97 | (0.000 ±0.490) | 1,000 |
+| [Twin Strike](../cards/twin-strike.md) | +1.67 ±0.86 | (+0.300 ±0.346) | 1,000 |
+| [Clash](../cards/clash.md) | +1.65 ±1.11 | (+0.300 ±0.447) | 999 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +1.65 ±0.86 | (0.000 ±0.400) | 1,000 |
+| [Wild Strike](../cards/wild-strike.md) | +1.58 ±0.79 | (+0.100 ±0.347) | 1,000 |
+| [Clothesline](../cards/clothesline.md) | +1.54 ±0.88 | (-0.100 ±0.200) | 1,000 |
+| [Combust](../cards/combust.md) | +1.45 ±0.83 | (+0.200 ±0.283) | 1,000 |
+| [Berserk](../cards/berserk.md) | +1.36 ±0.78 | (+0.100 ±0.200) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/shield-and-spear-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Decks tested |
+|---|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | -4.48 ±1.00 | (-0.300 ±0.346) | 1,000 |
+| [Reaper](../cards/reaper.md) | -4.36 ±0.84 | (+0.100 ±0.200) | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -2.48 ±0.91 | (-0.200 ±0.283) | 1,000 |
+| [Offering](../cards/offering.md) | -2.09 ±0.87 | (0.000 ±0.283) | 1,000 |
+| [Second Wind](../cards/second-wind.md) | -2.02 ±0.90 | (-0.200 ±0.400) | 1,000 |
+| Apotheosis | -1.79 ±0.86 | (0.000 ±0.283) | 1,000 |
+| [Feed](../cards/feed.md) | -1.77 ±0.71 | (-0.100 ±0.200) | 1,000 |
+| Bandage Up | -1.74 ±0.82 | (-0.200 ±0.283) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Decks tested |
+|---|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.54 ±0.78 | (+0.100 ±0.200) | 1,000 |
+| [Defend](../cards/defend.md) | +1.14 ±0.82 | (-0.100 ±0.200) | 1,000 |
+| [Bash](../cards/bash.md) | +1.04 ±0.77 | (-0.100 ±0.200) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -100,25 +131,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/shield-and-spear-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -3.65 ±0.02 | +0.027 ±0.005 | 2.2M |
-| J.A.X. | -2.84 ±0.21 | (-0.051 ±0.054) | 11k |
-| [Feed](../cards/feed.md) | -2.67 ±0.02 | -0.092 ±0.005 | 2.3M |
-| [Dark Embrace](../cards/dark-embrace.md) | -1.62 ±0.02 | -0.070 ±0.006 | 3.4M |
-| Bite | -1.49 ±0.10 | +0.311 ±0.026 | 48k |
-| [Spot Weakness](../cards/spot-weakness.md) | -1.45 ±0.02 | -0.019 ±0.005 | 1.8M |
-| [Second Wind](../cards/second-wind.md) | -1.38 ±0.02 | -0.054 ±0.005 | 2.9M |
-| [Rupture](../cards/rupture.md) | -1.36 ±0.03 | -0.011 ±0.009 | 464k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

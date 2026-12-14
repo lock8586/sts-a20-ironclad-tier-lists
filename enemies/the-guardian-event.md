@@ -13,10 +13,8 @@
 - **It kills 0.01 per 100 fights** at equal HP (<0.01 as actually fought, 6 deaths in 432k fights).
 - **It takes 5.1% of max HP** on average, over 6.5 turns. The AI drinks 0.19 potions per fight (18% of fights use one or more).
 - **HP going in:** under 35% HP it kills 1.01 per 100; at 85%+ it kills 0.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Secret Technique, Violence.
 - **Goes with less HP lost (relics):** [Sozu](../relics/sozu.md), [Velvet Choker](../relics/velvet-choker.md), [Runic Pyramid](../relics/runic-pyramid.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Corruption](../cards/corruption.md) +0.5, [Offering](../cards/offering.md) +0.3, [Impervious](../cards/impervious.md) +0.3.
 
 ## HP going in
 
@@ -79,64 +77,13 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight. The same enemy was tested on [The Guardian](the-guardian.md).
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/the-guardian-event-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | +0.53 ±0.03 | (0.000 ±0.002) | 156k |
-| [Offering](../cards/offering.md) | +0.34 ±0.03 | (-0.002 ±0.002) | 212k |
-| [Impervious](../cards/impervious.md) | +0.31 ±0.03 | +0.002 ±0.002 | 152k |
-| [Entrench](../cards/entrench.md) | +0.30 ±0.05 | (-0.002 ±0.005) | 32k |
-| [Barricade](../cards/barricade.md) | +0.25 ±0.03 | (+0.001 ±0.003) | 88k |
-| [Sentinel](../cards/sentinel.md) | +0.20 ±0.04 | (+0.003 ±0.003) | 54k |
-| [Exhume](../cards/exhume.md) | +0.18 ±0.03 | (-0.001 ±0.002) | 119k |
-| [Fiend Fire](../cards/fiend-fire.md) | +0.18 ±0.03 | (-0.002 ±0.003) | 102k |
-
-</details>
-
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Curse | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Curse of the Bell | +0.47 ±0.07 | (+0.003 ±0.007) | 19k |
-| Necronomicurse | +0.21 ±0.09 | (-0.002 ±0.009) | 8,939 |
-| Parasite | (0.00 ±0.11) | (-0.001 ±0.006) | 6,953 |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/the-guardian-event-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | -3.13 ±0.03 | (0.000 ±0.002) | 180k |
-| Secret Technique | -1.43 ±0.10 | (+0.010 ±0.010) | 8,129 |
-| Violence | -1.35 ±0.13 | (-0.002 ±0.012) | 5,845 |
-| Thinking Ahead | -1.13 ±0.13 | (-0.004 ±0.016) | 5,812 |
-| Bandage Up | -1.08 ±0.07 | (+0.004 ±0.005) | 20k |
-| Apparition | -1.05 ±0.11 | (-0.001 ±0.006) | 7,311 |
-| Madness | -1.03 ±0.08 | (-0.001 ±0.004) | 20k |
-| Master of Strategy | -0.81 ±0.07 | (-0.001 ±0.005) | 19k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

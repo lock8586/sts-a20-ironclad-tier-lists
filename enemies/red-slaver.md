@@ -11,10 +11,10 @@
 - **It kills 0.01 per 100 fights** at equal HP (0.03 as actually fought, 312 deaths in 984k fights).
 - **It takes 8.2% of max HP** on average, over 3.6 turns. The AI drinks 0.13 potions per fight (13% of fights use one or more).
 - **HP going in:** under 35% HP it kills 1.02 per 100; at 85%+ it kills 0.
-- **Goes with less HP lost (cards):** Bandage Up, [Battle Trance](../cards/battle-trance.md), [Feed](../cards/feed.md).
+- **Cards that help most here (tested):** Bandage Up, Apotheosis, Panic Button.
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Anchor](../relics/anchor.md), [Thread and Needle](../relics/thread-and-needle.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Rupture](../cards/rupture.md) +1.6, [Dual Wield](../cards/dual-wield.md) +1.5, [Dark Embrace](../cards/dark-embrace.md) +1.2.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Dual Wield](../cards/dual-wield.md) +1.5, [Entrench](../cards/entrench.md) +1.4, [Rupture](../cards/rupture.md) +1.1.
 
 ## HP going in
 
@@ -76,11 +76,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Red Slaver twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -89,20 +87,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Rupture](../cards/rupture.md) | +1.57 ±0.18 | +0.072 ±0.051 | 6,879 |
-| [Dual Wield](../cards/dual-wield.md) | +1.51 ±0.18 | (+0.034 ±0.050) | 6,614 |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.24 ±0.04 | (+0.007 ±0.010) | 127k |
-| [Limit Break](../cards/limit-break.md) | +1.11 ±0.16 | +0.053 ±0.046 | 8,263 |
-| [Whirlwind](../cards/whirlwind.md) | +1.10 ±0.07 | (+0.010 ±0.020) | 41k |
-| [Thunderclap](../cards/thunderclap.md) | +0.93 ±0.10 | (+0.019 ±0.032) | 20k |
-| [Cleave](../cards/cleave.md) | +0.85 ±0.09 | +0.025 ±0.024 | 29k |
-| [Corruption](../cards/corruption.md) | +0.84 ±0.07 | (+0.003 ±0.016) | 47k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Dual Wield](../cards/dual-wield.md) | +1.47 ±0.52 | (+0.100 ±0.200) | (+0.38 ±0.50) | 1,000 |
+| [Entrench](../cards/entrench.md) | +1.36 ±0.51 | (-0.100 ±0.200) | (-0.07 ±0.50) | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.14 ±0.52 | (0.000 ±0.283) | (+0.12 ±0.49) | 1,000 |
+| [Barricade](../cards/barricade.md) | +0.98 ±0.47 | 0.000 ±0.000 | (+0.10 ±0.45) | 1,000 |
+| [Thunderclap](../cards/thunderclap.md) | +0.96 ±0.51 | (+0.100 ±0.347) | +0.92 ±0.48 | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +0.88 ±0.51 | 0.000 ±0.000 | (-0.22 ±0.50) | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.79 ±0.50 | (-0.100 ±0.200) | (-0.28 ±0.47) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +0.76 ±0.51 | 0.000 ±0.000 | (+0.05 ±0.49) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/red-slaver-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Bandage Up | -4.05 ±0.49 | (-0.100 ±0.200) | (-0.34 ±0.46) | 1,000 |
+| Apotheosis | -3.20 ±0.55 | 0.000 ±0.000 | +0.54 ±0.48 | 1,000 |
+| Panic Button | -2.78 ±0.51 | 0.000 ±0.000 | -1.07 ±0.48 | 1,000 |
+| Dark Shackles | -2.78 ±0.50 | (-0.100 ±0.200) | -0.62 ±0.45 | 1,000 |
+| [Power Through](../cards/power-through.md) | -2.65 ±0.47 | 0.000 ±0.000 | -0.63 ±0.43 | 1,000 |
+| [Armaments](../cards/armaments.md) | -2.18 ±0.49 | 0.000 ±0.000 | (0.00 ±0.46) | 1,000 |
+| [Feed](../cards/feed.md) | -2.07 ±0.45 | (-0.100 ±0.200) | +1.54 ±0.43 | 1,000 |
+| [Ghostly Armor](../cards/ghostly-armor.md) | -2.07 ±0.50 | (+0.100 ±0.200) | -0.59 ±0.48 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.68 ±0.46 | (-0.100 ±0.200) | (+0.07 ±0.47) | 1,000 |
+| [Bash](../cards/bash.md) | +0.48 ±0.46 | 0.000 ±0.000 | (+0.12 ±0.45) | 1,000 |
+| [Defend](../cards/defend.md) | (-0.17 ±0.47) | 0.000 ±0.000 | (-0.02 ±0.46) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -114,25 +145,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/red-slaver-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Bandage Up | -2.04 ±0.14 | (-0.001 ±0.031) | 11k |
-| [Battle Trance](../cards/battle-trance.md) | -1.50 ±0.04 | -0.018 ±0.009 | 180k |
-| [Feed](../cards/feed.md) | -1.45 ±0.06 | (-0.010 ±0.014) | 74k |
-| [Power Through](../cards/power-through.md) | -1.40 ±0.04 | (-0.006 ±0.011) | 133k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -1.22 ±0.03 | -0.011 ±0.008 | 348k |
-| [Reaper](../cards/reaper.md) | -1.20 ±0.06 | (-0.006 ±0.014) | 59k |
-| Dark Shackles | -0.94 ±0.11 | (-0.013 ±0.026) | 17k |
-| [Fiend Fire](../cards/fiend-fire.md) | -0.92 ±0.07 | (-0.004 ±0.016) | 53k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

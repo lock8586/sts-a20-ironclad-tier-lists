@@ -11,10 +11,10 @@
 - **It kills 0.19 per 100 fights** at equal HP (0.39 as actually fought, 3,850 deaths in 983k fights).
 - **It takes 13.8% of max HP** on average, over 5.1 turns. The AI drinks 0.30 potions per fight (29% of fights use one or more).
 - **HP going in:** under 35% HP it kills 5.46 per 100; at 85%+ it kills 0.09.
-- **Goes with less HP lost (cards):** Dramatic Entrance, [Reaper](../cards/reaper.md), [Immolate](../cards/immolate.md).
+- **Cards that help most here (tested):** Dramatic Entrance, [Immolate](../cards/immolate.md), [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Torii](../relics/torii.md), [Gremlin Horn](../relics/gremlin-horn.md), [Mercury Hourglass](../relics/mercury-hourglass.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Explosive Potion](../potions/explosive-potion.md), [Regen Potion](../potions/regen-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Entrench](../cards/entrench.md) +3.1, [Juggernaut](../cards/juggernaut.md) +2.6, [Sword Boomerang](../cards/sword-boomerang.md) +2.5.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +2.9, [Limit Break](../cards/limit-break.md) +2.4, [Dual Wield](../cards/dual-wield.md) +1.8.
 
 ## HP going in
 
@@ -76,11 +76,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Gremlin Gang twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -89,20 +87,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Entrench](../cards/entrench.md) | +3.12 ±0.37 | +0.360 ±0.186 | 5,055 |
-| [Juggernaut](../cards/juggernaut.md) | +2.63 ±0.20 | +0.332 ±0.087 | 18k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +2.47 ±0.25 | +0.441 ±0.129 | 11k |
-| [Rupture](../cards/rupture.md) | +2.38 ±0.31 | +0.234 ±0.155 | 6,953 |
-| [Dark Embrace](../cards/dark-embrace.md) | +2.28 ±0.08 | +0.178 ±0.034 | 128k |
-| [Barricade](../cards/barricade.md) | +2.06 ±0.19 | +0.275 ±0.085 | 19k |
-| [Dual Wield](../cards/dual-wield.md) | +2.04 ±0.32 | +0.274 ±0.163 | 6,605 |
-| [True Grit](../cards/true-grit.md) | +2.00 ±0.14 | +0.231 ±0.064 | 35k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +2.89 ±0.75 | (+0.100 ±0.529) | +1.63 ±0.72 | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +2.39 ±0.78 | (+0.400 ±0.748) | +1.46 ±0.75 | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +1.80 ±0.75 | (+0.300 ±0.600) | +0.75 ±0.72 | 1,000 |
+| [Barricade](../cards/barricade.md) | +1.68 ±0.66 | (-0.200 ±0.283) | +0.88 ±0.63 | 1,000 |
+| [Juggernaut](../cards/juggernaut.md) | +1.42 ±0.74 | (+0.400 ±0.632) | +1.05 ±0.71 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.42 ±0.73 | (-0.100 ±0.447) | (+0.42 ±0.70) | 1,000 |
+| The Bomb | +1.30 ±0.84 | (+0.300 ±0.825) | +1.06 ±0.81 | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.24 ±0.74 | (0.000 ±0.749) | (+0.22 ±0.71) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/gremlin-gang-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Dramatic Entrance | -8.96 ±0.83 | (-0.300 ±0.346) | -6.14 ±0.79 | 1,000 |
+| [Immolate](../cards/immolate.md) | -8.46 ±0.84 | -0.900 ±0.598 | -5.57 ±0.77 | 1,000 |
+| [Reaper](../cards/reaper.md) | -7.84 ±0.88 | (+0.100 ±0.529) | -2.41 ±0.77 | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | -6.20 ±0.97 | -0.900 ±0.773 | -4.33 ±0.91 | 1,000 |
+| Apotheosis | -5.52 ±0.84 | (-0.300 ±0.447) | -2.04 ±0.75 | 1,000 |
+| [Feed](../cards/feed.md) | -5.21 ±0.62 | (-0.100 ±0.447) | -1.94 ±0.61 | 1,000 |
+| Swift Strike | -4.13 ±0.76 | (-0.200 ±0.400) | -2.67 ±0.73 | 1,000 |
+| Bandage Up | -3.87 ±0.70 | -0.400 ±0.399 | (-0.15 ±0.68) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Bash](../cards/bash.md) | (+0.15 ±0.69) | (-0.100 ±0.447) | (-0.25 ±0.67) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.12 ±0.65) | (-0.200 ±0.490) | (+0.31 ±0.62) | 1,000 |
+| [Strike](../cards/strike.md) | (+0.03 ±0.68) | (-0.100 ±0.447) | -0.66 ±0.65 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -114,25 +145,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/gremlin-gang-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Dramatic Entrance | -6.51 ±0.16 | -0.293 ±0.066 | 29k |
-| [Reaper](../cards/reaper.md) | -6.09 ±0.11 | -0.052 ±0.047 | 59k |
-| [Immolate](../cards/immolate.md) | -5.88 ±0.13 | -0.296 ±0.056 | 45k |
-| [Feed](../cards/feed.md) | -4.00 ±0.10 | -0.227 ±0.045 | 74k |
-| [Whirlwind](../cards/whirlwind.md) | -3.04 ±0.13 | -0.213 ±0.066 | 41k |
-| [Battle Trance](../cards/battle-trance.md) | -1.91 ±0.07 | -0.169 ±0.030 | 180k |
-| [Anger](../cards/anger.md) | -1.56 ±0.06 | -0.180 ±0.029 | 239k |
-| [Shockwave](../cards/shockwave.md) | -1.37 ±0.07 | -0.172 ±0.030 | 179k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

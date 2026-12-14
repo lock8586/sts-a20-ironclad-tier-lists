@@ -27,6 +27,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `neow_cards_study.py` | study: Neow's Ironclad cards |
 | `dagger_extract.py`, `dagger_stats.py`, `dagger_study.py` | study: Ritual Dagger |
 | `encounter_extract.py`, `encounter_guides.py` | the enemy guides in `enemies/` |
+| `card_fights.py`, `elite_pilot_patch.py`, `card_fights.json` | the tested card results in the enemy guides |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader

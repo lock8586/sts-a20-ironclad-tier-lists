@@ -11,10 +11,10 @@
 - **It kills 0.07 per 100 fights** at equal HP (0.12 as actually fought, 2,806 deaths in 2.4M fights).
 - **It takes 7.6% of max HP** on average, over 4.9 turns. The AI drinks 0.21 potions per fight (20% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.44 per 100; at 85%+ it kills 0.01.
-- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), Bite, [Reaper](../cards/reaper.md).
+- **Cards that help most here (tested):** [Corruption](../cards/corruption.md), [Reaper](../cards/reaper.md), Apotheosis.
 - **Goes with less HP lost (relics):** [Snecko Eye](../relics/snecko-eye.md), [Pocketwatch](../relics/pocketwatch.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.5, [Offering](../cards/offering.md) +1.4, Finesse +1.4.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Cleave](../cards/cleave.md) +1.3, [Anger](../cards/anger.md) +1.3, Metamorphosis +1.3.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Snecko twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.48 ±0.12 | +0.084 ±0.050 | 27k |
-| [Offering](../cards/offering.md) | +1.42 ±0.03 | (-0.002 ±0.009) | 709k |
-| Finesse | +1.38 ±0.14 | (+0.050 ±0.056) | 19k |
-| Flash of Steel | +1.25 ±0.06 | +0.027 ±0.022 | 102k |
-| [Rage](../cards/rage.md) | +1.17 ±0.04 | +0.054 ±0.014 | 243k |
-| Blind | +1.16 ±0.14 | (+0.035 ±0.053) | 18k |
-| Apparition | +1.00 ±0.10 | +0.443 ±0.030 | 31k |
-| [Reckless Charge](../cards/reckless-charge.md) | +0.88 ±0.03 | +0.030 ±0.012 | 378k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Cleave](../cards/cleave.md) | +1.31 ±0.63 | (-0.100 ±0.447) | (+0.19 ±0.62) | 1,000 |
+| [Anger](../cards/anger.md) | +1.30 ±0.59 | (+0.100 ±0.200) | +1.37 ±0.64 | 1,000 |
+| Metamorphosis | +1.26 ±0.66 | (+0.200 ±0.283) | +0.92 ±0.70 | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.10 ±0.59 | (0.000 ±0.283) | (+0.19 ±0.59) | 1,000 |
+| [Thunderclap](../cards/thunderclap.md) | +0.99 ±0.59 | +0.500 ±0.446 | (+0.45 ±0.60) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +0.81 ±0.62 | (+0.100 ±0.200) | -0.66 ±0.66 | 1,000 |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.79 ±0.51 | (-0.100 ±0.200) | (-0.13 ±0.53) | 1,000 |
+| [Clash](../cards/clash.md) | +0.79 ±0.65 | (+0.100 ±0.529) | (-0.39 ±0.67) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/snecko-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | -4.12 ±0.63 | (-0.100 ±0.200) | -1.47 ±0.62 | 1,000 |
+| [Reaper](../cards/reaper.md) | -3.65 ±0.61 | (0.000 ±0.283) | +1.62 ±0.55 | 1,000 |
+| Apotheosis | -3.32 ±0.66 | (-0.300 ±0.447) | +0.73 ±0.66 | 1,000 |
+| Bandage Up | -2.47 ±0.63 | 0.000 ±0.000 | (+0.42 ±0.61) | 1,000 |
+| [Feed](../cards/feed.md) | -2.44 ±0.55 | (-0.100 ±0.347) | (+0.48 ±0.56) | 1,000 |
+| [Fiend Fire](../cards/fiend-fire.md) | -2.23 ±0.70 | (+0.200 ±0.283) | -0.70 ±0.66 | 1,000 |
+| [Shockwave](../cards/shockwave.md) | -2.20 ±0.59 | (-0.200 ±0.283) | (-0.45 ±0.58) | 1,000 |
+| Panacea | -1.87 ±1.31 | 0.000 ±0.000 | (-0.57 ±1.23) | 340 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.94 ±0.54 | (-0.100 ±0.200) | (-0.11 ±0.54) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.32 ±0.55) | (-0.100 ±0.200) | (-0.27 ±0.54) | 1,000 |
+| [Bash](../cards/bash.md) | (-0.06 ±0.59) | (-0.100 ±0.200) | -0.87 ±0.60 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -119,25 +150,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/snecko-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | -2.59 ±0.03 | -0.087 ±0.010 | 616k |
-| Bite | -1.68 ±0.13 | +0.131 ±0.041 | 20k |
-| [Reaper](../cards/reaper.md) | -1.65 ±0.03 | +0.010 ±0.009 | 645k |
-| [Feed](../cards/feed.md) | -1.37 ±0.03 | -0.023 ±0.009 | 787k |
-| [Bludgeon](../cards/bludgeon.md) | -1.24 ±0.05 | -0.052 ±0.019 | 137k |
-| [Shockwave](../cards/shockwave.md) | -1.14 ±0.03 | -0.068 ±0.009 | 951k |
-| [Flame Barrier](../cards/flame-barrier.md) | -0.95 ±0.03 | -0.032 ±0.012 | 345k |
-| [Uppercut](../cards/uppercut.md) | -0.93 ±0.03 | -0.055 ±0.011 | 518k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

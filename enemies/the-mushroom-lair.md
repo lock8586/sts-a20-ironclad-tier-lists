@@ -13,10 +13,8 @@
 - **It kills 0.05 per 100 fights** at equal HP (0.15 as actually fought, 372 deaths in 252k fights).
 - **It takes 13.1% of max HP** on average, over 4.4 turns. The AI drinks 0.39 potions per fight (36% of fights use one or more).
 - **HP going in:** under 35% HP it kills 2.27 per 100; at 85%+ it kills 0.01.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Immolate](../cards/immolate.md), [Whirlwind](../cards/whirlwind.md).
 - **Goes with less HP lost (relics):** [Horn Cleat](../relics/horn-cleat.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Gremlin Horn](../relics/gremlin-horn.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Explosive Potion](../potions/explosive-potion.md), [Block Potion](../potions/block-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dark Embrace](../cards/dark-embrace.md) +2.2, [Bludgeon](../cards/bludgeon.md) +2.0, [Clothesline](../cards/clothesline.md) +1.7.
 
 ## HP going in
 
@@ -75,51 +73,13 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight.
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/the-mushroom-lair-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +2.24 ±0.14 | +0.069 ±0.042 | 34k |
-| [Bludgeon](../cards/bludgeon.md) | +2.02 ±0.25 | (+0.039 ±0.084) | 8,898 |
-| [Clothesline](../cards/clothesline.md) | +1.69 ±0.15 | +0.067 ±0.051 | 29k |
-| [Burning Pact](../cards/burning-pact.md) | +1.60 ±0.14 | +0.047 ±0.045 | 30k |
-| [Barricade](../cards/barricade.md) | +1.51 ±0.31 | +0.124 ±0.095 | 5,654 |
-| [Evolve](../cards/evolve.md) | +1.44 ±0.15 | +0.068 ±0.046 | 29k |
-| [Demon Form](../cards/demon-form.md) | +1.42 ±0.24 | +0.112 ±0.072 | 9,895 |
-| [True Grit](../cards/true-grit.md) | +1.40 ±0.25 | +0.145 ±0.074 | 9,185 |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/the-mushroom-lair-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -8.26 ±0.19 | (-0.037 ±0.056) | 16k |
-| [Immolate](../cards/immolate.md) | -6.77 ±0.21 | -0.101 ±0.066 | 13k |
-| [Whirlwind](../cards/whirlwind.md) | -4.56 ±0.22 | -0.107 ±0.080 | 11k |
-| Dramatic Entrance | -4.23 ±0.29 | -0.113 ±0.086 | 6,814 |
-| [Feed](../cards/feed.md) | -2.80 ±0.20 | (-0.044 ±0.063) | 15k |
-| [Battle Trance](../cards/battle-trance.md) | -2.34 ±0.11 | -0.072 ±0.035 | 53k |
-| [Power Through](../cards/power-through.md) | -1.65 ±0.13 | (-0.002 ±0.042) | 35k |
-| [Shockwave](../cards/shockwave.md) | -1.63 ±0.12 | -0.081 ±0.036 | 50k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

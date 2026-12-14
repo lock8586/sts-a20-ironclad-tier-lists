@@ -11,10 +11,10 @@
 - **It kills 0.06 per 100 fights** at equal HP (0.11 as actually fought, 3,511 deaths in 3.2M fights).
 - **It takes 10.5% of max HP** on average, over 4.3 turns. The AI drinks 0.25 potions per fight (24% of fights use one or more).
 - **HP going in:** under 35% HP it kills 6.44 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Disarm](../cards/disarm.md), Bite, [Feed](../cards/feed.md).
+- **Cards that help most here (tested):** Apotheosis, [Reaper](../cards/reaper.md), Bandage Up.
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Pocketwatch](../relics/pocketwatch.md), [Enchiridion](../relics/enchiridion.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.4, Dramatic Entrance +1.3, Metamorphosis +0.8.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Searing Blow](../cards/searing-blow.md) +1.9, [Cleave](../cards/cleave.md) +1.5, [Perfected Strike](../cards/perfected-strike.md) +1.5.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Snake Plant twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.42 ±0.10 | +0.067 ±0.041 | 37k |
-| Dramatic Entrance | +1.28 ±0.06 | +0.037 ±0.020 | 100k |
-| Metamorphosis | +0.77 ±0.23 | (+0.038 ±0.099) | 6,294 |
-| [Pummel](../cards/pummel.md) | +0.71 ±0.04 | +0.020 ±0.014 | 236k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.71 ±0.07 | +0.045 ±0.030 | 65k |
-| [Thunderclap](../cards/thunderclap.md) | +0.70 ±0.05 | +0.062 ±0.019 | 154k |
-| [Strike](../cards/strike.md) | +0.69 ±0.02 | -0.012 ±0.008 | 2.5M |
-| Finesse | +0.69 ±0.12 | (+0.033 ±0.047) | 26k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Searing Blow](../cards/searing-blow.md) | +1.90 ±0.62 | (+0.200 ±0.400) | (+0.58 ±0.59) | 1,000 |
+| [Cleave](../cards/cleave.md) | +1.50 ±0.60 | (+0.200 ±0.400) | (+0.42 ±0.57) | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.49 ±0.65 | +0.400 ±0.399 | (+0.58 ±0.61) | 1,000 |
+| [Clash](../cards/clash.md) | +1.25 ±0.68 | (+0.200 ±0.490) | (+0.14 ±0.66) | 1,000 |
+| Hand of Greed | +1.22 ±0.62 | (-0.100 ±0.200) | (+0.53 ±0.59) | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.22 ±0.57 | (+0.100 ±0.200) | (+0.33 ±0.54) | 1,000 |
+| Metamorphosis | +1.19 ±0.67 | (+0.300 ±0.346) | +0.85 ±0.66 | 1,000 |
+| [Berserk](../cards/berserk.md) | +1.11 ±0.62 | (0.000 ±0.283) | +0.94 ±0.59 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/snake-plant-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -4.07 ±0.68 | (-0.200 ±0.283) | (-0.13 ±0.62) | 1,000 |
+| [Reaper](../cards/reaper.md) | -3.50 ±0.61 | (+0.100 ±0.200) | +1.79 ±0.62 | 1,000 |
+| Bandage Up | -3.21 ±0.61 | 0.000 ±0.000 | (-0.42 ±0.58) | 1,000 |
+| Dark Shackles | -2.89 ±0.59 | (+0.200 ±0.283) | -2.04 ±0.56 | 1,000 |
+| Panic Button | -2.80 ±0.61 | 0.000 ±0.000 | -1.62 ±0.55 | 1,000 |
+| Apparition | -2.79 ±1.00 | (-0.100 ±0.529) | (-0.01 ±0.97) | 1,000 |
+| [Corruption](../cards/corruption.md) | -2.50 ±0.60 | (-0.100 ±0.200) | (+0.38 ±0.57) | 1,000 |
+| [Disarm](../cards/disarm.md) | -2.46 ±0.58 | 0.000 ±0.000 | -2.18 ±0.57 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.19 ±0.55 | (-0.100 ±0.200) | (+0.17 ±0.54) | 1,000 |
+| [Bash](../cards/bash.md) | +0.77 ±0.58 | (-0.100 ±0.200) | (+0.07 ±0.57) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.34 ±0.57) | (-0.100 ±0.200) | (-0.25 ±0.56) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -122,25 +153,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/snake-plant-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Disarm](../cards/disarm.md) | -1.80 ±0.02 | -0.045 ±0.008 | 803k |
-| Bite | -1.78 ±0.11 | +0.090 ±0.034 | 28k |
-| [Feed](../cards/feed.md) | -1.55 ±0.02 | -0.021 ±0.007 | 1.0M |
-| Apparition | -1.50 ±0.09 | +0.197 ±0.027 | 42k |
-| Bandage Up | -1.40 ±0.07 | (-0.009 ±0.024) | 71k |
-| Dark Shackles | -1.26 ±0.06 | (-0.014 ±0.019) | 112k |
-| [Reaper](../cards/reaper.md) | -1.08 ±0.02 | +0.027 ±0.007 | 861k |
-| [Battle Trance](../cards/battle-trance.md) | -1.05 ±0.02 | -0.031 ±0.007 | 1.2M |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

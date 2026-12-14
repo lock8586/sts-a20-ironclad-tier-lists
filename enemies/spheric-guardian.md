@@ -11,10 +11,10 @@
 - **It kills 0.04 per 100 fights** at equal HP (0.01 as actually fought, 277 deaths in 2.0M fights).
 - **It takes 9.4% of max HP** on average, over 4.3 turns. The AI drinks 0.29 potions per fight (26% of fights use one or more).
 - **HP going in:** under 35% HP it kills 3.74 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** Bite, [Fiend Fire](../cards/fiend-fire.md), [Battle Trance](../cards/battle-trance.md).
+- **Cards that help most here (tested):** Apotheosis, [Corruption](../cards/corruption.md), [Fiend Fire](../cards/fiend-fire.md).
 - **Goes with less HP lost (relics):** [Captain's Wheel](../relics/captain-s-wheel.md), [Runic Pyramid](../relics/runic-pyramid.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dropkick](../cards/dropkick.md) +1.6, [Shockwave](../cards/shockwave.md) +1.4, [Reaper](../cards/reaper.md) +1.4.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Perfected Strike](../cards/perfected-strike.md) +1.4, [Searing Blow](../cards/searing-blow.md) +1.2, [Cleave](../cards/cleave.md) +1.2.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Spheric Guardian twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Dropkick](../cards/dropkick.md) | +1.55 ±0.04 | +0.009 ±0.006 | 187k |
-| [Shockwave](../cards/shockwave.md) | +1.39 ±0.03 | (-0.001 ±0.003) | 588k |
-| [Reaper](../cards/reaper.md) | +1.37 ±0.03 | +0.011 ±0.004 | 459k |
-| Trip | +1.27 ±0.21 | (+0.031 ±0.032) | 7,715 |
-| [Disarm](../cards/disarm.md) | +1.13 ±0.03 | (0.000 ±0.004) | 352k |
-| Blind | +1.06 ±0.18 | (-0.005 ±0.022) | 11k |
-| [Evolve](../cards/evolve.md) | +1.00 ±0.03 | +0.005 ±0.004 | 370k |
-| [Defend](../cards/defend.md) | +0.99 ±0.04 | -0.005 ±0.005 | 1.7M |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +1.41 ±0.61 | 0.000 ±0.000 | (+0.02 ±0.67) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.19 ±0.63 | 0.000 ±0.000 | (-0.28 ±0.68) | 1,000 |
+| [Cleave](../cards/cleave.md) | +1.17 ±0.62 | (-0.100 ±0.200) | (+0.27 ±0.66) | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.12 ±0.56 | 0.000 ±0.000 | (-0.02 ±0.60) | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +1.11 ±0.61 | (+0.100 ±0.200) | +0.64 ±0.63 | 1,000 |
+| [Combust](../cards/combust.md) | +1.09 ±0.60 | 0.000 ±0.000 | (-0.03 ±0.64) | 1,000 |
+| [Dropkick](../cards/dropkick.md) | +0.99 ±0.66 | 0.000 ±0.000 | +1.15 ±0.69 | 1,000 |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.88 ±0.61 | (-0.100 ±0.200) | (-0.26 ±0.66) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/spheric-guardian-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -6.16 ±0.73 | 0.000 ±0.000 | -1.75 ±0.74 | 1,000 |
+| [Corruption](../cards/corruption.md) | -4.35 ±0.67 | 0.000 ±0.000 | -2.63 ±0.67 | 1,000 |
+| [Fiend Fire](../cards/fiend-fire.md) | -3.64 ±0.68 | 0.000 ±0.000 | -1.76 ±0.64 | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -3.34 ±0.59 | 0.000 ±0.000 | -0.62 ±0.62 | 1,000 |
+| Apparition | -3.05 ±1.01 | (-0.100 ±0.347) | -1.62 ±1.06 | 1,000 |
+| Master of Strategy | -2.88 ±0.66 | 0.000 ±0.000 | (-0.36 ±0.69) | 1,000 |
+| Bandage Up | -2.88 ±0.63 | (+0.100 ±0.200) | (+0.15 ±0.67) | 1,000 |
+| [Armaments](../cards/armaments.md) | -2.77 ±0.66 | 0.000 ±0.000 | (-0.53 ±0.67) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.49 ±0.57 | (+0.100 ±0.200) | (+0.09 ±0.58) | 1,000 |
+| [Bash](../cards/bash.md) | +1.22 ±0.57 | (+0.100 ±0.200) | (+0.51 ±0.58) | 1,000 |
+| [Defend](../cards/defend.md) | +1.17 ±0.57 | (+0.100 ±0.200) | +0.74 ±0.59 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -119,25 +150,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/spheric-guardian-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Bite | -2.77 ±0.25 | (+0.028 ±0.044) | 5,518 |
-| [Fiend Fire](../cards/fiend-fire.md) | -2.18 ±0.03 | -0.007 ±0.004 | 352k |
-| [Battle Trance](../cards/battle-trance.md) | -1.72 ±0.03 | -0.004 ±0.003 | 587k |
-| [Feed](../cards/feed.md) | -1.58 ±0.03 | (+0.001 ±0.004) | 490k |
-| Bandage Up | -1.50 ±0.11 | (-0.008 ±0.014) | 30k |
-| Apotheosis | -1.47 ±0.07 | (-0.002 ±0.007) | 77k |
-| [Bludgeon](../cards/bludgeon.md) | -1.11 ±0.06 | (-0.002 ±0.007) | 113k |
-| [Pommel Strike](../cards/pommel-strike.md) | -1.09 ±0.03 | -0.007 ±0.003 | 1.0M |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

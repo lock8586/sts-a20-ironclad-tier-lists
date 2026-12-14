@@ -13,8 +13,6 @@
 - **It kills 0.21 per 100 fights** at equal HP (0.47 as actually fought, 340 deaths in 73k fights).
 - **It takes 18.6% of max HP** on average, over 3.5 turns. The AI drinks 0.63 potions per fight (54% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.90 per 100; at 85%+ it kills 0.04.
-- **Goes with less HP lost (cards):** [Offering](../cards/offering.md), [Carnage](../cards/carnage.md), [Uppercut](../cards/uppercut.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Fire Breathing](../cards/fire-breathing.md) +3.2, [Intimidate](../cards/intimidate.md) +2.5, [Dark Embrace](../cards/dark-embrace.md) +2.5.
 
 ## HP going in
 
@@ -73,48 +71,10 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight. The same enemy was tested on [Gremlin Nob](gremlin-nob.md).
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/gremlin-nob-event-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Fire Breathing](../cards/fire-breathing.md) | +3.16 ±0.43 | (+0.104 ±0.164) | 7,074 |
-| [Intimidate](../cards/intimidate.md) | +2.54 ±0.49 | +0.204 ±0.189 | 5,278 |
-| [Dark Embrace](../cards/dark-embrace.md) | +2.47 ±0.37 | (+0.033 ±0.141) | 9,696 |
-| [Evolve](../cards/evolve.md) | +2.42 ±0.40 | (+0.123 ±0.152) | 8,047 |
-| [Armaments](../cards/armaments.md) | +2.38 ±0.28 | (+0.053 ±0.107) | 22k |
-| [Disarm](../cards/disarm.md) | +2.11 ±0.42 | +0.200 ±0.165 | 7,251 |
-| [Metallicize](../cards/metallicize.md) | +1.88 ±0.37 | (-0.095 ±0.152) | 9,477 |
-| [Burning Pact](../cards/burning-pact.md) | +1.71 ±0.39 | (-0.037 ±0.153) | 8,458 |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/gremlin-nob-event-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Offering](../cards/offering.md) | -4.02 ±0.47 | -0.269 ±0.191 | 5,723 |
-| [Carnage](../cards/carnage.md) | -3.85 ±0.37 | (-0.108 ±0.154) | 9,710 |
-| [Uppercut](../cards/uppercut.md) | -2.73 ±0.35 | -0.257 ±0.147 | 11k |
-| [Pommel Strike](../cards/pommel-strike.md) | -2.61 ±0.26 | -0.177 ±0.104 | 29k |
-| [Battle Trance](../cards/battle-trance.md) | -2.22 ±0.31 | -0.137 ±0.119 | 15k |
-| [Headbutt](../cards/headbutt.md) | -1.76 ±0.27 | (-0.108 ±0.111) | 23k |
-| [Anger](../cards/anger.md) | -1.69 ±0.29 | (-0.110 ±0.117) | 19k |
-| [Inflame](../cards/inflame.md) | -1.11 ±0.38 | (+0.042 ±0.158) | 8,891 |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.

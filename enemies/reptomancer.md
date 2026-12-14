@@ -11,10 +11,10 @@
 - **It kills 0.78 per 100 fights** at equal HP (0.30 as actually fought, 10k deaths in 3.5M fights).
 - **It takes 16.0% of max HP** on average, over 4.8 turns. The AI drinks 0.46 potions per fight (38% of fights use one or more).
 - **HP going in:** under 35% HP it kills 20.40 per 100; at 85%+ it kills 0.14.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., Madness.
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), [Corruption](../cards/corruption.md), [Offering](../cards/offering.md).
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Dead Branch](../relics/dead-branch.md), [Charon's Ashes](../relics/charon-s-ashes.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Distilled Chaos](../potions/distilled-chaos.md), [Swift Potion](../potions/swift-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.6, [Barricade](../cards/barricade.md) +1.4, Deep Breath +1.2.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): Metamorphosis +1.9, The Bomb +1.3, [Bludgeon](../cards/bludgeon.md) +1.1.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Reptomancer twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.57 ±0.16 | +0.423 ±0.089 | 24k |
-| [Barricade](../cards/barricade.md) | +1.43 ±0.03 | +0.119 ±0.014 | 724k |
-| Deep Breath | +1.20 ±0.26 | +0.198 ±0.134 | 9,869 |
-| [Juggernaut](../cards/juggernaut.md) | +1.12 ±0.04 | +0.072 ±0.018 | 382k |
-| [Fiend Fire](../cards/fiend-fire.md) | +1.02 ±0.03 | +0.037 ±0.014 | 850k |
-| [Searing Blow](../cards/searing-blow.md) | +1.02 ±0.15 | +0.225 ±0.071 | 29k |
-| [Defend](../cards/defend.md) | +1.01 ±0.03 | +0.076 ±0.015 | 2.8M |
-| [Metallicize](../cards/metallicize.md) | +0.97 ±0.03 | +0.126 ±0.014 | 776k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Metamorphosis | +1.92 ±0.94 | (-0.100 ±0.447) | +2.43 ±0.96 | 1,000 |
+| The Bomb | +1.31 ±0.97 | (+0.100 ±0.600) | +1.09 ±1.03 | 1,000 |
+| [Bludgeon](../cards/bludgeon.md) | +1.08 ±0.85 | (+0.200 ±0.566) | +0.89 ±0.87 | 1,000 |
+| [Berserk](../cards/berserk.md) | +1.04 ±0.83 | (+0.300 ±0.447) | +1.42 ±0.85 | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.04 ±0.84 | (+0.200 ±0.490) | (+0.69 ±0.88) | 1,000 |
+| [Wild Strike](../cards/wild-strike.md) | +1.00 ±0.91 | (+0.200 ±0.400) | (+0.68 ±0.97) | 1,000 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +0.95 ±0.80 | (-0.200 ±0.490) | (+0.72 ±0.86) | 1,000 |
+| [Entrench](../cards/entrench.md) | +0.87 ±0.81 | +0.400 ±0.399 | +1.38 ±0.86 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/reptomancer-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -4.98 ±0.96 | (-0.100 ±0.529) | -2.95 ±0.95 | 1,000 |
+| [Corruption](../cards/corruption.md) | -3.73 ±1.11 | (0.000 ±0.693) | (-0.79 ±1.13) | 1,000 |
+| [Offering](../cards/offering.md) | -2.37 ±0.90 | (-0.200 ±0.490) | -1.67 ±0.93 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -2.27 ±1.06 | (-0.500 ±0.774) | (-0.33 ±1.01) | 1,000 |
+| Apotheosis | -2.20 ±0.95 | (-0.200 ±0.566) | (+0.04 ±0.98) | 1,000 |
+| Apparition | -2.09 ±1.06 | (-0.500 ±0.663) | -1.29 ±1.16 | 1,000 |
+| J.A.X. | -1.89 ±0.76 | (-0.100 ±0.347) | (-0.35 ±0.77) | 1,000 |
+| Master of Strategy | -1.74 ±0.91 | (0.000 ±0.490) | (-0.78 ±0.91) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Defend](../cards/defend.md) | +1.66 ±0.91 | (+0.300 ±0.529) | +1.46 ±0.93 | 1,000 |
+| [Bash](../cards/bash.md) | +1.27 ±0.90 | (+0.400 ±0.565) | +0.94 ±0.89 | 1,000 |
+| [Strike](../cards/strike.md) | +1.04 ±0.91 | (+0.200 ±0.633) | (+0.25 ±0.91) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -122,25 +153,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/reptomancer-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -4.16 ±0.03 | +0.028 ±0.011 | 1.5M |
-| J.A.X. | -2.59 ±0.27 | (-0.053 ±0.111) | 7,065 |
-| Madness | -2.36 ±0.06 | -0.128 ±0.027 | 223k |
-| Apparition | -2.22 ±0.09 | +0.143 ±0.042 | 70k |
-| [Feed](../cards/feed.md) | -1.54 ±0.03 | -0.169 ±0.012 | 1.5M |
-| Chrysalis | -1.49 ±0.16 | (+0.034 ±0.066) | 24k |
-| Secret Technique | -1.21 ±0.08 | -0.078 ±0.037 | 87k |
-| Bite | -1.08 ±0.12 | +0.643 ±0.048 | 42k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

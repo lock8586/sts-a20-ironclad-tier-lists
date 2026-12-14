@@ -11,10 +11,10 @@
 - **It kills 0.02 per 100 fights** at equal HP (0.07 as actually fought, 633 deaths in 898k fights).
 - **It takes 10.9% of max HP** on average, over 5.0 turns. The AI drinks 0.19 potions per fight (19% of fights use one or more).
 - **HP going in:** under 35% HP it kills 2.14 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), Dramatic Entrance, [Immolate](../cards/immolate.md).
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), Dramatic Entrance, [Immolate](../cards/immolate.md).
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Horn Cleat](../relics/horn-cleat.md), [Mercury Hourglass](../relics/mercury-hourglass.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Explosive Potion](../potions/explosive-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Bludgeon](../cards/bludgeon.md) +2.3, [Dark Embrace](../cards/dark-embrace.md) +1.8, [Sword Boomerang](../cards/sword-boomerang.md) +1.6.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +1.6, [Berserk](../cards/berserk.md) +1.6, [Limit Break](../cards/limit-break.md) +1.5.
 
 ## HP going in
 
@@ -76,11 +76,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Lots of Slimes twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -89,20 +87,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Bludgeon](../cards/bludgeon.md) | +2.32 ±0.12 | +0.059 ±0.034 | 26k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.79 ±0.06 | +0.020 ±0.016 | 121k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +1.64 ±0.20 | +0.064 ±0.063 | 9,830 |
-| [Corruption](../cards/corruption.md) | +1.44 ±0.09 | (+0.014 ±0.024) | 45k |
-| [Rupture](../cards/rupture.md) | +1.38 ±0.25 | (+0.055 ±0.075) | 6,248 |
-| [Berserk](../cards/berserk.md) | +1.37 ±0.20 | +0.089 ±0.059 | 9,403 |
-| [Dual Wield](../cards/dual-wield.md) | +1.34 ±0.25 | (+0.066 ±0.078) | 6,139 |
-| [Juggernaut](../cards/juggernaut.md) | +1.28 ±0.15 | (+0.008 ±0.040) | 17k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +1.62 ±0.56 | (-0.100 ±0.200) | (+0.22 ±0.50) | 1,000 |
+| [Berserk](../cards/berserk.md) | +1.59 ±0.55 | (+0.100 ±0.200) | +0.94 ±0.50 | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +1.50 ±0.58 | (+0.200 ±0.283) | (+0.47 ±0.52) | 1,000 |
+| [Barricade](../cards/barricade.md) | +1.39 ±0.51 | 0.000 ±0.000 | +0.56 ±0.45 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.26 ±0.52 | (+0.100 ±0.200) | (+0.24 ±0.47) | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.18 ±0.54 | (-0.100 ±0.347) | (+0.16 ±0.51) | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +1.15 ±0.57 | 0.000 ±0.000 | (+0.03 ±0.52) | 1,000 |
+| The Bomb | +1.06 ±0.57 | (+0.300 ±0.346) | +0.79 ±0.55 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/lots-of-slimes-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -11.73 ±0.78 | 0.000 ±0.000 | -6.73 ±0.61 | 1,000 |
+| Dramatic Entrance | -9.24 ±0.58 | (-0.100 ±0.200) | -6.45 ±0.54 | 1,000 |
+| [Immolate](../cards/immolate.md) | -6.42 ±0.58 | (-0.100 ±0.200) | -3.29 ±0.50 | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | -6.04 ±0.64 | 0.000 ±0.000 | -4.15 ±0.57 | 1,000 |
+| [Feed](../cards/feed.md) | -5.03 ±0.49 | (-0.100 ±0.200) | -1.75 ±0.46 | 1,000 |
+| Bandage Up | -3.72 ±0.58 | (-0.100 ±0.200) | (+0.02 ±0.53) | 1,000 |
+| Apotheosis | -3.63 ±0.62 | (-0.100 ±0.200) | (+0.06 ±0.54) | 1,000 |
+| [Cleave](../cards/cleave.md) | -3.09 ±0.60 | (-0.100 ±0.200) | -2.49 ±0.54 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Bash](../cards/bash.md) | +0.85 ±0.51 | (+0.100 ±0.200) | +0.53 ±0.47 | 1,000 |
+| [Strike](../cards/strike.md) | +0.61 ±0.52 | (+0.100 ±0.200) | (-0.02 ±0.48) | 1,000 |
+| [Defend](../cards/defend.md) | (-0.13 ±0.53) | (+0.100 ±0.200) | (+0.02 ±0.48) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -113,25 +144,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/lots-of-slimes-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -10.49 ±0.08 | -0.038 ±0.022 | 56k |
-| Dramatic Entrance | -7.21 ±0.12 | -0.058 ±0.029 | 26k |
-| [Immolate](../cards/immolate.md) | -4.30 ±0.10 | -0.046 ±0.026 | 41k |
-| [Whirlwind](../cards/whirlwind.md) | -4.03 ±0.10 | -0.052 ±0.030 | 38k |
-| [Feed](../cards/feed.md) | -3.58 ±0.08 | -0.049 ±0.020 | 71k |
-| [Cleave](../cards/cleave.md) | -1.81 ±0.12 | -0.041 ±0.037 | 27k |
-| [Power Through](../cards/power-through.md) | -1.41 ±0.06 | -0.022 ±0.016 | 126k |
-| [Battle Trance](../cards/battle-trance.md) | -1.38 ±0.05 | -0.026 ±0.014 | 169k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

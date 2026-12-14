@@ -11,10 +11,10 @@
 - **It kills 0.14 per 100 fights** at equal HP (0.18 as actually fought, 6,857 deaths in 3.9M fights).
 - **It takes 20.6% of max HP** on average, over 8.0 turns. The AI drinks 0.55 potions per fight (48% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.85 per 100; at 85%+ it kills 0.05.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feel No Pain](../cards/feel-no-pain.md), [Immolate](../cards/immolate.md).
+- **Cards that help most here (tested):** [Immolate](../cards/immolate.md), Apotheosis, [Fire Breathing](../cards/fire-breathing.md).
 - **Goes with less HP lost (relics):** [Pocketwatch](../relics/pocketwatch.md), [Dead Branch](../relics/dead-branch.md), [Charon's Ashes](../relics/charon-s-ashes.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +6.2, Trip +4.3, [Rupture](../cards/rupture.md) +3.4.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +2.7, [Dual Wield](../cards/dual-wield.md) +2.2, [Brutality](../cards/brutality.md) +1.7.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought 3 Sentries twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Magnetism | +6.16 ±0.34 | +0.238 ±0.091 | 7,556 |
-| Trip | +4.32 ±0.24 | +0.076 ±0.065 | 15k |
-| [Rupture](../cards/rupture.md) | +3.39 ±0.19 | +0.165 ±0.053 | 25k |
-| [Berserk](../cards/berserk.md) | +3.38 ±0.15 | +0.221 ±0.041 | 40k |
-| Blind | +3.26 ±0.22 | +0.091 ±0.056 | 18k |
-| [Dropkick](../cards/dropkick.md) | +3.20 ±0.07 | +0.121 ±0.018 | 213k |
-| [Brutality](../cards/brutality.md) | +2.94 ±0.11 | +0.114 ±0.028 | 70k |
-| [Searing Blow](../cards/searing-blow.md) | +2.69 ±0.23 | +0.210 ±0.063 | 17k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +2.75 ±0.78 | (+0.200 ±0.400) | (-0.92 ±1.04) | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +2.21 ±0.82 | (+0.400 ±0.565) | (-0.20 ±1.06) | 1,000 |
+| [Brutality](../cards/brutality.md) | +1.74 ±0.77 | (0.000 ±0.283) | +2.23 ±0.99 | 1,000 |
+| [Berserk](../cards/berserk.md) | +1.71 ±0.82 | (+0.300 ±0.529) | +4.95 ±1.14 | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.31 ±0.88 | (-0.100 ±0.529) | (+0.82 ±1.06) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.06 ±0.82 | (-0.300 ±0.447) | (+0.49 ±1.03) | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +1.02 ±0.79 | (+0.100 ±0.347) | (+0.33 ±1.00) | 1,000 |
+| [Barricade](../cards/barricade.md) | +0.91 ±0.73 | (+0.100 ±0.200) | +2.71 ±0.99 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/3-sentries-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Immolate](../cards/immolate.md) | -12.63 ±1.10 | -1.200 ±0.689 | -3.53 ±1.19 | 1,000 |
+| Apotheosis | -11.61 ±0.96 | -0.700 ±0.528 | +4.86 ±1.21 | 1,000 |
+| [Fire Breathing](../cards/fire-breathing.md) | -11.56 ±1.00 | -0.500 ±0.446 | -11.58 ±1.18 | 1,000 |
+| [Feel No Pain](../cards/feel-no-pain.md) | -11.26 ±0.94 | -0.700 ±0.528 | -10.47 ±1.19 | 1,000 |
+| [Reaper](../cards/reaper.md) | -10.52 ±0.94 | (0.000 ±0.283) | -9.35 ±1.10 | 1,000 |
+| The Bomb | -10.06 ±1.13 | -1.503 ±0.771 | -3.53 ±1.22 | 998 |
+| [Whirlwind](../cards/whirlwind.md) | -8.53 ±1.09 | -1.100 ±0.660 | -4.17 ±1.27 | 1,000 |
+| Dramatic Entrance | -8.08 ±0.79 | (-0.300 ±0.447) | -4.95 ±1.07 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.05 ±0.72 | (-0.100 ±0.447) | (-0.25 ±0.96) | 1,000 |
+| [Bash](../cards/bash.md) | +1.01 ±0.74 | (+0.100 ±0.347) | +5.06 ±1.10 | 1,000 |
+| [Defend](../cards/defend.md) | (-0.66 ±0.71) | (+0.100 ±0.347) | -2.47 ±0.97 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -117,25 +148,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/3-sentries-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -8.57 ±0.07 | -0.031 ±0.016 | 200k |
-| [Feel No Pain](../cards/feel-no-pain.md) | -8.10 ±0.04 | -0.164 ±0.010 | 747k |
-| [Immolate](../cards/immolate.md) | -7.06 ±0.07 | -0.163 ±0.020 | 184k |
-| [Fire Breathing](../cards/fire-breathing.md) | -5.88 ±0.05 | -0.167 ±0.015 | 335k |
-| [Evolve](../cards/evolve.md) | -3.96 ±0.05 | -0.124 ±0.014 | 365k |
-| [Whirlwind](../cards/whirlwind.md) | -2.93 ±0.08 | -0.132 ±0.023 | 159k |
-| [Warcry](../cards/warcry.md) | -2.42 ±0.09 | -0.037 ±0.021 | 121k |
-| Dramatic Entrance | -2.23 ±0.09 | -0.072 ±0.021 | 124k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

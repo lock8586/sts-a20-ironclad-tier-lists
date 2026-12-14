@@ -11,10 +11,10 @@
 - **It kills 0.05 per 100 fights** at equal HP (0.02 as actually fought, 357 deaths in 2.2M fights).
 - **It takes 5.5% of max HP** on average, over 6.0 turns. The AI drinks 0.10 potions per fight (9% of fights use one or more).
 - **HP going in:** under 35% HP it kills 3.35 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Apparition, Bite.
+- **Cards that help most here (tested):** [Feed](../cards/feed.md), [Reaper](../cards/reaper.md), Apotheosis.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Sozu](../relics/sozu.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Liquid Bronze](../potions/liquid-bronze.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +0.5, [Offering](../cards/offering.md) +0.4, [Fiend Fire](../cards/fiend-fire.md) +0.4.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Perfected Strike](../cards/perfected-strike.md) +0.6, [Clash](../cards/clash.md) +0.6, [Whirlwind](../cards/whirlwind.md) +0.6.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Maw twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +0.52 ±0.10 | (+0.007 ±0.030) | 15k |
-| [Offering](../cards/offering.md) | +0.42 ±0.01 | (-0.001 ±0.003) | 1.1M |
-| [Fiend Fire](../cards/fiend-fire.md) | +0.39 ±0.02 | (+0.002 ±0.004) | 498k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.37 ±0.06 | (-0.002 ±0.016) | 31k |
-| [Strike](../cards/strike.md) | +0.34 ±0.01 | +0.007 ±0.004 | 1.0M |
-| Hand of Greed | +0.32 ±0.07 | (+0.005 ±0.015) | 19k |
-| [Immolate](../cards/immolate.md) | +0.32 ±0.02 | +0.010 ±0.006 | 218k |
-| [Defend](../cards/defend.md) | +0.31 ±0.02 | (+0.001 ±0.004) | 1.8M |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +0.62 ±0.33 | 0.000 ±0.000 | (+0.10 ±0.37) | 1,000 |
+| [Clash](../cards/clash.md) | +0.61 ±0.42 | 0.000 ±0.000 | (-0.17 ±0.44) | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | +0.58 ±0.32 | (0.000 ±0.283) | (+0.17 ±0.34) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +0.54 ±0.28 | 0.000 ±0.000 | (+0.11 ±0.31) | 1,000 |
+| [Hemokinesis](../cards/hemokinesis.md) | +0.53 ±0.32 | 0.000 ±0.000 | (+0.23 ±0.32) | 1,000 |
+| [Thunderclap](../cards/thunderclap.md) | +0.34 ±0.27 | (+0.100 ±0.200) | (+0.01 ±0.30) | 1,000 |
+| [Twin Strike](../cards/twin-strike.md) | +0.34 ±0.33 | (+0.200 ±0.283) | (-0.12 ±0.35) | 1,000 |
+| [Blood for Blood](../cards/blood-for-blood.md) | +0.27 ±0.27 | 0.000 ±0.000 | (+0.06 ±0.29) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/maw-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Feed](../cards/feed.md) | -2.87 ±0.26 | (+0.100 ±0.200) | (+0.12 ±0.28) | 1,000 |
+| [Reaper](../cards/reaper.md) | -1.42 ±0.35 | 0.000 ±0.000 | +0.49 ±0.32 | 1,000 |
+| Apotheosis | -1.39 ±0.35 | 0.000 ±0.000 | (-0.20 ±0.33) | 1,000 |
+| [Corruption](../cards/corruption.md) | -1.31 ±0.37 | 0.000 ±0.000 | (-0.12 ±0.34) | 1,000 |
+| Bandage Up | -1.17 ±0.31 | 0.000 ±0.000 | (+0.05 ±0.34) | 1,000 |
+| J.A.X. | -0.83 ±0.32 | 0.000 ±0.000 | (-0.26 ±0.31) | 1,000 |
+| [Barricade](../cards/barricade.md) | -0.78 ±0.30 | 0.000 ±0.000 | -0.68 ±0.33 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -0.68 ±0.29 | 0.000 ±0.000 | (0.00 ±0.30) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.29 ±0.28 | 0.000 ±0.000 | (+0.03 ±0.30) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.13 ±0.25) | (+0.100 ±0.200) | (+0.02 ±0.29) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.07 ±0.26) | 0.000 ±0.000 | (-0.06 ±0.30) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -125,25 +156,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/maw-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | -2.86 ±0.01 | -0.004 ±0.003 | 1.1M |
-| Apparition | -0.94 ±0.05 | +0.041 ±0.013 | 39k |
-| Bite | -0.93 ±0.07 | +0.024 ±0.014 | 23k |
-| Madness | -0.84 ±0.04 | (-0.006 ±0.008) | 111k |
-| Bandage Up | -0.76 ±0.03 | (-0.007 ±0.007) | 109k |
-| Chrysalis | -0.73 ±0.09 | (-0.003 ±0.019) | 13k |
-| Secret Technique | -0.63 ±0.05 | (-0.002 ±0.011) | 46k |
-| Magnetism | -0.54 ±0.08 | (+0.008 ±0.019) | 21k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

@@ -11,10 +11,10 @@
 - **It kills 0.10 per 100 fights** at equal HP (0.16 as actually fought, 2,980 deaths in 1.9M fights).
 - **It takes 7.8% of max HP** on average, over 4.7 turns. The AI drinks 0.23 potions per fight (21% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.86 per 100; at 85%+ it kills 0.02.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bite.
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), Apotheosis, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Charon's Ashes](../relics/charon-s-ashes.md), [Enchiridion](../relics/enchiridion.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Barricade](../cards/barricade.md) +1.4, Magnetism +1.4, [Clash](../cards/clash.md) +1.0.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Clash](../cards/clash.md) +1.3, [Heavy Blade](../cards/heavy-blade.md) +1.2, [Searing Blow](../cards/searing-blow.md) +1.1.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought 3 Cultists twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Barricade](../cards/barricade.md) | +1.38 ±0.05 | +0.098 ±0.018 | 196k |
-| Magnetism | +1.36 ±0.28 | +0.233 ±0.105 | 5,608 |
-| [Clash](../cards/clash.md) | +1.04 ±0.14 | +0.125 ±0.067 | 22k |
-| Apparition | +1.02 ±0.12 | +0.555 ±0.039 | 25k |
-| [Impervious](../cards/impervious.md) | +0.97 ±0.04 | (+0.012 ±0.013) | 404k |
-| [Defend](../cards/defend.md) | +0.89 ±0.05 | +0.031 ±0.017 | 1.7M |
-| Blind | +0.85 ±0.18 | (+0.002 ±0.068) | 14k |
-| [Searing Blow](../cards/searing-blow.md) | +0.82 ±0.15 | +0.088 ±0.069 | 18k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.27 ±0.71 | (0.000 ±0.400) | (+0.16 ±0.66) | 1,000 |
+| [Heavy Blade](../cards/heavy-blade.md) | +1.19 ±0.66 | (+0.100 ±0.347) | (+0.32 ±0.61) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.14 ±0.65 | (+0.200 ±0.400) | (-0.29 ±0.61) | 1,000 |
+| [Clothesline](../cards/clothesline.md) | +1.01 ±0.56 | (+0.300 ±0.346) | +0.85 ±0.55 | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.97 ±0.69 | (-0.300 ±0.529) | (-0.01 ±0.65) | 1,000 |
+| [Double Tap](../cards/double-tap.md) | +0.70 ±0.62 | (+0.100 ±0.200) | (+0.33 ±0.59) | 1,000 |
+| [Hemokinesis](../cards/hemokinesis.md) | +0.68 ±0.65 | (+0.100 ±0.200) | (0.00 ±0.61) | 1,000 |
+| [Entrench](../cards/entrench.md) | +0.55 ±0.54 | (0.000 ±0.283) | (-0.11 ±0.52) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/3-cultists-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -5.94 ±0.84 | (+0.100 ±0.200) | -1.00 ±0.64 | 1,000 |
+| Apotheosis | -3.90 ±0.79 | -0.400 ±0.399 | (+0.07 ±0.65) | 1,000 |
+| [Feed](../cards/feed.md) | -3.86 ±0.64 | (-0.200 ±0.400) | -1.15 ±0.59 | 1,000 |
+| [Corruption](../cards/corruption.md) | -3.85 ±0.78 | (-0.500 ±0.528) | -1.17 ±0.70 | 1,000 |
+| J.A.X. | -3.78 ±0.73 | (-0.100 ±0.200) | -1.53 ±0.66 | 1,000 |
+| Apparition | -3.78 ±1.15 | (-0.100 ±0.775) | -1.14 ±1.09 | 1,000 |
+| [Immolate](../cards/immolate.md) | -2.96 ±0.71 | -0.700 ±0.528 | -2.47 ±0.66 | 1,000 |
+| Bandage Up | -2.67 ±0.61 | 0.000 ±0.000 | (+0.19 ±0.57) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.84 ±0.55 | 0.000 ±0.000 | (-0.24 ±0.53) | 1,000 |
+| [Bash](../cards/bash.md) | +0.75 ±0.52 | 0.000 ±0.000 | (+0.05 ±0.52) | 1,000 |
+| [Defend](../cards/defend.md) | +0.72 ±0.51 | 0.000 ±0.000 | (+0.19 ±0.49) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -119,25 +150,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/3-cultists-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -4.66 ±0.03 | (-0.007 ±0.012) | 512k |
-| [Feed](../cards/feed.md) | -2.59 ±0.03 | -0.045 ±0.012 | 626k |
-| Bite | -1.89 ±0.15 | +0.118 ±0.051 | 17k |
-| [Shockwave](../cards/shockwave.md) | -1.42 ±0.03 | -0.106 ±0.011 | 754k |
-| [Immolate](../cards/immolate.md) | -1.28 ±0.05 | -0.112 ±0.019 | 202k |
-| [Battle Trance](../cards/battle-trance.md) | -1.09 ±0.03 | -0.080 ±0.011 | 729k |
-| [Whirlwind](../cards/whirlwind.md) | -0.92 ±0.06 | -0.086 ±0.023 | 128k |
-| Dramatic Entrance | -0.85 ±0.09 | -0.053 ±0.033 | 59k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

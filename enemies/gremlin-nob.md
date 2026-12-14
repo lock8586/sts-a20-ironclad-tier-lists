@@ -11,10 +11,10 @@
 - **It kills 0.25 per 100 fights** at equal HP (0.34 as actually fought, 13k deaths in 3.9M fights).
 - **It takes 22.2% of max HP** on average, over 3.7 turns. The AI drinks 0.73 potions per fight (61% of fights use one or more).
 - **HP going in:** under 35% HP it kills 6.36 per 100; at 85%+ it kills 0.07.
-- **Goes with less HP lost (cards):** [Fiend Fire](../cards/fiend-fire.md), [Bludgeon](../cards/bludgeon.md), [Offering](../cards/offering.md).
+- **Cards that help most here (tested):** [Bludgeon](../cards/bludgeon.md), [Fiend Fire](../cards/fiend-fire.md), [Carnage](../cards/carnage.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Preserved Insect](../relics/preserved-insect.md), [Captain's Wheel](../relics/captain-s-wheel.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Attack Potion](../potions/attack-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +9.0, Good Instincts +4.5, [Juggernaut](../cards/juggernaut.md) +4.3.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +4.4, Magnetism +3.1, [Barricade](../cards/barricade.md) +3.1.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Gremlin Nob twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Magnetism | +9.02 ±0.42 | +0.754 ±0.129 | 7,475 |
-| Good Instincts | +4.49 ±0.35 | +0.304 ±0.106 | 11k |
-| [Juggernaut](../cards/juggernaut.md) | +4.27 ±0.14 | +0.196 ±0.042 | 66k |
-| Blind | +4.04 ±0.27 | +0.127 ±0.084 | 18k |
-| [Fire Breathing](../cards/fire-breathing.md) | +3.84 ±0.07 | +0.184 ±0.021 | 330k |
-| [Rupture](../cards/rupture.md) | +3.81 ±0.23 | +0.214 ±0.076 | 24k |
-| [Entrench](../cards/entrench.md) | +3.81 ±0.28 | +0.327 ±0.091 | 16k |
-| [Combust](../cards/combust.md) | +3.79 ±0.13 | +0.160 ±0.042 | 81k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +4.40 ±1.16 | +0.900 ±0.719 | +1.55 ±1.22 | 1,000 |
+| Magnetism | +3.15 ±1.27 | (0.000 ±0.980) | +8.96 ±1.41 | 1,000 |
+| [Barricade](../cards/barricade.md) | +3.08 ±1.14 | (+0.400 ±0.800) | +5.96 ±1.25 | 1,000 |
+| Good Instincts | +2.95 ±1.16 | +0.800 ±0.747 | +6.13 ±1.28 | 1,000 |
+| [Exhume](../cards/exhume.md) | +2.93 ±1.10 | (+0.300 ±0.663) | +2.58 ±1.19 | 1,000 |
+| [True Grit](../cards/true-grit.md) | +2.89 ±1.13 | (+0.100 ±0.664) | +4.82 ±1.22 | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +2.70 ±1.15 | +0.700 ±0.599 | (+0.54 ±1.24) | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +2.53 ±1.10 | (+0.400 ±0.489) | +2.59 ±1.17 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/gremlin-nob-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Bludgeon](../cards/bludgeon.md) | -16.47 ±1.41 | -1.900 ±0.952 | -7.86 ±1.35 | 1,000 |
+| [Fiend Fire](../cards/fiend-fire.md) | -12.15 ±1.23 | (-0.500 ±0.528) | -5.37 ±1.25 | 1,000 |
+| [Carnage](../cards/carnage.md) | -11.72 ±1.25 | -1.100 ±0.718 | -5.54 ±1.28 | 1,000 |
+| [Immolate](../cards/immolate.md) | -11.61 ±1.31 | -1.800 ±0.888 | -2.00 ±1.35 | 1,000 |
+| Metamorphosis | -9.61 ±1.55 | -1.900 ±1.071 | +3.81 ±1.51 | 1,000 |
+| Apotheosis | -9.43 ±1.32 | -0.700 ±0.599 | +8.14 ±1.38 | 1,000 |
+| [Offering](../cards/offering.md) | -9.31 ±1.18 | -0.700 ±0.528 | -4.75 ±1.23 | 1,000 |
+| Hand of Greed | -8.27 ±1.19 | (-0.400 ±0.632) | -3.85 ±1.29 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Defend](../cards/defend.md) | +2.63 ±1.07 | +0.500 ±0.446 | +2.46 ±1.18 | 1,000 |
+| [Strike](../cards/strike.md) | (+0.62 ±1.10) | (+0.300 ±0.529) | (-0.90 ±1.19) | 1,000 |
+| [Bash](../cards/bash.md) | -5.53 ±1.19 | (-0.400 ±0.748) | -4.76 ±1.23 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -117,25 +148,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/gremlin-nob-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Fiend Fire](../cards/fiend-fire.md) | -8.40 ±0.08 | -0.241 ±0.027 | 209k |
-| [Bludgeon](../cards/bludgeon.md) | -6.41 ±0.10 | -0.187 ±0.036 | 132k |
-| [Offering](../cards/offering.md) | -5.13 ±0.08 | -0.183 ±0.025 | 233k |
-| [Carnage](../cards/carnage.md) | -4.40 ±0.05 | -0.156 ±0.018 | 491k |
-| [Immolate](../cards/immolate.md) | -3.65 ±0.09 | -0.079 ±0.028 | 184k |
-| [Uppercut](../cards/uppercut.md) | -3.02 ±0.05 | -0.183 ±0.018 | 520k |
-| Panic Button | -3.02 ±0.13 | -0.095 ±0.042 | 79k |
-| [Pommel Strike](../cards/pommel-strike.md) | -2.91 ±0.04 | -0.182 ±0.012 | 1.4M |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

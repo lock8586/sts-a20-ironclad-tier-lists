@@ -11,10 +11,10 @@
 - **It kills <0.01 per 100 fights** at equal HP (<0.01 as actually fought, 75 deaths in 3.7M fights).
 - **It takes 9.6% of max HP** on average, over 4.4 turns. The AI drinks 0.04 potions per fight (4% of fights use one or more).
 - **HP going in:** under 35% HP it kills 0.55 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Bandage Up, [Flame Barrier](../cards/flame-barrier.md).
+- **Cards that help most here (tested):** Dark Shackles, [Feed](../cards/feed.md), [Flame Barrier](../cards/flame-barrier.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Anchor](../relics/anchor.md), [Thread and Needle](../relics/thread-and-needle.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +2.9, [Entrench](../cards/entrench.md) +2.2, [Barricade](../cards/barricade.md) +2.2.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Barricade](../cards/barricade.md) +2.6, [Entrench](../cards/entrench.md) +2.2, [Brutality](../cards/brutality.md) +2.0.
 
 ## HP going in
 
@@ -79,11 +79,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Jaw Worm twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -92,20 +90,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Magnetism | +2.86 ±0.15 | (-0.004 ±0.013) | 7,754 |
-| [Entrench](../cards/entrench.md) | +2.24 ±0.10 | +0.008 ±0.007 | 20k |
-| [Barricade](../cards/barricade.md) | +2.18 ±0.09 | (-0.003 ±0.007) | 26k |
-| [Rupture](../cards/rupture.md) | +2.02 ±0.09 | +0.007 ±0.007 | 21k |
-| [Limit Break](../cards/limit-break.md) | +1.91 ±0.09 | (+0.001 ±0.007) | 23k |
-| [Dual Wield](../cards/dual-wield.md) | +1.84 ±0.09 | (-0.003 ±0.008) | 22k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.72 ±0.04 | (+0.001 ±0.004) | 103k |
-| [Brutality](../cards/brutality.md) | +1.69 ±0.08 | (+0.005 ±0.006) | 26k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Barricade](../cards/barricade.md) | +2.55 ±0.51 | 0.000 ±0.000 | +1.22 ±0.54 | 1,000 |
+| [Entrench](../cards/entrench.md) | +2.24 ±0.58 | 0.000 ±0.000 | +1.11 ±0.60 | 1,000 |
+| [Brutality](../cards/brutality.md) | +2.05 ±0.56 | 0.000 ±0.000 | +0.83 ±0.57 | 1,000 |
+| [Limit Break](../cards/limit-break.md) | +2.03 ±0.57 | 0.000 ±0.000 | +0.64 ±0.59 | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.96 ±0.58 | 0.000 ±0.000 | +0.66 ±0.61 | 1,000 |
+| [Exhume](../cards/exhume.md) | +1.88 ±0.52 | 0.000 ±0.000 | +0.91 ±0.53 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.80 ±0.49 | 0.000 ±0.000 | +1.07 ±0.51 | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +1.67 ±0.58 | 0.000 ±0.000 | +0.67 ±0.60 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/jaw-worm-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Dark Shackles | -3.33 ±0.52 | 0.000 ±0.000 | -1.52 ±0.52 | 1,000 |
+| [Feed](../cards/feed.md) | -3.15 ±0.48 | 0.000 ±0.000 | +0.69 ±0.51 | 1,000 |
+| [Flame Barrier](../cards/flame-barrier.md) | -2.94 ±0.50 | 0.000 ±0.000 | -1.92 ±0.50 | 1,000 |
+| [Bludgeon](../cards/bludgeon.md) | -2.91 ±0.51 | 0.000 ±0.000 | -1.50 ±0.52 | 1,000 |
+| Bandage Up | -2.82 ±0.47 | 0.000 ±0.000 | (-0.16 ±0.48) | 1,000 |
+| [Immolate](../cards/immolate.md) | -2.82 ±0.50 | 0.000 ±0.000 | -0.64 ±0.51 | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -2.67 ±0.44 | 0.000 ±0.000 | -1.35 ±0.45 | 1,000 |
+| [Armaments](../cards/armaments.md) | -2.59 ±0.52 | (-0.100 ±0.200) | -1.49 ±0.53 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | (+0.26 ±0.54) | 0.000 ±0.000 | (+0.08 ±0.55) | 1,000 |
+| [Defend](../cards/defend.md) | (-0.44 ±0.49) | 0.000 ±0.000 | (-0.18 ±0.49) | 1,000 |
+| [Bash](../cards/bash.md) | -1.06 ±0.56 | 0.000 ±0.000 | (-0.22 ±0.56) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -125,25 +156,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/jaw-worm-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | -2.49 ±0.05 | (-0.001 ±0.004) | 77k |
-| Bandage Up | -2.11 ±0.09 | (+0.001 ±0.007) | 25k |
-| [Flame Barrier](../cards/flame-barrier.md) | -2.10 ±0.05 | (-0.002 ±0.004) | 73k |
-| [Bludgeon](../cards/bludgeon.md) | -2.01 ±0.06 | (-0.001 ±0.005) | 46k |
-| [Battle Trance](../cards/battle-trance.md) | -1.91 ±0.03 | (-0.001 ±0.003) | 171k |
-| Dark Shackles | -1.87 ±0.07 | (-0.002 ±0.004) | 38k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -1.72 ±0.02 | (-0.002 ±0.002) | 348k |
-| [Armaments](../cards/armaments.md) | -1.65 ±0.03 | (-0.002 ±0.002) | 306k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

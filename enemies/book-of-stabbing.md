@@ -11,10 +11,10 @@
 - **It kills 0.30 per 100 fights** at equal HP (0.28 as actually fought, 9,035 deaths in 3.2M fights).
 - **It takes 14.4% of max HP** on average, over 4.6 turns. The AI drinks 0.48 potions per fight (41% of fights use one or more).
 - **HP going in:** under 35% HP it kills 10.96 per 100; at 85%+ it kills 0.08.
-- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), [Disarm](../cards/disarm.md), [Battle Trance](../cards/battle-trance.md).
+- **Cards that help most here (tested):** [Corruption](../cards/corruption.md), Apotheosis, J.A.X..
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Pocketwatch](../relics/pocketwatch.md), [Thread and Needle](../relics/thread-and-needle.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +2.9, Bite +2.5, Apparition +2.0.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Hemokinesis](../cards/hemokinesis.md) +2.3, [Cleave](../cards/cleave.md) +2.0, [Perfected Strike](../cards/perfected-strike.md) +1.8.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Book of Stabbing twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +2.85 ±0.14 | +0.249 ±0.064 | 34k |
-| Bite | +2.50 ±0.14 | +0.503 ±0.049 | 32k |
-| Apparition | +2.05 ±0.13 | +0.861 ±0.044 | 38k |
-| Magnetism | +2.02 ±0.28 | +0.285 ±0.108 | 8,515 |
-| Dramatic Entrance | +1.87 ±0.08 | +0.086 ±0.032 | 112k |
-| [Immolate](../cards/immolate.md) | +1.84 ±0.04 | +0.118 ±0.018 | 408k |
-| Trip | +1.84 ±0.21 | (+0.019 ±0.089) | 15k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.80 ±0.10 | +0.224 ±0.044 | 63k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Hemokinesis](../cards/hemokinesis.md) | +2.26 ±0.83 | (+0.300 ±0.447) | +1.20 ±0.99 | 1,000 |
+| [Cleave](../cards/cleave.md) | +1.99 ±0.88 | (-0.100 ±0.447) | +2.13 ±1.05 | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.79 ±0.89 | (+0.400 ±0.565) | (+0.82 ±1.07) | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.78 ±0.78 | (-0.200 ±0.490) | (-0.21 ±0.93) | 1,000 |
+| [Clash](../cards/clash.md) | +1.74 ±0.88 | (+0.300 ±0.529) | (+0.40 ±1.01) | 1,000 |
+| [Combust](../cards/combust.md) | +1.62 ±0.84 | (-0.100 ±0.600) | +1.20 ±1.01 | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.53 ±0.86 | (-0.300 ±0.346) | (-0.15 ±1.01) | 1,000 |
+| Bite | +1.51 ±1.14 | (-0.100 ±0.447) | (+0.65 ±1.29) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/book-of-stabbing-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | -7.23 ±1.00 | (-0.500 ±0.528) | -2.08 ±1.06 | 1,000 |
+| Apotheosis | -6.85 ±1.05 | (-0.500 ±0.721) | (-0.86 ±1.08) | 1,000 |
+| J.A.X. | -5.08 ±0.99 | -1.000 ±0.690 | (+1.11 ±1.19) | 1,000 |
+| Apparition | -4.78 ±1.43 | -1.400 ±1.163 | (-1.24 ±1.63) | 1,000 |
+| [Offering](../cards/offering.md) | -4.59 ±0.92 | -0.700 ±0.528 | (-0.11 ±1.02) | 1,000 |
+| Master of Strategy | -4.45 ±0.99 | (-0.500 ±0.528) | (+0.21 ±1.13) | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -4.44 ±0.93 | -0.700 ±0.528 | (-0.76 ±1.04) | 1,000 |
+| [Shockwave](../cards/shockwave.md) | -4.08 ±0.90 | (-0.100 ±0.347) | (-0.23 ±0.98) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.42 ±0.80 | (0.000 ±0.283) | (+0.08 ±0.94) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.70 ±0.82) | (-0.300 ±0.447) | (-0.25 ±0.95) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.38 ±0.76) | (+0.100 ±0.200) | (-0.53 ±0.88) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -118,25 +149,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/book-of-stabbing-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | -2.79 ±0.03 | -0.081 ±0.013 | 813k |
-| [Disarm](../cards/disarm.md) | -2.64 ±0.03 | -0.180 ±0.013 | 839k |
-| [Battle Trance](../cards/battle-trance.md) | -1.67 ±0.03 | -0.134 ±0.011 | 1.3M |
-| [Shockwave](../cards/shockwave.md) | -1.49 ±0.03 | -0.166 ±0.012 | 1.4M |
-| [Body Slam](../cards/body-slam.md) | -1.44 ±0.03 | -0.060 ±0.012 | 993k |
-| [Sentinel](../cards/sentinel.md) | -1.31 ±0.06 | (-0.003 ±0.021) | 209k |
-| [Second Wind](../cards/second-wind.md) | -1.31 ±0.03 | -0.041 ±0.012 | 1.1M |
-| [Offering](../cards/offering.md) | -1.00 ±0.03 | -0.220 ±0.012 | 1.1M |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

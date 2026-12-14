@@ -11,10 +11,10 @@
 - **It kills 0.28 per 100 fights** at equal HP (0.11 as actually fought, 3,787 deaths in 3.5M fights).
 - **It takes 9.5% of max HP** on average, over 5.6 turns. The AI drinks 0.24 potions per fight (22% of fights use one or more).
 - **HP going in:** under 35% HP it kills 10.71 per 100; at 85%+ it kills 0.04.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), [Second Wind](../cards/second-wind.md), Madness.
+- **Cards that help most here (tested):** [Corruption](../cards/corruption.md), Apotheosis, [Evolve](../cards/evolve.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Dead Branch](../relics/dead-branch.md), [Medical Kit](../relics/medical-kit.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.9, [Perfected Strike](../cards/perfected-strike.md) +1.1, [Searing Blow](../cards/searing-blow.md) +1.0.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Clash](../cards/clash.md) +1.2, [Wild Strike](../cards/wild-strike.md) +1.1, [Whirlwind](../cards/whirlwind.md) +1.1.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Nemesis twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.86 ±0.12 | +0.223 ±0.055 | 24k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.14 ±0.08 | +0.089 ±0.031 | 50k |
-| [Searing Blow](../cards/searing-blow.md) | +1.03 ±0.11 | +0.061 ±0.042 | 29k |
-| Deep Breath | +0.98 ±0.19 | +0.079 ±0.076 | 10k |
-| [Cleave](../cards/cleave.md) | +0.91 ±0.06 | +0.074 ±0.021 | 112k |
-| [Brutality](../cards/brutality.md) | +0.84 ±0.02 | (-0.001 ±0.009) | 690k |
-| Jack of All Trades | +0.74 ±0.14 | +0.120 ±0.052 | 20k |
-| [Heavy Blade](../cards/heavy-blade.md) | +0.71 ±0.05 | +0.029 ±0.018 | 128k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.21 ±0.70 | +0.400 ±0.399 | (+0.69 ±0.85) | 1,000 |
+| [Wild Strike](../cards/wild-strike.md) | +1.13 ±0.57 | (0.000 ±0.283) | +0.88 ±0.74 | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | +1.06 ±0.65 | (-0.100 ±0.347) | +1.13 ±0.76 | 1,000 |
+| [Cleave](../cards/cleave.md) | +0.96 ±0.66 | (+0.100 ±0.447) | (+0.57 ±0.80) | 1,000 |
+| [Combust](../cards/combust.md) | +0.91 ±0.64 | (0.000 ±0.283) | (+0.51 ±0.73) | 1,000 |
+| [Rampage](../cards/rampage.md) | +0.81 ±0.58 | (0.000 ±0.283) | (+0.34 ±0.74) | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.80 ±0.70 | (0.000 ±0.400) | (+0.01 ±0.77) | 1,000 |
+| [Clothesline](../cards/clothesline.md) | +0.69 ±0.65 | (0.000 ±0.283) | (+0.70 ±0.79) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/nemesis-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | -2.74 ±0.70 | (-0.300 ±0.346) | (+0.70 ±0.86) | 1,000 |
+| Apotheosis | -2.43 ±0.62 | 0.000 ±0.000 | (-0.29 ±0.76) | 1,000 |
+| [Evolve](../cards/evolve.md) | -2.20 ±0.70 | (-0.300 ±0.447) | -1.96 ±0.82 | 1,000 |
+| [Reaper](../cards/reaper.md) | -2.19 ±0.65 | (-0.100 ±0.200) | +1.24 ±0.76 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -2.17 ±0.59 | (-0.200 ±0.283) | (-0.19 ±0.69) | 1,000 |
+| [Feed](../cards/feed.md) | -2.10 ±0.50 | 0.000 ±0.000 | (-0.21 ±0.61) | 1,000 |
+| [Second Wind](../cards/second-wind.md) | -1.93 ±0.61 | (-0.100 ±0.200) | (-0.56 ±0.72) | 1,000 |
+| Transmutation | -1.70 ±0.83 | (-0.300 ±0.447) | (-0.91 ±1.00) | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.98 ±0.53 | 0.000 ±0.000 | (+0.16 ±0.67) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.42 ±0.54) | (0.000 ±0.283) | (-0.34 ±0.65) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.40 ±0.55) | (0.000 ±0.283) | (-0.43 ±0.67) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -122,25 +153,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/nemesis-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Feed](../cards/feed.md) | -1.75 ±0.02 | -0.039 ±0.007 | 1.5M |
-| [Second Wind](../cards/second-wind.md) | -1.16 ±0.02 | -0.056 ±0.007 | 1.8M |
-| Madness | -1.14 ±0.04 | (-0.013 ±0.014) | 226k |
-| Bandage Up | -1.07 ±0.04 | (-0.014 ±0.014) | 189k |
-| Secret Technique | -1.07 ±0.06 | (-0.007 ±0.021) | 88k |
-| Chrysalis | -0.99 ±0.12 | (-0.012 ±0.034) | 24k |
-| [Dark Embrace](../cards/dark-embrace.md) | -0.86 ±0.02 | -0.041 ±0.007 | 2.1M |
-| Dark Shackles | -0.81 ±0.03 | -0.019 ±0.011 | 333k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

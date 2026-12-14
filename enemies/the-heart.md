@@ -11,10 +11,10 @@
 - **It kills 3.00 per 100 fights** at equal HP (1.36 as actually fought, 64k deaths in 4.7M fights).
 - **It takes 27.9% of max HP** on average, over 9.5 turns. The AI drinks 0.97 potions per fight (67% of fights use one or more).
 - **HP going in:** under 35% HP it kills 43.66 per 100; at 85%+ it kills 0.59.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feel No Pain](../cards/feel-no-pain.md), J.A.X..
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), [Second Wind](../cards/second-wind.md), [Corruption](../cards/corruption.md).
 - **Goes with less HP lost (relics):** [Mutagenic Strength](../relics/mutagenic-strength.md), [Hand Drill](../relics/hand-drill.md), [Dead Branch](../relics/dead-branch.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md), [Fruit Juice](../potions/fruit-juice.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +6.6, Deep Breath +5.1, Apparition +4.2.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Searing Blow](../cards/searing-blow.md) +2.6, [Perfected Strike](../cards/perfected-strike.md) +2.2, [Combust](../cards/combust.md) +2.0.
 
 ## HP going in
 
@@ -54,11 +54,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought The Heart twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking.
 
 **Cards to watch out for**
 
@@ -67,20 +65,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Decks tested |
 |---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +6.62 ±0.39 | +2.845 ±0.286 | 9,847 |
-| Deep Breath | +5.14 ±0.31 | +1.514 ±0.204 | 16k |
-| Apparition | +4.22 ±0.13 | +1.505 ±0.076 | 83k |
-| Finesse | +4.20 ±0.13 | +1.038 ±0.083 | 90k |
-| Jack of All Trades | +4.14 ±0.22 | +1.389 ±0.148 | 30k |
-| [Cleave](../cards/cleave.md) | +3.25 ±0.15 | +1.324 ±0.100 | 65k |
-| Good Instincts | +3.07 ±0.17 | +0.417 ±0.101 | 49k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.73 ±0.20 | +1.292 ±0.123 | 38k |
+| [Searing Blow](../cards/searing-blow.md) | +2.65 ±1.25 | (+1.000 ±1.057) | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.18 ±1.37 | (+1.000 ±1.057) | 1,000 |
+| [Combust](../cards/combust.md) | +2.00 ±1.11 | (+0.500 ±0.663) | 1,000 |
+| [Cleave](../cards/cleave.md) | +1.97 ±1.31 | +2.000 ±1.227 | 1,000 |
+| [Anger](../cards/anger.md) | +1.92 ±1.15 | (+0.600 ±0.799) | 1,000 |
+| [Feed](../cards/feed.md) | +1.83 ±1.05 | (+0.200 ±0.633) | 1,000 |
+| [Clash](../cards/clash.md) | +1.69 ±1.46 | (+0.300 ±1.401) | 1,000 |
+| [Immolate](../cards/immolate.md) | +1.68 ±1.25 | (+0.300 ±0.872) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/the-heart-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Decks tested |
+|---|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -12.21 ±1.42 | (-0.400 ±0.748) | 1,000 |
+| [Second Wind](../cards/second-wind.md) | -8.38 ±1.49 | -3.400 ±1.247 | 1,000 |
+| [Corruption](../cards/corruption.md) | -8.37 ±1.53 | -2.000 ±1.125 | 1,000 |
+| [Feel No Pain](../cards/feel-no-pain.md) | -8.35 ±1.39 | -2.100 ±1.031 | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | -7.95 ±1.40 | -1.600 ±0.933 | 1,000 |
+| Apotheosis | -7.18 ±1.47 | -2.600 ±1.189 | 1,000 |
+| [Barricade](../cards/barricade.md) | -6.20 ±1.43 | -2.300 ±1.175 | 1,000 |
+| [Evolve](../cards/evolve.md) | -5.87 ±1.40 | -2.300 ±1.140 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Decks tested |
+|---|---:|---:|---:|
+| [Strike](../cards/strike.md) | +2.59 ±1.25 | (-0.500 ±1.039) | 1,000 |
+| [Bash](../cards/bash.md) | (+1.06 ±1.11) | +1.000 ±0.746 | 1,000 |
+| [Defend](../cards/defend.md) | (+1.01 ±1.10) | (+0.300 ±0.825) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -101,25 +132,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/the-heart-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -8.90 ±0.04 | +0.325 ±0.019 | 2.2M |
-| [Feel No Pain](../cards/feel-no-pain.md) | -6.42 ±0.04 | -1.385 ±0.024 | 3.5M |
-| J.A.X. | -5.67 ±0.36 | -0.253 ±0.172 | 11k |
-| [Dark Embrace](../cards/dark-embrace.md) | -3.41 ±0.04 | -1.121 ±0.023 | 3.4M |
-| [Second Wind](../cards/second-wind.md) | -3.09 ±0.04 | -0.858 ±0.021 | 2.9M |
-| Hand of Greed | -2.73 ±0.19 | -0.268 ±0.102 | 38k |
-| [Spot Weakness](../cards/spot-weakness.md) | -1.87 ±0.04 | +0.114 ±0.020 | 1.8M |
-| [Demon Form](../cards/demon-form.md) | -1.76 ±0.05 | +0.144 ±0.026 | 828k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

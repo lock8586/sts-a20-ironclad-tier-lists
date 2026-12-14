@@ -11,10 +11,10 @@
 - **It kills 0.56 per 100 fights** at equal HP (0.74 as actually fought, 12k deaths in 1.7M fights).
 - **It takes 21.9% of max HP** on average, over 8.3 turns. The AI drinks 0.49 potions per fight (43% of fights use one or more).
 - **HP going in:** under 35% HP it kills 1.96 per 100; at 85%+ it kills 0.42.
-- **Goes with less HP lost (cards):** [Fire Breathing](../cards/fire-breathing.md), [Reaper](../cards/reaper.md), [Fiend Fire](../cards/fiend-fire.md).
+- **Cards that help most here (tested):** Apotheosis, [Fire Breathing](../cards/fire-breathing.md), Metamorphosis.
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Fossilized Helix](../relics/fossilized-helix.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Power Potion](../potions/power-potion.md), [Regen Potion](../potions/regen-potion.md), [Cultist Potion](../potions/cultist-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Combust](../cards/combust.md) +4.7, [Blood for Blood](../cards/blood-for-blood.md) +4.0, [Searing Blow](../cards/searing-blow.md) +3.3.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Disarm](../cards/disarm.md) +2.4, [Entrench](../cards/entrench.md) +1.8.
 
 ## HP going in
 
@@ -54,11 +54,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Slime Boss twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -67,20 +65,47 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Combust](../cards/combust.md) | +4.67 ±0.15 | +0.271 ±0.069 | 66k |
-| [Blood for Blood](../cards/blood-for-blood.md) | +4.00 ±0.08 | +0.080 ±0.039 | 228k |
-| [Searing Blow](../cards/searing-blow.md) | +3.32 ±0.45 | +0.649 ±0.218 | 6,528 |
-| [Cleave](../cards/cleave.md) | +2.80 ±0.15 | +0.562 ±0.069 | 66k |
-| [Spot Weakness](../cards/spot-weakness.md) | +2.69 ±0.09 | +0.222 ±0.040 | 198k |
-| Finesse | +2.67 ±0.34 | +0.207 ±0.164 | 11k |
-| [Clash](../cards/clash.md) | +2.62 ±0.32 | +0.713 ±0.150 | 14k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.49 ±0.21 | +0.600 ±0.099 | 32k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Disarm](../cards/disarm.md) | +2.36 ±1.30 | +1.500 ±1.454 | +12.85 ±1.51 | 1,000 |
+| [Entrench](../cards/entrench.md) | +1.76 ±1.32 | (+0.900 ±1.248) | (+0.23 ±1.53) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/slime-boss-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -19.95 ±1.56 | -9.600 ±1.969 | +3.44 ±1.69 | 1,000 |
+| [Fire Breathing](../cards/fire-breathing.md) | -18.70 ±1.57 | -8.800 ±1.837 | -12.67 ±1.60 | 1,000 |
+| Metamorphosis | -17.07 ±1.78 | -14.300 ±2.286 | -5.42 ±1.83 | 1,000 |
+| Magnetism | -11.01 ±1.59 | -9.400 ±1.993 | (+0.60 ±1.72) | 1,000 |
+| [Demon Form](../cards/demon-form.md) | -10.96 ±1.62 | -8.000 ±1.785 | -1.71 ±1.63 | 1,000 |
+| [Evolve](../cards/evolve.md) | -9.51 ±1.47 | -5.700 ±1.547 | -4.21 ±1.62 | 1,000 |
+| [Bludgeon](../cards/bludgeon.md) | -9.40 ±1.52 | -6.700 ±1.750 | -5.54 ±1.63 | 1,000 |
+| [Immolate](../cards/immolate.md) | -9.14 ±1.45 | -5.700 ±1.547 | -7.04 ±1.65 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Defend](../cards/defend.md) | +2.13 ±1.27 | (-0.300 ±1.249) | (+1.05 ±1.51) | 1,000 |
+| [Strike](../cards/strike.md) | +1.59 ±1.21 | (0.000 ±1.201) | (-1.20 ±1.47) | 1,000 |
+| [Bash](../cards/bash.md) | (-0.51 ±1.25) | -1.800 ±1.292 | (+0.35 ±1.52) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -94,25 +119,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/slime-boss-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Fire Breathing](../cards/fire-breathing.md) | -7.44 ±0.07 | -0.794 ±0.037 | 294k |
-| [Reaper](../cards/reaper.md) | -6.27 ±0.10 | (+0.032 ±0.042) | 160k |
-| [Fiend Fire](../cards/fiend-fire.md) | -4.07 ±0.10 | -0.297 ±0.045 | 154k |
-| [Battle Trance](../cards/battle-trance.md) | -3.78 ±0.07 | -0.304 ±0.030 | 443k |
-| Apotheosis | -3.75 ±0.16 | -0.401 ±0.067 | 58k |
-| [Offering](../cards/offering.md) | -3.03 ±0.09 | -0.302 ±0.042 | 186k |
-| Panic Button | -2.91 ±0.18 | -0.088 ±0.085 | 41k |
-| [Evolve](../cards/evolve.md) | -2.78 ±0.07 | -0.532 ±0.034 | 327k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

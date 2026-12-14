@@ -13,10 +13,8 @@
 - **It kills 0.07 per 100 fights** at equal HP (0.16 as actually fought, 347 deaths in 214k fights).
 - **It takes 10.3% of max HP** on average, over 4.6 turns. The AI drinks 0.36 potions per fight (32% of fights use one or more).
 - **HP going in:** under 35% HP it kills 7.16 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), [Battle Trance](../cards/battle-trance.md).
 - **Goes with less HP lost (relics):** [Anchor](../relics/anchor.md), [Fossilized Helix](../relics/fossilized-helix.md), [Bag of Preparation](../relics/bag-of-preparation.md).
 - **Goes with less HP lost (potions):** [Block Potion](../potions/block-potion.md), [Distilled Chaos](../potions/distilled-chaos.md), [Skill Potion](../potions/skill-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Cleave](../cards/cleave.md) +0.7, [Entrench](../cards/entrench.md) +0.7, [Havoc](../cards/havoc.md) +0.6.
 
 ## HP going in
 
@@ -73,51 +71,13 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
+Cards have not been tested in this event fight.
 
-### Cards
+## Relics and potions that go with doing better or worse
 
-**Cards to watch out for**
-
-![Cards to watch out for](charts/colosseum-slavers-card-watch.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Cleave](../cards/cleave.md) | +0.71 ±0.20 | (-0.005 ±0.096) | 8,742 |
-| [Entrench](../cards/entrench.md) | +0.70 ±0.20 | +0.115 ±0.084 | 7,886 |
-| [Havoc](../cards/havoc.md) | +0.64 ±0.10 | +0.072 ±0.046 | 42k |
-| [Dark Embrace](../cards/dark-embrace.md) | +0.64 ±0.08 | (+0.028 ±0.034) | 94k |
-| [Barricade](../cards/barricade.md) | +0.63 ±0.12 | (+0.014 ±0.052) | 25k |
-| [Brutality](../cards/brutality.md) | +0.63 ±0.12 | (-0.004 ±0.052) | 26k |
-| [Wild Strike](../cards/wild-strike.md) | +0.62 ±0.17 | (+0.065 ±0.080) | 12k |
-| [Corruption](../cards/corruption.md) | +0.51 ±0.09 | (+0.030 ±0.037) | 55k |
-
-</details>
-
-**Less HP lost with it**
-
-![Less HP lost with it](charts/colosseum-slavers-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -3.41 ±0.08 | +0.055 ±0.030 | 62k |
-| [Feed](../cards/feed.md) | -2.42 ±0.09 | -0.041 ±0.040 | 55k |
-| [Battle Trance](../cards/battle-trance.md) | -0.83 ±0.08 | -0.058 ±0.033 | 89k |
-| [Power Through](../cards/power-through.md) | -0.44 ±0.08 | -0.044 ±0.035 | 63k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.43 ±0.08 | (-0.018 ±0.036) | 143k |
-| [Shockwave](../cards/shockwave.md) | -0.38 ±0.08 | -0.049 ±0.033 | 92k |
-| [Impervious](../cards/impervious.md) | -0.32 ±0.09 | (+0.001 ±0.038) | 49k |
-| [Spot Weakness](../cards/spot-weakness.md) | -0.31 ±0.09 | (+0.036 ±0.037) | 55k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random.
 
 ### Relics
 

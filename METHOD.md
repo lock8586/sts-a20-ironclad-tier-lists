@@ -215,10 +215,16 @@ The pages in [enemies/](enemies/README.md) rate a fight by how often it kills.
   with the same weights for every fight. It does not make runs equal in any other way, so compare within an act and
   fight type.
 - **HP lost** is HP going in minus the lowest point of the fight, as a share of max HP. A death counts as all of it.
-- **Cards, relics and potions** are compared by what the run held going in, against runs that did not, matched on HP,
-  floor and deck size, using the HP still missing after the fight. This is correlation: the AI chose what it holds. For a
-  fairer test of a card or relic against a boss, use the boss tables on its own page (offered against not offered).
-  Curses are left out of the card lists and shown in a table of their own on each page.
+- **Cards** are tested. From real games, the deck about to enter a fight plays it twice, as it was and with one copy of the
+  card removed, against every enemy of the same kind (same act; early hallway, late hallway, elite or boss). The public
+  network plays. The difference is what that copy did in that fight. Unchanged replays ended with the published HP in 95
+  to 99.9% of checks (88% for Act 1 bosses), with no lean either way. Listed only at two standard errors from zero; with
+  thousands of results, a few will still be chance. Act 3 boss results cover the first of the two bosses. Event fights
+  were not tested. Code: `code/card_fights.py` (engine patch for elites: `code/elite_pilot_patch.py`), results:
+  `code/card_fights.json`.
+- **Relics, potions and curses** are not tested. They are compared by what the run held going in, against runs that did
+  not, matched on HP, floor and deck size, using the HP still missing after the fight. This is correlation: the AI chose
+  what it holds.
 
 <!-- upgrade-method -->
 ## Upgrades

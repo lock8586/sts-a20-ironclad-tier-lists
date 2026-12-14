@@ -11,10 +11,10 @@
 - **It kills <0.01 per 100 fights** at equal HP (0.01 as actually fought, 120 deaths in 1.8M fights).
 - **It takes 4.0% of max HP** on average, over 3.6 turns. The AI drinks 0.06 potions per fight (6% of fights use one or more).
 - **HP going in:** under 35% HP it kills 0.20 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bandage Up.
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), Bandage Up, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Fossilized Helix](../relics/fossilized-helix.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Entrench](../cards/entrench.md) +1.0, [Dark Embrace](../cards/dark-embrace.md) +0.9, [Rupture](../cards/rupture.md) +0.8.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +1.1, [Rupture](../cards/rupture.md) +0.7, [Dark Embrace](../cards/dark-embrace.md) +0.7.
 
 ## HP going in
 
@@ -76,11 +76,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought 2 Fungi Beasts twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -89,20 +87,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Entrench](../cards/entrench.md) | +1.02 ±0.12 | (+0.002 ±0.020) | 9,162 |
-| [Dark Embrace](../cards/dark-embrace.md) | +0.91 ±0.03 | (+0.002 ±0.004) | 229k |
-| [Rupture](../cards/rupture.md) | +0.79 ±0.10 | (-0.009 ±0.017) | 13k |
-| [Corruption](../cards/corruption.md) | +0.76 ±0.04 | (+0.005 ±0.005) | 85k |
-| [Barricade](../cards/barricade.md) | +0.75 ±0.06 | (-0.002 ±0.009) | 34k |
-| [Offering](../cards/offering.md) | +0.74 ±0.04 | (-0.003 ±0.005) | 114k |
-| [Dual Wield](../cards/dual-wield.md) | +0.70 ±0.10 | (-0.001 ±0.018) | 12k |
-| [Blood for Blood](../cards/blood-for-blood.md) | +0.70 ±0.03 | (+0.003 ±0.004) | 208k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +1.06 ±0.36 | (-0.100 ±0.200) | -0.40 ±0.38 | 1,000 |
+| [Rupture](../cards/rupture.md) | +0.69 ±0.38 | 0.000 ±0.000 | (-0.39 ±0.40) | 1,000 |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.67 ±0.34 | 0.000 ±0.000 | -0.42 ±0.36 | 1,000 |
+| The Bomb | +0.66 ±0.41 | 0.000 ±0.000 | (+0.34 ±0.42) | 1,000 |
+| [Corruption](../cards/corruption.md) | +0.62 ±0.36 | (+0.100 ±0.200) | (+0.20 ±0.35) | 1,000 |
+| [Barricade](../cards/barricade.md) | +0.60 ±0.33 | 0.000 ±0.000 | -0.32 ±0.32 | 1,000 |
+| [Demon Form](../cards/demon-form.md) | +0.59 ±0.35 | 0.000 ±0.000 | (+0.15 ±0.35) | 1,000 |
+| Metamorphosis | +0.57 ±0.40 | (-0.100 ±0.347) | +1.23 ±0.43 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/2-fungi-beasts-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -6.27 ±0.54 | 0.000 ±0.000 | -0.67 ±0.42 | 1,000 |
+| Bandage Up | -3.48 ±0.40 | 0.000 ±0.000 | (+0.29 ±0.37) | 1,000 |
+| [Feed](../cards/feed.md) | -3.34 ±0.35 | 0.000 ±0.000 | (+0.13 ±0.36) | 1,000 |
+| [Immolate](../cards/immolate.md) | -2.09 ±0.35 | 0.000 ±0.000 | +1.51 ±0.37 | 1,000 |
+| Apotheosis | -1.63 ±0.40 | 0.000 ±0.000 | +2.29 ±0.40 | 1,000 |
+| Dramatic Entrance | -1.58 ±0.34 | 0.000 ±0.000 | +2.06 ±0.36 | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | -1.23 ±0.36 | 0.000 ±0.000 | +1.18 ±0.39 | 1,000 |
+| Dark Shackles | -1.19 ±0.33 | 0.000 ±0.000 | +1.15 ±0.35 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +0.43 ±0.35 | 0.000 ±0.000 | (-0.22 ±0.34) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.31 ±0.33) | 0.000 ±0.000 | (-0.07 ±0.34) | 1,000 |
+| [Defend](../cards/defend.md) | (-0.12 ±0.36) | 0.000 ±0.000 | (+0.03 ±0.35) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -116,25 +147,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/2-fungi-beasts-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -5.79 ±0.04 | (+0.003 ±0.005) | 107k |
-| [Feed](../cards/feed.md) | -2.76 ±0.03 | (-0.002 ±0.004) | 134k |
-| Bandage Up | -2.54 ±0.08 | (-0.005 ±0.010) | 20k |
-| [Immolate](../cards/immolate.md) | -1.00 ±0.04 | (-0.002 ±0.006) | 80k |
-| Dramatic Entrance | -0.82 ±0.05 | (-0.005 ±0.006) | 52k |
-| [Battle Trance](../cards/battle-trance.md) | -0.66 ±0.02 | (-0.002 ±0.003) | 326k |
-| [Shrug It Off](../cards/shrug-it-off.md) | -0.50 ±0.02 | (-0.002 ±0.003) | 635k |
-| [Power Through](../cards/power-through.md) | -0.37 ±0.03 | (-0.001 ±0.004) | 243k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

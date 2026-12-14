@@ -9,6 +9,7 @@ the same weights for every encounter (the share of all fights entered in each ba
 from __future__ import annotations
 
 import argparse
+import json
 import math
 import pickle
 from collections import defaultdict
@@ -33,6 +34,7 @@ BEST = 8
 # every card the game types as a curse (obtainable ones): known to be bad, so listed apart from the cards to watch out for
 CURSES = frozenset(("Ascender's Bane", "Clumsy", "Curse of the Bell", "Decay", "Doubt", "Injury", "Necronomicurse",
                     "Normality", "Pain", "Parasite", "Pride", "Regret", "Shame", "Writhe"))
+STARTERS = ("Strike", "Defend", "Bash")
 WATCH = "Card to watch out for"  # charts.py draws the table with this heading
 HEAD = "[All enemy guides](README.md) · A20 Ironclad · played by an AI, not a human"
 
@@ -154,8 +156,9 @@ def where(k: tuple) -> str:
 
 
 class Site:
-    def __init__(self, D: Data, clone: Path):
+    def __init__(self, D: Data, clone: Path, tested: Path):
         self.D = D
+        self.tested = json.loads(tested.read_text())["cards"]
         self.pages = {k: {p.stem for p in (clone / k).glob("*.md")} for k in ("cards", "relics", "potions", "events")}
 
     def link(self, name: str, kind: str) -> str:
@@ -186,30 +189,83 @@ def curse_table(S: Site, rows: list) -> list[str]:
             for r in sorted(rows, key=lambda r: -r[1]) if r[0] in CURSES]
     if not body:
         return []
-    return ["**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the "
-            "rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).", "",
+    return ["**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held "
+            "the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in "
+            "brackets: cannot be told from no effect).", "",
             table(["Curse", "HP lost", "Deaths per 100", "n fights holding it"], body), ""]
 
 
+# ---- the card test (card_fights.py) ----
+
+def tested_rows(S: Site, e: int) -> list:
+    """(card, extra HP lost with it, its se, deaths per 100, its se, decks, against similar fights or None, its se)."""
+    name, room = S.D.encs[e][2], S.D.encs[e][1]
+    if room == "EVENT":
+        return []
+    return [(c, *v["lost"], *v["dead"], v["n"], *v.get("extra", (None, None)))
+            for c, v in S.tested.get(name, {}).items()]
+
+
+def clearly(rows: list, sign: int, n: int = BEST) -> list:
+    """The n cards clearly on one side (sign 1: cost HP, -1: save it), biggest first. Not the starting cards."""
+    hit = [r for r in rows if sign * r[1] > 0 and abs(r[1]) >= 2 * r[2] and r[0] not in STARTERS]
+    return sorted(hit, key=lambda r: -sign * r[1])[:n]
+
+
+def tested_table(S: Site, rows: list, first: str, second: str) -> str:
+    similar = any(r[6] is not None for r in rows)
+    body = [[S.link(r[0], "cards"), diff(r[1], r[2], 2), diff(r[3], r[4], 3),
+             *([diff(r[6], r[7], 2)] if similar else []), num(r[5])] for r in rows]
+    head = [first, second, "Deaths per 100", *(["Compared with similar fights"] if similar else []), "Decks tested"]
+    return table(head, body)
+
+
+def cards_section(S: Site, e: int, observed: list) -> list[str]:
+    rows = tested_rows(S, e)
+    if not rows:
+        twin = S.D.encs[e][2].removesuffix(" Event")
+        other = next((i for i, k in enumerate(S.D.encs) if k[2] == twin and k[1] != "EVENT"), None)
+        return ["## Cards", "", "Cards have not been tested in this event fight."
+                + (f" The same enemy was tested on {S.me(other)}." if other is not None else ""), ""]
+    decks = sorted(r[5] for r in rows)[len(rows) // 2]
+    similar = any(r[6] is not None for r in rows)
+    out = ["## Cards: tested in this fight", "",
+           f"Real decks from the published games fought {S.D.title[e]} twice: as they were, and with one copy of the card "
+           f"taken out, played by the same AI ({decks:,} decks for most cards). **Extra HP lost** is how much more the "
+           "fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear "
+           "results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). "
+           "It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking."
+           + (" **Compared with similar fights** (in the tables) is this result minus the same test against the other fights "
+              "of this kind and act: above zero, the card does worse here than there." if similar else ""), ""]
+    worse, better = clearly(rows, 1), clearly(rows, -1)
+    if worse:
+        out += ["**Cards to watch out for**", "", tested_table(S, worse, WATCH, "Extra HP lost"), ""]
+    else:
+        out += ["No card clearly cost HP here.", ""]
+    if better:
+        out += ["**Cards that help most**", "", tested_table(S, better, "Card", "HP lost"), ""]
+    start = sorted((r for r in rows if r[0] in STARTERS), key=lambda r: -r[1])
+    if start:
+        out += ["**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table "
+                "below.", "", tested_table(S, start, "Starting card", "Extra HP lost"), ""]
+    return out + curse_table(S, observed)
+
+
 def items_section(S: Site, items: dict) -> list[str]:
-    out = ["## Cards, relics and potions that go with doing better or worse", "",
-           "Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck "
-           "size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike "
-           "the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and "
-           "relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer "
-           "to chance, since drops are random." + (" Smoke Bomb escapes the fight, which is why it looks so good."
-                                                   if any(r[0] == "Smoke Bomb" for r in items["potions"]) else ""), ""]
-    for kind, label in (("cards", "Cards"), ("relics", "Relics"), ("potions", "Potions")):
+    """Relics and potions, which were not tested: runs that held them against runs that did not."""
+    out = ["## Relics and potions that go with doing better or worse", "",
+           "These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going "
+           "in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so "
+           "healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** "
+           "which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are "
+           "closer to chance, since drops are random." + (" Smoke Bomb escapes the fight, which is why it looks so good."
+                                                          if any(r[0] == "Smoke Bomb" for r in items["potions"]) else ""), ""]
+    for kind, label in (("relics", "Relics"), ("potions", "Potions")):
         rows = items[kind]
         if not rows:
             continue
         better, worse = clear(rows, -1), clear(rows, 1)
         out += [f"### {label}", ""]
-        if kind == "cards":
-            if worse:
-                out += watch_table(S, worse)
-            out += curse_table(S, rows)
-            worse = []
         if better:
             out += item_table(S, better, kind, "Less HP lost with it")
         if worse:
@@ -237,13 +293,16 @@ def page(S: Site, e: int, rank: int, peers: list[int]) -> str:
     if low[0] >= 100 and high[0] >= 100:
         out.append(f"- **HP going in:** under 35% HP it kills {pc(100 * low[1] / low[0])} per 100; at 85%+ it kills "
                    f"{pc(100 * high[1] / high[0])}.")
-    for kind, label in (("cards", "card"), ("relics", "relic"), ("potions", "potion")):
+    helps = clearly(tested_rows(S, e), -1, 3)
+    if helps:
+        out.append("- **Cards that help most here (tested):** " + ", ".join(S.link(r[0], "cards") for r in helps) + ".")
+    for kind, label in (("relics", "relic"), ("potions", "potion")):
         good = clear(items[kind], -1, 3)
         if good:
             out.append(f"- **Goes with less HP lost ({label}s):** " + ", ".join(S.link(r[0], kind) for r in good) + ".")
-    bad = clear(items["cards"], 1, 3)
+    bad = clearly(tested_rows(S, e), 1, 3)
     if bad:
-        out.append("- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): "
+        out.append("- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): "
                    + ", ".join(f"{S.link(r[0], 'cards')} {plus(r[1], 1)}" for r in bad) + ".")
     out += ["", "## HP going in", ""]
     body = []
@@ -267,6 +326,7 @@ def page(S: Site, e: int, rank: int, peers: list[int]) -> str:
         out += ["## What the AI drinks here", "",
                 table(["Potion", "Fights it was drunk in", "Share of fights"],
                       [[S.link(p, "potions"), num(f), f"{100 * f / s['n']:.1f}%"] for f, _, p in drunk]), ""]
+    out += cards_section(S, e, items["cards"])
     out += items_section(S, items)
     if room == "BOSS" or act == 4:
         out += ["## More on this boss", "",
@@ -341,9 +401,10 @@ def main() -> None:
     ap.add_argument("--clone", required=True)
     ap.add_argument("--out", default="enemies")
     ap.add_argument("--images", default="images")
+    ap.add_argument("--cards", default=str(Path(__file__).with_name("card_fights.json")), help="card_fights.py's report")
     a = ap.parse_args()
     D = Data(Path(a.work))
-    S = Site(D, Path(a.clone))
+    S = Site(D, Path(a.clone), Path(a.cards))
     out, images = Path(a.out), Path(a.images)
     out.mkdir(parents=True, exist_ok=True)
     order = sorted(range(len(D.encs)), key=lambda e: (-D.stats[e]["adj"], -D.stats[e]["lost"]))

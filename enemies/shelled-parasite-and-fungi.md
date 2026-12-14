@@ -11,10 +11,10 @@
 - **It kills 0.14 per 100 fights** at equal HP (0.24 as actually fought, 4,420 deaths in 1.9M fights).
 - **It takes 15.1% of max HP** on average, over 5.3 turns. The AI drinks 0.31 potions per fight (29% of fights use one or more).
 - **HP going in:** under 35% HP it kills 11.35 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), Apotheosis, Apparition.
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Anchor](../relics/anchor.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.8, Dramatic Entrance +1.5, [Immolate](../cards/immolate.md) +1.5.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Searing Blow](../cards/searing-blow.md) +2.3, [Cleave](../cards/cleave.md) +2.2, Hand of Greed +2.0.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Shelled Parasite and Fungi twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Clash](../cards/clash.md) | +1.80 ±0.16 | +0.172 ±0.076 | 22k |
-| Dramatic Entrance | +1.53 ±0.10 | +0.056 ±0.038 | 58k |
-| [Immolate](../cards/immolate.md) | +1.49 ±0.05 | +0.054 ±0.023 | 202k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.22 ±0.12 | +0.143 ±0.056 | 38k |
-| [Strike](../cards/strike.md) | +1.10 ±0.04 | -0.045 ±0.015 | 1.4M |
-| [Barricade](../cards/barricade.md) | +1.03 ±0.05 | (+0.004 ±0.022) | 196k |
-| [Searing Blow](../cards/searing-blow.md) | +1.01 ±0.17 | +0.169 ±0.081 | 18k |
-| Trip | +0.99 ±0.26 | (+0.062 ±0.116) | 8,197 |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Searing Blow](../cards/searing-blow.md) | +2.29 ±0.75 | (-0.100 ±0.347) | +1.04 ±0.72 | 1,000 |
+| [Cleave](../cards/cleave.md) | +2.18 ±0.71 | +0.400 ±0.399 | +1.19 ±0.69 | 1,000 |
+| Hand of Greed | +2.00 ±0.73 | (-0.100 ±0.200) | +1.42 ±0.69 | 1,000 |
+| [Wild Strike](../cards/wild-strike.md) | +1.88 ±0.73 | +0.600 ±0.565 | +1.53 ±0.68 | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.77 ±0.69 | (+0.100 ±0.200) | +0.97 ±0.65 | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.71 ±0.71 | +0.500 ±0.446 | +0.83 ±0.67 | 1,000 |
+| [Combust](../cards/combust.md) | +1.61 ±0.69 | (+0.100 ±0.447) | +1.01 ±0.66 | 1,000 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +1.40 ±0.67 | (+0.200 ±0.283) | +0.85 ±0.62 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/shelled-parasite-and-fungi-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -7.60 ±0.74 | (+0.100 ±0.200) | -2.89 ±0.62 | 1,000 |
+| Apotheosis | -5.43 ±0.84 | (-0.400 ±0.632) | -1.68 ±0.75 | 1,000 |
+| Apparition | -4.26 ±1.20 | (-0.300 ±0.663) | -1.69 ±1.14 | 1,000 |
+| Bandage Up | -3.56 ±0.72 | (+0.200 ±0.283) | -0.82 ±0.66 | 1,000 |
+| J.A.X. | -3.50 ±0.78 | (+0.200 ±0.283) | -1.21 ±0.73 | 1,000 |
+| [Power Through](../cards/power-through.md) | -3.17 ±0.72 | (-0.400 ±0.489) | -2.02 ±0.67 | 1,000 |
+| [Corruption](../cards/corruption.md) | -2.93 ±0.72 | (+0.100 ±0.347) | (-0.11 ±0.69) | 1,000 |
+| Master of Strategy | -2.91 ±0.70 | (-0.200 ±0.400) | -0.96 ±0.70 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.85 ±0.67 | (0.000 ±0.283) | +0.92 ±0.64 | 1,000 |
+| [Bash](../cards/bash.md) | +1.13 ±0.65 | (-0.100 ±0.200) | (+0.49 ±0.61) | 1,000 |
+| [Defend](../cards/defend.md) | (+0.44 ±0.65) | (0.000 ±0.283) | (-0.13 ±0.61) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -119,25 +150,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/shelled-parasite-and-fungi-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Bite | -5.62 ±0.17 | +0.311 ±0.063 | 16k |
-| [Reaper](../cards/reaper.md) | -5.11 ±0.04 | +0.046 ±0.013 | 510k |
-| [Feed](../cards/feed.md) | -2.04 ±0.04 | -0.065 ±0.014 | 627k |
-| [Battle Trance](../cards/battle-trance.md) | -1.30 ±0.03 | -0.080 ±0.013 | 729k |
-| Apparition | -1.20 ±0.14 | +0.203 ±0.047 | 25k |
-| [Shockwave](../cards/shockwave.md) | -1.15 ±0.03 | -0.085 ±0.013 | 753k |
-| [Spot Weakness](../cards/spot-weakness.md) | -0.86 ±0.04 | (+0.003 ±0.015) | 435k |
-| [Impervious](../cards/impervious.md) | -0.77 ±0.04 | -0.068 ±0.015 | 405k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

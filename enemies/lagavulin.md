@@ -11,10 +11,10 @@
 - **It kills 0.13 per 100 fights** at equal HP (0.16 as actually fought, 6,374 deaths in 3.9M fights).
 - **It takes 19.0% of max HP** on average, over 6.7 turns. The AI drinks 0.58 potions per fight (50% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.53 per 100; at 85%+ it kills 0.06.
-- **Goes with less HP lost (cards):** Apotheosis, [Demon Form](../cards/demon-form.md), [Barricade](../cards/barricade.md).
+- **Cards that help most here (tested):** Apotheosis, Metamorphosis, [Demon Form](../cards/demon-form.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Ice Cream](../relics/ice-cream.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Whirlwind](../cards/whirlwind.md) +3.4, [Thunderclap](../cards/thunderclap.md) +3.2, [Perfected Strike](../cards/perfected-strike.md) +2.9.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Entrench](../cards/entrench.md) +2.9, [Dual Wield](../cards/dual-wield.md) +2.1, [Searing Blow](../cards/searing-blow.md) +2.1.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Lagavulin twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,49 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Whirlwind](../cards/whirlwind.md) | +3.36 ±0.07 | +0.086 ±0.021 | 158k |
-| [Thunderclap](../cards/thunderclap.md) | +3.24 ±0.10 | +0.130 ±0.031 | 85k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.92 ±0.11 | +0.078 ±0.034 | 66k |
-| [Cleave](../cards/cleave.md) | +2.80 ±0.09 | +0.106 ±0.025 | 117k |
-| [Entrench](../cards/entrench.md) | +2.67 ±0.23 | +0.145 ±0.063 | 16k |
-| [Searing Blow](../cards/searing-blow.md) | +2.61 ±0.22 | +0.069 ±0.065 | 17k |
-| Finesse | +2.50 ±0.18 | (-0.020 ±0.048) | 25k |
-| Hand of Greed | +2.24 ±0.21 | (+0.016 ±0.055) | 19k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +2.95 ±0.84 | (0.000 ±0.283) | (-0.63 ±1.06) | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +2.12 ±0.84 | (+0.100 ±0.447) | (-0.34 ±1.08) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +2.06 ±0.82 | (0.000 ±0.283) | +1.98 ±1.08 | 1,000 |
+| [Heavy Blade](../cards/heavy-blade.md) | +1.14 ±0.83 | (-0.100 ±0.200) | +2.36 ±1.08 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/lagavulin-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -23.52 ±1.18 | -1.200 ±0.689 | -13.00 ±1.30 | 1,000 |
+| Metamorphosis | -20.56 ±1.39 | -3.100 ±1.097 | -12.61 ±1.39 | 1,000 |
+| [Demon Form](../cards/demon-form.md) | -11.35 ±1.05 | -0.600 ±0.489 | -10.46 ±1.17 | 1,000 |
+| The Bomb | -10.90 ±1.16 | -1.804 ±0.843 | -4.79 ±1.27 | 998 |
+| Magnetism | -10.16 ±1.18 | -0.900 ±0.598 | -11.00 ±1.34 | 1,000 |
+| [Bludgeon](../cards/bludgeon.md) | -9.86 ±1.18 | -2.300 ±0.949 | +2.05 ±1.20 | 1,000 |
+| [Fiend Fire](../cards/fiend-fire.md) | -8.48 ±0.95 | (-0.300 ±0.447) | (+0.15 ±1.11) | 1,000 |
+| [Juggernaut](../cards/juggernaut.md) | -8.17 ±1.03 | -1.000 ±0.630 | -7.05 ±1.20 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.99 ±0.80 | (0.000 ±0.400) | +1.15 ±1.02 | 1,000 |
+| [Defend](../cards/defend.md) | +1.00 ±0.80 | (+0.200 ±0.283) | (+0.02 ±1.04) | 1,000 |
+| [Bash](../cards/bash.md) | -2.56 ±0.93 | -0.900 ±0.661 | (-0.30 ±1.08) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -117,25 +144,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/lagavulin-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Apotheosis | -8.42 ±0.10 | -0.105 ±0.022 | 95k |
-| [Demon Form](../cards/demon-form.md) | -5.70 ±0.09 | -0.114 ±0.023 | 119k |
-| [Barricade](../cards/barricade.md) | -5.68 ±0.12 | +0.051 ±0.030 | 61k |
-| [Shockwave](../cards/shockwave.md) | -5.33 ±0.04 | -0.092 ±0.010 | 710k |
-| [Corruption](../cards/corruption.md) | -4.78 ±0.08 | -0.071 ±0.019 | 150k |
-| [Juggernaut](../cards/juggernaut.md) | -4.40 ±0.11 | -0.100 ±0.030 | 67k |
-| Metamorphosis | -4.06 ±0.31 | (-0.060 ±0.087) | 8,535 |
-| [Battle Trance](../cards/battle-trance.md) | -3.84 ±0.04 | -0.086 ±0.010 | 707k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

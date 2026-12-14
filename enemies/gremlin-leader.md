@@ -11,10 +11,10 @@
 - **It kills 0.35 per 100 fights** at equal HP (0.34 as actually fought, 11k deaths in 3.2M fights).
 - **It takes 14.6% of max HP** on average, over 5.1 turns. The AI drinks 0.51 potions per fight (43% of fights use one or more).
 - **HP going in:** under 35% HP it kills 8.98 per 100; at 85%+ it kills 0.14.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., Bite.
+- **Cards that help most here (tested):** [Reaper](../cards/reaper.md), Apotheosis, J.A.X..
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Runic Pyramid](../relics/runic-pyramid.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +1.6, [Defend](../cards/defend.md) +1.4, [Juggernaut](../cards/juggernaut.md) +1.3.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Perfected Strike](../cards/perfected-strike.md) +1.4, [Sword Boomerang](../cards/sword-boomerang.md) +1.3, [Clash](../cards/clash.md) +1.2.
 
 ## HP going in
 
@@ -74,11 +74,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought Gremlin Leader twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -87,20 +85,51 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Magnetism | +1.62 ±0.31 | +0.419 ±0.127 | 8,381 |
-| [Defend](../cards/defend.md) | +1.45 ±0.05 | +0.101 ±0.020 | 2.9M |
-| [Juggernaut](../cards/juggernaut.md) | +1.29 ±0.06 | +0.060 ±0.024 | 214k |
-| [Evolve](../cards/evolve.md) | +1.26 ±0.03 | +0.111 ±0.014 | 882k |
-| [Metallicize](../cards/metallicize.md) | +1.22 ±0.04 | +0.104 ±0.016 | 631k |
-| [Clash](../cards/clash.md) | +1.17 ±0.16 | +0.265 ±0.070 | 34k |
-| Apparition | +1.16 ±0.14 | +1.092 ±0.052 | 38k |
-| Good Instincts | +1.15 ±0.26 | +0.193 ±0.113 | 11k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +1.36 ±1.05 | (+0.100 ±0.600) | (+0.19 ±1.20) | 1,000 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +1.30 ±0.95 | (0.000 ±0.566) | (+0.55 ±1.06) | 1,000 |
+| [Clash](../cards/clash.md) | +1.19 ±0.96 | (+0.300 ±0.721) | (-0.42 ±1.15) | 1,000 |
+| [Hemokinesis](../cards/hemokinesis.md) | +1.19 ±0.99 | (-0.200 ±0.283) | (-0.41 ±1.08) | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.15 ±0.88 | (+0.100 ±0.347) | -1.15 ±0.99 | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.08 ±0.98 | (-0.200 ±0.633) | (-0.82 ±1.15) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/gremlin-leader-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Reaper](../cards/reaper.md) | -7.39 ±1.02 | (+0.100 ±0.600) | (-1.04 ±1.08) | 1,000 |
+| Apotheosis | -6.49 ±1.19 | -1.200 ±0.689 | (-0.32 ±1.26) | 1,000 |
+| J.A.X. | -6.33 ±1.13 | -1.000 ±0.630 | (-0.77 ±1.20) | 1,000 |
+| [Corruption](../cards/corruption.md) | -5.68 ±1.10 | (-0.500 ±0.528) | (+0.23 ±1.16) | 1,000 |
+| Master of Strategy | -3.95 ±1.08 | (-0.200 ±0.490) | (+0.96 ±1.22) | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -3.55 ±0.99 | -0.400 ±0.399 | (+0.58 ±1.16) | 1,000 |
+| [Immolate](../cards/immolate.md) | -3.35 ±1.11 | -0.800 ±0.691 | -1.25 ±1.19 | 1,000 |
+| [Shockwave](../cards/shockwave.md) | -3.12 ±0.92 | (-0.200 ±0.283) | +1.21 ±1.02 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.73 ±0.94 | (-0.200 ±0.400) | (+0.55 ±1.07) | 1,000 |
+| [Defend](../cards/defend.md) | +1.16 ±0.88 | (0.000 ±0.283) | (+0.64 ±0.98) | 1,000 |
+| [Bash](../cards/bash.md) | +1.08 ±0.91 | (-0.200 ±0.400) | (+0.32 ±1.07) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -118,25 +147,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/gremlin-leader-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Reaper](../cards/reaper.md) | -6.87 ±0.03 | (-0.013 ±0.013) | 890k |
-| J.A.X. | -5.31 ±0.38 | (-0.089 ±0.138) | 5,120 |
-| Bite | -2.26 ±0.15 | +0.635 ±0.058 | 32k |
-| [Battle Trance](../cards/battle-trance.md) | -1.46 ±0.03 | -0.196 ±0.013 | 1.3M |
-| Dramatic Entrance | -1.39 ±0.09 | -0.134 ±0.037 | 112k |
-| [Spot Weakness](../cards/spot-weakness.md) | -1.22 ±0.04 | -0.093 ±0.015 | 793k |
-| [Corruption](../cards/corruption.md) | -1.22 ±0.04 | -0.096 ±0.015 | 812k |
-| [Inflame](../cards/inflame.md) | -1.21 ±0.04 | -0.070 ±0.016 | 668k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

@@ -11,10 +11,10 @@
 - **It kills 0.34 per 100 fights** at equal HP (0.54 as actually fought, 8,888 deaths in 1.7M fights).
 - **It takes 22.8% of max HP** on average, over 12.8 turns. The AI drinks 0.48 potions per fight (42% of fights use one or more).
 - **HP going in:** under 35% HP it kills 1.85 per 100; at 85%+ it kills 0.17.
-- **Goes with less HP lost (cards):** [Disarm](../cards/disarm.md), [Battle Trance](../cards/battle-trance.md), Apotheosis.
+- **Cards that help most here (tested):** Apotheosis, [Armaments](../cards/armaments.md), [Disarm](../cards/disarm.md).
 - **Goes with less HP lost (relics):** [Pocketwatch](../relics/pocketwatch.md), [Fossilized Helix](../relics/fossilized-helix.md), [Ice Cream](../relics/ice-cream.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Fire Potion](../potions/fire-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Corruption](../cards/corruption.md) +4.1, [Dual Wield](../cards/dual-wield.md) +4.1, [Clash](../cards/clash.md) +3.7.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Searing Blow](../cards/searing-blow.md) +3.0, [Combust](../cards/combust.md) +3.0, [Cleave](../cards/cleave.md) +2.8.
 
 ## HP going in
 
@@ -54,11 +54,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought The Guardian twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -67,20 +65,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | +4.09 ±0.10 | +0.280 ±0.039 | 128k |
-| [Dual Wield](../cards/dual-wield.md) | +4.07 ±0.31 | +0.568 ±0.139 | 12k |
-| [Clash](../cards/clash.md) | +3.67 ±0.31 | +0.576 ±0.136 | 12k |
-| [Searing Blow](../cards/searing-blow.md) | +3.36 ±0.42 | +0.406 ±0.187 | 6,529 |
-| [Combust](../cards/combust.md) | +3.31 ±0.22 | +0.414 ±0.097 | 24k |
-| [Brutality](../cards/brutality.md) | +3.28 ±0.15 | +0.087 ±0.061 | 57k |
-| [Thunderclap](../cards/thunderclap.md) | +3.16 ±0.19 | +0.387 ±0.087 | 31k |
-| [Perfected Strike](../cards/perfected-strike.md) | +3.12 ±0.24 | +0.420 ±0.105 | 21k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Searing Blow](../cards/searing-blow.md) | +3.03 ±1.13 | +1.300 ±1.036 | (+1.25 ±1.35) | 1,000 |
+| [Combust](../cards/combust.md) | +3.02 ±1.12 | (+1.000 ±1.057) | +5.30 ±1.38 | 1,000 |
+| [Cleave](../cards/cleave.md) | +2.82 ±1.12 | (+0.400 ±1.020) | +2.91 ±1.38 | 1,000 |
+| [Dual Wield](../cards/dual-wield.md) | +2.73 ±1.12 | (+0.800 ±1.131) | +2.72 ±1.35 | 1,000 |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.46 ±1.15 | (+0.500 ±1.217) | +1.77 ±1.43 | 1,000 |
+| [Heavy Blade](../cards/heavy-blade.md) | +1.98 ±1.13 | (+0.900 ±1.113) | +2.02 ±1.36 | 1,000 |
+| [Clash](../cards/clash.md) | +1.89 ±1.14 | +1.300 ±1.147 | +1.42 ±1.41 | 1,000 |
+| [Thunderclap](../cards/thunderclap.md) | +1.59 ±1.17 | (-0.300 ±1.149) | +2.34 ±1.40 | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/the-guardian-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -22.37 ±1.48 | -6.400 ±1.549 | (-0.19 ±1.54) | 1,000 |
+| [Armaments](../cards/armaments.md) | -11.14 ±1.31 | -3.600 ±1.277 | -4.55 ±1.50 | 1,000 |
+| [Disarm](../cards/disarm.md) | -9.33 ±1.12 | -2.200 ±0.970 | -4.69 ±1.39 | 1,000 |
+| Magnetism | -9.27 ±1.36 | -4.000 ±1.392 | +3.21 ±1.63 | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -9.13 ±1.15 | -2.100 ±0.992 | (-0.76 ±1.38) | 1,000 |
+| [Reaper](../cards/reaper.md) | -7.97 ±1.21 | (-0.200 ±0.693) | (-0.33 ±1.46) | 1,000 |
+| Blind | -6.63 ±1.18 | -1.000 ±0.936 | -3.27 ±1.38 | 1,000 |
+| [Power Through](../cards/power-through.md) | -6.49 ±1.23 | -1.400 ±0.976 | -4.05 ±1.41 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +3.46 ±1.08 | (+0.300 ±0.775) | +1.61 ±1.36 | 1,000 |
+| [Defend](../cards/defend.md) | (+1.02 ±1.10) | (-0.400 ±0.895) | (-0.61 ±1.38) | 1,000 |
+| [Bash](../cards/bash.md) | (+0.81 ±1.08) | (-0.500 ±1.000) | +2.34 ±1.36 | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -93,25 +124,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/the-guardian-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Disarm](../cards/disarm.md) | -6.00 ±0.07 | -0.425 ±0.032 | 271k |
-| [Battle Trance](../cards/battle-trance.md) | -5.94 ±0.06 | -0.338 ±0.025 | 440k |
-| Apotheosis | -5.40 ±0.16 | -0.315 ±0.064 | 47k |
-| [Reaper](../cards/reaper.md) | -4.33 ±0.09 | (+0.014 ±0.034) | 154k |
-| [Barricade](../cards/barricade.md) | -3.52 ±0.13 | -0.284 ±0.059 | 69k |
-| [Armaments](../cards/armaments.md) | -3.08 ±0.05 | -0.295 ±0.023 | 725k |
-| [Berserk](../cards/berserk.md) | -2.98 ±0.25 | (+0.048 ±0.115) | 18k |
-| [Metallicize](../cards/metallicize.md) | -2.71 ±0.07 | -0.265 ±0.032 | 260k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 

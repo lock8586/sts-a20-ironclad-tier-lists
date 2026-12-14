@@ -11,10 +11,10 @@
 - **It kills 0.11 per 100 fights** at equal HP (0.06 as actually fought, 1,205 deaths in 2.0M fights).
 - **It takes 10.5% of max HP** on average, over 5.2 turns. The AI drinks 0.32 potions per fight (29% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.89 per 100; at 85%+ it kills 0.02.
-- **Goes with less HP lost (cards):** Bite, [Shockwave](../cards/shockwave.md), [Reaper](../cards/reaper.md).
+- **Cards that help most here (tested):** Apotheosis, [Flame Barrier](../cards/flame-barrier.md), [Shockwave](../cards/shockwave.md).
 - **Goes with less HP lost (relics):** [Bronze Scales](../relics/bronze-scales.md), [Tungsten Rod](../relics/tungsten-rod.md), [Necronomicon](../relics/necronomicon.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
-- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +8.8, [Defend](../cards/defend.md) +1.6, [Strike](../cards/strike.md) +1.6.
+- **⚠️ Cards to watch out for** (tested: extra HP lost with one, in points of max HP): [Perfected Strike](../cards/perfected-strike.md) +1.8, [Rampage](../cards/rampage.md) +1.5, [Rupture](../cards/rupture.md) +1.4.
 
 ## HP going in
 
@@ -77,11 +77,9 @@ Low-HP runs are different runs (they have been struggling), so this is not only 
 
 </details>
 
-## Cards, relics and potions that go with doing better or worse
+## Cards: tested in this fight
 
-Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which cards and relics a run holds is mostly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
-
-### Cards
+Real decks from the published games fought 3 Byrds twice: as they were, and with one copy of the card taken out, played by the same AI (1,000 decks for most cards). **Extra HP lost** is how much more the fight cost with the card, in points of max HP: above zero, the card hurt; below zero, it helped. Only clear results are listed (at least two standard errors from zero; with this many tests, a few will still be chance). It measures one copy, in this one fight, as this AI plays it: not whether the card is worth taking. **Compared with similar fights** (in the tables) is this result minus the same test against the other fights of this kind and act: above zero, the card does worse here than there.
 
 **Cards to watch out for**
 
@@ -90,20 +88,53 @@ Fights where the run held the thing, against fights where it did not, matched on
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Apparition | +8.79 ±0.26 | +0.417 ±0.055 | 6,901 |
-| [Defend](../cards/defend.md) | +1.64 ±0.05 | +0.037 ±0.011 | 1.7M |
-| [Strike](../cards/strike.md) | +1.58 ±0.04 | +0.043 ±0.010 | 1.6M |
-| Hand of Greed | +1.57 ±0.22 | (-0.006 ±0.048) | 9,822 |
-| Trip | +1.12 ±0.26 | (+0.037 ±0.060) | 7,581 |
-| [Brutality](../cards/brutality.md) | +0.90 ±0.05 | -0.020 ±0.012 | 186k |
-| [Barricade](../cards/barricade.md) | +0.86 ±0.06 | (-0.001 ±0.013) | 164k |
-| [Clothesline](../cards/clothesline.md) | +0.83 ±0.04 | +0.030 ±0.010 | 292k |
+| Card to watch out for | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +1.78 ±0.66 | 0.000 ±0.000 | (+0.47 ±0.66) | 1,000 |
+| [Rampage](../cards/rampage.md) | +1.49 ±0.66 | 0.000 ±0.000 | +0.91 ±0.66 | 1,000 |
+| [Rupture](../cards/rupture.md) | +1.35 ±0.73 | (+0.100 ±0.200) | (+0.27 ±0.73) | 1,000 |
+| [Searing Blow](../cards/searing-blow.md) | +1.32 ±0.72 | (+0.200 ±0.283) | (-0.11 ±0.69) | 1,000 |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +1.21 ±0.66 | 0.000 ±0.000 | (+0.42 ±0.67) | 1,000 |
+| [Sever Soul](../cards/sever-soul.md) | +1.15 ±0.71 | 0.000 ±0.000 | +1.24 ±0.70 | 1,000 |
+| [Hemokinesis](../cards/hemokinesis.md) | +1.09 ±0.72 | (-0.100 ±0.200) | (+0.36 ±0.70) | 1,000 |
+| [Barricade](../cards/barricade.md) | +1.04 ±0.69 | (+0.100 ±0.200) | (+0.56 ±0.71) | 1,000 |
 
 </details>
 
-**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+**Cards that help most**
+
+![Cards that help most](charts/3-byrds-card-saves.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card | HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| Apotheosis | -4.53 ±0.78 | 0.000 ±0.000 | (+0.28 ±0.75) | 1,000 |
+| [Flame Barrier](../cards/flame-barrier.md) | -4.19 ±0.68 | (-0.100 ±0.200) | -2.48 ±0.67 | 1,000 |
+| [Shockwave](../cards/shockwave.md) | -4.05 ±0.71 | (-0.100 ±0.200) | -2.40 ±0.73 | 1,000 |
+| [Reaper](../cards/reaper.md) | -4.02 ±0.71 | (-0.200 ±0.283) | (-0.59 ±0.67) | 1,000 |
+| [Battle Trance](../cards/battle-trance.md) | -3.23 ±0.72 | (-0.200 ±0.283) | (-0.49 ±0.70) | 1,000 |
+| [Whirlwind](../cards/whirlwind.md) | -3.20 ±0.82 | (0.000 ±0.283) | -3.57 ±0.79 | 1,000 |
+| Bandage Up | -3.09 ±0.71 | (+0.100 ±0.200) | (-0.12 ±0.73) | 1,000 |
+| [Feed](../cards/feed.md) | -3.02 ±0.68 | (-0.100 ±0.200) | -0.86 ±0.68 | 1,000 |
+
+</details>
+
+**Starting cards** (Strike, Defend, Bash) are left out of the lists above; their results are in the table below.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Starting card | Extra HP lost | Deaths per 100 | Compared with similar fights | Decks tested |
+|---|---:|---:|---:|---:|
+| [Strike](../cards/strike.md) | +1.27 ±0.64 | (+0.100 ±0.347) | (-0.19 ±0.63) | 1,000 |
+| [Bash](../cards/bash.md) | +1.03 ±0.61 | (-0.100 ±0.347) | (+0.27 ±0.64) | 1,000 |
+| [Defend](../cards/defend.md) | +0.73 ±0.64 | (0.000 ±0.400) | (+0.18 ±0.65) | 1,000 |
+
+</details>
+
+**Curses were not part of the test**: that they hurt is no surprise. The table below compares runs that held the curse going into this fight with runs that did not, so it is weaker evidence than the lists above (in brackets: cannot be told from no effect).
 
 <details>
 <summary title="Show the table">▦ Table</summary>
@@ -119,25 +150,9 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 </details>
 
-**Less HP lost with it**
+## Relics and potions that go with doing better or worse
 
-![Less HP lost with it](charts/3-byrds-card-saves.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Bite | -5.49 ±0.30 | (+0.057 ±0.072) | 5,456 |
-| [Shockwave](../cards/shockwave.md) | -3.21 ±0.03 | -0.044 ±0.007 | 588k |
-| [Reaper](../cards/reaper.md) | -2.95 ±0.04 | +0.017 ±0.008 | 457k |
-| [Whirlwind](../cards/whirlwind.md) | -2.93 ±0.06 | -0.051 ±0.015 | 126k |
-| [Flame Barrier](../cards/flame-barrier.md) | -2.77 ±0.05 | -0.045 ±0.011 | 219k |
-| [Feed](../cards/feed.md) | -2.71 ±0.04 | -0.016 ±0.008 | 489k |
-| [Pummel](../cards/pummel.md) | -2.61 ±0.06 | -0.038 ±0.014 | 133k |
-| [Battle Trance](../cards/battle-trance.md) | -1.46 ±0.03 | -0.029 ±0.007 | 587k |
-
-</details>
+These were not tested. Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck size. **HP lost** here is what is still missing on the first screen after the fight (so healing counts, unlike the tables above), in points of max HP: negative is better. **Correlation, not proof:** which relics a run holds is partly the AI's choice, and runs that pick them differ in other ways. Potions are closer to chance, since drops are random. Smoke Bomb escapes the fight, which is why it looks so good.
 
 ### Relics
 
