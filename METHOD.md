@@ -172,6 +172,10 @@ buttons were on screen, so every event screen of all 5,000,000 games was read ag
 - **Whole visits** (Knowing Skull, Scrap Ooze, Dead Adventurer): the same replayed screens, strung together visit by visit
   in the order pressed. HP prices are the game's rules, not the HP change on screen. Potion slots are counted from the last
   fight, reward or shop before the event. These are the AI's choices and are not compared for which wins more.
+- **Dead Adventurer:** the games that met it were replayed once more, noting the elite drawn, the relics held on each
+  screen (to tell a search that found the relic from one that found nothing) and the probability the network gave each
+  button. The elite is a random draw, so differences by elite need no matching. With Ectoplasm the gold cannot be picked
+  up, so that find reads as nothing.
 - **Synergies:** the draw comparison again, among runs holding a card or relic and among runs not holding it. Only clear
   cases are listed: 4 standard errors, the same direction in both halves of the games, and enough visits.
 - **What you get:** where the game picks the card or relic (transforms, relic boxes, the wheel), each result is compared

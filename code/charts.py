@@ -354,6 +354,27 @@ def index_points(page: str, href) -> dict[str, tuple[list[tuple], str]]:
 
 # ---- which chart a table gets ----
 
+def shaded(name: str, columns: list[str], rows: list[tuple]) -> str:
+    """A grid of shares, darker for higher. rows: (label, [(percent or None, shown, n)])."""
+    left = max([150] + [int(16 + 7.6 * len(r[0])) for r in rows])
+    wide = (W - 16 - left) / len(columns)
+    body = [text(16, 22, "n in small type", "dim small")]
+    body += [text(left + wide * (i + .5), 22, c, "head", "middle") for i, c in enumerate(columns)]
+    y = 32
+    for label, cells_ in rows:
+        inner = [text(16, y + 25, label)]
+        for i, (share, shown, n) in enumerate(cells_):
+            x = left + wide * i
+            if share is not None:
+                inner.append(f'<rect x="{x + 2:.1f}" y="{y + 2}" width="{wide - 4:.1f}" height="36" rx="4" '
+                             f'style="fill:var(--pos);opacity:{.06 + .5 * share / 100:.2f}"/>')
+            inner.append(text(x + wide / 2, y + 19, shown, "num", "middle") + text(x + wide / 2, y + 33, n, "small num", "middle"))
+        tip = f"{label}: " + ", ".join(f"{c} {s} (n {n})" for c, (_, s, n) in zip(columns, cells_))
+        body.append(row(y, tip, "".join(inner)))
+        y += 40
+    return svg(y + 8, body, name)
+
+
 def count(head) -> str:
     """The sample-size column (event pages count visits, not offers)."""
     return next((h for h in ("n offered", "n") if h in head), "n visits")
@@ -396,6 +417,12 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             return []
         suffix = f"{slugify(head[0])}-{'saves' if data[0][1] > 0 else 'costs'}"
         return [(suffix, bars(head[0], data, "", what="HP saved, % of max"))]
+    if head[0].startswith("Share that "):  # (Dead Adventurer: STS-96)
+        data = []
+        for r in rows:
+            found = [re.fullmatch(r"(\S+) \((.+)\)", plain(c)) for c in r[1:]]
+            data.append((plain(r[0]), [(None if m[1] == "–" else float(m[1].strip("<>%")), m[1], m[2]) for m in found]))
+        return [(slugify(head[0]), shaded(head[0], head[1:], data))] if data else []
     if head[0] == "Enemy":  # the enemy lists stay as tables
         return []
     if head == ["Wins per 100", "Taken", "n offered"]:  # one row, already said in the first line of the page
@@ -432,9 +459,11 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             data.append((plain(r[0]), v, True, plain(r[1]), f"{plain(r[0])}: {plain(r[1])} times, {plain(r[2])} {head[2].lower()}",
                          target(r[0]), False))
         return [("picks", bars(head[0], data, "Times", what=head[2]))] if data else []
-    if (head[0] == "State" and head[-1] == "n screens") or (head[0] == "Button" and head[-1] == "n visits"):
+    if (head[0] == "State" and (head[-1] == "n screens" or head[1] == "Not at all")) or (head[0] == "Button" and head[-1] == "n visits"):
         return [("switch" if head[0] == "State" else "times",
-                 stacked(head[1:-1], [(plain(r[0]), [int(plain(x).strip("<%")) for x in r[1:-1]], plain(r[-1])) for r in rows]))]
+                 stacked(head[1:-1], [(plain(r[0]), [int(plain(x).strip("<>%")) for x in r[1:-1]], plain(r[-1])) for r in rows]))]
+    if head[1:3] == ["Visits", "All"] or head[0] in ("The text says", "Elite") and head[-1] in ("The elite", "n", "Died in the fight"):
+        return []  # (Dead Adventurer: read as they are)
     if head[1:] == ["Visits", "Share"] or head[0] == "Arrived with":  # (whole visits: STS-77)
         arrived = head[0] == "Arrived with"
         data = []
@@ -631,7 +660,7 @@ def build(page: str, static: bool, href, inline: bool, save) -> list[str]:
                 used.add(suffix)
                 out += [pic if inline else f"![{heading}]({save(suffix, pic)})", ""]
         head = [plain(h) for h in cells(lines[0])]
-        shown = head[0] in ("Enemy", "Also held") or head[1:2] == ["Drunk there"]  # (read as they are)
+        shown = head[0] in ("Enemy", "Also held", "The text says") or head[1:2] == ["Drunk there"]  # (read as they are)
         out += lines if shown else details(lines)
     return out
 

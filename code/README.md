@@ -138,7 +138,9 @@ python event_screens.py --part data/p00 --out work/index_events
 python event_extract.py --events work/index_events --index index --db work/offers.duckdb --out work/events --workers 2
 python event_picks.py --events work/index_events --index index --out work/picks.pkl
 python event_repeat_extract.py --events work/index_events --index index --out work/repeat.pkl
-python event_guides.py --repeat work/repeat.pkl --work work/events --picks work/picks.pkl --cards ../cards --relics ../relics --out ../events --images ../images
+python dead_adventurer_extract.py --data data --index index --out work/dead p00 p01 ...
+python dead_adventurer_extract.py --index index --out work/dead --merge work/dead.pkl
+python event_guides.py --dead work/dead.pkl --repeat work/repeat.pkl --work work/events --picks work/picks.pkl --cards ../cards --relics ../relics --out ../events --images ../images
 ```
 
 The replay takes about 3 minutes per part and core; the rest about 30 minutes for all 500 parts.

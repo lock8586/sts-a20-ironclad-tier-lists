@@ -20,6 +20,7 @@ from pathlib import Path
 
 import numpy as np
 
+import dead_adventurer
 import event_repeat
 import tierdraw
 from event_text import EVENTS as TEXT
@@ -50,7 +51,7 @@ def add(into: dict, part: dict) -> None:
 
 
 class Data:
-    def __init__(self, work: str, cards: str, relics: str, picks: str, repeat: str):
+    def __init__(self, work: str, cards: str, relics: str, picks: str, repeat: str, dead: str):
         files = sorted(Path(work).glob("e*.pkl"))
         if not files:
             raise SystemExit(f"no event_extract.py output in {work}")
@@ -69,6 +70,7 @@ class Data:
                     held[k] = cell
         self.events, self.cards, self.relics = W["events"], W["cards"], W["relics"]
         self.files = len(files)
+        self.dead = dead_adventurer.load(dead)  # STS-96: Dead Adventurer has a page top of its own
         self.repeat = event_repeat.load(repeat)  # event -> its whole visits (buttons pressed again and again)
 
         # got / elig: event -> stratum -> [got n, got wins, possible n, possible wins, sums of state x2]
@@ -684,7 +686,7 @@ def summary(D: Data, e: str) -> list[str]:
     else:
         lead = f"Not ranked: too rare ({num(n)} visits)."
     out = [f"{lead}", "", f"**Where:** {rule_text(e)}.", ""]
-    said = answer(D, e)
+    said = dead_adventurer.short_answer(D.dead) if e == event_repeat.DEAD else answer(D, e)
     return out + (["## The short answer", ""] + said + [""] if said else [])
 
 
@@ -693,7 +695,10 @@ def page(D: Data, e: str, images: Path) -> str:
     what, matter = options_section(D, e)
     visit = event_repeat.section(e, D.repeat[e]) if e in D.repeat else []
     clicks = [] if e in D.repeat else clicks_section(D, e)
-    lines += summary(D, e) + visit + what + clicks + picks_section(D, e) + matter
+    picks = picks_section(D, e)
+    if e == event_repeat.DEAD:  # (STS-96: what it finds, the elite and pushing its luck replace the per-press sections)
+        visit, what, picks, matter = dead_adventurer.sections(D.dead), [], [], []
+    lines += summary(D, e) + visit + what + clicks + picks + matter
     lines += sub_section(D, e, images) + rating_section(D, e)
     lines += by_boss_section(D, e) + synergy_section(D, e)
     lines += boss_section(D, e) + links_section(D, e)
@@ -782,6 +787,12 @@ def chat_data(D: Data) -> dict:
             clicks = [[b, round(100 * tot[b][0] / n, 1)] for b in sorted(tot, key=lambda b: -tot[b][0])]
         out[e] = dict(title=title(e), slug=slug(title(e)), tier=D.tiers[e], rank=D.order.index(e) + 1, of=len(D.order),
                       value=round(D.value[e][0], 2), clicks=clicks)
+        each = []  # (STS-94: every screen the page lists, so !ref can quote the same shares)
+        for s in shown:
+            t = pressed(D, e, s)
+            n = sum(v[0] for v in t.values())
+            each.append([[b, round(100 * t[b][0] / n, 4)] for b in sorted(t, key=lambda b: -t[b][0])])
+        out[e]["screens"] = each
         if e in D.repeat:
             out[e]["visit"] = event_repeat.chat(e, D.repeat[e])
     return out
@@ -796,9 +807,10 @@ def main() -> None:
     ap.add_argument("--images", default="images")
     ap.add_argument("--picks", default="picks.pkl", help="event_picks.py's output")
     ap.add_argument("--repeat", default="repeat.pkl", help="event_repeat_extract.py's output")
+    ap.add_argument("--dead", default="dead.pkl", help="dead_adventurer_extract.py --merge's output")
     ap.add_argument("--chat", help="also write the stream bot's !event data to this file")
     a = ap.parse_args()
-    D = Data(a.work, a.cards, a.relics, a.picks, a.repeat)
+    D = Data(a.work, a.cards, a.relics, a.picks, a.repeat, a.dead)
     out, pics = Path(a.out), Path(a.images)
     out.mkdir(parents=True, exist_ok=True)
     pics.mkdir(parents=True, exist_ok=True)

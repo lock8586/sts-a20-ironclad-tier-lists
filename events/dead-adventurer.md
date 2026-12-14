@@ -10,278 +10,290 @@
 
 ## The short answer
 
-- **One visit:** it searches 1.6 times on average and ends up in the elite fight in 79% of visits.
-- **It usually keeps searching:** it leaves without searching in 16% of visits and stops after a search in 2%. It comes out with the relic in 81%.
-- **Most common visits:** Search ×2, elite fight (32%); Search, elite fight (29%); Search ×3, elite fight (17%).
-- **Does it make sense?** Yes. Whether to start is decided mostly by HP: it walks past when hurt and searches when healthy. Once it has started it nearly always keeps going.
+- **Does it know which elite is waiting?** Yes. It never reads the text, but the game engine hands the network the elite the text points to, and it uses it: it starts searching **65%** against Lagavulin, **90%** against Gremlin Nob, **97%** against 3 Sentries. With 30 HP or less: Lagavulin 20%, Gremlin Nob 53%, 3 Sentries 71%.
+- **How far does it push its luck?** All the way 82% of the time (it searches until an elite wakes or nothing is left to search), not at all 16%, part of the way only 2%. The decision is made at the door.
+- **Does what it finds change its mind?** Very little. After a first search it goes on 97% of the time with the relic in hand, 97% after gold and 97% after nothing. With gold and relic both taken, so that there is nothing left to find, it still searches again 97% of the time (18k screens).
+- **For a player:** the opening text names the elite. Flames mean 3 Sentries, horns mean Gremlin Nob, claws mean Lagavulin. The AI is warier of Lagavulin, the costliest fight (23 HP on average, against 13 for Sentries and 14 for Nob). That is what the AI does; it is not a test of what wins more.
 
-## A whole visit
+These follow each of 257k visits from arrival to the end. They are the AI's choices, not a test of which is best: it searched more in some spots, which does not show that searching is better there.
 
-Here one button can be pressed again and again, so these follow each of 257k visits from arrival to the end. They are the AI's choices, not a test of which is best.
+## Can it tell which elite is waiting?
 
-Three searches at most. Behind them are 30 gold, a relic and nothing, in random order. Each search can instead wake an elite: 35% on the first, 60% on the second, 85% on the third. Win the fight and you still get what was left to find.
+Which of the three elites is there is set when the event appears, and the opening text says so if you know the lines:
 
-### How the visit ends
+| The text says | The elite |
+|---|---:|
+| "…the armor and face appear to be scoured by flames." | 3 Sentries |
+| "…it looks as though he's been gouged and trampled by a horned beast." | Gremlin Nob |
+| "…he looks to have been eviscerated and chopped by giant claws." | Lagavulin |
 
-![How the visit ends](charts/dead-adventurer-how-it-ended.svg)
+**The AI is told.** The network does not take in any text. The engine it plays in attaches the waiting elite to the Search, Continue and Fight buttons as an input, so it gets the answer a player has to read out of that sentence. It is not peeking: the game shows the same thing.
 
-<details>
-<summary title="Show the table">▦ Table</summary>
+And it acts on it. Which elite you get is a random draw, so the three groups arrive alike (table below) and a difference in what it does comes from the elite itself.
 
-| How it ended | Visits | Share |
-|---|---:|---:|
-| Elite on search 1 | 76k | 29% |
-| Elite on search 2 | 82k | 32% |
-| Elite on search 3 | 44k | 17% |
-| Left without searching | 41k | 16% |
-| Left after 1 search | 4,466 | 2% |
-| Left after 2 searches | 1,791 | 1% |
-| All three searches, no elite | 7,956 | 3% |
+### Whether it starts searching, by elite
 
-</details>
-
-### Most common visits
-
-![Most common visits](charts/dead-adventurer-in-order.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| In order | Visits | Share |
-|---|---:|---:|
-| Search ×2, elite fight | 82k | 32% |
-| Search, elite fight | 76k | 29% |
-| Search ×3, elite fight | 44k | 17% |
-| Leave | 41k | 16% |
-| Search ×3 | 7,956 | 3% |
-| Search, Leave | 4,466 | 2% |
-| Search ×2, Leave | 1,791 | 1% |
-
-</details>
-
-The ten above are 100% of all visits.
-
-### When it keeps searching
-
-Each time it had the choice, by the state at that moment. HP is the HP it had just before pressing.
-
-![When it keeps searching](charts/dead-adventurer-switch.svg)
+![Whether it starts searching, by elite](charts/dead-adventurer-switch.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
 | State | Search | Leave | n screens |
 |---|---:|---:|---:|
-| HP: under 13 | 28% | 72% | 1,161 |
-| HP: 13-20 | 48% | 52% | 4,258 |
-| HP: 21-30 | 68% | 32% | 16k |
-| HP: 31-45 | 84% | 16% | 77k |
-| HP: 46-60 | 90% | 10% | 153k |
-| HP: 61+ | 94% | 6% | 200k |
-| Gold: under 100 | 87% | 13% | 141k |
-| Gold: 100-199 | 91% | 9% | 204k |
-| Gold: 200-299 | 91% | 9% | 84k |
-| Gold: 300+ | 89% | 11% | 22k |
-| Max HP: under 70 | 89% | 11% | 59k |
-| Max HP: 70-84 | 89% | 11% | 360k |
-| Max HP: 85-99 | 92% | 8% | 32k |
-| Max HP: 100+ | 94% | 6% | 953 |
-| Search: number 1 | 84% | 16% | 257k |
-| Search: number 2 | 97% | 3% | 140k |
-| Search: number 3 | 97% | 3% | 54k |
+| 3 Sentries | 97% | 3% | 86k |
+| Gremlin Nob | 90% | 10% | 86k |
+| Lagavulin | 65% | 35% | 86k |
 
 </details>
 
-### When it gives up
+### Whether it starts searching, by HP and elite
 
-The share that leaves instead of going on, by HP now and which search is next.
+Share that searches, and under it how many times it was asked.
+
+![Whether it starts searching, by HP and elite](charts/dead-adventurer-share-that-searches.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| HP now | Search 1 | Search 2 | Search 3 |
+| Share that searches | 3 Sentries | Gremlin Nob | Lagavulin |
 |---|---:|---:|---:|
-| HP under 13 | 83% | – | – |
-| HP 13-20 | 65% | 6% | – |
-| HP 21-30 | 46% | 4% | 3% |
-| HP 31-45 | 25% | 4% | 4% |
-| HP 46-60 | 14% | 4% | 4% |
-| HP 61+ | 9% | 3% | 3% |
+| HP under 13 | 27% (311) | 21% (345) | 5% (345) |
+| HP 13-20 | 52% (1,169) | 40% (1,073) | 10% (1,062) |
+| HP 21-30 | 81% (3,465) | 60% (3,620) | 24% (3,706) |
+| HP 31-45 | 95% (15k) | 82% (15k) | 49% (15k) |
+| HP 46-60 | 99% (29k) | 93% (29k) | 66% (29k) |
+| HP 61+ | >99% (36k) | 98% (37k) | 77% (36k) |
+| All | 97% (86k) | 90% (86k) | 65% (86k) |
 
 </details>
 
-### How far it goes, by how it arrived
+### The network's own odds
 
-Average searches in a visit, by the state on arrival.
-
-![How far it goes, by how it arrived](charts/dead-adventurer-arrived.svg)
+The AI always takes the likelier button. This is the probability it gave Search before the first press, averaged. It moves with the elite too, and only the elite differs between the rows.
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Arrived with | Average searches | Fought | Got the relic | n visits |
+| Elite | Average odds of searching | Nearly sure to search (90%+) | Nearly sure to leave (10% or less) | n |
 |---|---:|---:|---:|---:|
-| HP: under 35% | 0.74 | 37% | 37% | 9,469 |
-| HP: 35-59% | 1.38 | 69% | 70% | 49k |
-| HP: 60-84% | 1.61 | 81% | 83% | 111k |
-| HP: 85%+ | 1.72 | 86% | 89% | 87k |
-| Gold: under 75 | 1.51 | 75% | 78% | 57k |
-| Gold: 75-199 | 1.60 | 80% | 82% | 145k |
-| Gold: 200+ | 1.58 | 79% | 81% | 55k |
-| Max HP: under 70 | 1.56 | 78% | 80% | 34k |
-| Max HP: 70-84 | 1.57 | 78% | 81% | 205k |
-| Max HP: 85-99 | 1.63 | 82% | 84% | 18k |
-| Max HP: 100+ | 1.73 | 86% | 88% | 519 |
-| Floor: first half of the act | 1.30 | 65% | 67% | 59k |
-| Floor: second half of the act | 1.65 | 83% | 85% | 198k |
-| Free potion slots: 0 | 1.70 | 85% | 88% | 96k |
-| Free potion slots: 1 | 1.55 | 77% | 80% | 111k |
-| Free potion slots: 2 or more | 1.39 | 69% | 71% | 50k |
+| 3 Sentries | 96% | 90% | <1% | 86k |
+| Gremlin Nob | 88% | 75% | 3% | 86k |
+| Lagavulin | 62% | 32% | 12% | 86k |
 
 </details>
 
-### The elite fight
-
-Which of the three it is was set when the event appeared.
+### The three groups arrive alike, and fight differently
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Elite | Fights | HP lost | Died |
+| Elite | n visits | HP | Max HP | Gold | Deck size | Floor | HP lost in the fight | Died in the fight |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3 Sentries | 86k | 56.0 | 75.9 | 142 | 16.4 | 11.0 | 12.5 | 0.3% |
+| Gremlin Nob | 86k | 56.0 | 75.9 | 142 | 16.4 | 11.0 | 14.0 | 0.5% |
+| Lagavulin | 86k | 55.9 | 75.9 | 142 | 16.4 | 11.0 | 22.6 | 1.1% |
+
+</details>
+
+HP, max HP, gold, deck size and floor are on arrival. Equal columns mean deck strength is equal too: nothing about the run can have picked the elite. The fight columns count only the visits that fought.
+
+## How far it pushes its luck
+
+Each search can turn up 30 gold, a relic or nothing (in random order, each once) and can instead wake the elite: 35% on the first search, 60% on the second, 85% on the third. Win the fight and you also get what was still unsearched.
+
+- **Not at all:** leaves without searching.
+- **Part of the way:** searches, then leaves.
+- **All the way:** never chooses to leave. It searches until the elite wakes or all three are done. A visit where the elite woke on the first search counts here: it had not chosen to stop.
+
+### By elite
+
+![By elite](charts/dead-adventurer-switch-by-elite.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Not at all | Part of the way | All the way | n visits |
+|---|---:|---:|---:|---:|
+| All visits | 16% | 2% | 82% | 257k |
+| 3 Sentries | 3% | <1% | 97% | 86k |
+| Gremlin Nob | 10% | 3% | 88% | 86k |
+| Lagavulin | 35% | 4% | 60% | 86k |
+
+</details>
+
+### By HP on arrival
+
+![By HP on arrival](charts/dead-adventurer-switch-by-hp-on-arrival.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Not at all | Part of the way | All the way | n visits |
+|---|---:|---:|---:|---:|
+| HP under 13 | 83% | 1% | 16% | 1,001 |
+| HP 13-20 | 65% | 2% | 33% | 3,304 |
+| HP 21-30 | 46% | 2% | 53% | 11k |
+| HP 31-45 | 25% | 3% | 73% | 46k |
+| HP 46-60 | 14% | 3% | 83% | 87k |
+| HP 61+ | 9% | 2% | 89% | 109k |
+
+</details>
+
+### By elite and HP together
+
+![By elite and HP together](charts/dead-adventurer-switch-by-elite-and-hp-together.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Not at all | Part of the way | All the way | n visits |
+|---|---:|---:|---:|---:|
+| 3 Sentries, HP under 13 | 73% | <1% | 26% | 311 |
+| 3 Sentries, HP 13-20 | 48% | 1% | 51% | 1,169 |
+| 3 Sentries, HP 21-30 | 19% | 1% | 80% | 3,465 |
+| 3 Sentries, HP 31-45 | 5% | 1% | 94% | 15k |
+| 3 Sentries, HP 46-60 | 1% | <1% | 98% | 29k |
+| 3 Sentries, HP 61+ | <1% | <1% | >99% | 36k |
+| Gremlin Nob, HP under 13 | 79% | 3% | 18% | 345 |
+| Gremlin Nob, HP 13-20 | 60% | 3% | 37% | 1,073 |
+| Gremlin Nob, HP 21-30 | 40% | 3% | 57% | 3,620 |
+| Gremlin Nob, HP 31-45 | 18% | 3% | 78% | 15k |
+| Gremlin Nob, HP 46-60 | 7% | 3% | 90% | 29k |
+| Gremlin Nob, HP 61+ | 2% | 2% | 96% | 37k |
+| Lagavulin, HP under 13 | 95% | 0% | 5% | 345 |
+| Lagavulin, HP 13-20 | 90% | 1% | 9% | 1,062 |
+| Lagavulin, HP 21-30 | 76% | 1% | 23% | 3,706 |
+| Lagavulin, HP 31-45 | 51% | 4% | 46% | 15k |
+| Lagavulin, HP 46-60 | 34% | 5% | 61% | 29k |
+| Lagavulin, HP 61+ | 23% | 4% | 72% | 36k |
+
+</details>
+
+### How the visit ends
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| How it ended | Visits | All | 3 Sentries | Gremlin Nob | Lagavulin |
+|---|---:|---:|---:|---:|---:|
+| Elite on search 1 | 76k | 29% | 34% | 32% | 23% |
+| Elite on search 2 | 82k | 32% | 38% | 34% | 23% |
+| Elite on search 3 | 44k | 17% | 21% | 18% | 12% |
+| Left without searching | 41k | 16% | 3% | 10% | 35% |
+| Left after 1 search | 4,466 | 2% | <1% | 2% | 3% |
+| Left after 2 searches | 1,791 | 1% | <1% | 1% | 1% |
+| All three searches, no elite | 7,956 | 3% | 4% | 3% | 2% |
+
+</details>
+
+## What it does after each find
+
+Nothing is found twice, so after each search you know exactly what is still on the body. These are the screens where no elite has woken yet and it chooses to go on or leave.
+
+### The second search, by what the first one found
+
+![The second search, by what the first one found](charts/dead-adventurer-switch-the-second-search-by-what-the-first-one-found.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| State | Goes on | Leaves | n screens |
 |---|---:|---:|---:|
-| 3 Sentries | 79k | 12.5 | 0.3% |
-| Gremlin Nob | 73k | 14.0 | 0.5% |
-| Lagavulin | 50k | 22.6 | 1.1% |
+| Found gold | 97% | 3% | 47k |
+| Found the relic | 97% | 3% | 47k |
+| Found nothing | 97% | 3% | 47k |
 
 </details>
 
-### HP it has left when it leaves
+Share that goes on to the second search, by HP then:
 
-Only visits that walked away without a fight.
-
-![HP it has left when it leaves](charts/dead-adventurer-hp-left.svg)
+![The second search, by what the first one found](charts/dead-adventurer-share-that-goes-on-to-search-2.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| HP left | Visits | Share |
-|---|---:|---:|
-| 10 or less | 467 | 1% |
-| 11-20 | 2,586 | 5% |
-| 21-30 | 5,108 | 11% |
-| 31-40 | 7,737 | 16% |
-| 41-50 | 9,801 | 21% |
-| 51-60 | 9,663 | 20% |
-| 61 or more | 12k | 25% |
+| Share that goes on to search 2 | Found gold | Found the relic | Found nothing |
+|---|---:|---:|---:|
+| HP under 13 | – (39) | – (51) | – (31) |
+| HP 13-20 | 96% (236) | 93% (242) | 94% (228) |
+| HP 21-30 | 97% (1,276) | 96% (1,267) | 97% (1,278) |
+| HP 31-45 | 96% (7,609) | 96% (7,425) | 96% (7,486) |
+| HP 46-60 | 96% (16k) | 96% (16k) | 96% (16k) |
+| HP 61+ | 97% (22k) | 98% (22k) | 97% (22k) |
+| All | 97% (47k) | 97% (47k) | 97% (47k) |
 
 </details>
 
-## What each button does
+And by the elite:
 
-A corpse to loot, with something still nearby.
-
-- **Search:** Search for gold, a relic or nothing. Each search can start an elite fight, more likely every time.
-- **Continue:** Search again, at a higher risk.
-- **Leave:** Stop with what you have.
-
-The table and the comparison further down count one press at a time, not a whole visit.
-
-On average a visit changes HP by +0.2, max HP by +0.1 and gold by +8 (up to the event's last button), and the deck by +0.58 cards (from arrival to the next floor). 257k visits.
-
-Measured averages for each button. HP, max HP and gold are read right after the press. Cards (the net change in deck size; a transform or upgrade counts as 0) and relics gained cover the whole visit, from arrival to the next floor, in visits where the button was pressed.
+![The second search, by what the first one found](charts/dead-adventurer-share-that-goes-on-to-search-2-by-elite.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button | HP | Max HP | Gold | Cards | Relics | Died in the fight it started | n presses |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Search | +0.1 | +0.1 | +7 | +0.69 | 0.97 | 0.54% | 216k |
-| Continue | 0.0 | 0.0 | +3 | +0.69 | 0.99 | 0.44% | 188k |
-| Leave | 0.0 | 0.0 | 0 | 0.00 | 0.06 | – | 47k |
+| Share that goes on to search 2, by elite | Found gold | Found the relic | Found nothing |
+|---|---:|---:|---:|
+| 3 Sentries | >99% (18k) | >99% (18k) | >99% (18k) |
+| Gremlin Nob | 97% (17k) | 97% (17k) | 97% (17k) |
+| Lagavulin | 92% (12k) | 92% (12k) | 92% (12k) |
+| All | 97% (47k) | 97% (47k) | 97% (47k) |
 
 </details>
 
-## What it does with the click
+### The third search, by what the first two found
 
-### Search: the card taken afterwards (fight rewards included)
-
-148k cards over 214k clicks.
-
-![Search: the card taken afterwards (fight rewards included)](charts/dead-adventurer-picks.svg)
+![The third search, by what the first two found](charts/dead-adventurer-switch-the-third-search-by-what-the-first-two-found.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Times | Per 100 clicks |
-|---|---:|---:|
-| [Shrug It Off](../cards/shrug-it-off.md) | 12k | 6 |
-| [Pommel Strike](../cards/pommel-strike.md) | 11k | 5 |
-| [Headbutt](../cards/headbutt.md) | 6,830 | 3 |
-| [Shockwave](../cards/shockwave.md) | 5,664 | 3 |
-| [Armaments](../cards/armaments.md) | 5,610 | 3 |
-| [Feel No Pain](../cards/feel-no-pain.md) | 5,356 | 2 |
-| [Battle Trance](../cards/battle-trance.md) | 5,284 | 2 |
-| [Second Wind](../cards/second-wind.md) | 5,133 | 2 |
+| State | Goes on | Leaves | n screens |
+|---|---:|---:|---:|
+| Gold, then relic (nothing left) | 96% | 4% | 9,151 |
+| Gold, then nothing (relic left) | 97% | 3% | 8,988 |
+| Relic, then gold (nothing left) | 97% | 3% | 8,928 |
+| Relic, then nothing (gold left) | 97% | 3% | 9,066 |
+| Nothing, then gold (relic left) | 97% | 3% | 9,009 |
+| Nothing, then relic (gold left) | 97% | 3% | 9,079 |
 
 </details>
 
-### Continue: the card taken afterwards (fight rewards included)
+Share that goes on to the third search, by HP then:
 
-93k cards over 135k clicks.
-
-![Continue: the card taken afterwards (fight rewards included)](charts/dead-adventurer-picks-continue-the-card-taken-afterwards-fight-rewards-included.svg)
+![The third search, by what the first two found](charts/dead-adventurer-share-that-goes-on-to-search-3.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Card | Times | Per 100 clicks |
-|---|---:|---:|
-| [Shrug It Off](../cards/shrug-it-off.md) | 7,668 | 6 |
-| [Pommel Strike](../cards/pommel-strike.md) | 7,243 | 5 |
-| [Headbutt](../cards/headbutt.md) | 4,171 | 3 |
-| [Shockwave](../cards/shockwave.md) | 3,594 | 3 |
-| [Armaments](../cards/armaments.md) | 3,520 | 3 |
-| [Feel No Pain](../cards/feel-no-pain.md) | 3,444 | 3 |
-| [Battle Trance](../cards/battle-trance.md) | 3,301 | 2 |
-| [Second Wind](../cards/second-wind.md) | 3,206 | 2 |
+| Share that goes on to search 3 | Only nothing left | Only the relic left | Only the gold left |
+|---|---:|---:|---:|
+| HP under 13 | – (15) | – (12) | – (12) |
+| HP 13-20 | – (76) | – (84) | – (88) |
+| HP 21-30 | 97% (501) | 97% (540) | 97% (462) |
+| HP 31-45 | 96% (2,839) | 97% (2,876) | 96% (2,864) |
+| HP 46-60 | 96% (6,187) | 96% (6,149) | 96% (6,174) |
+| HP 61+ | 97% (8,461) | 97% (8,336) | 97% (8,545) |
+| All | 97% (18k) | 97% (18k) | 97% (18k) |
 
 </details>
 
-## Does the button matter?
+And by the elite:
 
-**The AI chose these, they were not dealt at random.** Runs are matched on act, half of the act, HP, gold and deck size, but the AI also sees things this cannot match, so read a difference as a lead, not proof.
-
-### Leave / Search
-
-**Leave / Search:** the AI presses Search 84% of the time. Matched on the state, Search goes with +4.31 ±0.30 more wins per 100 than the other buttons.
-
-![Leave / Search](charts/dead-adventurer-by-button-screen-1.svg)
+![The third search, by what the first two found](charts/dead-adventurer-share-that-goes-on-to-search-3-by-elite.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Button, screen 1 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Search | +4.31 ±0.30 | 84.0% | 257k | 95.0% |
-| Leave | -4.31 ±0.30 | 16.0% | 257k | 88.7% |
+| Share that goes on to search 3, by elite | Only nothing left | Only the relic left | Only the gold left |
+|---|---:|---:|---:|
+| 3 Sentries | 99% (7,134) | 99% (7,270) | 99% (7,096) |
+| Gremlin Nob | 95% (6,567) | 96% (6,393) | 96% (6,545) |
+| Lagavulin | 94% (4,378) | 94% (4,334) | 94% (4,504) |
+| All | 97% (18k) | 97% (18k) | 97% (18k) |
 
 </details>
 
-### Continue / Leave
-
-**Continue / Leave:** the AI presses Continue 97% of the time. Matched on the state, Continue goes with +1.81 ±0.58 more wins per 100 than the other buttons.
-
-![Continue / Leave](charts/dead-adventurer-by-button-screen-2.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Button, screen 2 | Wins per 100 | Taken | n offered | Heart kills |
-|---|---:|---:|---:|---:|
-| Continue | +1.81 ±0.58 | 96.8% | 194k | 95.3% |
-| Leave | -1.81 ±0.58 | 3.2% | 194k | 93.0% |
-
-</details>
+Searching with nothing left is not as odd as it looks: the likely result is the elite fight, and that pays 25-35 gold and a card reward of its own. It suggests the AI wants the fight, though the data does not say why it presses.
 
 ## Best and worst relics to get
 
