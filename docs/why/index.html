@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why did the AI play that? (experimental)</title><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#191919;--ink2:#666;--line:#e4e4e4;--link:#1b64be;--tag:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--link:#6aabf1;--tag:#e6a94a}}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
+a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+section{border:1px solid var(--line);border-radius:8px;padding:2px 14px;margin:14px 0}
+.sub{color:var(--ink2);font-size:14px}.move{margin-bottom:4px}.move+p{margin-top:4px}
+.tag{border:1px solid var(--tag);color:var(--tag);border-radius:4px;padding:0 6px;font-size:13px;font-weight:600;text-transform:uppercase}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:4px 9px;text-align:right}
+td:first-child,th:first-child{text-align:left}
+</style></head><body>
+<p><a href="../index.html">← A20 Ironclad guides</a></p>
+<h1>Why did the AI play that?</h1>
+<p><span class=tag>Experimental</span> A first try at reading the mind of a Slay the Spire AI. The method is new to us,
+some of its answers will be wrong or odd, and the page may change or go away.</p>
+<p>The AI is the Ironclad network published by <a href="https://sts-apotheosis.github.io/">StS-Apotheosis</a>. It gives
+no reasons for its moves. So we test it: change <em>one thing</em> about the position, ask it again, and see whether it
+still wants the same move. If covering the incoming hit makes it drop Defend, the hit is why it wanted Defend.</p>
+<h2>Reasons that read well</h2>
+<section><p class=sub>Floor 40, turn 2 · Giant Head 500/520 HP · 9 damage coming<br>You: 118/119 HP, 5 energy<br>Hand: Defend, Bash, Evolve+, Wound, Defend</p><p class=move>It plays <strong>Defend</strong> (99% sure)</p><p>Because of <strong>the 9 damage coming in</strong>. Cover that hit another way and it is only 58% sure.</p></section><section><p class=sub>Floor 16, turn 7 · Spike Slime (large) 29/29 HP, Acid Slime (large) 29/29 HP · 36 damage coming<br>You: 70/75 HP, 3 energy<br>Hand: Evolve, Slimed, Armaments+, Twin Strike, Headbutt+</p><p class=move>It plays <strong>Twin Strike on the large Acid Slime</strong> (80% sure)</p><p>Because of <strong>your 12 Strength</strong>. Take the Strength away and it plays Armaments+ instead.</p><p class=sub>Twin Strike hits twice, so Strength counts twice.</p></section><section><p class=sub>Floor 16, turn 6 · Spike Slime (medium) 3/10 HP, Acid Slime (large) 44/44 HP · 18 damage coming<br>You: 53/85 HP, 3 energy<br>Hand: Bash+, Strike+, Defend+, Strike, Hemokinesis, Reckless Charge+, Defend, Slimed</p><p class=move>It plays <strong>Drink the Speed Potion</strong> (57% sure)</p><p>Because of <strong>the 18 damage coming in</strong>. Cover that hit and it Strikes the 3 HP slime instead.</p></section><section><p class=sub>Floor 48, turn 4 · The Maw 90/300 HP · 24 damage coming<br>You: 110/110 HP, 1 energy, 9 block up<br>Hand: Pommel Strike, Bash, Body Slam, Defend, Armaments+, Second Wind+, Reaper+</p><p class=move>It plays <strong>Second Wind+</strong> (91% sure)</p><p>Because of <strong>the incoming attack</strong>. Cover the hit and it plays Armaments+ instead.</p></section><section><p class=sub>Floor 10, turn 1 · Looter 47/47 HP · 11 damage coming<br>You: 75/75 HP, 2 energy, 5 block up<br>Hand: Strike, Disarm, Clothesline, Bash</p><p class=move>It plays <strong>Clothesline</strong> (97% sure)</p><p>Because of <strong>the incoming attack</strong>. Cover the hit and it is only 35% sure.</p><p class=sub>Clothesline weakens the enemy.</p></section>
+<h2>One that does not</h2>
+<section><p class=sub>Floor 14, turn 1 · Looter 36/49 HP · 11 damage coming<br>You: 34/81 HP, 2 energy, 15 block up<br>Hand: Strike, Ascender&#x27;s Bane, Feed</p><p class=move>It plays <strong>End the turn</strong> (90% sure)</p><p>Because of <strong>your 6 Strength</strong>. Take the Strength away and it plays Strike.</p><p class=sub>This is true of the network, but we cannot turn it into a sensible reason. It may be waiting to finish the enemy with Feed; that is our guess, not something the test shows.</p></section>
+<h2>Often there is no single reason</h2>
+<section><p class=sub>Floor 35, turn 1 · Darkling 58/58 HP, Darkling 56/56 HP, Darkling 55/55 HP · 26 damage coming<br>You: 88/88 HP, 3 energy, 10 block up<br>Hand: Carnage+, Pummel, Corruption, Disarm, Dark Embrace+, Iron Wave+, Offering</p><p class=move>It plays <strong>Corruption</strong> (93% sure)</p>
+<p>No single change we tried talked it out of this.</p></section>
+<h2>How often it works</h2>
+<p>We looked at 60 fight decisions from the AI's games, leaving out ones it was more than 97% sure of.</p>
+<div class=scroll><table><tr><th>Result</th><th>Decisions</th></tr>
+<tr><td>One thing changes its move</td><td>14</td></tr>
+<tr><td>One thing only makes it less sure</td><td>7</td></tr>
+<tr><td>No single reason given</td><td>39</td></tr></table></div>
+<h2>What this does not show</h2>
+<ul>
+<li>A reason here means the move <em>depends</em> on that thing. It does not mean the move is good, or that the AI thinks
+in words.</li>
+<li>Reasons that only work as a pair are missed, because we change one thing at a time.</li>
+<li>Some changed positions are ones the AI would never meet in a real game, and it may react strangely to them.</li>
+<li>This is the network's first instinct. With look-ahead search, the AI can choose something else.</li>
+<li>No reason is given for a move it was under 50% sure of, or for holding the starting relic.</li>
+<li>Fights only: no card rewards, map or campfires yet.</li>
+</ul>
+<p class=sub>Not endorsed by the authors of the AI. Slay the Spire is by Mega Crit; this is an unofficial fan project.</p>
+</body></html>

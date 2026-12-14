@@ -795,6 +795,8 @@ def main() -> None:
                   if (repo / "events").is_dir() else [])
         enemies = (["- **[Enemy guides](enemies/README.html)**: how deadly each fight is, and what goes with doing well against it."]
                    if (repo / "enemies").is_dir() else [])
+        why = (["- **[Why did the AI play that?](why/index.html)** (experimental): trying to read the reason behind a single move."]
+               if (site / "why" / "index.html").exists() else [])
         start = ["# Slay the Spire: A20 Ironclad guides", "",
                  "For **Ascension 20 Ironclad, through the Heart**, counted from 5,000,000 games published by "
                  "[StS-Apotheosis](https://sts-apotheosis.github.io/).", "",
@@ -804,7 +806,7 @@ def main() -> None:
                  "- **[Card guides](cards/README.html)**: one page per card, with when to take it and what it works with.",
                  "- **[Relic guides](relics/README.html)**: one page per relic, with when it is worth most and what it works with.",
                  *potions, *neow, *events, *enemies,
-                 *studies(repo), "",
+                 *studies(repo), *why, "",
                  f"[How the numbers are made]({REPO}METHOD.md) · [Everything on GitHub]({REPO}README.md)"]
         write(site / "index.html", to_html(start, lambda t: t, "A20 Ironclad guides"))
     print(f"{len(pages)} pages -> {md_root} and {site}")

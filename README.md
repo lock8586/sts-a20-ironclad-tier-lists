@@ -47,6 +47,11 @@ One-off questions answered from the same games:
 - [Which combos make the Act 4 fights long?](studies/long-act4-fights.md)
 - [Does the AI really throw Smoke Bomb at once?](studies/smoke-bomb.md)
 
+## [Why did the AI play that?](https://lock8586.github.io/sts-a20-ironclad-tier-lists/why/index.html)
+
+**Experimental.** A first try at finding the reason behind a single move: change one thing about the position, ask the
+AI again, and see whether it still wants the same move.
+
 ## [Event Guides](events/README.md)
 
 A tier list of the events a ? room can turn into, and one page per event: what each button does, what the AI presses and
