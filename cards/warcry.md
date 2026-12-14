@@ -185,9 +185,9 @@ At campfires. The boss is random and shown on the map from the start of the act.
 
 | Test | Wins per 100 | n |
 |---|---:|---:|
-| A random upgrade hit this card, not another (per copy) | (+0.05 ±0.28) | 21k |
-| Offered already upgraded (per offer) | +0.21 ±0.03 | 1.3M |
-| Smithed it, not another card (correlation only) | -1.13 ±0.06 | 291k |
+| Random upgrade hit it | (+0.05 ±0.28) | 21k |
+| Offered upgraded | +0.21 ±0.03 | 1.3M |
+| Smithed it (correlation) | -1.13 ±0.06 | 291k |
 
 </details>
 

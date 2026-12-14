@@ -127,9 +127,9 @@ def section(U: Upgrades, card: str, text: dict, tiers: dict, pages: set) -> list
     r, o, s = U.random_gain(card), U.offered_gain(card), U.smith_gain(card)
     if card == "Searing Blow":
         r = None
-    rows = [["A random upgrade hit this card, not another (per copy)", gain(r), num(r["n"]) if r else "–"],
-            ["Offered already upgraded (per offer)", gain(o), num(o["n"]) if o else "–"],
-            ["Smithed it, not another card (correlation only)", gain(s), num(s["n"]) if s else "–"]]
+    rows = [["Random upgrade hit it", gain(r), num(r["n"]) if r else "–"],
+            ["Offered upgraded", gain(o), num(o["n"]) if o else "–"],
+            ["Smithed it (correlation)", gain(s), num(s["n"]) if s else "–"]]
     out += [table(["Test", "Wins per 100", "n"], rows), "",
             "Extra Heart wins per 100 runs. ± = 2 standard errors. (Brackets) = cannot be told from zero.", "",
             "- **Random upgrade:** War Paint, Whetstone, Tiny House and Shining Light choose what they upgrade at random, so "
