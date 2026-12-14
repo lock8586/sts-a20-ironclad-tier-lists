@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Disarm](../cards/disarm.md), [Reaper](../cards/reaper.md), Apotheosis.
 - **Goes with less HP lost (relics):** [Pocketwatch](../relics/pocketwatch.md), [Dead Branch](../relics/dead-branch.md), [Horn Cleat](../relics/horn-cleat.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Power Potion](../potions/power-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Perfected Strike](../cards/perfected-strike.md) +4.3, [Thunderclap](../cards/thunderclap.md) +3.8, [Hemokinesis](../cards/hemokinesis.md) +3.7.
 
 ## HP going in
 
@@ -59,6 +60,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/hexaghost-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Perfected Strike](../cards/perfected-strike.md) | +4.29 ±0.21 | +1.294 ±0.142 | 29k |
+| [Thunderclap](../cards/thunderclap.md) | +3.83 ±0.16 | +1.052 ±0.114 | 47k |
+| [Hemokinesis](../cards/hemokinesis.md) | +3.66 ±0.11 | +0.473 ±0.075 | 108k |
+| [Combust](../cards/combust.md) | +3.61 ±0.20 | +0.840 ±0.132 | 34k |
+| [Searing Blow](../cards/searing-blow.md) | +3.54 ±0.46 | +1.154 ±0.309 | 6,119 |
+| [Whirlwind](../cards/whirlwind.md) | +3.45 ±0.16 | +0.770 ±0.109 | 49k |
+| [Immolate](../cards/immolate.md) | +3.23 ±0.13 | +0.391 ±0.079 | 88k |
+| [Bludgeon](../cards/bludgeon.md) | +3.16 ±0.15 | +0.261 ±0.096 | 62k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +6.73 ±0.50 | +3.080 ±0.334 | 5,118 |
+| Pain | +3.33 ±0.34 | (-0.088 ±0.204) | 12k |
+| Doubt | +2.64 ±0.50 | +0.890 ±0.321 | 5,209 |
+| Clumsy | -1.23 ±0.38 | (-0.210 ±0.237) | 9,304 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/hexaghost-card-saves.svg)
@@ -76,26 +111,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Barricade](../cards/barricade.md) | -4.04 ±0.17 | +0.139 ±0.111 | 46k |
 | [Evolve](../cards/evolve.md) | -3.18 ±0.07 | -0.559 ±0.049 | 290k |
 | [Demon Form](../cards/demon-form.md) | -2.48 ±0.12 | -0.838 ±0.077 | 100k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/hexaghost-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +6.73 ±0.50 | +3.080 ±0.334 | 5,118 |
-| [Perfected Strike](../cards/perfected-strike.md) | +4.29 ±0.21 | +1.294 ±0.142 | 29k |
-| [Thunderclap](../cards/thunderclap.md) | +3.83 ±0.16 | +1.052 ±0.114 | 47k |
-| [Hemokinesis](../cards/hemokinesis.md) | +3.66 ±0.11 | +0.473 ±0.075 | 108k |
-| [Combust](../cards/combust.md) | +3.61 ±0.20 | +0.840 ±0.132 | 34k |
-| [Searing Blow](../cards/searing-blow.md) | +3.54 ±0.46 | +1.154 ±0.309 | 6,119 |
-| [Whirlwind](../cards/whirlwind.md) | +3.45 ±0.16 | +0.770 ±0.109 | 49k |
-| Pain | +3.33 ±0.34 | (-0.088 ±0.204) | 12k |
 
 </details>
 

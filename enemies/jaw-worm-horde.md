@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), [Reaper](../cards/reaper.md), Apparition.
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Brimstone](../relics/brimstone.md), [Bag of Preparation](../relics/bag-of-preparation.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Block Potion](../potions/block-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Barricade](../cards/barricade.md) +0.8, [Clash](../cards/clash.md) +0.7, [Defend](../cards/defend.md) +0.6.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/jaw-worm-horde-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Barricade](../cards/barricade.md) | +0.82 ±0.02 | (+0.004 ±0.006) | 458k |
+| [Clash](../cards/clash.md) | +0.68 ±0.13 | +0.093 ±0.045 | 15k |
+| [Defend](../cards/defend.md) | +0.60 ±0.02 | (-0.003 ±0.006) | 1.8M |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.60 ±0.02 | (-0.002 ±0.006) | 498k |
+| Jack of All Trades | +0.55 ±0.17 | (+0.043 ±0.053) | 9,086 |
+| Hand of Greed | +0.51 ±0.10 | (-0.010 ±0.020) | 19k |
+| [Strike](../cards/strike.md) | +0.49 ±0.02 | (+0.004 ±0.005) | 1.0M |
+| Finesse | +0.48 ±0.09 | (-0.006 ±0.027) | 32k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +2.81 ±0.19 | +0.206 ±0.066 | 7,308 |
+| Writhe | +1.65 ±0.12 | +0.059 ±0.042 | 18k |
+| Regret | +1.38 ±0.14 | +0.049 ±0.038 | 11k |
+| Decay | +1.07 ±0.09 | +0.048 ±0.028 | 29k |
+| Pain | +1.05 ±0.13 | +0.053 ±0.038 | 13k |
+| Curse of the Bell | +0.75 ±0.05 | +0.033 ±0.015 | 91k |
+| Shame | +0.73 ±0.13 | (+0.026 ±0.038) | 12k |
+| Doubt | +0.67 ±0.14 | (-0.001 ±0.036) | 11k |
+| Parasite | +0.42 ±0.06 | +0.018 ±0.016 | 58k |
+| Clumsy | +0.32 ±0.09 | +0.025 ±0.024 | 25k |
+| Injury | +0.28 ±0.13 | (+0.003 ±0.032) | 13k |
+| Necronomicurse | (-0.06 ±0.07) | (-0.010 ±0.019) | 46k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/jaw-worm-horde-card-saves.svg)
@@ -99,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Madness | -0.89 ±0.05 | (-0.007 ±0.011) | 111k |
 | [Exhume](../cards/exhume.md) | -0.85 ±0.02 | (+0.002 ±0.005) | 617k |
 | Chrysalis | -0.75 ±0.13 | (-0.011 ±0.029) | 13k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/jaw-worm-horde-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +2.81 ±0.19 | +0.206 ±0.066 | 7,308 |
-| Writhe | +1.65 ±0.12 | +0.059 ±0.042 | 18k |
-| Regret | +1.38 ±0.14 | +0.049 ±0.038 | 11k |
-| Decay | +1.07 ±0.09 | +0.048 ±0.028 | 29k |
-| Pain | +1.05 ±0.13 | +0.053 ±0.038 | 13k |
-| [Barricade](../cards/barricade.md) | +0.82 ±0.02 | (+0.004 ±0.006) | 458k |
-| Curse of the Bell | +0.75 ±0.05 | +0.033 ±0.015 | 91k |
-| Shame | +0.73 ±0.13 | (+0.026 ±0.038) | 12k |
 
 </details>
 

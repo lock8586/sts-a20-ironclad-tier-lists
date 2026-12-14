@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Corruption](../cards/corruption.md), [Dark Embrace](../cards/dark-embrace.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Dead Branch](../relics/dead-branch.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Power Potion](../potions/power-potion.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +6.6, [Clash](../cards/clash.md) +4.2, [Defend](../cards/defend.md) +4.0.
 
 ## HP going in
 
@@ -59,6 +60,41 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-collector-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +6.55 ±0.22 | +4.170 ±0.121 | 28k |
+| [Clash](../cards/clash.md) | +4.19 ±0.31 | +1.026 ±0.185 | 14k |
+| [Defend](../cards/defend.md) | +4.00 ±0.09 | +0.689 ±0.052 | 1.4M |
+| [Strike](../cards/strike.md) | +3.67 ±0.06 | +0.570 ±0.038 | 1.1M |
+| [Perfected Strike](../cards/perfected-strike.md) | +3.61 ±0.23 | +1.043 ±0.132 | 26k |
+| Trip | +2.62 ±0.41 | +0.656 ±0.247 | 7,834 |
+| [Clothesline](../cards/clothesline.md) | +2.46 ±0.08 | +0.525 ±0.045 | 268k |
+| Finesse | +2.45 ±0.31 | +0.694 ±0.189 | 15k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Writhe | +7.77 ±0.43 | +1.980 ±0.255 | 7,262 |
+| Decay | +7.63 ±0.31 | +3.556 ±0.208 | 15k |
+| Curse of the Bell | +5.75 ±0.20 | +1.422 ±0.114 | 35k |
+| Necronomicurse | +1.92 ±0.20 | +0.172 ±0.120 | 35k |
+| Clumsy | (-0.29 ±0.36) | -0.206 ±0.203 | 11k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-collector-card-saves.svg)
@@ -76,26 +112,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Barricade](../cards/barricade.md) | -2.39 ±0.09 | -0.292 ±0.051 | 206k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -2.28 ±0.06 | -0.535 ±0.034 | 878k |
 | [Sentinel](../cards/sentinel.md) | -2.22 ±0.10 | -0.320 ±0.056 | 148k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-collector-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Writhe | +7.77 ±0.43 | +1.980 ±0.255 | 7,262 |
-| Decay | +7.63 ±0.31 | +3.556 ±0.208 | 15k |
-| Apparition | +6.55 ±0.22 | +4.170 ±0.121 | 28k |
-| Curse of the Bell | +5.75 ±0.20 | +1.422 ±0.114 | 35k |
-| [Clash](../cards/clash.md) | +4.19 ±0.31 | +1.026 ±0.185 | 14k |
-| [Defend](../cards/defend.md) | +4.00 ±0.09 | +0.689 ±0.052 | 1.4M |
-| [Strike](../cards/strike.md) | +3.67 ±0.06 | +0.570 ±0.038 | 1.1M |
-| [Perfected Strike](../cards/perfected-strike.md) | +3.61 ±0.23 | +1.043 ±0.132 | 26k |
 
 </details>
 

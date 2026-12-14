@@ -16,6 +16,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Apparition, [Dual Wield](../cards/dual-wield.md).
 - **Goes with less HP lost (relics):** [Sozu](../relics/sozu.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Pandora's Box](../relics/pandora-s-box.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Liquid Bronze](../potions/liquid-bronze.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Defend](../cards/defend.md) +0.5, [Corruption](../cards/corruption.md) +0.5, [Impervious](../cards/impervious.md) +0.5.
 
 ## HP going in
 
@@ -84,6 +85,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/slime-boss-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Defend](../cards/defend.md) | +0.54 ±0.04 | (-0.002 ±0.002) | 348k |
+| [Corruption](../cards/corruption.md) | +0.51 ±0.03 | (+0.001 ±0.002) | 155k |
+| [Impervious](../cards/impervious.md) | +0.49 ±0.03 | (-0.001 ±0.002) | 151k |
+| [Offering](../cards/offering.md) | +0.46 ±0.03 | (0.000 ±0.002) | 212k |
+| [Barricade](../cards/barricade.md) | +0.36 ±0.04 | (+0.001 ±0.002) | 88k |
+| [Entrench](../cards/entrench.md) | +0.34 ±0.06 | (+0.002 ±0.004) | 32k |
+| [Strike](../cards/strike.md) | +0.28 ±0.03 | (0.000 ±0.002) | 218k |
+| [Shrug It Off](../cards/shrug-it-off.md) | +0.26 ±0.03 | -0.002 ±0.002 | 328k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Curse of the Bell | +0.61 ±0.07 | (-0.001 ±0.005) | 18k |
+| Necronomicurse | +0.27 ±0.10 | (-0.001 ±0.006) | 8,865 |
+| Parasite | -0.19 ±0.12 | (0.000 ±0.000) | 6,976 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/slime-boss-event-card-saves.svg)
@@ -101,26 +135,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Violence | -1.01 ±0.14 | (-0.001 ±0.007) | 5,727 |
 | Bandage Up | -0.89 ±0.07 | (-0.001 ±0.005) | 20k |
 | [Exhume](../cards/exhume.md) | -0.78 ±0.03 | +0.003 ±0.002 | 119k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/slime-boss-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Curse of the Bell | +0.61 ±0.07 | (-0.001 ±0.005) | 18k |
-| [Defend](../cards/defend.md) | +0.54 ±0.04 | (-0.002 ±0.002) | 348k |
-| [Corruption](../cards/corruption.md) | +0.51 ±0.03 | (+0.001 ±0.002) | 155k |
-| [Impervious](../cards/impervious.md) | +0.49 ±0.03 | (-0.001 ±0.002) | 151k |
-| [Offering](../cards/offering.md) | +0.46 ±0.03 | (0.000 ±0.002) | 212k |
-| [Barricade](../cards/barricade.md) | +0.36 ±0.04 | (+0.001 ±0.002) | 88k |
-| [Entrench](../cards/entrench.md) | +0.34 ±0.06 | (+0.002 ±0.004) | 32k |
-| [Strike](../cards/strike.md) | +0.28 ±0.03 | (0.000 ±0.002) | 218k |
 
 </details>
 

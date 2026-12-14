@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), [Dual Wield](../cards/dual-wield.md), Apparition.
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Sozu](../relics/sozu.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Explosive Potion](../potions/explosive-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Hand of Greed +0.8, [Entrench](../cards/entrench.md) +0.5, [Corruption](../cards/corruption.md) +0.5.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/4-shapes-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Hand of Greed | +0.84 ±0.09 | (-0.012 ±0.016) | 17k |
+| [Entrench](../cards/entrench.md) | +0.54 ±0.03 | (0.000 ±0.007) | 172k |
+| [Corruption](../cards/corruption.md) | +0.53 ±0.02 | (+0.001 ±0.004) | 785k |
+| [Barricade](../cards/barricade.md) | +0.51 ±0.02 | (-0.004 ±0.005) | 424k |
+| [Offering](../cards/offering.md) | +0.46 ±0.02 | -0.004 ±0.004 | 972k |
+| [Defend](../cards/defend.md) | +0.44 ±0.02 | (-0.003 ±0.004) | 1.6M |
+| Dramatic Entrance | +0.41 ±0.05 | (+0.009 ±0.010) | 66k |
+| [Impervious](../cards/impervious.md) | +0.40 ±0.02 | (-0.002 ±0.004) | 726k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +1.35 ±0.13 | +0.034 ±0.028 | 11k |
+| Writhe | +1.14 ±0.11 | (+0.013 ±0.029) | 17k |
+| Normality | +1.00 ±0.17 | +0.130 ±0.043 | 7,299 |
+| Decay | +0.58 ±0.08 | +0.031 ±0.020 | 27k |
+| Necronomicurse | +0.49 ±0.06 | (+0.002 ±0.014) | 42k |
+| Curse of the Bell | +0.47 ±0.05 | (+0.010 ±0.011) | 84k |
+| Pain | +0.44 ±0.12 | (+0.021 ±0.028) | 13k |
+| Shame | +0.41 ±0.12 | (+0.007 ±0.025) | 12k |
+| Injury | +0.19 ±0.11 | (-0.008 ±0.022) | 13k |
+| Doubt | +0.16 ±0.12 | (-0.012 ±0.027) | 11k |
+| Clumsy | +0.11 ±0.08 | (-0.007 ±0.016) | 24k |
+| Parasite | (+0.03 ±0.05) | (-0.002 ±0.012) | 58k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/4-shapes-card-saves.svg)
@@ -99,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Exhume](../cards/exhume.md) | -0.99 ±0.02 | (0.000 ±0.004) | 571k |
 | Magnetism | -0.67 ±0.09 | (-0.009 ±0.021) | 20k |
 | Chrysalis | -0.59 ±0.11 | (-0.002 ±0.019) | 12k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/4-shapes-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +1.35 ±0.13 | +0.034 ±0.028 | 11k |
-| Writhe | +1.14 ±0.11 | (+0.013 ±0.029) | 17k |
-| Normality | +1.00 ±0.17 | +0.130 ±0.043 | 7,299 |
-| Hand of Greed | +0.84 ±0.09 | (-0.012 ±0.016) | 17k |
-| Decay | +0.58 ±0.08 | +0.031 ±0.020 | 27k |
-| [Entrench](../cards/entrench.md) | +0.54 ±0.03 | (0.000 ±0.007) | 172k |
-| [Corruption](../cards/corruption.md) | +0.53 ±0.02 | (+0.001 ±0.004) | 785k |
-| [Barricade](../cards/barricade.md) | +0.51 ±0.02 | (-0.004 ±0.005) | 424k |
 
 </details>
 

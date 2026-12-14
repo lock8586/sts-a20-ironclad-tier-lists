@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Dramatic Entrance, [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Thread and Needle](../relics/thread-and-needle.md), [Akabeko](../relics/akabeko.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Metamorphosis +2.5, Magnetism +2.5, [Demon Form](../cards/demon-form.md) +1.5.
 
 ## HP going in
 
@@ -84,6 +85,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/small-slimes-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Metamorphosis | +2.48 ±0.14 | +0.012 ±0.007 | 7,491 |
+| Magnetism | +2.45 ±0.14 | (-0.001 ±0.009) | 7,794 |
+| [Demon Form](../cards/demon-form.md) | +1.51 ±0.07 | (+0.004 ±0.004) | 36k |
+| [Berserk](../cards/berserk.md) | +1.42 ±0.08 | (-0.001 ±0.005) | 25k |
+| [Rupture](../cards/rupture.md) | +1.41 ±0.08 | (+0.003 ±0.005) | 21k |
+| [Corruption](../cards/corruption.md) | +1.38 ±0.06 | (+0.001 ±0.003) | 42k |
+| [Brutality](../cards/brutality.md) | +1.36 ±0.08 | (-0.001 ±0.005) | 26k |
+| [Limit Break](../cards/limit-break.md) | +1.35 ±0.08 | (-0.001 ±0.005) | 23k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +4.95 ±0.10 | (-0.001 ±0.004) | 16k |
+| Pain | +3.44 ±0.07 | (+0.003 ±0.003) | 27k |
+| Decay | +3.34 ±0.10 | (-0.001 ±0.004) | 14k |
+| Doubt | +2.75 ±0.07 | +0.005 ±0.004 | 32k |
+| Shame | +2.71 ±0.11 | (0.000 ±0.004) | 12k |
+| Normality | +1.75 ±0.11 | (0.000 ±0.003) | 12k |
+| Writhe | +1.41 ±0.11 | (0.000 ±0.004) | 12k |
+| Injury | +1.18 ±0.10 | +0.006 ±0.004 | 16k |
+| Parasite | +1.13 ±0.10 | (-0.001 ±0.004) | 16k |
+| Clumsy | +0.43 ±0.08 | (-0.001 ±0.004) | 22k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/small-slimes-card-saves.svg)
@@ -101,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Immolate](../cards/immolate.md) | -1.53 ±0.05 | (-0.001 ±0.003) | 60k |
 | [Power Through](../cards/power-through.md) | -1.38 ±0.03 | (-0.001 ±0.002) | 130k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.35 ±0.02 | (-0.001 ±0.002) | 348k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/small-slimes-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +4.95 ±0.10 | (-0.001 ±0.004) | 16k |
-| Pain | +3.44 ±0.07 | (+0.003 ±0.003) | 27k |
-| Decay | +3.34 ±0.10 | (-0.001 ±0.004) | 14k |
-| Doubt | +2.75 ±0.07 | +0.005 ±0.004 | 32k |
-| Shame | +2.71 ±0.11 | (0.000 ±0.004) | 12k |
-| Metamorphosis | +2.48 ±0.14 | +0.012 ±0.007 | 7,491 |
-| Magnetism | +2.45 ±0.14 | (-0.001 ±0.009) | 7,794 |
-| Normality | +1.75 ±0.11 | (0.000 ±0.003) | 12k |
 
 </details>
 

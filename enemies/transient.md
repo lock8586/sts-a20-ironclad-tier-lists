@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Madness, Secret Technique, [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Fossilized Helix](../relics/fossilized-helix.md), [Dead Branch](../relics/dead-branch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.0, [Barricade](../cards/barricade.md) +0.8, [Evolve](../cards/evolve.md) +0.6.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/transient-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.01 ±0.13 | +0.126 ±0.060 | 15k |
+| [Barricade](../cards/barricade.md) | +0.77 ±0.02 | +0.031 ±0.008 | 459k |
+| [Evolve](../cards/evolve.md) | +0.61 ±0.02 | +0.015 ±0.007 | 917k |
+| [Wild Strike](../cards/wild-strike.md) | +0.58 ±0.05 | +0.026 ±0.017 | 109k |
+| [Cleave](../cards/cleave.md) | +0.58 ±0.06 | +0.049 ±0.024 | 67k |
+| [Immolate](../cards/immolate.md) | +0.50 ±0.03 | +0.036 ±0.012 | 218k |
+| [Metallicize](../cards/metallicize.md) | +0.48 ±0.02 | +0.017 ±0.008 | 481k |
+| [Searing Blow](../cards/searing-blow.md) | +0.45 ±0.11 | +0.069 ±0.047 | 18k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +5.69 ±0.19 | +0.742 ±0.079 | 7,235 |
+| Regret | +1.55 ±0.14 | +0.055 ±0.052 | 11k |
+| Writhe | +1.52 ±0.12 | +0.097 ±0.049 | 18k |
+| Pain | +1.26 ±0.13 | (+0.004 ±0.045) | 13k |
+| Decay | +1.18 ±0.09 | +0.118 ±0.037 | 29k |
+| Parasite | +1.04 ±0.06 | +0.023 ±0.021 | 58k |
+| Curse of the Bell | +0.97 ±0.05 | +0.085 ±0.020 | 91k |
+| Doubt | +0.73 ±0.14 | (-0.024 ±0.046) | 11k |
+| Shame | +0.60 ±0.14 | (+0.020 ±0.049) | 12k |
+| Injury | +0.49 ±0.13 | (+0.036 ±0.045) | 13k |
+| Clumsy | +0.12 ±0.09 | (-0.010 ±0.030) | 25k |
+| Necronomicurse | -0.60 ±0.07 | (-0.018 ±0.026) | 46k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/transient-card-saves.svg)
@@ -99,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bandage Up | -0.82 ±0.05 | (-0.003 ±0.015) | 109k |
 | Master of Strategy | -0.80 ±0.05 | -0.018 ±0.015 | 104k |
 | Hand of Greed | -0.74 ±0.10 | (-0.025 ±0.032) | 19k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/transient-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +5.69 ±0.19 | +0.742 ±0.079 | 7,235 |
-| Regret | +1.55 ±0.14 | +0.055 ±0.052 | 11k |
-| Writhe | +1.52 ±0.12 | +0.097 ±0.049 | 18k |
-| Pain | +1.26 ±0.13 | (+0.004 ±0.045) | 13k |
-| Decay | +1.18 ±0.09 | +0.118 ±0.037 | 29k |
-| Parasite | +1.04 ±0.06 | +0.023 ±0.021 | 58k |
-| [Clash](../cards/clash.md) | +1.01 ±0.13 | +0.126 ±0.060 | 15k |
-| Curse of the Bell | +0.97 ±0.05 | +0.085 ±0.020 | 91k |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Secret Technique, Madness.
 - **Goes with less HP lost (relics):** [Sozu](../relics/sozu.md), [Ectoplasm](../relics/ectoplasm.md), [Velvet Choker](../relics/velvet-choker.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md), [Fairy in a Bottle](../potions/fairy-in-a-bottle.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Corruption](../cards/corruption.md) +0.7, [Offering](../cards/offering.md) +0.5, [Fiend Fire](../cards/fiend-fire.md) +0.5.
 
 ## HP going in
 
@@ -84,6 +85,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-shapes-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | +0.70 ±0.01 | (0.000 ±0.001) | 1.2M |
+| [Offering](../cards/offering.md) | +0.50 ±0.01 | -0.002 ±0.001 | 1.5M |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.48 ±0.02 | (0.000 ±0.001) | 752k |
+| [Brutality](../cards/brutality.md) | +0.40 ±0.02 | (+0.001 ±0.002) | 606k |
+| [Entrench](../cards/entrench.md) | +0.40 ±0.03 | (-0.001 ±0.003) | 186k |
+| [Impervious](../cards/impervious.md) | +0.40 ±0.01 | -0.001 ±0.001 | 1.1M |
+| [Barricade](../cards/barricade.md) | +0.39 ±0.02 | -0.002 ±0.001 | 623k |
+| Dramatic Entrance | +0.34 ±0.04 | (0.000 ±0.003) | 104k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +2.40 ±0.17 | (-0.004 ±0.017) | 5,160 |
+| Writhe | +1.18 ±0.11 | +0.024 ±0.011 | 14k |
+| Shame | +0.75 ±0.14 | (-0.004 ±0.013) | 8,210 |
+| Curse of the Bell | +0.71 ±0.03 | (+0.002 ±0.003) | 138k |
+| Necronomicurse | +0.56 ±0.05 | (+0.002 ±0.004) | 68k |
+| Pain | +0.56 ±0.12 | (-0.003 ±0.011) | 9,980 |
+| Decay | +0.52 ±0.07 | (+0.003 ±0.007) | 29k |
+| Parasite | +0.45 ±0.14 | (-0.003 ±0.014) | 7,339 |
+| Injury | +0.34 ±0.15 | (-0.003 ±0.014) | 5,928 |
+| Clumsy | +0.28 ±0.08 | (-0.003 ±0.007) | 22k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-shapes-card-saves.svg)
@@ -101,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Chrysalis | -2.44 ±0.17 | (-0.003 ±0.014) | 5,738 |
 | Thinking Ahead | -2.39 ±0.10 | (-0.005 ±0.011) | 17k |
 | Apparition | -1.72 ±0.05 | +0.052 ±0.005 | 57k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-shapes-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +2.40 ±0.17 | (-0.004 ±0.017) | 5,160 |
-| Writhe | +1.18 ±0.11 | +0.024 ±0.011 | 14k |
-| Shame | +0.75 ±0.14 | (-0.004 ±0.013) | 8,210 |
-| Curse of the Bell | +0.71 ±0.03 | (+0.002 ±0.003) | 138k |
-| [Corruption](../cards/corruption.md) | +0.70 ±0.01 | (0.000 ±0.001) | 1.2M |
-| Necronomicurse | +0.56 ±0.05 | (+0.002 ±0.004) | 68k |
-| Pain | +0.56 ±0.12 | (-0.003 ±0.011) | 9,980 |
-| Decay | +0.52 ±0.07 | (+0.003 ±0.007) | 29k |
 
 </details>
 

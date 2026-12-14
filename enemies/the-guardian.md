@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Disarm](../cards/disarm.md), [Battle Trance](../cards/battle-trance.md), Apotheosis.
 - **Goes with less HP lost (relics):** [Pocketwatch](../relics/pocketwatch.md), [Fossilized Helix](../relics/fossilized-helix.md), [Ice Cream](../relics/ice-cream.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Fire Potion](../potions/fire-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Corruption](../cards/corruption.md) +4.1, [Dual Wield](../cards/dual-wield.md) +4.1, [Clash](../cards/clash.md) +3.7.
 
 ## HP going in
 
@@ -59,6 +60,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-guardian-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | +4.09 ±0.10 | +0.280 ±0.039 | 128k |
+| [Dual Wield](../cards/dual-wield.md) | +4.07 ±0.31 | +0.568 ±0.139 | 12k |
+| [Clash](../cards/clash.md) | +3.67 ±0.31 | +0.576 ±0.136 | 12k |
+| [Searing Blow](../cards/searing-blow.md) | +3.36 ±0.42 | +0.406 ±0.187 | 6,529 |
+| [Combust](../cards/combust.md) | +3.31 ±0.22 | +0.414 ±0.097 | 24k |
+| [Brutality](../cards/brutality.md) | +3.28 ±0.15 | +0.087 ±0.061 | 57k |
+| [Thunderclap](../cards/thunderclap.md) | +3.16 ±0.19 | +0.387 ±0.087 | 31k |
+| [Perfected Strike](../cards/perfected-strike.md) | +3.12 ±0.24 | +0.420 ±0.105 | 21k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +8.38 ±0.47 | +1.173 ±0.198 | 5,227 |
+| Pain | +2.41 ±0.31 | (-0.091 ±0.116) | 13k |
+| Clumsy | -1.51 ±0.36 | (-0.082 ±0.143) | 9,306 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-guardian-card-saves.svg)
@@ -76,26 +110,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Armaments](../cards/armaments.md) | -3.08 ±0.05 | -0.295 ±0.023 | 725k |
 | [Berserk](../cards/berserk.md) | -2.98 ±0.25 | (+0.048 ±0.115) | 18k |
 | [Metallicize](../cards/metallicize.md) | -2.71 ±0.07 | -0.265 ±0.032 | 260k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-guardian-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +8.38 ±0.47 | +1.173 ±0.198 | 5,227 |
-| [Corruption](../cards/corruption.md) | +4.09 ±0.10 | +0.280 ±0.039 | 128k |
-| [Dual Wield](../cards/dual-wield.md) | +4.07 ±0.31 | +0.568 ±0.139 | 12k |
-| [Clash](../cards/clash.md) | +3.67 ±0.31 | +0.576 ±0.136 | 12k |
-| [Searing Blow](../cards/searing-blow.md) | +3.36 ±0.42 | +0.406 ±0.187 | 6,529 |
-| [Combust](../cards/combust.md) | +3.31 ±0.22 | +0.414 ±0.097 | 24k |
-| [Brutality](../cards/brutality.md) | +3.28 ±0.15 | +0.087 ±0.061 | 57k |
-| [Thunderclap](../cards/thunderclap.md) | +3.16 ±0.19 | +0.387 ±0.087 | 31k |
 
 </details>
 

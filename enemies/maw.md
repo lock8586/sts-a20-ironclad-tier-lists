@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Apparition, Bite.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Sozu](../relics/sozu.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Liquid Bronze](../potions/liquid-bronze.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +0.5, [Offering](../cards/offering.md) +0.4, [Fiend Fire](../cards/fiend-fire.md) +0.4.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/maw-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +0.52 ±0.10 | (+0.007 ±0.030) | 15k |
+| [Offering](../cards/offering.md) | +0.42 ±0.01 | (-0.001 ±0.003) | 1.1M |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.39 ±0.02 | (+0.002 ±0.004) | 498k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.37 ±0.06 | (-0.002 ±0.016) | 31k |
+| [Strike](../cards/strike.md) | +0.34 ±0.01 | +0.007 ±0.004 | 1.0M |
+| Hand of Greed | +0.32 ±0.07 | (+0.005 ±0.015) | 19k |
+| [Immolate](../cards/immolate.md) | +0.32 ±0.02 | +0.010 ±0.006 | 218k |
+| [Defend](../cards/defend.md) | +0.31 ±0.02 | (+0.001 ±0.004) | 1.8M |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +1.62 ±0.14 | +0.151 ±0.036 | 7,421 |
+| Regret | +1.27 ±0.10 | +0.044 ±0.026 | 11k |
+| Pain | +1.06 ±0.10 | (+0.016 ±0.025) | 14k |
+| Writhe | +0.92 ±0.09 | (+0.022 ±0.026) | 18k |
+| Decay | +0.69 ±0.07 | (+0.017 ±0.020) | 29k |
+| Curse of the Bell | +0.61 ±0.04 | (+0.007 ±0.010) | 91k |
+| Shame | +0.51 ±0.10 | (-0.003 ±0.025) | 12k |
+| Necronomicurse | +0.35 ±0.05 | (0.000 ±0.013) | 45k |
+| Injury | +0.28 ±0.09 | (+0.007 ±0.022) | 13k |
+| Doubt | +0.27 ±0.11 | (-0.008 ±0.025) | 11k |
+| Parasite | +0.16 ±0.05 | +0.022 ±0.010 | 58k |
+| Clumsy | (+0.04 ±0.07) | (+0.004 ±0.014) | 25k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/maw-card-saves.svg)
@@ -99,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Chrysalis | -0.73 ±0.09 | (-0.003 ±0.019) | 13k |
 | Secret Technique | -0.63 ±0.05 | (-0.002 ±0.011) | 46k |
 | Magnetism | -0.54 ±0.08 | (+0.008 ±0.019) | 21k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/maw-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +1.62 ±0.14 | +0.151 ±0.036 | 7,421 |
-| Regret | +1.27 ±0.10 | +0.044 ±0.026 | 11k |
-| Pain | +1.06 ±0.10 | (+0.016 ±0.025) | 14k |
-| Writhe | +0.92 ±0.09 | (+0.022 ±0.026) | 18k |
-| Decay | +0.69 ±0.07 | (+0.017 ±0.020) | 29k |
-| Curse of the Bell | +0.61 ±0.04 | (+0.007 ±0.010) | 91k |
-| [Clash](../cards/clash.md) | +0.52 ±0.10 | (+0.007 ±0.030) | 15k |
-| Shame | +0.51 ±0.10 | (-0.003 ±0.025) | 12k |
 
 </details>
 

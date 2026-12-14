@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Madness, Secret Technique, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Black Blood](../relics/black-blood.md), [Runic Pyramid](../relics/runic-pyramid.md), [Sozu](../relics/sozu.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +0.5, [Barricade](../cards/barricade.md) +0.5, [Searing Blow](../cards/searing-blow.md) +0.4.
 
 ## HP going in
 
@@ -83,6 +84,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/orb-walker-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +0.50 ±0.05 | (0.000 ±0.004) | 46k |
+| [Barricade](../cards/barricade.md) | +0.48 ±0.01 | (+0.001 ±0.001) | 623k |
+| [Searing Blow](../cards/searing-blow.md) | +0.44 ±0.05 | (+0.001 ±0.004) | 44k |
+| J.A.X. | +0.42 ±0.11 | (-0.001 ±0.006) | 7,231 |
+| [Entrench](../cards/entrench.md) | +0.37 ±0.02 | (0.000 ±0.002) | 186k |
+| [Limit Break](../cards/limit-break.md) | +0.34 ±0.02 | (0.000 ±0.001) | 234k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.33 ±0.04 | (0.000 ±0.003) | 68k |
+| [Dual Wield](../cards/dual-wield.md) | +0.32 ±0.02 | (+0.001 ±0.002) | 162k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +1.61 ±0.14 | (-0.001 ±0.009) | 5,220 |
+| Writhe | +1.08 ±0.09 | (+0.004 ±0.009) | 14k |
+| Pain | +1.06 ±0.10 | +0.009 ±0.006 | 9,984 |
+| Curse of the Bell | +0.79 ±0.03 | (+0.002 ±0.002) | 139k |
+| Shame | +0.74 ±0.11 | (-0.003 ±0.012) | 8,178 |
+| Decay | +0.70 ±0.06 | (+0.001 ±0.006) | 29k |
+| Injury | +0.38 ±0.13 | (-0.001 ±0.008) | 5,973 |
+| Parasite | +0.34 ±0.12 | +0.011 ±0.011 | 7,440 |
+| Clumsy | +0.22 ±0.07 | (-0.001 ±0.005) | 22k |
+| Necronomicurse | -0.11 ±0.04 | (0.000 ±0.003) | 68k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/orb-walker-card-saves.svg)
@@ -100,26 +141,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Thinking Ahead | -2.42 ±0.09 | (-0.003 ±0.008) | 17k |
 | Chrysalis | -2.32 ±0.14 | +0.015 ±0.012 | 5,867 |
 | Apparition | -1.51 ±0.04 | +0.005 ±0.003 | 57k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/orb-walker-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +1.61 ±0.14 | (-0.001 ±0.009) | 5,220 |
-| Writhe | +1.08 ±0.09 | (+0.004 ±0.009) | 14k |
-| Pain | +1.06 ±0.10 | +0.009 ±0.006 | 9,984 |
-| Curse of the Bell | +0.79 ±0.03 | (+0.002 ±0.002) | 139k |
-| Shame | +0.74 ±0.11 | (-0.003 ±0.012) | 8,178 |
-| Decay | +0.70 ±0.06 | (+0.001 ±0.006) | 29k |
-| [Clash](../cards/clash.md) | +0.50 ±0.05 | (0.000 ±0.004) | 46k |
-| [Barricade](../cards/barricade.md) | +0.48 ±0.01 | (+0.001 ±0.001) | 623k |
 
 </details>
 

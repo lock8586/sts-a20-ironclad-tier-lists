@@ -11,9 +11,10 @@
 - **It kills 0.30 per 100 fights** at equal HP (0.28 as actually fought, 9,035 deaths in 3.2M fights).
 - **It takes 14.4% of max HP** on average, over 4.6 turns. The AI drinks 0.48 potions per fight (41% of fights use one or more).
 - **HP going in:** under 35% HP it kills 10.96 per 100; at 85%+ it kills 0.08.
-- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), [Disarm](../cards/disarm.md), Necronomicurse.
+- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), [Disarm](../cards/disarm.md), [Battle Trance](../cards/battle-trance.md).
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Pocketwatch](../relics/pocketwatch.md), [Thread and Needle](../relics/thread-and-needle.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +2.9, Bite +2.5, Apparition +2.0.
 
 ## HP going in
 
@@ -79,6 +80,44 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/book-of-stabbing-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +2.85 ±0.14 | +0.249 ±0.064 | 34k |
+| Bite | +2.50 ±0.14 | +0.503 ±0.049 | 32k |
+| Apparition | +2.05 ±0.13 | +0.861 ±0.044 | 38k |
+| Magnetism | +2.02 ±0.28 | +0.285 ±0.108 | 8,515 |
+| Dramatic Entrance | +1.87 ±0.08 | +0.086 ±0.032 | 112k |
+| [Immolate](../cards/immolate.md) | +1.84 ±0.04 | +0.118 ±0.018 | 408k |
+| Trip | +1.84 ±0.21 | (+0.019 ±0.089) | 15k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.80 ±0.10 | +0.224 ±0.044 | 63k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +6.29 ±0.17 | +1.296 ±0.092 | 25k |
+| Writhe | +4.74 ±0.23 | +0.303 ±0.092 | 13k |
+| Shame | +4.62 ±0.29 | +0.254 ±0.114 | 8,160 |
+| Pain | +4.32 ±0.25 | +0.274 ±0.097 | 11k |
+| Curse of the Bell | +3.82 ±0.10 | +0.378 ±0.044 | 65k |
+| Parasite | +1.62 ±0.33 | (+0.099 ±0.130) | 6,312 |
+| Clumsy | (-0.13 ±0.18) | (+0.060 ±0.070) | 20k |
+| Necronomicurse | -1.67 ±0.11 | -0.272 ±0.055 | 64k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/book-of-stabbing-card-saves.svg)
@@ -90,32 +129,12 @@ Fights where the run held the thing, against fights where it did not, matched on
 |---|---:|---:|---:|
 | [Corruption](../cards/corruption.md) | -2.79 ±0.03 | -0.081 ±0.013 | 813k |
 | [Disarm](../cards/disarm.md) | -2.64 ±0.03 | -0.180 ±0.013 | 839k |
-| Necronomicurse | -1.67 ±0.11 | -0.272 ±0.055 | 64k |
 | [Battle Trance](../cards/battle-trance.md) | -1.67 ±0.03 | -0.134 ±0.011 | 1.3M |
 | [Shockwave](../cards/shockwave.md) | -1.49 ±0.03 | -0.166 ±0.012 | 1.4M |
 | [Body Slam](../cards/body-slam.md) | -1.44 ±0.03 | -0.060 ±0.012 | 993k |
 | [Sentinel](../cards/sentinel.md) | -1.31 ±0.06 | (-0.003 ±0.021) | 209k |
 | [Second Wind](../cards/second-wind.md) | -1.31 ±0.03 | -0.041 ±0.012 | 1.1M |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/book-of-stabbing-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +6.29 ±0.17 | +1.296 ±0.092 | 25k |
-| Writhe | +4.74 ±0.23 | +0.303 ±0.092 | 13k |
-| Shame | +4.62 ±0.29 | +0.254 ±0.114 | 8,160 |
-| Pain | +4.32 ±0.25 | +0.274 ±0.097 | 11k |
-| Curse of the Bell | +3.82 ±0.10 | +0.378 ±0.044 | 65k |
-| [Clash](../cards/clash.md) | +2.85 ±0.14 | +0.249 ±0.064 | 34k |
-| Bite | +2.50 ±0.14 | +0.503 ±0.049 | 32k |
-| Apparition | +2.05 ±0.13 | +0.861 ±0.044 | 38k |
+| [Offering](../cards/offering.md) | -1.00 ±0.03 | -0.220 ±0.012 | 1.1M |
 
 </details>
 

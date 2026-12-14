@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bandage Up.
 - **Goes with less HP lost (relics):** [Anchor](../relics/anchor.md), [Akabeko](../relics/akabeko.md), [Magic Flower](../relics/magic-flower.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Metamorphosis +1.9, Magnetism +1.8, Apotheosis +1.1.
 
 ## HP going in
 
@@ -84,6 +85,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/2-louse-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Metamorphosis | +1.94 ±0.11 | (-0.001 ±0.006) | 7,496 |
+| Magnetism | +1.84 ±0.11 | (-0.001 ±0.007) | 7,763 |
+| Apotheosis | +1.11 ±0.05 | (-0.001 ±0.002) | 39k |
+| [Corruption](../cards/corruption.md) | +0.90 ±0.05 | (-0.001 ±0.002) | 42k |
+| [Demon Form](../cards/demon-form.md) | +0.80 ±0.05 | (-0.001 ±0.003) | 36k |
+| Purity | +0.77 ±0.11 | (0.000 ±0.004) | 6,878 |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.74 ±0.03 | (+0.001 ±0.002) | 103k |
+| [Blood for Blood](../cards/blood-for-blood.md) | +0.69 ±0.03 | (0.000 ±0.001) | 124k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +3.32 ±0.07 | (0.000 ±0.003) | 16k |
+| Pain | +2.57 ±0.06 | (0.000 ±0.002) | 27k |
+| Decay | +1.98 ±0.08 | (0.000 ±0.003) | 14k |
+| Shame | +1.14 ±0.08 | (0.000 ±0.003) | 12k |
+| Doubt | +1.09 ±0.05 | (+0.003 ±0.003) | 32k |
+| Writhe | +1.01 ±0.08 | +0.008 ±0.003 | 12k |
+| Normality | +0.57 ±0.08 | (0.000 ±0.002) | 11k |
+| Parasite | +0.41 ±0.07 | (0.000 ±0.003) | 16k |
+| Injury | +0.39 ±0.07 | (0.000 ±0.003) | 16k |
+| Clumsy | +0.08 ±0.06 | (0.000 ±0.002) | 22k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/2-louse-card-saves.svg)
@@ -101,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Ghostly Armor](../cards/ghostly-armor.md) | -1.04 ±0.04 | (+0.001 ±0.002) | 59k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.01 ±0.02 | (-0.001 ±0.001) | 347k |
 | [Impervious](../cards/impervious.md) | -0.99 ±0.04 | (+0.002 ±0.002) | 44k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/2-louse-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +3.32 ±0.07 | (0.000 ±0.003) | 16k |
-| Pain | +2.57 ±0.06 | (0.000 ±0.002) | 27k |
-| Decay | +1.98 ±0.08 | (0.000 ±0.003) | 14k |
-| Metamorphosis | +1.94 ±0.11 | (-0.001 ±0.006) | 7,496 |
-| Magnetism | +1.84 ±0.11 | (-0.001 ±0.007) | 7,763 |
-| Shame | +1.14 ±0.08 | (0.000 ±0.003) | 12k |
-| Apotheosis | +1.11 ±0.05 | (-0.001 ±0.002) | 39k |
-| Doubt | +1.09 ±0.05 | (+0.003 ±0.003) | 32k |
 
 </details>
 

@@ -115,12 +115,12 @@ def reach(values) -> list[float]:
     return [e for v in values for e in (v - v.err, v + v.err)]
 
 
-def bar(x, y: float, v: Num, sure: bool) -> str:
+def bar(x, y: float, v: Num, sure: bool, colour: str = "") -> str:
     """One bar with its number, in a row whose top is y. Grey = cannot be told from zero."""
     z, end = x(0), x(v)
     w, d = abs(end - z), 1 if end >= z else -1
     r = min(4, w)
-    cls = "unsure" if not sure else "pos" if v >= 0 else "neg"
+    cls = "unsure" if not sure else colour or ("pos" if v >= 0 else "neg")
     path = (f'M{z:.1f},{y + 6}h{d * (w - r):.1f}q{d * r:.1f},0 {d * r:.1f},{r:.1f}v{18 - 2 * r:.1f}'
             f'q0,{r:.1f} {-d * r:.1f},{r:.1f}h{-d * (w - r):.1f}z')
     a, b, mid = x(v - v.err), x(v + v.err), y + 15
@@ -171,6 +171,28 @@ def bars(name: str, rows: list[tuple], extra: str, domain: list[float] | None = 
     ranged = any(r[1].err for r in rows)
     body += [zero(x, top, y)] + marks + (footnote(y + 6, unsure) if ranged else [])
     return svg(y + (30 if ranged else 8), body, f"{name}: {what.lower()}")
+
+
+def watch(rows: list[tuple]) -> str:
+    """Cards to watch out for. rows: (label, extra HP lost, deaths cell, worse on deaths too, tooltip, href)."""
+    left = max([190] + [int(16 + 8.4 * len(r[0])) for r in rows])
+    x = axis(reach(r[1] for r in rows), left, 540)
+    top = 44
+    body = header([(16, "Card", "start"), ((left + 540) / 2, "Extra HP lost, % of max", "middle"),
+                   (W - 16, "Deaths per 100", "end")])
+    marks, y = [], top
+    for label, v, deaths, both, tip, href in rows:
+        cls = ("link " if href else "") + ("strong" if both else "")
+        flag = f'<rect class="flag" x="4" y="{y + 1}" width="{W - 8}" height="{ROW - 2}" rx="4"/>' if both else ""
+        marks.append(row(y, tip, flag + text(16, y + 20, label, cls.strip()) + bar(x, y, v, True, "neg")
+                         + text(W - 16, y + 20, deaths, "num strong" if both else "dim num", "end"), href))
+        y += ROW
+    style = "<style>.viz .flag{fill:var(--neg);opacity:.14}.viz text.strong{font-weight:700}</style>"  # only this chart
+    body = [style] + body + [zero(x, top, y)] + marks + footnote(y + 6, False)
+    if any(r[3] for r in rows):
+        body += [f'<rect class="flag" x="180" y="{y + 9}" width="22" height="12" rx="3"/>',
+                 text(208, y + 20, "Shaded: clearly more deaths with it too", "dim small")]
+    return svg(y + 30, body, "Cards to watch out for: extra HP lost and deaths per 100")
 
 
 def versus(name: str, rows: list[tuple], columns: tuple = ("With it", "Without")) -> str:
@@ -404,6 +426,16 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
         what = "Share of fights it was drunk in" if drunk else "Deaths per 100 fights"
         suffix = "drunk-here" if drunk else "by-" + slugify(head[0])
         return [(suffix, bars(head[0], data, "n", what=what))]
+    if head[0] == "Card to watch out for":  # (enemy guides: STS-98)
+        data = []
+        for r in rows:
+            lost, deaths = value(r[1]), value(r[2])
+            name, shown = plain(r[0]), plain(r[2]).strip("()")
+            tip = (f"{name}: {lost[0].full} points of max HP more lost, {shown} deaths per 100"
+                   f"{'' if deaths[1] else ' (may be no effect)'}, n {plain(r[-1])}")
+            data.append((name, lost[0], f"{float(deaths[0]):+.2f}" if float(deaths[0]) else "0.00",
+                         deaths[1] and deaths[0] > 0, tip, target(r[0])))
+        return [("card-watch", watch(data))] if data else []
     if head[1:3] == ["HP lost", "Deaths per 100"] and head[0] in ("Card", "Relic", "Potion"):  # (enemy guides)
         data = []
         for r in rows:

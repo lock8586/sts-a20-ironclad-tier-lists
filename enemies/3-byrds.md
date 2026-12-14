@@ -11,9 +11,10 @@
 - **It kills 0.11 per 100 fights** at equal HP (0.06 as actually fought, 1,205 deaths in 2.0M fights).
 - **It takes 10.5% of max HP** on average, over 5.2 turns. The AI drinks 0.32 potions per fight (29% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.89 per 100; at 85%+ it kills 0.02.
-- **Goes with less HP lost (cards):** Bite, Necronomicurse, [Shockwave](../cards/shockwave.md).
+- **Goes with less HP lost (cards):** Bite, [Shockwave](../cards/shockwave.md), [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Bronze Scales](../relics/bronze-scales.md), [Tungsten Rod](../relics/tungsten-rod.md), [Necronomicon](../relics/necronomicon.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +8.8, [Defend](../cards/defend.md) +1.6, [Strike](../cards/strike.md) +1.6.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-byrds-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +8.79 ±0.26 | +0.417 ±0.055 | 6,901 |
+| [Defend](../cards/defend.md) | +1.64 ±0.05 | +0.037 ±0.011 | 1.7M |
+| [Strike](../cards/strike.md) | +1.58 ±0.04 | +0.043 ±0.010 | 1.6M |
+| Hand of Greed | +1.57 ±0.22 | (-0.006 ±0.048) | 9,822 |
+| Trip | +1.12 ±0.26 | (+0.037 ±0.060) | 7,581 |
+| [Brutality](../cards/brutality.md) | +0.90 ±0.05 | -0.020 ±0.012 | 186k |
+| [Barricade](../cards/barricade.md) | +0.86 ±0.06 | (-0.001 ±0.013) | 164k |
+| [Clothesline](../cards/clothesline.md) | +0.83 ±0.04 | +0.030 ±0.010 | 292k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +4.50 ±0.24 | +0.115 ±0.068 | 9,639 |
+| Curse of the Bell | +3.32 ±0.11 | +0.071 ±0.027 | 42k |
+| Pain | +2.99 ±0.19 | (+0.029 ±0.041) | 13k |
+| Doubt | +2.04 ±0.31 | +0.076 ±0.066 | 5,252 |
+| Clumsy | +0.56 ±0.21 | (+0.003 ±0.042) | 11k |
+| Necronomicurse | -4.38 ±0.28 | -0.293 ±0.126 | 9,114 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-byrds-card-saves.svg)
@@ -92,33 +129,13 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
 | Bite | -5.49 ±0.30 | (+0.057 ±0.072) | 5,456 |
-| Necronomicurse | -4.38 ±0.28 | -0.293 ±0.126 | 9,114 |
 | [Shockwave](../cards/shockwave.md) | -3.21 ±0.03 | -0.044 ±0.007 | 588k |
 | [Reaper](../cards/reaper.md) | -2.95 ±0.04 | +0.017 ±0.008 | 457k |
 | [Whirlwind](../cards/whirlwind.md) | -2.93 ±0.06 | -0.051 ±0.015 | 126k |
 | [Flame Barrier](../cards/flame-barrier.md) | -2.77 ±0.05 | -0.045 ±0.011 | 219k |
 | [Feed](../cards/feed.md) | -2.71 ±0.04 | -0.016 ±0.008 | 489k |
 | [Pummel](../cards/pummel.md) | -2.61 ±0.06 | -0.038 ±0.014 | 133k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-byrds-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Apparition | +8.79 ±0.26 | +0.417 ±0.055 | 6,901 |
-| Decay | +4.50 ±0.24 | +0.115 ±0.068 | 9,639 |
-| Curse of the Bell | +3.32 ±0.11 | +0.071 ±0.027 | 42k |
-| Pain | +2.99 ±0.19 | (+0.029 ±0.041) | 13k |
-| Doubt | +2.04 ±0.31 | +0.076 ±0.066 | 5,252 |
-| [Defend](../cards/defend.md) | +1.64 ±0.05 | +0.037 ±0.011 | 1.7M |
-| [Strike](../cards/strike.md) | +1.58 ±0.04 | +0.043 ±0.010 | 1.6M |
-| Hand of Greed | +1.57 ±0.22 | (-0.006 ±0.048) | 9,822 |
+| [Battle Trance](../cards/battle-trance.md) | -1.46 ±0.03 | -0.029 ±0.007 | 587k |
 
 </details>
 

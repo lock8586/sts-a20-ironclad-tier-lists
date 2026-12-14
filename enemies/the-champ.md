@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Demon Form](../cards/demon-form.md), [Barricade](../cards/barricade.md).
 - **Goes with less HP lost (relics):** [Nilry's Codex](../relics/nilry-s-codex.md), [Runic Pyramid](../relics/runic-pyramid.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Cultist Potion](../potions/cultist-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +4.1, [Perfected Strike](../cards/perfected-strike.md) +2.8, [Clash](../cards/clash.md) +2.7.
 
 ## HP going in
 
@@ -59,6 +60,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-champ-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +4.14 ±0.15 | +1.494 ±0.074 | 32k |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.82 ±0.17 | +0.632 ±0.086 | 27k |
+| [Clash](../cards/clash.md) | +2.72 ±0.24 | +0.529 ±0.129 | 13k |
+| Trip | +2.22 ±0.32 | +0.492 ±0.170 | 7,346 |
+| [Defend](../cards/defend.md) | +2.09 ±0.07 | +0.314 ±0.034 | 1.4M |
+| [Strike](../cards/strike.md) | +2.09 ±0.05 | +0.273 ±0.025 | 1.1M |
+| [Immolate](../cards/immolate.md) | +1.96 ±0.07 | +0.284 ±0.035 | 180k |
+| [Bludgeon](../cards/bludgeon.md) | +1.36 ±0.09 | +0.163 ±0.046 | 97k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +5.00 ±0.23 | +1.551 ±0.135 | 15k |
+| Writhe | +4.56 ±0.32 | +0.561 ±0.169 | 7,466 |
+| Pain | +4.34 ±0.38 | +0.518 ±0.188 | 5,149 |
+| Curse of the Bell | +4.30 ±0.15 | +0.659 ±0.077 | 34k |
+| Necronomicurse | +2.62 ±0.15 | +0.249 ±0.080 | 33k |
+| Clumsy | -0.29 ±0.26 | -0.165 ±0.131 | 11k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-champ-card-saves.svg)
@@ -76,26 +113,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Limit Break](../cards/limit-break.md) | -1.77 ±0.10 | -0.161 ±0.050 | 83k |
 | Bite | -1.47 ±0.20 | +0.817 ±0.093 | 17k |
 | [Dark Embrace](../cards/dark-embrace.md) | -1.45 ±0.04 | -0.261 ±0.022 | 797k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-champ-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +5.00 ±0.23 | +1.551 ±0.135 | 15k |
-| Writhe | +4.56 ±0.32 | +0.561 ±0.169 | 7,466 |
-| Pain | +4.34 ±0.38 | +0.518 ±0.188 | 5,149 |
-| Curse of the Bell | +4.30 ±0.15 | +0.659 ±0.077 | 34k |
-| Apparition | +4.14 ±0.15 | +1.494 ±0.074 | 32k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.82 ±0.17 | +0.632 ±0.086 | 27k |
-| [Clash](../cards/clash.md) | +2.72 ±0.24 | +0.529 ±0.129 | 13k |
-| Necronomicurse | +2.62 ±0.15 | +0.249 ±0.080 | 33k |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Bandage Up, Swift Strike.
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Orichalcum](../relics/orichalcum.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Entrench](../cards/entrench.md) +2.6, [Rupture](../cards/rupture.md) +2.3, [Barricade](../cards/barricade.md) +2.2.
 
 ## HP going in
 
@@ -84,6 +85,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/cultist-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +2.61 ±0.07 | +0.005 ±0.003 | 20k |
+| [Rupture](../cards/rupture.md) | +2.34 ±0.06 | (0.000 ±0.003) | 22k |
+| [Barricade](../cards/barricade.md) | +2.22 ±0.06 | +0.003 ±0.003 | 26k |
+| Magnetism | +2.13 ±0.11 | (0.000 ±0.005) | 7,714 |
+| [Brutality](../cards/brutality.md) | +1.84 ±0.06 | (0.000 ±0.002) | 26k |
+| [Exhume](../cards/exhume.md) | +1.82 ±0.06 | +0.004 ±0.002 | 26k |
+| [Limit Break](../cards/limit-break.md) | +1.82 ±0.06 | (0.000 ±0.003) | 24k |
+| [Sentinel](../cards/sentinel.md) | +1.78 ±0.06 | (0.000 ±0.003) | 24k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +4.96 ±0.06 | +0.005 ±0.002 | 22k |
+| Doubt | +4.29 ±0.05 | +0.003 ±0.002 | 30k |
+| Decay | +3.49 ±0.07 | (0.000 ±0.002) | 16k |
+| Shame | +3.10 ±0.09 | (0.000 ±0.002) | 12k |
+| Pain | +3.03 ±0.05 | +0.002 ±0.001 | 38k |
+| Writhe | +1.97 ±0.09 | (0.000 ±0.002) | 12k |
+| Normality | +1.89 ±0.09 | (0.000 ±0.002) | 11k |
+| Injury | +1.37 ±0.08 | (0.000 ±0.002) | 16k |
+| Parasite | +1.37 ±0.07 | (0.000 ±0.002) | 16k |
+| Clumsy | +0.30 ±0.06 | (0.000 ±0.002) | 22k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/cultist-card-saves.svg)
@@ -101,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Dramatic Entrance | -1.49 ±0.04 | (0.000 ±0.001) | 70k |
 | [Carnage](../cards/carnage.md) | -1.44 ±0.03 | (0.000 ±0.001) | 140k |
 | Flash of Steel | -1.20 ±0.05 | (0.000 ±0.002) | 41k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/cultist-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +4.96 ±0.06 | +0.005 ±0.002 | 22k |
-| Doubt | +4.29 ±0.05 | +0.003 ±0.002 | 30k |
-| Decay | +3.49 ±0.07 | (0.000 ±0.002) | 16k |
-| Shame | +3.10 ±0.09 | (0.000 ±0.002) | 12k |
-| Pain | +3.03 ±0.05 | +0.002 ±0.001 | 38k |
-| [Entrench](../cards/entrench.md) | +2.61 ±0.07 | +0.005 ±0.003 | 20k |
-| [Rupture](../cards/rupture.md) | +2.34 ±0.06 | (0.000 ±0.003) | 22k |
-| [Barricade](../cards/barricade.md) | +2.22 ±0.06 | +0.003 ±0.003 | 26k |
 
 </details>
 

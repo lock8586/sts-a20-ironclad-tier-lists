@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Barricade](../cards/barricade.md), [Body Slam](../cards/body-slam.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Power Potion](../potions/power-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +7.7, [Defend](../cards/defend.md) +4.0, [Strike](../cards/strike.md) +3.7.
 
 ## HP going in
 
@@ -59,6 +60,41 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/bronze-automaton-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +7.70 ±0.20 | +4.047 ±0.100 | 29k |
+| [Defend](../cards/defend.md) | +3.95 ±0.08 | +0.552 ±0.045 | 1.4M |
+| [Strike](../cards/strike.md) | +3.68 ±0.06 | +0.481 ±0.033 | 1.1M |
+| [Clash](../cards/clash.md) | +3.61 ±0.29 | +1.062 ±0.163 | 14k |
+| [Perfected Strike](../cards/perfected-strike.md) | +3.60 ±0.21 | +0.839 ±0.114 | 26k |
+| Bite | +2.40 ±0.25 | +2.274 ±0.119 | 18k |
+| Trip | +2.27 ±0.39 | +0.498 ±0.219 | 7,753 |
+| [Clothesline](../cards/clothesline.md) | +2.26 ±0.07 | +0.391 ±0.039 | 272k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Writhe | +7.09 ±0.40 | +1.739 ±0.223 | 7,075 |
+| Decay | +6.72 ±0.28 | +2.575 ±0.180 | 15k |
+| Curse of the Bell | +6.50 ±0.18 | +1.367 ±0.098 | 34k |
+| Necronomicurse | +1.97 ±0.18 | (+0.073 ±0.104) | 34k |
+| Clumsy | -0.48 ±0.33 | -0.182 ±0.175 | 11k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/bronze-automaton-card-saves.svg)
@@ -76,26 +112,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Second Wind](../cards/second-wind.md) | -2.71 ±0.05 | -0.325 ±0.029 | 713k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -2.66 ±0.05 | -0.412 ±0.030 | 878k |
 | [Burning Pact](../cards/burning-pact.md) | -2.28 ±0.05 | -0.392 ±0.030 | 641k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/bronze-automaton-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Apparition | +7.70 ±0.20 | +4.047 ±0.100 | 29k |
-| Writhe | +7.09 ±0.40 | +1.739 ±0.223 | 7,075 |
-| Decay | +6.72 ±0.28 | +2.575 ±0.180 | 15k |
-| Curse of the Bell | +6.50 ±0.18 | +1.367 ±0.098 | 34k |
-| [Defend](../cards/defend.md) | +3.95 ±0.08 | +0.552 ±0.045 | 1.4M |
-| [Strike](../cards/strike.md) | +3.68 ±0.06 | +0.481 ±0.033 | 1.1M |
-| [Clash](../cards/clash.md) | +3.61 ±0.29 | +1.062 ±0.163 | 14k |
-| [Perfected Strike](../cards/perfected-strike.md) | +3.60 ±0.21 | +0.839 ±0.114 | 26k |
 
 </details>
 

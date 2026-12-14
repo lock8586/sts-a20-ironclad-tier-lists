@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Apparition, Madness.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Clockwork Souvenir](../relics/clockwork-souvenir.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Ancient Potion](../potions/ancient-potion.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.2, [Perfected Strike](../cards/perfected-strike.md) +0.8, [Searing Blow](../cards/searing-blow.md) +0.6.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/spire-growth-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.17 ±0.11 | +0.045 ±0.044 | 15k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.82 ±0.07 | (+0.004 ±0.025) | 31k |
+| [Searing Blow](../cards/searing-blow.md) | +0.59 ±0.10 | (+0.007 ±0.033) | 18k |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.58 ±0.02 | (+0.004 ±0.006) | 498k |
+| [Cleave](../cards/cleave.md) | +0.54 ±0.05 | +0.034 ±0.016 | 67k |
+| [Immolate](../cards/immolate.md) | +0.54 ±0.03 | +0.017 ±0.008 | 218k |
+| [Wild Strike](../cards/wild-strike.md) | +0.47 ±0.04 | (+0.012 ±0.012) | 109k |
+| [Evolve](../cards/evolve.md) | +0.43 ±0.02 | (+0.003 ±0.005) | 917k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +2.69 ±0.16 | +0.195 ±0.058 | 7,330 |
+| Regret | +1.50 ±0.12 | (+0.035 ±0.036) | 11k |
+| Pain | +1.47 ±0.11 | +0.070 ±0.036 | 14k |
+| Writhe | +1.42 ±0.10 | +0.119 ±0.039 | 17k |
+| Decay | +1.09 ±0.08 | +0.055 ±0.026 | 29k |
+| Shame | +1.06 ±0.12 | (+0.001 ±0.032) | 12k |
+| Curse of the Bell | +0.91 ±0.04 | +0.016 ±0.014 | 91k |
+| Doubt | +0.69 ±0.12 | (+0.021 ±0.035) | 11k |
+| Injury | +0.58 ±0.11 | (-0.021 ±0.029) | 13k |
+| Necronomicurse | +0.51 ±0.06 | (-0.001 ±0.017) | 46k |
+| Parasite | +0.51 ±0.05 | +0.020 ±0.015 | 58k |
+| Clumsy | +0.16 ±0.08 | (-0.001 ±0.020) | 25k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/spire-growth-card-saves.svg)
@@ -99,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bandage Up | -0.68 ±0.04 | -0.019 ±0.010 | 109k |
 | Violence | -0.59 ±0.07 | (-0.012 ±0.021) | 32k |
 | Thinking Ahead | -0.55 ±0.07 | -0.023 ±0.021 | 32k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/spire-growth-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +2.69 ±0.16 | +0.195 ±0.058 | 7,330 |
-| Regret | +1.50 ±0.12 | (+0.035 ±0.036) | 11k |
-| Pain | +1.47 ±0.11 | +0.070 ±0.036 | 14k |
-| Writhe | +1.42 ±0.10 | +0.119 ±0.039 | 17k |
-| [Clash](../cards/clash.md) | +1.17 ±0.11 | +0.045 ±0.044 | 15k |
-| Decay | +1.09 ±0.08 | +0.055 ±0.026 | 29k |
-| Shame | +1.06 ±0.12 | (+0.001 ±0.032) | 12k |
-| Curse of the Bell | +0.91 ±0.04 | +0.016 ±0.014 | 91k |
 
 </details>
 

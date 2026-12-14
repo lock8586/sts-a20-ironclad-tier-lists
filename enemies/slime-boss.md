@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Fire Breathing](../cards/fire-breathing.md), [Reaper](../cards/reaper.md), [Fiend Fire](../cards/fiend-fire.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Fossilized Helix](../relics/fossilized-helix.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Power Potion](../potions/power-potion.md), [Regen Potion](../potions/regen-potion.md), [Cultist Potion](../potions/cultist-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Combust](../cards/combust.md) +4.7, [Blood for Blood](../cards/blood-for-blood.md) +4.0, [Searing Blow](../cards/searing-blow.md) +3.3.
 
 ## HP going in
 
@@ -59,6 +60,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/slime-boss-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Combust](../cards/combust.md) | +4.67 ±0.15 | +0.271 ±0.069 | 66k |
+| [Blood for Blood](../cards/blood-for-blood.md) | +4.00 ±0.08 | +0.080 ±0.039 | 228k |
+| [Searing Blow](../cards/searing-blow.md) | +3.32 ±0.45 | +0.649 ±0.218 | 6,528 |
+| [Cleave](../cards/cleave.md) | +2.80 ±0.15 | +0.562 ±0.069 | 66k |
+| [Spot Weakness](../cards/spot-weakness.md) | +2.69 ±0.09 | +0.222 ±0.040 | 198k |
+| Finesse | +2.67 ±0.34 | +0.207 ±0.164 | 11k |
+| [Clash](../cards/clash.md) | +2.62 ±0.32 | +0.713 ±0.150 | 14k |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.49 ±0.21 | +0.600 ±0.099 | 32k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +4.97 ±0.50 | +1.299 ±0.236 | 5,449 |
+| Pain | +1.36 ±0.32 | (-0.108 ±0.138) | 13k |
+| Doubt | (+0.16 ±0.44) | +0.579 ±0.209 | 6,845 |
+| Clumsy | -1.73 ±0.37 | -0.195 ±0.164 | 10k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/slime-boss-card-saves.svg)
@@ -76,26 +111,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Offering](../cards/offering.md) | -3.03 ±0.09 | -0.302 ±0.042 | 186k |
 | Panic Button | -2.91 ±0.18 | -0.088 ±0.085 | 41k |
 | [Evolve](../cards/evolve.md) | -2.78 ±0.07 | -0.532 ±0.034 | 327k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/slime-boss-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +4.97 ±0.50 | +1.299 ±0.236 | 5,449 |
-| [Combust](../cards/combust.md) | +4.67 ±0.15 | +0.271 ±0.069 | 66k |
-| [Blood for Blood](../cards/blood-for-blood.md) | +4.00 ±0.08 | +0.080 ±0.039 | 228k |
-| [Searing Blow](../cards/searing-blow.md) | +3.32 ±0.45 | +0.649 ±0.218 | 6,528 |
-| [Cleave](../cards/cleave.md) | +2.80 ±0.15 | +0.562 ±0.069 | 66k |
-| [Spot Weakness](../cards/spot-weakness.md) | +2.69 ±0.09 | +0.222 ±0.040 | 198k |
-| Finesse | +2.67 ±0.34 | +0.207 ±0.164 | 11k |
-| [Clash](../cards/clash.md) | +2.62 ±0.32 | +0.713 ±0.150 | 14k |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bandage Up.
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Meat on the Bone](../relics/meat-on-the-bone.md), [Fossilized Helix](../relics/fossilized-helix.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Entrench](../cards/entrench.md) +1.0, [Dark Embrace](../cards/dark-embrace.md) +0.9, [Rupture](../cards/rupture.md) +0.8.
 
 ## HP going in
 
@@ -81,6 +82,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/2-fungi-beasts-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +1.02 ±0.12 | (+0.002 ±0.020) | 9,162 |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.91 ±0.03 | (+0.002 ±0.004) | 229k |
+| [Rupture](../cards/rupture.md) | +0.79 ±0.10 | (-0.009 ±0.017) | 13k |
+| [Corruption](../cards/corruption.md) | +0.76 ±0.04 | (+0.005 ±0.005) | 85k |
+| [Barricade](../cards/barricade.md) | +0.75 ±0.06 | (-0.002 ±0.009) | 34k |
+| [Offering](../cards/offering.md) | +0.74 ±0.04 | (-0.003 ±0.005) | 114k |
+| [Dual Wield](../cards/dual-wield.md) | +0.70 ±0.10 | (-0.001 ±0.018) | 12k |
+| [Blood for Blood](../cards/blood-for-blood.md) | +0.70 ±0.03 | (+0.003 ±0.004) | 208k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +2.11 ±0.16 | (-0.007 ±0.023) | 5,395 |
+| Doubt | +2.03 ±0.14 | +0.039 ±0.020 | 6,645 |
+| Pain | +1.69 ±0.09 | (+0.008 ±0.010) | 17k |
+| Clumsy | +0.24 ±0.11 | (+0.006 ±0.013) | 9,927 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/2-fungi-beasts-card-saves.svg)
@@ -98,26 +133,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Battle Trance](../cards/battle-trance.md) | -0.66 ±0.02 | (-0.002 ±0.003) | 326k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.50 ±0.02 | (-0.002 ±0.003) | 635k |
 | [Power Through](../cards/power-through.md) | -0.37 ±0.03 | (-0.001 ±0.004) | 243k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/2-fungi-beasts-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +2.11 ±0.16 | (-0.007 ±0.023) | 5,395 |
-| Doubt | +2.03 ±0.14 | +0.039 ±0.020 | 6,645 |
-| Pain | +1.69 ±0.09 | (+0.008 ±0.010) | 17k |
-| [Entrench](../cards/entrench.md) | +1.02 ±0.12 | (+0.002 ±0.020) | 9,162 |
-| [Dark Embrace](../cards/dark-embrace.md) | +0.91 ±0.03 | (+0.002 ±0.004) | 229k |
-| [Rupture](../cards/rupture.md) | +0.79 ±0.10 | (-0.009 ±0.017) | 13k |
-| [Corruption](../cards/corruption.md) | +0.76 ±0.04 | (+0.005 ±0.005) | 85k |
-| [Barricade](../cards/barricade.md) | +0.75 ±0.06 | (-0.002 ±0.009) | 34k |
 
 </details>
 

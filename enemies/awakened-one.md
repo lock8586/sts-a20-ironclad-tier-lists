@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), J.A.X..
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Dead Branch](../relics/dead-branch.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Distilled Chaos](../potions/distilled-chaos.md), [Blood Potion](../potions/blood-potion.md), [Explosive Potion](../potions/explosive-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +3.2, Jack of All Trades +2.9, [Perfected Strike](../cards/perfected-strike.md) +2.3.
 
 ## HP going in
 
@@ -73,6 +74,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/awakened-one-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +3.19 ±0.19 | +0.627 ±0.123 | 15k |
+| Jack of All Trades | +2.87 ±0.17 | +0.280 ±0.104 | 20k |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.27 ±0.12 | +0.360 ±0.064 | 36k |
+| [Wild Strike](../cards/wild-strike.md) | +2.14 ±0.06 | +0.186 ±0.030 | 147k |
+| [Searing Blow](../cards/searing-blow.md) | +2.00 ±0.16 | +0.294 ±0.085 | 20k |
+| [Immolate](../cards/immolate.md) | +1.80 ±0.04 | +0.142 ±0.023 | 278k |
+| Panacea | +1.77 ±0.21 | (+0.119 ±0.126) | 11k |
+| Secret Weapon | +1.62 ±0.14 | (+0.031 ±0.075) | 27k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +7.80 ±0.23 | +2.188 ±0.160 | 11k |
+| Writhe | +3.54 ±0.13 | +0.550 ±0.087 | 35k |
+| Regret | +2.48 ±0.17 | +0.290 ±0.098 | 19k |
+| Pain | +2.35 ±0.15 | +0.280 ±0.087 | 24k |
+| Curse of the Bell | +2.22 ±0.06 | +0.247 ±0.033 | 137k |
+| Shame | +1.70 ±0.15 | +0.179 ±0.081 | 24k |
+| Decay | +1.61 ±0.10 | +0.160 ±0.057 | 52k |
+| Necronomicurse | +1.59 ±0.09 | +0.162 ±0.046 | 67k |
+| Doubt | +1.47 ±0.15 | +0.154 ±0.082 | 23k |
+| Parasite | +1.34 ±0.06 | +0.075 ±0.030 | 159k |
+| Injury | +0.95 ±0.13 | (+0.037 ±0.070) | 29k |
+| Clumsy | +0.11 ±0.10 | (-0.023 ±0.050) | 47k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/awakened-one-card-saves.svg)
@@ -90,26 +133,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Spot Weakness](../cards/spot-weakness.md) | -1.36 ±0.03 | -0.052 ±0.012 | 1.2M |
 | Apotheosis | -1.25 ±0.04 | -0.104 ±0.016 | 426k |
 | [Second Wind](../cards/second-wind.md) | -1.09 ±0.03 | -0.109 ±0.012 | 1.9M |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/awakened-one-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +7.80 ±0.23 | +2.188 ±0.160 | 11k |
-| Writhe | +3.54 ±0.13 | +0.550 ±0.087 | 35k |
-| [Clash](../cards/clash.md) | +3.19 ±0.19 | +0.627 ±0.123 | 15k |
-| Jack of All Trades | +2.87 ±0.17 | +0.280 ±0.104 | 20k |
-| Regret | +2.48 ±0.17 | +0.290 ±0.098 | 19k |
-| Pain | +2.35 ±0.15 | +0.280 ±0.087 | 24k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.27 ±0.12 | +0.360 ±0.064 | 36k |
-| Curse of the Bell | +2.22 ±0.06 | +0.247 ±0.033 | 137k |
 
 </details>
 

@@ -11,9 +11,10 @@
 - **It kills 0.10 per 100 fights** at equal HP (0.16 as actually fought, 2,980 deaths in 1.9M fights).
 - **It takes 7.8% of max HP** on average, over 4.7 turns. The AI drinks 0.23 potions per fight (21% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.86 per 100; at 85%+ it kills 0.02.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Necronomicurse.
+- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bite.
 - **Goes with less HP lost (relics):** [Charon's Ashes](../relics/charon-s-ashes.md), [Enchiridion](../relics/enchiridion.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Barricade](../cards/barricade.md) +1.4, Magnetism +1.4, [Clash](../cards/clash.md) +1.0.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-cultists-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Barricade](../cards/barricade.md) | +1.38 ±0.05 | +0.098 ±0.018 | 196k |
+| Magnetism | +1.36 ±0.28 | +0.233 ±0.105 | 5,608 |
+| [Clash](../cards/clash.md) | +1.04 ±0.14 | +0.125 ±0.067 | 22k |
+| Apparition | +1.02 ±0.12 | +0.555 ±0.039 | 25k |
+| [Impervious](../cards/impervious.md) | +0.97 ±0.04 | (+0.012 ±0.013) | 404k |
+| [Defend](../cards/defend.md) | +0.89 ±0.05 | +0.031 ±0.017 | 1.7M |
+| Blind | +0.85 ±0.18 | (+0.002 ±0.068) | 14k |
+| [Searing Blow](../cards/searing-blow.md) | +0.82 ±0.15 | +0.088 ±0.069 | 18k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.98 ±0.18 | +0.694 ±0.094 | 15k |
+| Curse of the Bell | +2.57 ±0.11 | +0.243 ±0.048 | 38k |
+| Writhe | +2.45 ±0.28 | +0.315 ±0.109 | 6,020 |
+| Pain | +2.43 ±0.24 | +0.138 ±0.106 | 7,206 |
+| Clumsy | (-0.02 ±0.18) | (-0.023 ±0.069) | 12k |
+| Necronomicurse | -2.24 ±0.14 | -0.166 ±0.061 | 27k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-cultists-card-saves.svg)
@@ -93,32 +130,12 @@ Fights where the run held the thing, against fights where it did not, matched on
 |---|---:|---:|---:|
 | [Reaper](../cards/reaper.md) | -4.66 ±0.03 | (-0.007 ±0.012) | 512k |
 | [Feed](../cards/feed.md) | -2.59 ±0.03 | -0.045 ±0.012 | 626k |
-| Necronomicurse | -2.24 ±0.14 | -0.166 ±0.061 | 27k |
 | Bite | -1.89 ±0.15 | +0.118 ±0.051 | 17k |
 | [Shockwave](../cards/shockwave.md) | -1.42 ±0.03 | -0.106 ±0.011 | 754k |
 | [Immolate](../cards/immolate.md) | -1.28 ±0.05 | -0.112 ±0.019 | 202k |
 | [Battle Trance](../cards/battle-trance.md) | -1.09 ±0.03 | -0.080 ±0.011 | 729k |
 | [Whirlwind](../cards/whirlwind.md) | -0.92 ±0.06 | -0.086 ±0.023 | 128k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-cultists-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.98 ±0.18 | +0.694 ±0.094 | 15k |
-| Curse of the Bell | +2.57 ±0.11 | +0.243 ±0.048 | 38k |
-| Writhe | +2.45 ±0.28 | +0.315 ±0.109 | 6,020 |
-| Pain | +2.43 ±0.24 | +0.138 ±0.106 | 7,206 |
-| [Barricade](../cards/barricade.md) | +1.38 ±0.05 | +0.098 ±0.018 | 196k |
-| Magnetism | +1.36 ±0.28 | +0.233 ±0.105 | 5,608 |
-| [Clash](../cards/clash.md) | +1.04 ±0.14 | +0.125 ±0.067 | 22k |
-| Apparition | +1.02 ±0.12 | +0.555 ±0.039 | 25k |
+| Dramatic Entrance | -0.85 ±0.09 | -0.053 ±0.033 | 59k |
 
 </details>
 

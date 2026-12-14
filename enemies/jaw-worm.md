@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Bandage Up, [Flame Barrier](../cards/flame-barrier.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Anchor](../relics/anchor.md), [Thread and Needle](../relics/thread-and-needle.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +2.9, [Entrench](../cards/entrench.md) +2.2, [Barricade](../cards/barricade.md) +2.2.
 
 ## HP going in
 
@@ -84,6 +85,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/jaw-worm-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Magnetism | +2.86 ±0.15 | (-0.004 ±0.013) | 7,754 |
+| [Entrench](../cards/entrench.md) | +2.24 ±0.10 | +0.008 ±0.007 | 20k |
+| [Barricade](../cards/barricade.md) | +2.18 ±0.09 | (-0.003 ±0.007) | 26k |
+| [Rupture](../cards/rupture.md) | +2.02 ±0.09 | +0.007 ±0.007 | 21k |
+| [Limit Break](../cards/limit-break.md) | +1.91 ±0.09 | (+0.001 ±0.007) | 23k |
+| [Dual Wield](../cards/dual-wield.md) | +1.84 ±0.09 | (-0.003 ±0.008) | 22k |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.72 ±0.04 | (+0.001 ±0.004) | 103k |
+| [Brutality](../cards/brutality.md) | +1.69 ±0.08 | (+0.005 ±0.006) | 26k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +6.61 ±0.11 | +0.011 ±0.005 | 16k |
+| Doubt | +5.92 ±0.08 | (+0.004 ±0.005) | 32k |
+| Decay | +5.13 ±0.12 | (+0.006 ±0.007) | 14k |
+| Pain | +4.51 ±0.08 | (+0.002 ±0.004) | 27k |
+| Shame | +4.38 ±0.12 | (-0.001 ±0.006) | 12k |
+| Normality | +2.88 ±0.13 | (-0.001 ±0.005) | 11k |
+| Writhe | +2.53 ±0.12 | (-0.001 ±0.006) | 12k |
+| Injury | +2.22 ±0.11 | (+0.005 ±0.006) | 16k |
+| Parasite | +2.11 ±0.11 | (-0.001 ±0.005) | 16k |
+| Clumsy | +0.56 ±0.09 | (+0.003 ±0.005) | 22k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/jaw-worm-card-saves.svg)
@@ -101,26 +142,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Dark Shackles | -1.87 ±0.07 | (-0.002 ±0.004) | 38k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.72 ±0.02 | (-0.002 ±0.002) | 348k |
 | [Armaments](../cards/armaments.md) | -1.65 ±0.03 | (-0.002 ±0.002) | 306k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/jaw-worm-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +6.61 ±0.11 | +0.011 ±0.005 | 16k |
-| Doubt | +5.92 ±0.08 | (+0.004 ±0.005) | 32k |
-| Decay | +5.13 ±0.12 | (+0.006 ±0.007) | 14k |
-| Pain | +4.51 ±0.08 | (+0.002 ±0.004) | 27k |
-| Shame | +4.38 ±0.12 | (-0.001 ±0.006) | 12k |
-| Normality | +2.88 ±0.13 | (-0.001 ±0.005) | 11k |
-| Magnetism | +2.86 ±0.15 | (-0.004 ±0.013) | 7,754 |
-| Writhe | +2.53 ±0.12 | (-0.001 ±0.006) | 12k |
 
 </details>
 

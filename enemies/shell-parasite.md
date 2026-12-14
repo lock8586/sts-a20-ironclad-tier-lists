@@ -11,9 +11,10 @@
 - **It kills 0.06 per 100 fights** at equal HP (0.02 as actually fought, 391 deaths in 2.0M fights).
 - **It takes 14.0% of max HP** on average, over 5.2 turns. The AI drinks 0.30 potions per fight (28% of fights use one or more).
 - **HP going in:** under 35% HP it kills 5.47 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** Bite, Necronomicurse, [Reaper](../cards/reaper.md).
+- **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Battle Trance](../cards/battle-trance.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Anchor](../relics/anchor.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Dramatic Entrance +1.9, [Immolate](../cards/immolate.md) +1.9, [Perfected Strike](../cards/perfected-strike.md) +1.8.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/shell-parasite-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Dramatic Entrance | +1.93 ±0.09 | (-0.001 ±0.010) | 59k |
+| [Immolate](../cards/immolate.md) | +1.89 ±0.05 | +0.007 ±0.006 | 216k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.80 ±0.09 | +0.015 ±0.014 | 54k |
+| [Searing Blow](../cards/searing-blow.md) | +1.63 ±0.12 | +0.019 ±0.016 | 31k |
+| [Clash](../cards/clash.md) | +1.52 ±0.11 | (+0.002 ±0.014) | 38k |
+| [Whirlwind](../cards/whirlwind.md) | +1.49 ±0.06 | +0.008 ±0.008 | 126k |
+| [Wild Strike](../cards/wild-strike.md) | +1.36 ±0.06 | (+0.006 ±0.008) | 121k |
+| Hand of Greed | +1.33 ±0.21 | (+0.001 ±0.027) | 9,746 |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +5.26 ±0.22 | +0.080 ±0.052 | 9,519 |
+| Curse of the Bell | +3.68 ±0.10 | +0.024 ±0.017 | 43k |
+| Pain | +3.09 ±0.18 | (0.000 ±0.025) | 13k |
+| Doubt | +2.39 ±0.28 | (+0.034 ±0.040) | 5,350 |
+| Clumsy | (+0.01 ±0.19) | (+0.006 ±0.026) | 11k |
+| Necronomicurse | -3.39 ±0.27 | -0.153 ±0.096 | 8,913 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/shell-parasite-card-saves.svg)
@@ -92,33 +129,13 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
 | Bite | -5.61 ±0.28 | (+0.033 ±0.055) | 5,418 |
-| Necronomicurse | -3.39 ±0.27 | -0.153 ±0.096 | 8,913 |
 | [Reaper](../cards/reaper.md) | -2.78 ±0.03 | +0.007 ±0.004 | 458k |
 | [Battle Trance](../cards/battle-trance.md) | -1.73 ±0.03 | -0.006 ±0.004 | 587k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.49 ±0.03 | -0.009 ±0.004 | 1.0M |
 | Bandage Up | -1.44 ±0.12 | (-0.007 ±0.018) | 30k |
 | [Feed](../cards/feed.md) | -1.41 ±0.03 | (-0.003 ±0.004) | 489k |
 | [Power Through](../cards/power-through.md) | -1.33 ±0.04 | (-0.002 ±0.005) | 416k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/shell-parasite-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +5.26 ±0.22 | +0.080 ±0.052 | 9,519 |
-| Curse of the Bell | +3.68 ±0.10 | +0.024 ±0.017 | 43k |
-| Pain | +3.09 ±0.18 | (0.000 ±0.025) | 13k |
-| Doubt | +2.39 ±0.28 | (+0.034 ±0.040) | 5,350 |
-| Dramatic Entrance | +1.93 ±0.09 | (-0.001 ±0.010) | 59k |
-| [Immolate](../cards/immolate.md) | +1.89 ±0.05 | +0.007 ±0.006 | 216k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.80 ±0.09 | +0.015 ±0.014 | 54k |
-| [Searing Blow](../cards/searing-blow.md) | +1.63 ±0.12 | +0.019 ±0.016 | 31k |
+| [Impervious](../cards/impervious.md) | -1.29 ±0.04 | (-0.003 ±0.005) | 364k |
 
 </details>
 

@@ -30,6 +30,10 @@ TIERS = [t for t, _ in CUTS]
 MIN_ITEM = 5000      # fights with the item and without it before it is ranked
 MIN_FLOOR = 2000     # fights before a floor gets its own row
 BEST = 8
+# every card the game types as a curse (obtainable ones): known to be bad, so listed apart from the cards to watch out for
+CURSES = frozenset(("Ascender's Bane", "Clumsy", "Curse of the Bell", "Decay", "Doubt", "Injury", "Necronomicurse",
+                    "Normality", "Pain", "Parasite", "Pride", "Regret", "Shame", "Writhe"))
+WATCH = "Card to watch out for"  # charts.py draws the table with this heading
 HEAD = "[All enemy guides](README.md) · A20 Ironclad · played by an AI, not a human"
 
 
@@ -166,6 +170,27 @@ def item_table(S: Site, rows: list, kind: str, head: str) -> list[str]:
     return [f"**{head}**", "", table([kind[:-1].capitalize(), "HP lost", "Deaths per 100", "n fights holding it"], body), ""]
 
 
+def clear(rows: list, sign: int, n: int = BEST) -> list:
+    """The n rows clearly on one side (sign -1: less HP lost, 1: more), biggest first. Never a curse."""
+    hit = [r for r in rows if sign * r[1] > 0 and abs(r[1]) >= 2 * r[2] and r[0] not in CURSES]
+    return sorted(hit, key=lambda r: -sign * r[1])[:n]
+
+
+def watch_table(S: Site, rows: list) -> list[str]:
+    body = [[S.link(r[0], "cards"), diff(r[1], r[2], 2), diff(r[3], r[4], 3), num(r[5])] for r in rows]
+    return ["**Cards to watch out for**", "", table([WATCH, "Extra HP lost", "Deaths per 100", "n fights holding it"], body), ""]
+
+
+def curse_table(S: Site, rows: list) -> list[str]:
+    body = [[S.link(r[0], "cards"), diff(r[1], r[2], 2), diff(r[3], r[4], 3), num(r[5])]
+            for r in sorted(rows, key=lambda r: -r[1]) if r[0] in CURSES]
+    if not body:
+        return []
+    return ["**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the "
+            "rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).", "",
+            table(["Curse", "HP lost", "Deaths per 100", "n fights holding it"], body), ""]
+
+
 def items_section(S: Site, items: dict) -> list[str]:
     out = ["## Cards, relics and potions that go with doing better or worse", "",
            "Fights where the run held the thing, against fights where it did not, matched on HP going in, floor and deck "
@@ -178,9 +203,13 @@ def items_section(S: Site, items: dict) -> list[str]:
         rows = items[kind]
         if not rows:
             continue
-        better = [r for r in rows if r[1] < 0 and abs(r[1]) >= 2 * r[2]][:BEST]
-        worse = [r for r in reversed(rows) if r[1] > 0 and abs(r[1]) >= 2 * r[2]][:BEST]
+        better, worse = clear(rows, -1), clear(rows, 1)
         out += [f"### {label}", ""]
+        if kind == "cards":
+            if worse:
+                out += watch_table(S, worse)
+            out += curse_table(S, rows)
+            worse = []
         if better:
             out += item_table(S, better, kind, "Less HP lost with it")
         if worse:
@@ -209,9 +238,13 @@ def page(S: Site, e: int, rank: int, peers: list[int]) -> str:
         out.append(f"- **HP going in:** under 35% HP it kills {pc(100 * low[1] / low[0])} per 100; at 85%+ it kills "
                    f"{pc(100 * high[1] / high[0])}.")
     for kind, label in (("cards", "card"), ("relics", "relic"), ("potions", "potion")):
-        good = [r for r in items[kind] if r[1] < 0 and abs(r[1]) >= 2 * r[2]][:3]
+        good = clear(items[kind], -1, 3)
         if good:
             out.append(f"- **Goes with less HP lost ({label}s):** " + ", ".join(S.link(r[0], kind) for r in good) + ".")
+    bad = clear(items["cards"], 1, 3)
+    if bad:
+        out.append("- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): "
+                   + ", ".join(f"{S.link(r[0], 'cards')} {plus(r[1], 1)}" for r in bad) + ".")
     out += ["", "## HP going in", ""]
     body = []
     for label, b in zip(HP_BANDS, s["bands"]):

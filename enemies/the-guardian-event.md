@@ -16,6 +16,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Secret Technique, Violence.
 - **Goes with less HP lost (relics):** [Sozu](../relics/sozu.md), [Velvet Choker](../relics/velvet-choker.md), [Runic Pyramid](../relics/runic-pyramid.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Corruption](../cards/corruption.md) +0.5, [Offering](../cards/offering.md) +0.3, [Impervious](../cards/impervious.md) +0.3.
 
 ## HP going in
 
@@ -84,6 +85,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-guardian-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Corruption](../cards/corruption.md) | +0.53 ±0.03 | (0.000 ±0.002) | 156k |
+| [Offering](../cards/offering.md) | +0.34 ±0.03 | (-0.002 ±0.002) | 212k |
+| [Impervious](../cards/impervious.md) | +0.31 ±0.03 | +0.002 ±0.002 | 152k |
+| [Entrench](../cards/entrench.md) | +0.30 ±0.05 | (-0.002 ±0.005) | 32k |
+| [Barricade](../cards/barricade.md) | +0.25 ±0.03 | (+0.001 ±0.003) | 88k |
+| [Sentinel](../cards/sentinel.md) | +0.20 ±0.04 | (+0.003 ±0.003) | 54k |
+| [Exhume](../cards/exhume.md) | +0.18 ±0.03 | (-0.001 ±0.002) | 119k |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.18 ±0.03 | (-0.002 ±0.003) | 102k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Curse of the Bell | +0.47 ±0.07 | (+0.003 ±0.007) | 19k |
+| Necronomicurse | +0.21 ±0.09 | (-0.002 ±0.009) | 8,939 |
+| Parasite | (0.00 ±0.11) | (-0.001 ±0.006) | 6,953 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-guardian-event-card-saves.svg)
@@ -101,26 +135,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Apparition | -1.05 ±0.11 | (-0.001 ±0.006) | 7,311 |
 | Madness | -1.03 ±0.08 | (-0.001 ±0.004) | 20k |
 | Master of Strategy | -0.81 ±0.07 | (-0.001 ±0.005) | 19k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-guardian-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Corruption](../cards/corruption.md) | +0.53 ±0.03 | (0.000 ±0.002) | 156k |
-| Curse of the Bell | +0.47 ±0.07 | (+0.003 ±0.007) | 19k |
-| [Offering](../cards/offering.md) | +0.34 ±0.03 | (-0.002 ±0.002) | 212k |
-| [Impervious](../cards/impervious.md) | +0.31 ±0.03 | +0.002 ±0.002 | 152k |
-| [Entrench](../cards/entrench.md) | +0.30 ±0.05 | (-0.002 ±0.005) | 32k |
-| [Barricade](../cards/barricade.md) | +0.25 ±0.03 | (+0.001 ±0.003) | 88k |
-| Necronomicurse | +0.21 ±0.09 | (-0.002 ±0.009) | 8,939 |
-| [Sentinel](../cards/sentinel.md) | +0.20 ±0.04 | (+0.003 ±0.003) | 54k |
 
 </details>
 

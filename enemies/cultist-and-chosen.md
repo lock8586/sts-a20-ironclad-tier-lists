@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Pocketwatch](../relics/pocketwatch.md), [Enchiridion](../relics/enchiridion.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +1.5, [Clash](../cards/clash.md) +1.4, Magnetism +1.3.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/cultist-and-chosen-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +1.55 ±0.13 | +0.635 ±0.041 | 24k |
+| [Clash](../cards/clash.md) | +1.43 ±0.15 | +0.256 ±0.069 | 20k |
+| Magnetism | +1.33 ±0.28 | +0.254 ±0.118 | 5,359 |
+| [Brutality](../cards/brutality.md) | +0.96 ±0.05 | (-0.001 ±0.019) | 195k |
+| Finesse | +0.89 ±0.18 | (+0.002 ±0.075) | 14k |
+| [Entrench](../cards/entrench.md) | +0.85 ±0.09 | +0.055 ±0.032 | 58k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.77 ±0.11 | +0.101 ±0.049 | 36k |
+| [Defend](../cards/defend.md) | +0.77 ±0.05 | (-0.010 ±0.017) | 1.6M |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.65 ±0.18 | +0.612 ±0.100 | 15k |
+| Pain | +2.77 ±0.25 | +0.218 ±0.109 | 6,628 |
+| Writhe | +2.70 ±0.28 | +0.344 ±0.121 | 5,598 |
+| Curse of the Bell | +2.60 ±0.11 | +0.205 ±0.050 | 36k |
+| Clumsy | (-0.02 ±0.19) | (-0.031 ±0.068) | 11k |
+| Necronomicurse | -1.79 ±0.14 | -0.126 ±0.067 | 25k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/cultist-and-chosen-card-saves.svg)
@@ -95,30 +132,10 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Reaper](../cards/reaper.md) | -2.73 ±0.03 | (-0.004 ±0.012) | 486k |
 | [Feed](../cards/feed.md) | -2.55 ±0.03 | -0.059 ±0.012 | 600k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -2.35 ±0.03 | -0.114 ±0.012 | 860k |
-| Necronomicurse | -1.79 ±0.14 | -0.126 ±0.067 | 25k |
 | [Evolve](../cards/evolve.md) | -1.63 ±0.03 | -0.084 ±0.013 | 477k |
 | Bandage Up | -1.19 ±0.10 | (+0.019 ±0.038) | 40k |
 | [Shockwave](../cards/shockwave.md) | -0.95 ±0.03 | -0.085 ±0.012 | 720k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/cultist-and-chosen-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.65 ±0.18 | +0.612 ±0.100 | 15k |
-| Pain | +2.77 ±0.25 | +0.218 ±0.109 | 6,628 |
-| Writhe | +2.70 ±0.28 | +0.344 ±0.121 | 5,598 |
-| Curse of the Bell | +2.60 ±0.11 | +0.205 ±0.050 | 36k |
-| Apparition | +1.55 ±0.13 | +0.635 ±0.041 | 24k |
-| [Clash](../cards/clash.md) | +1.43 ±0.15 | +0.256 ±0.069 | 20k |
-| Magnetism | +1.33 ±0.28 | +0.254 ±0.118 | 5,359 |
-| [Brutality](../cards/brutality.md) | +0.96 ±0.05 | (-0.001 ±0.019) | 195k |
+| [Fire Breathing](../cards/fire-breathing.md) | -0.83 ±0.04 | -0.061 ±0.016 | 286k |
 
 </details>
 

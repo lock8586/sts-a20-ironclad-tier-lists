@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bite.
 - **Goes with less HP lost (relics):** [Mutagenic Strength](../relics/mutagenic-strength.md), [Dead Branch](../relics/dead-branch.md), [Bag of Preparation](../relics/bag-of-preparation.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Barricade](../cards/barricade.md) +0.8, [Fiend Fire](../cards/fiend-fire.md) +0.6, [Clash](../cards/clash.md) +0.5.
 
 ## HP going in
 
@@ -84,6 +85,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-darklings-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Barricade](../cards/barricade.md) | +0.85 ±0.02 | (+0.002 ±0.003) | 1.0M |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.65 ±0.01 | +0.003 ±0.002 | 1.2M |
+| [Clash](../cards/clash.md) | +0.53 ±0.06 | (+0.003 ±0.012) | 57k |
+| [Searing Blow](../cards/searing-blow.md) | +0.50 ±0.06 | (+0.004 ±0.011) | 58k |
+| [Juggernaut](../cards/juggernaut.md) | +0.46 ±0.02 | (+0.001 ±0.003) | 549k |
+| [Wild Strike](../cards/wild-strike.md) | +0.44 ±0.03 | +0.009 ±0.005 | 284k |
+| [Entrench](../cards/entrench.md) | +0.43 ±0.02 | (+0.002 ±0.004) | 343k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.42 ±0.05 | (+0.005 ±0.008) | 93k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +2.05 ±0.18 | +0.134 ±0.046 | 8,385 |
+| Regret | +1.56 ±0.12 | (+0.011 ±0.024) | 15k |
+| Writhe | +1.38 ±0.09 | +0.025 ±0.021 | 29k |
+| Decay | +1.13 ±0.07 | +0.039 ±0.014 | 54k |
+| Curse of the Bell | +0.97 ±0.03 | +0.012 ±0.006 | 214k |
+| Pain | +0.91 ±0.10 | (+0.016 ±0.019) | 22k |
+| Shame | +0.76 ±0.11 | (-0.002 ±0.021) | 19k |
+| Doubt | +0.50 ±0.12 | +0.031 ±0.022 | 14k |
+| Injury | +0.32 ±0.11 | (-0.013 ±0.020) | 18k |
+| Parasite | +0.29 ±0.06 | (-0.004 ±0.011) | 61k |
+| Clumsy | +0.24 ±0.07 | (+0.008 ±0.012) | 43k |
+| Necronomicurse | -0.08 ±0.04 | (-0.001 ±0.008) | 106k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-darklings-card-saves.svg)
@@ -101,26 +144,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Secret Technique | -1.62 ±0.06 | (-0.005 ±0.010) | 60k |
 | Chrysalis | -1.51 ±0.12 | (+0.007 ±0.021) | 16k |
 | Violence | -1.35 ±0.08 | (-0.003 ±0.014) | 42k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-darklings-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +2.05 ±0.18 | +0.134 ±0.046 | 8,385 |
-| Regret | +1.56 ±0.12 | (+0.011 ±0.024) | 15k |
-| Writhe | +1.38 ±0.09 | +0.025 ±0.021 | 29k |
-| Decay | +1.13 ±0.07 | +0.039 ±0.014 | 54k |
-| Curse of the Bell | +0.97 ±0.03 | +0.012 ±0.006 | 214k |
-| Pain | +0.91 ±0.10 | (+0.016 ±0.019) | 22k |
-| [Barricade](../cards/barricade.md) | +0.85 ±0.02 | (+0.002 ±0.003) | 1.0M |
-| Shame | +0.76 ±0.11 | (-0.002 ±0.021) | 19k |
 
 </details>
 

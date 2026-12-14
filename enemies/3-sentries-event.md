@@ -14,6 +14,7 @@
 - **It takes 16.6% of max HP** on average, over 7.4 turns. The AI drinks 0.52 potions per fight (46% of fights use one or more).
 - **HP going in:** under 35% HP it kills 3.26 per 100; at 85%+ it kills 0.04.
 - **Goes with less HP lost (cards):** [Feel No Pain](../cards/feel-no-pain.md), [Fire Breathing](../cards/fire-breathing.md), [Evolve](../cards/evolve.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Disarm](../cards/disarm.md) +2.4, [Clothesline](../cards/clothesline.md) +1.9, [Blood for Blood](../cards/blood-for-blood.md) +1.6.
 
 ## HP going in
 
@@ -78,6 +79,26 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-sentries-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Disarm](../cards/disarm.md) | +2.44 ±0.32 | (+0.049 ±0.113) | 8,250 |
+| [Clothesline](../cards/clothesline.md) | +1.92 ±0.28 | (+0.086 ±0.109) | 11k |
+| [Blood for Blood](../cards/blood-for-blood.md) | +1.57 ±0.28 | (-0.008 ±0.108) | 11k |
+| [Burning Pact](../cards/burning-pact.md) | +1.24 ±0.30 | (+0.034 ±0.103) | 9,641 |
+| [Twin Strike](../cards/twin-strike.md) | +1.08 ±0.32 | (+0.050 ±0.124) | 8,127 |
+| [Inflame](../cards/inflame.md) | +1.01 ±0.30 | (+0.021 ±0.111) | 9,653 |
+| [Offering](../cards/offering.md) | +0.92 ±0.37 | (-0.034 ±0.132) | 5,880 |
+| [Shockwave](../cards/shockwave.md) | +0.86 ±0.25 | (-0.002 ±0.084) | 16k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-sentries-event-card-saves.svg)
@@ -95,25 +116,5 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Power Through](../cards/power-through.md) | -1.46 ±0.28 | +0.100 ±0.098 | 11k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.21 ±0.20 | -0.079 ±0.075 | 29k |
 | [Carnage](../cards/carnage.md) | -1.13 ±0.29 | (-0.036 ±0.111) | 10k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-sentries-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Disarm](../cards/disarm.md) | +2.44 ±0.32 | (+0.049 ±0.113) | 8,250 |
-| [Clothesline](../cards/clothesline.md) | +1.92 ±0.28 | (+0.086 ±0.109) | 11k |
-| [Blood for Blood](../cards/blood-for-blood.md) | +1.57 ±0.28 | (-0.008 ±0.108) | 11k |
-| [Burning Pact](../cards/burning-pact.md) | +1.24 ±0.30 | (+0.034 ±0.103) | 9,641 |
-| [Twin Strike](../cards/twin-strike.md) | +1.08 ±0.32 | (+0.050 ±0.124) | 8,127 |
-| [Inflame](../cards/inflame.md) | +1.01 ±0.30 | (+0.021 ±0.111) | 9,653 |
-| [Offering](../cards/offering.md) | +0.92 ±0.37 | (-0.034 ±0.132) | 5,880 |
-| [Shockwave](../cards/shockwave.md) | +0.86 ±0.25 | (-0.002 ±0.084) | 16k |
 
 </details>

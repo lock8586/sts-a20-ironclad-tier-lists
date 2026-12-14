@@ -11,9 +11,10 @@
 - **It kills 0.04 per 100 fights** at equal HP (0.02 as actually fought, 298 deaths in 2.0M fights).
 - **It takes 12.8% of max HP** on average, over 3.8 turns. The AI drinks 0.35 potions per fight (32% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.92 per 100; at 85%+ it kills 0.
-- **Goes with less HP lost (cards):** Necronomicurse, [Reaper](../cards/reaper.md), Bite.
+- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), Bite, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Anchor](../relics/anchor.md), [Necronomicon](../relics/necronomicon.md), [Enchiridion](../relics/enchiridion.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Searing Blow](../cards/searing-blow.md) +1.3, [Perfected Strike](../cards/perfected-strike.md) +1.1, [Clash](../cards/clash.md) +1.1.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/2-thieves-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Searing Blow](../cards/searing-blow.md) | +1.32 ±0.11 | (+0.008 ±0.014) | 31k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.12 ±0.08 | (+0.007 ±0.011) | 54k |
+| [Clash](../cards/clash.md) | +1.06 ±0.10 | +0.032 ±0.013 | 38k |
+| [Brutality](../cards/brutality.md) | +1.02 ±0.05 | (+0.001 ±0.006) | 188k |
+| [Dark Embrace](../cards/dark-embrace.md) | +0.96 ±0.03 | (+0.004 ±0.004) | 507k |
+| [Barricade](../cards/barricade.md) | +0.96 ±0.05 | (+0.003 ±0.006) | 165k |
+| [Rupture](../cards/rupture.md) | +0.90 ±0.09 | (+0.008 ±0.012) | 49k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +0.89 ±0.08 | (+0.005 ±0.013) | 53k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +4.62 ±0.21 | +0.053 ±0.048 | 9,781 |
+| Curse of the Bell | +2.74 ±0.09 | +0.024 ±0.015 | 43k |
+| Pain | +2.57 ±0.16 | +0.043 ±0.022 | 13k |
+| Doubt | +1.96 ±0.26 | (+0.001 ±0.035) | 5,373 |
+| Clumsy | +0.30 ±0.18 | (-0.015 ±0.022) | 11k |
+| Necronomicurse | -5.15 ±0.25 | -0.144 ±0.091 | 9,044 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/2-thieves-card-saves.svg)
@@ -91,7 +128,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
-| Necronomicurse | -5.15 ±0.25 | -0.144 ±0.091 | 9,044 |
 | [Reaper](../cards/reaper.md) | -4.38 ±0.03 | (-0.004 ±0.004) | 459k |
 | Bite | -2.34 ±0.26 | (+0.041 ±0.048) | 5,505 |
 | [Feed](../cards/feed.md) | -2.23 ±0.03 | (0.000 ±0.004) | 489k |
@@ -99,26 +135,7 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Battle Trance](../cards/battle-trance.md) | -1.46 ±0.03 | -0.006 ±0.003 | 588k |
 | [Impervious](../cards/impervious.md) | -1.40 ±0.03 | -0.006 ±0.004 | 366k |
 | Bandage Up | -1.04 ±0.11 | (-0.011 ±0.015) | 30k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/2-thieves-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +4.62 ±0.21 | +0.053 ±0.048 | 9,781 |
-| Curse of the Bell | +2.74 ±0.09 | +0.024 ±0.015 | 43k |
-| Pain | +2.57 ±0.16 | +0.043 ±0.022 | 13k |
-| Doubt | +1.96 ±0.26 | (+0.001 ±0.035) | 5,373 |
-| [Searing Blow](../cards/searing-blow.md) | +1.32 ±0.11 | (+0.008 ±0.014) | 31k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.12 ±0.08 | (+0.007 ±0.011) | 54k |
-| [Clash](../cards/clash.md) | +1.06 ±0.10 | +0.032 ±0.013 | 38k |
-| [Brutality](../cards/brutality.md) | +1.02 ±0.05 | (+0.001 ±0.006) | 188k |
+| [Shrug It Off](../cards/shrug-it-off.md) | -1.03 ±0.03 | -0.006 ±0.003 | 1.0M |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feel No Pain](../cards/feel-no-pain.md), J.A.X..
 - **Goes with less HP lost (relics):** [Mutagenic Strength](../relics/mutagenic-strength.md), [Hand Drill](../relics/hand-drill.md), [Dead Branch](../relics/dead-branch.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md), [Fruit Juice](../potions/fruit-juice.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +6.6, Deep Breath +5.1, Apparition +4.2.
 
 ## HP going in
 
@@ -59,6 +60,47 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-heart-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +6.62 ±0.39 | +2.845 ±0.286 | 9,847 |
+| Deep Breath | +5.14 ±0.31 | +1.514 ±0.204 | 16k |
+| Apparition | +4.22 ±0.13 | +1.505 ±0.076 | 83k |
+| Finesse | +4.20 ±0.13 | +1.038 ±0.083 | 90k |
+| Jack of All Trades | +4.14 ±0.22 | +1.389 ±0.148 | 30k |
+| [Cleave](../cards/cleave.md) | +3.25 ±0.15 | +1.324 ±0.100 | 65k |
+| Good Instincts | +3.07 ±0.17 | +0.417 ±0.101 | 49k |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.73 ±0.20 | +1.292 ±0.123 | 38k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +8.09 ±0.52 | +3.473 ±0.381 | 5,713 |
+| Writhe | +6.35 ±0.24 | +2.058 ±0.172 | 28k |
+| Pain | +4.89 ±0.34 | +1.781 ±0.227 | 13k |
+| Shame | +4.86 ±0.29 | +1.689 ±0.200 | 17k |
+| Doubt | +4.21 ±0.30 | +1.194 ±0.204 | 17k |
+| Decay | +3.82 ±0.17 | +1.038 ±0.113 | 51k |
+| Parasite | +2.57 ±0.09 | +0.327 ±0.058 | 184k |
+| Injury | +2.40 ±0.21 | +0.638 ±0.130 | 34k |
+| Curse of the Bell | +2.11 ±0.09 | +0.706 ±0.052 | 203k |
+| Necronomicurse | +1.69 ±0.12 | +0.862 ±0.074 | 100k |
+| Clumsy | +0.17 ±0.15 | (+0.036 ±0.086) | 70k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-heart-card-saves.svg)
@@ -76,26 +118,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Hand of Greed | -2.73 ±0.19 | -0.268 ±0.102 | 38k |
 | [Spot Weakness](../cards/spot-weakness.md) | -1.87 ±0.04 | +0.114 ±0.020 | 1.8M |
 | [Demon Form](../cards/demon-form.md) | -1.76 ±0.05 | +0.144 ±0.026 | 828k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-heart-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +8.09 ±0.52 | +3.473 ±0.381 | 5,713 |
-| [Clash](../cards/clash.md) | +6.62 ±0.39 | +2.845 ±0.286 | 9,847 |
-| Writhe | +6.35 ±0.24 | +2.058 ±0.172 | 28k |
-| Deep Breath | +5.14 ±0.31 | +1.514 ±0.204 | 16k |
-| Pain | +4.89 ±0.34 | +1.781 ±0.227 | 13k |
-| Shame | +4.86 ±0.29 | +1.689 ±0.200 | 17k |
-| Apparition | +4.22 ±0.13 | +1.505 ±0.076 | 83k |
-| Doubt | +4.21 ±0.30 | +1.194 ±0.204 | 17k |
 
 </details>
 

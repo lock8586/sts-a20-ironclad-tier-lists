@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bandage Up.
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Brimstone](../relics/brimstone.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Rupture](../cards/rupture.md) +1.9, [Entrench](../cards/entrench.md) +1.9, [Dark Embrace](../cards/dark-embrace.md) +1.7.
 
 ## HP going in
 
@@ -81,6 +82,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/large-slime-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Rupture](../cards/rupture.md) | +1.91 ±0.18 | +0.129 ±0.050 | 12k |
+| [Entrench](../cards/entrench.md) | +1.87 ±0.21 | +0.087 ±0.060 | 8,498 |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.68 ±0.04 | +0.023 ±0.011 | 220k |
+| [Dual Wield](../cards/dual-wield.md) | +1.49 ±0.18 | (0.000 ±0.052) | 11k |
+| [Combust](../cards/combust.md) | +1.37 ±0.11 | (+0.005 ±0.029) | 33k |
+| [Brutality](../cards/brutality.md) | +1.31 ±0.10 | (+0.001 ±0.025) | 35k |
+| [Searing Blow](../cards/searing-blow.md) | +1.16 ±0.22 | (+0.036 ±0.059) | 7,667 |
+| [Disarm](../cards/disarm.md) | +1.11 ±0.05 | +0.016 ±0.013 | 158k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Doubt | +3.89 ±0.26 | +0.162 ±0.067 | 5,727 |
+| Pain | +1.83 ±0.16 | +0.035 ±0.032 | 15k |
+| Clumsy | (-0.05 ±0.20) | (+0.014 ±0.043) | 9,038 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/large-slime-card-saves.svg)
@@ -98,26 +132,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Bludgeon](../cards/bludgeon.md) | -1.44 ±0.09 | -0.032 ±0.024 | 48k |
 | Apotheosis | -1.37 ±0.10 | (+0.001 ±0.020) | 39k |
 | [Immolate](../cards/immolate.md) | -1.36 ±0.07 | -0.025 ±0.017 | 76k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/large-slime-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Doubt | +3.89 ±0.26 | +0.162 ±0.067 | 5,727 |
-| [Rupture](../cards/rupture.md) | +1.91 ±0.18 | +0.129 ±0.050 | 12k |
-| [Entrench](../cards/entrench.md) | +1.87 ±0.21 | +0.087 ±0.060 | 8,498 |
-| Pain | +1.83 ±0.16 | +0.035 ±0.032 | 15k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.68 ±0.04 | +0.023 ±0.011 | 220k |
-| [Dual Wield](../cards/dual-wield.md) | +1.49 ±0.18 | (0.000 ±0.052) | 11k |
-| [Combust](../cards/combust.md) | +1.37 ±0.11 | (+0.005 ±0.029) | 33k |
-| [Brutality](../cards/brutality.md) | +1.31 ±0.10 | (+0.001 ±0.025) | 35k |
 
 </details>
 

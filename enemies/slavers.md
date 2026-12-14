@@ -11,9 +11,10 @@
 - **It kills 0.58 per 100 fights** at equal HP (0.52 as actually fought, 17k deaths in 3.2M fights).
 - **It takes 20.6% of max HP** on average, over 4.7 turns. The AI drinks 0.85 potions per fight (65% of fights use one or more).
 - **HP going in:** under 35% HP it kills 16.81 per 100; at 85%+ it kills 0.23.
-- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), Necronomicurse, [Shockwave](../cards/shockwave.md).
+- **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Shockwave](../cards/shockwave.md), [Offering](../cards/offering.md).
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Preserved Insect](../relics/preserved-insect.md), [Necronomicon](../relics/necronomicon.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Distilled Chaos](../potions/distilled-chaos.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Metamorphosis +2.7, Magnetism +2.5, Blind +1.9.
 
 ## HP going in
 
@@ -79,6 +80,44 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/slavers-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Metamorphosis | +2.71 ±0.41 | +0.611 ±0.194 | 6,135 |
+| Magnetism | +2.54 ±0.35 | +0.500 ±0.155 | 8,394 |
+| Blind | +1.95 ±0.20 | +0.240 ±0.093 | 25k |
+| [Clash](../cards/clash.md) | +1.91 ±0.18 | +0.528 ±0.085 | 34k |
+| [Brutality](../cards/brutality.md) | +1.88 ±0.06 | +0.071 ±0.025 | 354k |
+| [Searing Blow](../cards/searing-blow.md) | +1.51 ±0.19 | +0.308 ±0.090 | 27k |
+| Finesse | +1.40 ±0.20 | +0.146 ±0.094 | 26k |
+| [Berserk](../cards/berserk.md) | +1.39 ±0.10 | +0.214 ±0.045 | 96k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +6.09 ±0.21 | +1.580 ±0.117 | 25k |
+| Writhe | +4.11 ±0.28 | +0.462 ±0.129 | 13k |
+| Shame | +3.06 ±0.36 | +0.263 ±0.158 | 8,123 |
+| Pain | +2.96 ±0.31 | +0.351 ±0.133 | 11k |
+| Curse of the Bell | +1.82 ±0.13 | +0.268 ±0.059 | 65k |
+| Parasite | +1.53 ±0.41 | +0.251 ±0.174 | 6,116 |
+| Clumsy | +0.28 ±0.23 | (-0.039 ±0.096) | 19k |
+| Necronomicurse | -4.10 ±0.13 | -0.404 ±0.071 | 64k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/slavers-card-saves.svg)
@@ -89,33 +128,13 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
 | [Reaper](../cards/reaper.md) | -5.87 ±0.04 | -0.024 ±0.016 | 885k |
-| Necronomicurse | -4.10 ±0.13 | -0.404 ±0.071 | 64k |
 | [Shockwave](../cards/shockwave.md) | -1.80 ±0.04 | -0.267 ±0.016 | 1.4M |
 | [Offering](../cards/offering.md) | -1.78 ±0.04 | -0.314 ±0.017 | 1.1M |
 | [Bash](../cards/bash.md) | -1.42 ±0.22 | -0.166 ±0.098 | 3.2M |
 | Dramatic Entrance | -1.38 ±0.10 | -0.176 ±0.044 | 111k |
 | [Battle Trance](../cards/battle-trance.md) | -1.21 ±0.04 | -0.159 ±0.016 | 1.3M |
 | [Feed](../cards/feed.md) | -1.07 ±0.04 | -0.187 ±0.018 | 825k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/slavers-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +6.09 ±0.21 | +1.580 ±0.117 | 25k |
-| Writhe | +4.11 ±0.28 | +0.462 ±0.129 | 13k |
-| Shame | +3.06 ±0.36 | +0.263 ±0.158 | 8,123 |
-| Pain | +2.96 ±0.31 | +0.351 ±0.133 | 11k |
-| Metamorphosis | +2.71 ±0.41 | +0.611 ±0.194 | 6,135 |
-| Magnetism | +2.54 ±0.35 | +0.500 ±0.155 | 8,394 |
-| Blind | +1.95 ±0.20 | +0.240 ±0.093 | 25k |
-| [Clash](../cards/clash.md) | +1.91 ±0.18 | +0.528 ±0.085 | 34k |
+| [Body Slam](../cards/body-slam.md) | -1.05 ±0.04 | -0.080 ±0.017 | 987k |
 
 </details>
 

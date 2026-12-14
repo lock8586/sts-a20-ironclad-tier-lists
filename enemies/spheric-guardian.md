@@ -11,9 +11,10 @@
 - **It kills 0.04 per 100 fights** at equal HP (0.01 as actually fought, 277 deaths in 2.0M fights).
 - **It takes 9.4% of max HP** on average, over 4.3 turns. The AI drinks 0.29 potions per fight (26% of fights use one or more).
 - **HP going in:** under 35% HP it kills 3.74 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** Necronomicurse, Bite, [Fiend Fire](../cards/fiend-fire.md).
+- **Goes with less HP lost (cards):** Bite, [Fiend Fire](../cards/fiend-fire.md), [Battle Trance](../cards/battle-trance.md).
 - **Goes with less HP lost (relics):** [Captain's Wheel](../relics/captain-s-wheel.md), [Runic Pyramid](../relics/runic-pyramid.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dropkick](../cards/dropkick.md) +1.6, [Shockwave](../cards/shockwave.md) +1.4, [Reaper](../cards/reaper.md) +1.4.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/spheric-guardian-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Dropkick](../cards/dropkick.md) | +1.55 ±0.04 | +0.009 ±0.006 | 187k |
+| [Shockwave](../cards/shockwave.md) | +1.39 ±0.03 | (-0.001 ±0.003) | 588k |
+| [Reaper](../cards/reaper.md) | +1.37 ±0.03 | +0.011 ±0.004 | 459k |
+| Trip | +1.27 ±0.21 | (+0.031 ±0.032) | 7,715 |
+| [Disarm](../cards/disarm.md) | +1.13 ±0.03 | (0.000 ±0.004) | 352k |
+| Blind | +1.06 ±0.18 | (-0.005 ±0.022) | 11k |
+| [Evolve](../cards/evolve.md) | +1.00 ±0.03 | +0.005 ±0.004 | 370k |
+| [Defend](../cards/defend.md) | +0.99 ±0.04 | -0.005 ±0.005 | 1.7M |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.89 ±0.20 | (+0.039 ±0.041) | 9,755 |
+| Curse of the Bell | +3.56 ±0.09 | +0.033 ±0.015 | 42k |
+| Pain | +2.52 ±0.16 | (+0.002 ±0.019) | 13k |
+| Doubt | +1.78 ±0.25 | +0.043 ±0.031 | 5,351 |
+| Clumsy | (-0.10 ±0.17) | (-0.004 ±0.020) | 11k |
+| Necronomicurse | -3.86 ±0.23 | -0.107 ±0.080 | 8,929 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/spheric-guardian-card-saves.svg)
@@ -91,7 +128,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
-| Necronomicurse | -3.86 ±0.23 | -0.107 ±0.080 | 8,929 |
 | Bite | -2.77 ±0.25 | (+0.028 ±0.044) | 5,518 |
 | [Fiend Fire](../cards/fiend-fire.md) | -2.18 ±0.03 | -0.007 ±0.004 | 352k |
 | [Battle Trance](../cards/battle-trance.md) | -1.72 ±0.03 | -0.004 ±0.003 | 587k |
@@ -99,26 +135,7 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bandage Up | -1.50 ±0.11 | (-0.008 ±0.014) | 30k |
 | Apotheosis | -1.47 ±0.07 | (-0.002 ±0.007) | 77k |
 | [Bludgeon](../cards/bludgeon.md) | -1.11 ±0.06 | (-0.002 ±0.007) | 113k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/spheric-guardian-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.89 ±0.20 | (+0.039 ±0.041) | 9,755 |
-| Curse of the Bell | +3.56 ±0.09 | +0.033 ±0.015 | 42k |
-| Pain | +2.52 ±0.16 | (+0.002 ±0.019) | 13k |
-| Doubt | +1.78 ±0.25 | +0.043 ±0.031 | 5,351 |
-| [Dropkick](../cards/dropkick.md) | +1.55 ±0.04 | +0.009 ±0.006 | 187k |
-| [Shockwave](../cards/shockwave.md) | +1.39 ±0.03 | (-0.001 ±0.003) | 588k |
-| [Reaper](../cards/reaper.md) | +1.37 ±0.03 | +0.011 ±0.004 | 459k |
-| Trip | +1.27 ±0.21 | (+0.031 ±0.032) | 7,715 |
+| [Pommel Strike](../cards/pommel-strike.md) | -1.09 ±0.03 | -0.007 ±0.003 | 1.0M |
 
 </details>
 

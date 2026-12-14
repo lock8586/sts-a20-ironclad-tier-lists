@@ -16,6 +16,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), [Fiend Fire](../cards/fiend-fire.md), [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Preserved Insect](../relics/preserved-insect.md), [Dead Branch](../relics/dead-branch.md), [Horn Cleat](../relics/horn-cleat.md).
 - **Goes with less HP lost (potions):** [Liquid Memories](../potions/liquid-memories.md), [Attack Potion](../potions/attack-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Combust](../cards/combust.md) +1.6, [Juggernaut](../cards/juggernaut.md) +1.6, [True Grit](../cards/true-grit.md) +1.1.
 
 ## HP going in
 
@@ -78,6 +79,26 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/colosseum-nobs-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Combust](../cards/combust.md) | +1.65 ±0.25 | +0.187 ±0.140 | 9,281 |
+| [Juggernaut](../cards/juggernaut.md) | +1.59 ±0.20 | +0.257 ±0.104 | 15k |
+| [True Grit](../cards/true-grit.md) | +1.12 ±0.14 | +0.091 ±0.074 | 35k |
+| [Disarm](../cards/disarm.md) | +1.08 ±0.12 | +0.143 ±0.063 | 56k |
+| [Havoc](../cards/havoc.md) | +1.02 ±0.13 | +0.246 ±0.074 | 41k |
+| [Entrench](../cards/entrench.md) | +0.98 ±0.28 | +0.234 ±0.146 | 7,484 |
+| [Barricade](../cards/barricade.md) | +0.92 ±0.16 | (+0.002 ±0.086) | 24k |
+| [Warcry](../cards/warcry.md) | +0.91 ±0.13 | (+0.058 ±0.067) | 46k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/colosseum-nobs-card-saves.svg)
@@ -95,26 +116,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Body Slam](../cards/body-slam.md) | -0.86 ±0.11 | -0.102 ±0.057 | 75k |
 | [Pommel Strike](../cards/pommel-strike.md) | -0.83 ±0.11 | -0.154 ±0.060 | 137k |
 | [Bludgeon](../cards/bludgeon.md) | -0.75 ±0.22 | (-0.028 ±0.120) | 12k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/colosseum-nobs-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Combust](../cards/combust.md) | +1.65 ±0.25 | +0.187 ±0.140 | 9,281 |
-| [Juggernaut](../cards/juggernaut.md) | +1.59 ±0.20 | +0.257 ±0.104 | 15k |
-| [True Grit](../cards/true-grit.md) | +1.12 ±0.14 | +0.091 ±0.074 | 35k |
-| [Disarm](../cards/disarm.md) | +1.08 ±0.12 | +0.143 ±0.063 | 56k |
-| [Havoc](../cards/havoc.md) | +1.02 ±0.13 | +0.246 ±0.074 | 41k |
-| [Entrench](../cards/entrench.md) | +0.98 ±0.28 | +0.234 ±0.146 | 7,484 |
-| [Barricade](../cards/barricade.md) | +0.92 ±0.16 | (+0.002 ±0.086) | 24k |
-| [Warcry](../cards/warcry.md) | +0.91 ±0.13 | (+0.058 ±0.067) | 46k |
 
 </details>
 

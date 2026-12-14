@@ -13,6 +13,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Mutagenic Strength](../relics/mutagenic-strength.md), [Dead Branch](../relics/dead-branch.md), [Gambling Chip](../relics/gambling-chip.md).
 - **Goes with less HP lost (potions):** [Gambler's Brew](../potions/gambler-s-brew.md), [Blood Potion](../potions/blood-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +4.5, Jack of All Trades +2.9, Deep Breath +2.8.
 
 ## HP going in
 
@@ -58,6 +59,47 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/shield-and-spear-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +4.45 ±0.22 | +0.403 ±0.061 | 9,898 |
+| Jack of All Trades | +2.86 ±0.13 | +0.152 ±0.034 | 30k |
+| Deep Breath | +2.83 ±0.18 | +0.139 ±0.047 | 16k |
+| [Cleave](../cards/cleave.md) | +2.43 ±0.09 | +0.190 ±0.023 | 65k |
+| [Immolate](../cards/immolate.md) | +2.07 ±0.04 | +0.107 ±0.011 | 275k |
+| Panacea | +2.06 ±0.16 | (+0.037 ±0.041) | 20k |
+| Finesse | +2.03 ±0.07 | +0.067 ±0.020 | 90k |
+| [Searing Blow](../cards/searing-blow.md) | +1.88 ±0.16 | +0.165 ±0.043 | 18k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +5.91 ±0.29 | +1.015 ±0.080 | 5,781 |
+| Writhe | +4.99 ±0.13 | +0.322 ±0.037 | 28k |
+| Pain | +3.62 ±0.19 | +0.318 ±0.050 | 14k |
+| Doubt | +3.39 ±0.17 | +0.186 ±0.045 | 17k |
+| Shame | +3.33 ±0.17 | +0.217 ±0.045 | 17k |
+| Decay | +2.69 ±0.10 | +0.129 ±0.026 | 51k |
+| Parasite | +1.91 ±0.05 | +0.062 ±0.014 | 184k |
+| Injury | +1.69 ±0.12 | +0.109 ±0.031 | 34k |
+| Curse of the Bell | +1.12 ±0.05 | +0.071 ±0.013 | 203k |
+| Necronomicurse | +0.96 ±0.07 | +0.030 ±0.018 | 100k |
+| Clumsy | +0.48 ±0.08 | (+0.018 ±0.022) | 70k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/shield-and-spear-card-saves.svg)
@@ -75,26 +117,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Spot Weakness](../cards/spot-weakness.md) | -1.45 ±0.02 | -0.019 ±0.005 | 1.8M |
 | [Second Wind](../cards/second-wind.md) | -1.38 ±0.02 | -0.054 ±0.005 | 2.9M |
 | [Rupture](../cards/rupture.md) | -1.36 ±0.03 | -0.011 ±0.009 | 464k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/shield-and-spear-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +5.91 ±0.29 | +1.015 ±0.080 | 5,781 |
-| Writhe | +4.99 ±0.13 | +0.322 ±0.037 | 28k |
-| [Clash](../cards/clash.md) | +4.45 ±0.22 | +0.403 ±0.061 | 9,898 |
-| Pain | +3.62 ±0.19 | +0.318 ±0.050 | 14k |
-| Doubt | +3.39 ±0.17 | +0.186 ±0.045 | 17k |
-| Shame | +3.33 ±0.17 | +0.217 ±0.045 | 17k |
-| Jack of All Trades | +2.86 ±0.13 | +0.152 ±0.034 | 30k |
-| Deep Breath | +2.83 ±0.18 | +0.139 ±0.047 | 16k |
 
 </details>
 

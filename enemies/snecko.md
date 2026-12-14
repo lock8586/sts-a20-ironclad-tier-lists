@@ -11,9 +11,10 @@
 - **It kills 0.07 per 100 fights** at equal HP (0.12 as actually fought, 2,806 deaths in 2.4M fights).
 - **It takes 7.6% of max HP** on average, over 4.9 turns. The AI drinks 0.21 potions per fight (20% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.44 per 100; at 85%+ it kills 0.01.
-- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), Necronomicurse, Bite.
+- **Goes with less HP lost (cards):** [Corruption](../cards/corruption.md), Bite, [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Snecko Eye](../relics/snecko-eye.md), [Pocketwatch](../relics/pocketwatch.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.5, [Offering](../cards/offering.md) +1.4, Finesse +1.4.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/snecko-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.48 ±0.12 | +0.084 ±0.050 | 27k |
+| [Offering](../cards/offering.md) | +1.42 ±0.03 | (-0.002 ±0.009) | 709k |
+| Finesse | +1.38 ±0.14 | (+0.050 ±0.056) | 19k |
+| Flash of Steel | +1.25 ±0.06 | +0.027 ±0.022 | 102k |
+| [Rage](../cards/rage.md) | +1.17 ±0.04 | +0.054 ±0.014 | 243k |
+| Blind | +1.16 ±0.14 | (+0.035 ±0.053) | 18k |
+| Apparition | +1.00 ±0.10 | +0.443 ±0.030 | 31k |
+| [Reckless Charge](../cards/reckless-charge.md) | +0.88 ±0.03 | +0.030 ±0.012 | 378k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.67 ±0.15 | +0.463 ±0.074 | 20k |
+| Curse of the Bell | +2.34 ±0.09 | +0.206 ±0.037 | 48k |
+| Pain | +2.30 ±0.20 | (+0.053 ±0.077) | 9,228 |
+| Writhe | +1.78 ±0.23 | (+0.036 ±0.084) | 7,573 |
+| Clumsy | (+0.10 ±0.15) | (+0.037 ±0.054) | 15k |
+| Necronomicurse | -1.82 ±0.11 | -0.135 ±0.050 | 34k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/snecko-card-saves.svg)
@@ -92,33 +129,13 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
 | [Corruption](../cards/corruption.md) | -2.59 ±0.03 | -0.087 ±0.010 | 616k |
-| Necronomicurse | -1.82 ±0.11 | -0.135 ±0.050 | 34k |
 | Bite | -1.68 ±0.13 | +0.131 ±0.041 | 20k |
 | [Reaper](../cards/reaper.md) | -1.65 ±0.03 | +0.010 ±0.009 | 645k |
 | [Feed](../cards/feed.md) | -1.37 ±0.03 | -0.023 ±0.009 | 787k |
 | [Bludgeon](../cards/bludgeon.md) | -1.24 ±0.05 | -0.052 ±0.019 | 137k |
 | [Shockwave](../cards/shockwave.md) | -1.14 ±0.03 | -0.068 ±0.009 | 951k |
 | [Flame Barrier](../cards/flame-barrier.md) | -0.95 ±0.03 | -0.032 ±0.012 | 345k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/snecko-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.67 ±0.15 | +0.463 ±0.074 | 20k |
-| Curse of the Bell | +2.34 ±0.09 | +0.206 ±0.037 | 48k |
-| Pain | +2.30 ±0.20 | (+0.053 ±0.077) | 9,228 |
-| Writhe | +1.78 ±0.23 | (+0.036 ±0.084) | 7,573 |
-| [Clash](../cards/clash.md) | +1.48 ±0.12 | +0.084 ±0.050 | 27k |
-| [Offering](../cards/offering.md) | +1.42 ±0.03 | (-0.002 ±0.009) | 709k |
-| Finesse | +1.38 ±0.14 | (+0.050 ±0.056) | 19k |
-| Flash of Steel | +1.25 ±0.06 | +0.027 ±0.022 | 102k |
+| [Uppercut](../cards/uppercut.md) | -0.93 ±0.03 | -0.055 ±0.011 | 518k |
 
 </details>
 

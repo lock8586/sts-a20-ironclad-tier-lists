@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Apotheosis, [Demon Form](../cards/demon-form.md), [Barricade](../cards/barricade.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Ice Cream](../relics/ice-cream.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Whirlwind](../cards/whirlwind.md) +3.4, [Thunderclap](../cards/thunderclap.md) +3.2, [Perfected Strike](../cards/perfected-strike.md) +2.9.
 
 ## HP going in
 
@@ -79,6 +80,43 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/lagavulin-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Whirlwind](../cards/whirlwind.md) | +3.36 ±0.07 | +0.086 ±0.021 | 158k |
+| [Thunderclap](../cards/thunderclap.md) | +3.24 ±0.10 | +0.130 ±0.031 | 85k |
+| [Perfected Strike](../cards/perfected-strike.md) | +2.92 ±0.11 | +0.078 ±0.034 | 66k |
+| [Cleave](../cards/cleave.md) | +2.80 ±0.09 | +0.106 ±0.025 | 117k |
+| [Entrench](../cards/entrench.md) | +2.67 ±0.23 | +0.145 ±0.063 | 16k |
+| [Searing Blow](../cards/searing-blow.md) | +2.61 ±0.22 | +0.069 ±0.065 | 17k |
+| Finesse | +2.50 ±0.18 | (-0.020 ±0.048) | 25k |
+| Hand of Greed | +2.24 ±0.21 | (+0.016 ±0.055) | 19k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +9.90 ±0.38 | +0.645 ±0.096 | 6,111 |
+| Decay | +6.69 ±0.28 | +0.440 ±0.075 | 10k |
+| Doubt | +5.73 ±0.24 | +0.753 ±0.061 | 14k |
+| Parasite | +1.23 ±0.33 | (+0.054 ±0.085) | 7,699 |
+| Pain | +1.21 ±0.15 | (-0.017 ±0.034) | 41k |
+| Injury | +0.85 ±0.37 | +0.215 ±0.095 | 6,395 |
+| Clumsy | -1.67 ±0.19 | -0.056 ±0.049 | 23k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/lagavulin-card-saves.svg)
@@ -96,26 +134,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Juggernaut](../cards/juggernaut.md) | -4.40 ±0.11 | -0.100 ±0.030 | 67k |
 | Metamorphosis | -4.06 ±0.31 | (-0.060 ±0.087) | 8,535 |
 | [Battle Trance](../cards/battle-trance.md) | -3.84 ±0.04 | -0.086 ±0.010 | 707k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/lagavulin-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +9.90 ±0.38 | +0.645 ±0.096 | 6,111 |
-| Decay | +6.69 ±0.28 | +0.440 ±0.075 | 10k |
-| Doubt | +5.73 ±0.24 | +0.753 ±0.061 | 14k |
-| [Whirlwind](../cards/whirlwind.md) | +3.36 ±0.07 | +0.086 ±0.021 | 158k |
-| [Thunderclap](../cards/thunderclap.md) | +3.24 ±0.10 | +0.130 ±0.031 | 85k |
-| [Perfected Strike](../cards/perfected-strike.md) | +2.92 ±0.11 | +0.078 ±0.034 | 66k |
-| [Cleave](../cards/cleave.md) | +2.80 ±0.09 | +0.106 ±0.025 | 117k |
-| [Entrench](../cards/entrench.md) | +2.67 ±0.23 | +0.145 ±0.063 | 16k |
 
 </details>
 

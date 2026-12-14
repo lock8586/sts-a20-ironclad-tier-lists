@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bite.
 - **Goes with less HP lost (relics):** [Dead Branch](../relics/dead-branch.md), [Sozu](../relics/sozu.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Blood Potion](../potions/blood-potion.md), [Duplication Potion](../potions/duplication-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.9, Deep Breath +1.6, [Fiend Fire](../cards/fiend-fire.md) +1.3.
 
 ## HP going in
 
@@ -73,6 +74,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/donu-and-deca-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.90 ±0.15 | +0.248 ±0.102 | 14k |
+| Deep Breath | +1.57 ±0.18 | +0.158 ±0.111 | 9,976 |
+| [Fiend Fire](../cards/fiend-fire.md) | +1.27 ±0.02 | +0.034 ±0.011 | 746k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.17 ±0.09 | +0.169 ±0.050 | 36k |
+| [Immolate](../cards/immolate.md) | +1.14 ±0.03 | +0.094 ±0.017 | 277k |
+| Finesse | +1.13 ±0.07 | (+0.039 ±0.043) | 58k |
+| Jack of All Trades | +1.13 ±0.13 | (+0.062 ±0.085) | 19k |
+| [Cleave](../cards/cleave.md) | +1.12 ±0.06 | +0.105 ±0.035 | 78k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +4.54 ±0.18 | +1.499 ±0.137 | 11k |
+| Writhe | +2.68 ±0.10 | +0.253 ±0.070 | 35k |
+| Regret | +1.85 ±0.13 | +0.199 ±0.077 | 19k |
+| Pain | +1.84 ±0.12 | +0.268 ±0.067 | 23k |
+| Decay | +1.25 ±0.08 | (+0.042 ±0.044) | 52k |
+| Shame | +1.19 ±0.11 | +0.145 ±0.065 | 24k |
+| Curse of the Bell | +1.18 ±0.05 | +0.101 ±0.025 | 137k |
+| Doubt | +1.03 ±0.11 | +0.063 ±0.062 | 23k |
+| Necronomicurse | +0.95 ±0.07 | +0.043 ±0.035 | 67k |
+| Parasite | +0.84 ±0.04 | +0.041 ±0.023 | 160k |
+| Injury | +0.65 ±0.10 | (+0.037 ±0.053) | 29k |
+| Clumsy | +0.21 ±0.08 | (+0.021 ±0.036) | 48k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/donu-and-deca-card-saves.svg)
@@ -90,26 +133,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Feel No Pain](../cards/feel-no-pain.md) | -1.15 ±0.02 | -0.138 ±0.010 | 2.3M |
 | [Dual Wield](../cards/dual-wield.md) | -0.91 ±0.03 | +0.033 ±0.016 | 227k |
 | [Spot Weakness](../cards/spot-weakness.md) | -0.66 ±0.02 | +0.018 ±0.008 | 1.2M |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/donu-and-deca-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +4.54 ±0.18 | +1.499 ±0.137 | 11k |
-| Writhe | +2.68 ±0.10 | +0.253 ±0.070 | 35k |
-| [Clash](../cards/clash.md) | +1.90 ±0.15 | +0.248 ±0.102 | 14k |
-| Regret | +1.85 ±0.13 | +0.199 ±0.077 | 19k |
-| Pain | +1.84 ±0.12 | +0.268 ±0.067 | 23k |
-| Deep Breath | +1.57 ±0.18 | +0.158 ±0.111 | 9,976 |
-| [Fiend Fire](../cards/fiend-fire.md) | +1.27 ±0.02 | +0.034 ±0.011 | 746k |
-| Decay | +1.25 ±0.08 | (+0.042 ±0.044) | 52k |
 
 </details>
 

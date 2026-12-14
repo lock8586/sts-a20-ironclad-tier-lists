@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Anchor](../relics/anchor.md), [Nilry's Codex](../relics/nilry-s-codex.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.8, Dramatic Entrance +1.5, [Immolate](../cards/immolate.md) +1.5.
 
 ## HP going in
 
@@ -82,6 +83,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/shelled-parasite-and-fungi-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.80 ±0.16 | +0.172 ±0.076 | 22k |
+| Dramatic Entrance | +1.53 ±0.10 | +0.056 ±0.038 | 58k |
+| [Immolate](../cards/immolate.md) | +1.49 ±0.05 | +0.054 ±0.023 | 202k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.22 ±0.12 | +0.143 ±0.056 | 38k |
+| [Strike](../cards/strike.md) | +1.10 ±0.04 | -0.045 ±0.015 | 1.4M |
+| [Barricade](../cards/barricade.md) | +1.03 ±0.05 | (+0.004 ±0.022) | 196k |
+| [Searing Blow](../cards/searing-blow.md) | +1.01 ±0.17 | +0.169 ±0.081 | 18k |
+| Trip | +0.99 ±0.26 | (+0.062 ±0.116) | 8,197 |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +5.12 ±0.20 | +0.932 ±0.122 | 15k |
+| Writhe | +3.89 ±0.31 | +0.166 ±0.129 | 5,972 |
+| Pain | +2.33 ±0.27 | +0.272 ±0.119 | 7,185 |
+| Curse of the Bell | +2.26 ±0.12 | +0.185 ±0.058 | 38k |
+| Clumsy | +0.30 ±0.21 | (-0.001 ±0.080) | 12k |
+| Necronomicurse | -1.69 ±0.15 | -0.130 ±0.078 | 26k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/shelled-parasite-and-fungi-card-saves.svg)
@@ -94,31 +131,11 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bite | -5.62 ±0.17 | +0.311 ±0.063 | 16k |
 | [Reaper](../cards/reaper.md) | -5.11 ±0.04 | +0.046 ±0.013 | 510k |
 | [Feed](../cards/feed.md) | -2.04 ±0.04 | -0.065 ±0.014 | 627k |
-| Necronomicurse | -1.69 ±0.15 | -0.130 ±0.078 | 26k |
 | [Battle Trance](../cards/battle-trance.md) | -1.30 ±0.03 | -0.080 ±0.013 | 729k |
 | Apparition | -1.20 ±0.14 | +0.203 ±0.047 | 25k |
 | [Shockwave](../cards/shockwave.md) | -1.15 ±0.03 | -0.085 ±0.013 | 753k |
 | [Spot Weakness](../cards/spot-weakness.md) | -0.86 ±0.04 | (+0.003 ±0.015) | 435k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/shelled-parasite-and-fungi-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +5.12 ±0.20 | +0.932 ±0.122 | 15k |
-| Writhe | +3.89 ±0.31 | +0.166 ±0.129 | 5,972 |
-| Pain | +2.33 ±0.27 | +0.272 ±0.119 | 7,185 |
-| Curse of the Bell | +2.26 ±0.12 | +0.185 ±0.058 | 38k |
-| [Clash](../cards/clash.md) | +1.80 ±0.16 | +0.172 ±0.076 | 22k |
-| Dramatic Entrance | +1.53 ±0.10 | +0.056 ±0.038 | 58k |
-| [Immolate](../cards/immolate.md) | +1.49 ±0.05 | +0.054 ±0.023 | 202k |
-| [Perfected Strike](../cards/perfected-strike.md) | +1.22 ±0.12 | +0.143 ±0.056 | 38k |
+| [Impervious](../cards/impervious.md) | -0.77 ±0.04 | -0.068 ±0.015 | 405k |
 
 </details>
 

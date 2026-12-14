@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Feed](../cards/feed.md), [Second Wind](../cards/second-wind.md), Madness.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Dead Branch](../relics/dead-branch.md), [Medical Kit](../relics/medical-kit.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.9, [Perfected Strike](../cards/perfected-strike.md) +1.1, [Searing Blow](../cards/searing-blow.md) +1.0.
 
 ## HP going in
 
@@ -79,6 +80,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/nemesis-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.86 ±0.12 | +0.223 ±0.055 | 24k |
+| [Perfected Strike](../cards/perfected-strike.md) | +1.14 ±0.08 | +0.089 ±0.031 | 50k |
+| [Searing Blow](../cards/searing-blow.md) | +1.03 ±0.11 | +0.061 ±0.042 | 29k |
+| Deep Breath | +0.98 ±0.19 | +0.079 ±0.076 | 10k |
+| [Cleave](../cards/cleave.md) | +0.91 ±0.06 | +0.074 ±0.021 | 112k |
+| [Brutality](../cards/brutality.md) | +0.84 ±0.02 | (-0.001 ±0.009) | 690k |
+| Jack of All Trades | +0.74 ±0.14 | +0.120 ±0.052 | 20k |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.71 ±0.05 | +0.029 ±0.018 | 128k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +3.90 ±0.17 | +0.314 ±0.055 | 12k |
+| Writhe | +2.17 ±0.11 | +0.098 ±0.042 | 32k |
+| Pain | +2.13 ±0.12 | +0.105 ±0.040 | 22k |
+| Regret | +2.10 ±0.14 | (+0.043 ±0.044) | 18k |
+| Shame | +1.35 ±0.13 | +0.054 ±0.041 | 21k |
+| Curse of the Bell | +1.26 ±0.05 | +0.083 ±0.017 | 160k |
+| Decay | +1.21 ±0.08 | +0.045 ±0.031 | 48k |
+| Parasite | +0.91 ±0.06 | +0.028 ±0.019 | 96k |
+| Doubt | +0.90 ±0.13 | (-0.030 ±0.040) | 18k |
+| Injury | +0.72 ±0.12 | (+0.005 ±0.036) | 21k |
+| Necronomicurse | +0.61 ±0.06 | (0.000 ±0.022) | 84k |
+| Clumsy | +0.30 ±0.09 | (-0.009 ±0.029) | 38k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/nemesis-card-saves.svg)
@@ -96,26 +139,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Chrysalis | -0.99 ±0.12 | (-0.012 ±0.034) | 24k |
 | [Dark Embrace](../cards/dark-embrace.md) | -0.86 ±0.02 | -0.041 ±0.007 | 2.1M |
 | Dark Shackles | -0.81 ±0.03 | -0.019 ±0.011 | 333k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/nemesis-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +3.90 ±0.17 | +0.314 ±0.055 | 12k |
-| Writhe | +2.17 ±0.11 | +0.098 ±0.042 | 32k |
-| Pain | +2.13 ±0.12 | +0.105 ±0.040 | 22k |
-| Regret | +2.10 ±0.14 | (+0.043 ±0.044) | 18k |
-| [Clash](../cards/clash.md) | +1.86 ±0.12 | +0.223 ±0.055 | 24k |
-| Shame | +1.35 ±0.13 | +0.054 ±0.041 | 21k |
-| Curse of the Bell | +1.26 ±0.05 | +0.083 ±0.017 | 160k |
-| Decay | +1.21 ±0.08 | +0.045 ±0.031 | 48k |
 
 </details>
 

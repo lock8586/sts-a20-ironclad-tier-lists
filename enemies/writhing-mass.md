@@ -11,9 +11,10 @@
 - **It kills 0.03 per 100 fights** at equal HP (0.01 as actually fought, 226 deaths in 2.2M fights).
 - **It takes 7.1% of max HP** on average, over 5.7 turns. The AI drinks 0.12 potions per fight (11% of fights use one or more).
 - **HP going in:** under 35% HP it kills 2.64 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Parasite, Bite.
+- **Goes with less HP lost (cards):** [Feed](../cards/feed.md), Bite, Apparition.
 - **Goes with less HP lost (relics):** [Darkstone Periapt](../relics/darkstone-periapt.md), [Sozu](../relics/sozu.md), [Bird-Faced Urn](../relics/bird-faced-urn.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Liquid Bronze](../potions/liquid-bronze.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +0.9, [Fiend Fire](../cards/fiend-fire.md) +0.6, [Searing Blow](../cards/searing-blow.md) +0.6.
 
 ## HP going in
 
@@ -82,6 +83,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/writhing-mass-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +0.90 ±0.10 | +0.039 ±0.027 | 15k |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.64 ±0.02 | (+0.003 ±0.003) | 497k |
+| [Searing Blow](../cards/searing-blow.md) | +0.58 ±0.08 | (+0.005 ±0.019) | 18k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.51 ±0.07 | (+0.012 ±0.015) | 31k |
+| [Offering](../cards/offering.md) | +0.43 ±0.01 | (0.000 ±0.003) | 1.1M |
+| [Immolate](../cards/immolate.md) | +0.35 ±0.02 | +0.006 ±0.005 | 217k |
+| [Cleave](../cards/cleave.md) | +0.35 ±0.04 | (+0.002 ±0.010) | 67k |
+| [Pummel](../cards/pummel.md) | +0.33 ±0.03 | +0.011 ±0.005 | 184k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +1.49 ±0.15 | +0.101 ±0.036 | 7,242 |
+| Regret | +1.17 ±0.11 | (+0.006 ±0.021) | 11k |
+| Decay | +0.72 ±0.07 | +0.019 ±0.015 | 29k |
+| Pain | +0.64 ±0.10 | +0.057 ±0.022 | 14k |
+| Necronomicurse | +0.63 ±0.05 | (+0.001 ±0.010) | 46k |
+| Curse of the Bell | +0.50 ±0.04 | (+0.004 ±0.009) | 91k |
+| Doubt | +0.29 ±0.11 | (+0.008 ±0.020) | 11k |
+| Writhe | +0.21 ±0.09 | (+0.002 ±0.022) | 17k |
+| Injury | +0.19 ±0.10 | (-0.002 ±0.017) | 13k |
+| Clumsy | (+0.05 ±0.07) | (-0.008 ±0.011) | 25k |
+| Shame | (+0.01 ±0.10) | (-0.004 ±0.020) | 12k |
+| Parasite | -2.53 ±0.02 | -0.014 ±0.005 | 239k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/writhing-mass-card-saves.svg)
@@ -92,33 +135,13 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
 | [Feed](../cards/feed.md) | -2.81 ±0.01 | -0.005 ±0.003 | 1.1M |
-| Parasite | -2.53 ±0.02 | -0.014 ±0.005 | 239k |
 | Bite | -1.36 ±0.07 | (+0.009 ±0.012) | 23k |
 | Apparition | -1.22 ±0.06 | +0.032 ±0.011 | 39k |
 | Madness | -0.82 ±0.04 | (0.000 ±0.006) | 111k |
 | Bandage Up | -0.73 ±0.03 | (-0.002 ±0.006) | 109k |
 | Chrysalis | -0.69 ±0.10 | (-0.007 ±0.015) | 13k |
 | Secret Technique | -0.64 ±0.05 | (+0.002 ±0.009) | 46k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/writhing-mass-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +1.49 ±0.15 | +0.101 ±0.036 | 7,242 |
-| Regret | +1.17 ±0.11 | (+0.006 ±0.021) | 11k |
-| [Clash](../cards/clash.md) | +0.90 ±0.10 | +0.039 ±0.027 | 15k |
-| Decay | +0.72 ±0.07 | +0.019 ±0.015 | 29k |
-| Pain | +0.64 ±0.10 | +0.057 ±0.022 | 14k |
-| [Fiend Fire](../cards/fiend-fire.md) | +0.64 ±0.02 | (+0.003 ±0.003) | 497k |
-| Necronomicurse | +0.63 ±0.05 | (+0.001 ±0.010) | 46k |
-| [Searing Blow](../cards/searing-blow.md) | +0.58 ±0.08 | (+0.005 ±0.019) | 18k |
+| Dark Shackles | -0.53 ±0.03 | (-0.003 ±0.004) | 199k |
 
 </details>
 

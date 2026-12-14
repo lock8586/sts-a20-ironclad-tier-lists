@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), [Immolate](../cards/immolate.md).
 - **Goes with less HP lost (relics):** [Thread and Needle](../relics/thread-and-needle.md), [Fossilized Helix](../relics/fossilized-helix.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Rupture](../cards/rupture.md) +2.0, [Entrench](../cards/entrench.md) +2.0, [Dark Embrace](../cards/dark-embrace.md) +2.0.
 
 ## HP going in
 
@@ -81,6 +82,38 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/exordium-thugs-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Rupture](../cards/rupture.md) | +2.05 ±0.24 | +0.129 ±0.102 | 9,886 |
+| [Entrench](../cards/entrench.md) | +2.01 ±0.28 | (+0.067 ±0.120) | 7,133 |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.95 ±0.06 | +0.061 ±0.022 | 182k |
+| [Searing Blow](../cards/searing-blow.md) | +1.95 ±0.29 | +0.137 ±0.115 | 6,623 |
+| [Dual Wield](../cards/dual-wield.md) | +1.87 ±0.24 | +0.211 ±0.103 | 9,651 |
+| [Limit Break](../cards/limit-break.md) | +1.68 ±0.22 | (+0.050 ±0.091) | 12k |
+| [Berserk](../cards/berserk.md) | +1.32 ±0.20 | +0.102 ±0.080 | 15k |
+| [Burning Pact](../cards/burning-pact.md) | +1.20 ±0.06 | +0.034 ±0.024 | 154k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Pain | +2.08 ±0.21 | +0.159 ±0.064 | 13k |
+| Clumsy | (-0.05 ±0.28) | +0.142 ±0.087 | 7,593 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/exordium-thugs-card-saves.svg)
@@ -98,26 +131,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Power Through](../cards/power-through.md) | -1.66 ±0.06 | -0.052 ±0.022 | 191k |
 | [Fiend Fire](../cards/fiend-fire.md) | -1.50 ±0.09 | -0.067 ±0.032 | 76k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -1.29 ±0.04 | -0.062 ±0.016 | 500k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/exordium-thugs-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Pain | +2.08 ±0.21 | +0.159 ±0.064 | 13k |
-| [Rupture](../cards/rupture.md) | +2.05 ±0.24 | +0.129 ±0.102 | 9,886 |
-| [Entrench](../cards/entrench.md) | +2.01 ±0.28 | (+0.067 ±0.120) | 7,133 |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.95 ±0.06 | +0.061 ±0.022 | 182k |
-| [Searing Blow](../cards/searing-blow.md) | +1.95 ±0.29 | +0.137 ±0.115 | 6,623 |
-| [Dual Wield](../cards/dual-wield.md) | +1.87 ±0.24 | +0.211 ±0.103 | 9,651 |
-| [Limit Break](../cards/limit-break.md) | +1.68 ±0.22 | (+0.050 ±0.091) | 12k |
-| [Berserk](../cards/berserk.md) | +1.32 ±0.20 | +0.102 ±0.080 | 15k |
 
 </details>
 

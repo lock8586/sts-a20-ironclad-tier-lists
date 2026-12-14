@@ -16,6 +16,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Immolate](../cards/immolate.md), [Whirlwind](../cards/whirlwind.md).
 - **Goes with less HP lost (relics):** [Horn Cleat](../relics/horn-cleat.md), [Mercury Hourglass](../relics/mercury-hourglass.md), [Gremlin Horn](../relics/gremlin-horn.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Explosive Potion](../potions/explosive-potion.md), [Block Potion](../potions/block-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dark Embrace](../cards/dark-embrace.md) +2.2, [Bludgeon](../cards/bludgeon.md) +2.0, [Clothesline](../cards/clothesline.md) +1.7.
 
 ## HP going in
 
@@ -80,6 +81,26 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/the-mushroom-lair-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +2.24 ±0.14 | +0.069 ±0.042 | 34k |
+| [Bludgeon](../cards/bludgeon.md) | +2.02 ±0.25 | (+0.039 ±0.084) | 8,898 |
+| [Clothesline](../cards/clothesline.md) | +1.69 ±0.15 | +0.067 ±0.051 | 29k |
+| [Burning Pact](../cards/burning-pact.md) | +1.60 ±0.14 | +0.047 ±0.045 | 30k |
+| [Barricade](../cards/barricade.md) | +1.51 ±0.31 | +0.124 ±0.095 | 5,654 |
+| [Evolve](../cards/evolve.md) | +1.44 ±0.15 | +0.068 ±0.046 | 29k |
+| [Demon Form](../cards/demon-form.md) | +1.42 ±0.24 | +0.112 ±0.072 | 9,895 |
+| [True Grit](../cards/true-grit.md) | +1.40 ±0.25 | +0.145 ±0.074 | 9,185 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/the-mushroom-lair-card-saves.svg)
@@ -97,26 +118,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Battle Trance](../cards/battle-trance.md) | -2.34 ±0.11 | -0.072 ±0.035 | 53k |
 | [Power Through](../cards/power-through.md) | -1.65 ±0.13 | (-0.002 ±0.042) | 35k |
 | [Shockwave](../cards/shockwave.md) | -1.63 ±0.12 | -0.081 ±0.036 | 50k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/the-mushroom-lair-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Dark Embrace](../cards/dark-embrace.md) | +2.24 ±0.14 | +0.069 ±0.042 | 34k |
-| [Bludgeon](../cards/bludgeon.md) | +2.02 ±0.25 | (+0.039 ±0.084) | 8,898 |
-| [Clothesline](../cards/clothesline.md) | +1.69 ±0.15 | +0.067 ±0.051 | 29k |
-| [Burning Pact](../cards/burning-pact.md) | +1.60 ±0.14 | +0.047 ±0.045 | 30k |
-| [Barricade](../cards/barricade.md) | +1.51 ±0.31 | +0.124 ±0.095 | 5,654 |
-| [Evolve](../cards/evolve.md) | +1.44 ±0.15 | +0.068 ±0.046 | 29k |
-| [Demon Form](../cards/demon-form.md) | +1.42 ±0.24 | +0.112 ±0.072 | 9,895 |
-| [True Grit](../cards/true-grit.md) | +1.40 ±0.25 | +0.145 ±0.074 | 9,185 |
 
 </details>
 

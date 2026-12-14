@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Bird-Faced Urn](../relics/bird-faced-urn.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Necronomicon](../relics/necronomicon.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Offering](../cards/offering.md) +1.2, [Barricade](../cards/barricade.md) +0.9, [Immolate](../cards/immolate.md) +0.8.
 
 ## HP going in
 
@@ -82,6 +83,46 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/centurion-and-healer-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Offering](../cards/offering.md) | +1.16 ±0.02 | -0.018 ±0.005 | 952k |
+| [Barricade](../cards/barricade.md) | +0.93 ±0.03 | (+0.001 ±0.008) | 330k |
+| [Immolate](../cards/immolate.md) | +0.83 ±0.03 | +0.010 ±0.008 | 343k |
+| [Fiend Fire](../cards/fiend-fire.md) | +0.78 ±0.03 | (+0.001 ±0.006) | 605k |
+| [Corruption](../cards/corruption.md) | +0.76 ±0.02 | (+0.004 ±0.005) | 824k |
+| [Entrench](../cards/entrench.md) | +0.76 ±0.06 | +0.022 ±0.014 | 102k |
+| [Clash](../cards/clash.md) | +0.75 ±0.10 | +0.056 ±0.029 | 37k |
+| [Juggernaut](../cards/juggernaut.md) | +0.73 ±0.04 | +0.011 ±0.009 | 224k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +4.63 ±0.23 | +0.144 ±0.061 | 6,373 |
+| Decay | +3.20 ±0.13 | +0.207 ±0.046 | 27k |
+| Writhe | +2.00 ±0.19 | +0.081 ±0.053 | 10k |
+| Pain | +1.74 ±0.17 | +0.072 ±0.044 | 13k |
+| Curse of the Bell | +1.60 ±0.08 | +0.053 ±0.022 | 64k |
+| Shame | +1.49 ±0.24 | (+0.027 ±0.064) | 6,343 |
+| Doubt | +1.18 ±0.27 | (+0.003 ±0.076) | 5,025 |
+| Parasite | +0.96 ±0.24 | (+0.031 ±0.063) | 6,249 |
+| Clumsy | +0.25 ±0.13 | (+0.009 ±0.031) | 20k |
+| Necronomicurse | -1.89 ±0.10 | -0.051 ±0.029 | 45k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/centurion-and-healer-card-saves.svg)
@@ -94,31 +135,11 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bite | -9.53 ±0.10 | +0.034 ±0.024 | 28k |
 | [Reaper](../cards/reaper.md) | -6.04 ±0.02 | (-0.002 ±0.005) | 862k |
 | [Feed](../cards/feed.md) | -2.94 ±0.02 | -0.014 ±0.005 | 1.0M |
-| Necronomicurse | -1.89 ±0.10 | -0.051 ±0.029 | 45k |
 | Bandage Up | -1.15 ±0.07 | (-0.007 ±0.016) | 71k |
 | Apparition | -0.94 ±0.08 | +0.124 ±0.017 | 42k |
 | [Inflame](../cards/inflame.md) | -0.78 ±0.03 | (+0.002 ±0.006) | 631k |
 | [Demon Form](../cards/demon-form.md) | -0.67 ±0.03 | (+0.006 ±0.008) | 304k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/centurion-and-healer-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +4.63 ±0.23 | +0.144 ±0.061 | 6,373 |
-| Decay | +3.20 ±0.13 | +0.207 ±0.046 | 27k |
-| Writhe | +2.00 ±0.19 | +0.081 ±0.053 | 10k |
-| Pain | +1.74 ±0.17 | +0.072 ±0.044 | 13k |
-| Curse of the Bell | +1.60 ±0.08 | +0.053 ±0.022 | 64k |
-| Shame | +1.49 ±0.24 | (+0.027 ±0.064) | 6,343 |
-| Doubt | +1.18 ±0.27 | (+0.003 ±0.076) | 5,025 |
-| [Offering](../cards/offering.md) | +1.16 ±0.02 | -0.018 ±0.005 | 952k |
+| [Limit Break](../cards/limit-break.md) | -0.63 ±0.05 | +0.014 ±0.014 | 119k |
 
 </details>
 

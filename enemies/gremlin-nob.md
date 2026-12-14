@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Fiend Fire](../cards/fiend-fire.md), [Bludgeon](../cards/bludgeon.md), [Offering](../cards/offering.md).
 - **Goes with less HP lost (relics):** [Brimstone](../relics/brimstone.md), [Preserved Insect](../relics/preserved-insect.md), [Captain's Wheel](../relics/captain-s-wheel.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Attack Potion](../potions/attack-potion.md), [Distilled Chaos](../potions/distilled-chaos.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +9.0, Good Instincts +4.5, [Juggernaut](../cards/juggernaut.md) +4.3.
 
 ## HP going in
 
@@ -79,6 +80,43 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/gremlin-nob-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Magnetism | +9.02 ±0.42 | +0.754 ±0.129 | 7,475 |
+| Good Instincts | +4.49 ±0.35 | +0.304 ±0.106 | 11k |
+| [Juggernaut](../cards/juggernaut.md) | +4.27 ±0.14 | +0.196 ±0.042 | 66k |
+| Blind | +4.04 ±0.27 | +0.127 ±0.084 | 18k |
+| [Fire Breathing](../cards/fire-breathing.md) | +3.84 ±0.07 | +0.184 ±0.021 | 330k |
+| [Rupture](../cards/rupture.md) | +3.81 ±0.23 | +0.214 ±0.076 | 24k |
+| [Entrench](../cards/entrench.md) | +3.81 ±0.28 | +0.327 ±0.091 | 16k |
+| [Combust](../cards/combust.md) | +3.79 ±0.13 | +0.160 ±0.042 | 81k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Doubt | +6.25 ±0.30 | +0.873 ±0.090 | 14k |
+| Regret | +5.30 ±0.47 | +1.036 ±0.138 | 6,146 |
+| Decay | +5.22 ±0.36 | +0.621 ±0.111 | 10k |
+| Parasite | +2.38 ±0.42 | +0.336 ±0.127 | 7,394 |
+| Injury | +1.90 ±0.45 | +0.404 ±0.136 | 6,405 |
+| Pain | +1.33 ±0.18 | +0.065 ±0.048 | 41k |
+| Clumsy | (+0.12 ±0.24) | (+0.012 ±0.071) | 23k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/gremlin-nob-card-saves.svg)
@@ -96,26 +134,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Uppercut](../cards/uppercut.md) | -3.02 ±0.05 | -0.183 ±0.018 | 520k |
 | Panic Button | -3.02 ±0.13 | -0.095 ±0.042 | 79k |
 | [Pommel Strike](../cards/pommel-strike.md) | -2.91 ±0.04 | -0.182 ±0.012 | 1.4M |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/gremlin-nob-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Magnetism | +9.02 ±0.42 | +0.754 ±0.129 | 7,475 |
-| Doubt | +6.25 ±0.30 | +0.873 ±0.090 | 14k |
-| Regret | +5.30 ±0.47 | +1.036 ±0.138 | 6,146 |
-| Decay | +5.22 ±0.36 | +0.621 ±0.111 | 10k |
-| Good Instincts | +4.49 ±0.35 | +0.304 ±0.106 | 11k |
-| [Juggernaut](../cards/juggernaut.md) | +4.27 ±0.14 | +0.196 ±0.042 | 66k |
-| Blind | +4.04 ±0.27 | +0.127 ±0.084 | 18k |
-| [Fire Breathing](../cards/fire-breathing.md) | +3.84 ±0.07 | +0.184 ±0.021 | 330k |
 
 </details>
 

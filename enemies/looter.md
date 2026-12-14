@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bandage Up, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Fossilized Helix](../relics/fossilized-helix.md), [Meat on the Bone](../relics/meat-on-the-bone.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dark Embrace](../cards/dark-embrace.md) +0.8, [Limit Break](../cards/limit-break.md) +0.8, [Rupture](../cards/rupture.md) +0.8.
 
 ## HP going in
 
@@ -81,6 +82,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/looter-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +0.84 ±0.02 | +0.008 ±0.004 | 230k |
+| [Limit Break](../cards/limit-break.md) | +0.83 ±0.09 | +0.032 ±0.015 | 15k |
+| [Rupture](../cards/rupture.md) | +0.80 ±0.09 | (+0.008 ±0.016) | 12k |
+| [Offering](../cards/offering.md) | +0.78 ±0.03 | (0.000 ±0.005) | 114k |
+| [Whirlwind](../cards/whirlwind.md) | +0.77 ±0.04 | (-0.002 ±0.007) | 75k |
+| [Dual Wield](../cards/dual-wield.md) | +0.66 ±0.09 | (+0.007 ±0.017) | 12k |
+| [Thunderclap](../cards/thunderclap.md) | +0.66 ±0.05 | (+0.005 ±0.011) | 37k |
+| Dramatic Entrance | +0.60 ±0.05 | (-0.002 ±0.007) | 52k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +2.48 ±0.14 | +0.085 ±0.027 | 5,304 |
+| Pain | +1.93 ±0.08 | +0.013 ±0.012 | 16k |
+| Doubt | +1.78 ±0.13 | (+0.008 ±0.021) | 6,392 |
+| Clumsy | +0.12 ±0.10 | (+0.004 ±0.015) | 9,889 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/looter-card-saves.svg)
@@ -98,26 +133,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Power Through](../cards/power-through.md) | -0.85 ±0.02 | (-0.003 ±0.004) | 242k |
 | [Flame Barrier](../cards/flame-barrier.md) | -0.65 ±0.03 | (-0.004 ±0.005) | 124k |
 | [Ghostly Armor](../cards/ghostly-armor.md) | -0.63 ±0.03 | (-0.001 ±0.006) | 95k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/looter-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +2.48 ±0.14 | +0.085 ±0.027 | 5,304 |
-| Pain | +1.93 ±0.08 | +0.013 ±0.012 | 16k |
-| Doubt | +1.78 ±0.13 | (+0.008 ±0.021) | 6,392 |
-| [Dark Embrace](../cards/dark-embrace.md) | +0.84 ±0.02 | +0.008 ±0.004 | 230k |
-| [Limit Break](../cards/limit-break.md) | +0.83 ±0.09 | +0.032 ±0.015 | 15k |
-| [Rupture](../cards/rupture.md) | +0.80 ±0.09 | (+0.008 ±0.016) | 12k |
-| [Offering](../cards/offering.md) | +0.78 ±0.03 | (0.000 ±0.005) | 114k |
-| [Whirlwind](../cards/whirlwind.md) | +0.77 ±0.04 | (-0.002 ±0.007) | 75k |
 
 </details>
 

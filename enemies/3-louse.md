@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feed](../cards/feed.md), Bandage Up.
 - **Goes with less HP lost (relics):** [Anchor](../relics/anchor.md), [Akabeko](../relics/akabeko.md), [Meat on the Bone](../relics/meat-on-the-bone.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dark Embrace](../cards/dark-embrace.md) +1.2, [Bludgeon](../cards/bludgeon.md) +1.1, [Entrench](../cards/entrench.md) +1.0.
 
 ## HP going in
 
@@ -81,6 +82,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-louse-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Dark Embrace](../cards/dark-embrace.md) | +1.17 ±0.04 | +0.016 ±0.008 | 219k |
+| [Bludgeon](../cards/bludgeon.md) | +1.05 ±0.07 | (+0.006 ±0.017) | 48k |
+| [Entrench](../cards/entrench.md) | +1.04 ±0.16 | (+0.006 ±0.043) | 8,553 |
+| [Corruption](../cards/corruption.md) | +1.03 ±0.05 | (+0.010 ±0.012) | 82k |
+| [Havoc](../cards/havoc.md) | +0.94 ±0.06 | (0.000 ±0.013) | 80k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +0.91 ±0.11 | (+0.014 ±0.030) | 18k |
+| Blind | +0.91 ±0.17 | (+0.021 ±0.040) | 7,727 |
+| [Dual Wield](../cards/dual-wield.md) | +0.91 ±0.14 | (-0.020 ±0.036) | 11k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Doubt | +2.30 ±0.20 | +0.074 ±0.047 | 5,722 |
+| Pain | +1.71 ±0.12 | +0.035 ±0.022 | 15k |
+| Clumsy | +0.20 ±0.16 | (-0.003 ±0.033) | 9,202 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-louse-card-saves.svg)
@@ -98,26 +132,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Dramatic Entrance | -1.34 ±0.07 | (-0.004 ±0.015) | 48k |
 | [Power Through](../cards/power-through.md) | -1.31 ±0.03 | -0.009 ±0.008 | 231k |
 | [Shrug It Off](../cards/shrug-it-off.md) | -0.96 ±0.02 | -0.008 ±0.006 | 600k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-louse-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Doubt | +2.30 ±0.20 | +0.074 ±0.047 | 5,722 |
-| Pain | +1.71 ±0.12 | +0.035 ±0.022 | 15k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.17 ±0.04 | +0.016 ±0.008 | 219k |
-| [Bludgeon](../cards/bludgeon.md) | +1.05 ±0.07 | (+0.006 ±0.017) | 48k |
-| [Entrench](../cards/entrench.md) | +1.04 ±0.16 | (+0.006 ±0.043) | 8,553 |
-| [Corruption](../cards/corruption.md) | +1.03 ±0.05 | (+0.010 ±0.012) | 82k |
-| [Havoc](../cards/havoc.md) | +0.94 ±0.06 | (0.000 ±0.013) | 80k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +0.91 ±0.11 | (+0.014 ±0.030) | 18k |
 
 </details>
 

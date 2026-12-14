@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bandage Up, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Fossilized Helix](../relics/fossilized-helix.md), [Thread and Needle](../relics/thread-and-needle.md), [Magic Flower](../relics/magic-flower.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Whirlwind](../cards/whirlwind.md) +1.2, [Rupture](../cards/rupture.md) +1.1, [Dark Embrace](../cards/dark-embrace.md) +1.1.
 
 ## HP going in
 
@@ -81,6 +82,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/blue-slaver-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Whirlwind](../cards/whirlwind.md) | +1.18 ±0.05 | +0.010 ±0.010 | 75k |
+| [Rupture](../cards/rupture.md) | +1.13 ±0.11 | (+0.004 ±0.025) | 13k |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.13 ±0.03 | +0.010 ±0.006 | 231k |
+| [Thunderclap](../cards/thunderclap.md) | +1.06 ±0.06 | (+0.002 ±0.016) | 37k |
+| [Limit Break](../cards/limit-break.md) | +1.02 ±0.10 | (+0.014 ±0.023) | 15k |
+| Hand of Greed | +1.01 ±0.13 | +0.031 ±0.025 | 8,883 |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.99 ±0.07 | (+0.002 ±0.018) | 29k |
+| [Dual Wield](../cards/dual-wield.md) | +0.96 ±0.11 | (+0.021 ±0.026) | 12k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.00 ±0.17 | (+0.036 ±0.041) | 5,199 |
+| Doubt | +2.32 ±0.15 | (+0.014 ±0.033) | 6,472 |
+| Pain | +2.27 ±0.10 | +0.033 ±0.015 | 17k |
+| Clumsy | +0.14 ±0.12 | (-0.014 ±0.023) | 9,911 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/blue-slaver-card-saves.svg)
@@ -98,26 +133,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Battle Trance](../cards/battle-trance.md) | -1.20 ±0.02 | -0.009 ±0.005 | 328k |
 | [Armaments](../cards/armaments.md) | -1.05 ±0.02 | -0.007 ±0.004 | 536k |
 | [Power Through](../cards/power-through.md) | -1.05 ±0.03 | -0.008 ±0.005 | 243k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/blue-slaver-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.00 ±0.17 | (+0.036 ±0.041) | 5,199 |
-| Doubt | +2.32 ±0.15 | (+0.014 ±0.033) | 6,472 |
-| Pain | +2.27 ±0.10 | +0.033 ±0.015 | 17k |
-| [Whirlwind](../cards/whirlwind.md) | +1.18 ±0.05 | +0.010 ±0.010 | 75k |
-| [Rupture](../cards/rupture.md) | +1.13 ±0.11 | (+0.004 ±0.025) | 13k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.13 ±0.03 | +0.010 ±0.006 | 231k |
-| [Thunderclap](../cards/thunderclap.md) | +1.06 ±0.06 | (+0.002 ±0.016) | 37k |
-| [Limit Break](../cards/limit-break.md) | +1.02 ±0.10 | (+0.014 ±0.023) | 15k |
 
 </details>
 

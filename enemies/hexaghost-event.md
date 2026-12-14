@@ -16,6 +16,7 @@
 - **Goes with less HP lost (cards):** Apparition, Secret Technique, Madness.
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Horn Cleat](../relics/horn-cleat.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Skill Potion](../potions/skill-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Fiend Fire](../cards/fiend-fire.md) +0.4, [Strike](../cards/strike.md) +0.4, [Perfected Strike](../cards/perfected-strike.md) +0.4.
 
 ## HP going in
 
@@ -84,6 +85,39 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/hexaghost-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Fiend Fire](../cards/fiend-fire.md) | +0.44 ±0.05 | (+0.001 ±0.002) | 102k |
+| [Strike](../cards/strike.md) | +0.42 ±0.04 | (0.000 ±0.001) | 218k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.39 ±0.16 | (0.000 ±0.004) | 7,107 |
+| [Brutality](../cards/brutality.md) | +0.35 ±0.05 | (-0.001 ±0.002) | 85k |
+| [Corruption](../cards/corruption.md) | +0.30 ±0.04 | (-0.001 ±0.001) | 156k |
+| [Wild Strike](../cards/wild-strike.md) | +0.29 ±0.09 | (0.000 ±0.003) | 24k |
+| [Exhume](../cards/exhume.md) | +0.29 ±0.04 | (-0.001 ±0.001) | 118k |
+| [Heavy Blade](../cards/heavy-blade.md) | +0.28 ±0.11 | (0.000 ±0.003) | 15k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Curse of the Bell | +0.64 ±0.10 | (0.000 ±0.003) | 18k |
+| Parasite | +0.59 ±0.16 | (0.000 ±0.005) | 7,036 |
+| Necronomicurse | (+0.11 ±0.14) | (0.000 ±0.004) | 8,946 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/hexaghost-event-card-saves.svg)
@@ -101,26 +135,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Violence | -1.35 ±0.18 | (0.000 ±0.005) | 5,816 |
 | Dark Shackles | -1.27 ±0.07 | (0.000 ±0.002) | 36k |
 | Bandage Up | -1.26 ±0.09 | (0.000 ±0.003) | 19k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/hexaghost-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Curse of the Bell | +0.64 ±0.10 | (0.000 ±0.003) | 18k |
-| Parasite | +0.59 ±0.16 | (0.000 ±0.005) | 7,036 |
-| [Fiend Fire](../cards/fiend-fire.md) | +0.44 ±0.05 | (+0.001 ±0.002) | 102k |
-| [Strike](../cards/strike.md) | +0.42 ±0.04 | (0.000 ±0.001) | 218k |
-| [Perfected Strike](../cards/perfected-strike.md) | +0.39 ±0.16 | (0.000 ±0.004) | 7,107 |
-| [Brutality](../cards/brutality.md) | +0.35 ±0.05 | (-0.001 ±0.002) | 85k |
-| [Corruption](../cards/corruption.md) | +0.30 ±0.04 | (-0.001 ±0.001) | 156k |
-| [Wild Strike](../cards/wild-strike.md) | +0.29 ±0.09 | (0.000 ±0.003) | 24k |
 
 </details>
 

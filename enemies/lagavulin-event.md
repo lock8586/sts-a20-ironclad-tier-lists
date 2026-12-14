@@ -14,6 +14,7 @@
 - **It takes 29.8% of max HP** on average, over 5.3 turns. The AI drinks 0.85 potions per fight (68% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.42 per 100; at 85%+ it kills 0.79.
 - **Goes with less HP lost (cards):** [Battle Trance](../cards/battle-trance.md), [Power Through](../cards/power-through.md), [Shockwave](../cards/shockwave.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Evolve](../cards/evolve.md) +2.6, [Iron Wave](../cards/iron-wave.md) +2.4, [Dark Embrace](../cards/dark-embrace.md) +2.1.
 
 ## HP going in
 
@@ -78,6 +79,26 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/lagavulin-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Evolve](../cards/evolve.md) | +2.57 ±0.49 | +0.688 ±0.281 | 5,808 |
+| [Iron Wave](../cards/iron-wave.md) | +2.41 ±0.50 | +0.719 ±0.298 | 5,429 |
+| [Dark Embrace](../cards/dark-embrace.md) | +2.09 ±0.47 | (+0.221 ±0.267) | 6,489 |
+| [Fire Breathing](../cards/fire-breathing.md) | +1.82 ±0.51 | +0.566 ±0.300 | 5,107 |
+| [Disarm](../cards/disarm.md) | +1.62 ±0.50 | +0.342 ±0.294 | 5,395 |
+| [Twin Strike](../cards/twin-strike.md) | +1.54 ±0.50 | (+0.132 ±0.305) | 5,217 |
+| [Armaments](../cards/armaments.md) | +1.02 ±0.34 | +0.263 ±0.199 | 15k |
+| [Burning Pact](../cards/burning-pact.md) | +0.83 ±0.48 | (+0.193 ±0.277) | 6,009 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/lagavulin-event-card-saves.svg)
@@ -94,25 +115,5 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Uppercut](../cards/uppercut.md) | -1.26 ±0.42 | -0.282 ±0.249 | 8,289 |
 | [Feel No Pain](../cards/feel-no-pain.md) | -0.71 ±0.40 | (-0.066 ±0.228) | 9,952 |
 | [Headbutt](../cards/headbutt.md) | -0.55 ±0.33 | -0.251 ±0.195 | 17k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/lagavulin-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Evolve](../cards/evolve.md) | +2.57 ±0.49 | +0.688 ±0.281 | 5,808 |
-| [Iron Wave](../cards/iron-wave.md) | +2.41 ±0.50 | +0.719 ±0.298 | 5,429 |
-| [Dark Embrace](../cards/dark-embrace.md) | +2.09 ±0.47 | (+0.221 ±0.267) | 6,489 |
-| [Fire Breathing](../cards/fire-breathing.md) | +1.82 ±0.51 | +0.566 ±0.300 | 5,107 |
-| [Disarm](../cards/disarm.md) | +1.62 ±0.50 | +0.342 ±0.294 | 5,395 |
-| [Twin Strike](../cards/twin-strike.md) | +1.54 ±0.50 | (+0.132 ±0.305) | 5,217 |
-| [Armaments](../cards/armaments.md) | +1.02 ±0.34 | +0.263 ±0.199 | 15k |
-| [Burning Pact](../cards/burning-pact.md) | +0.83 ±0.48 | (+0.193 ±0.277) | 6,009 |
 
 </details>

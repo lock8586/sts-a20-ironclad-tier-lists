@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), Dramatic Entrance, [Immolate](../cards/immolate.md).
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Horn Cleat](../relics/horn-cleat.md), [Mercury Hourglass](../relics/mercury-hourglass.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Smoke Bomb](../potions/smoke-bomb.md), [Explosive Potion](../potions/explosive-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Bludgeon](../cards/bludgeon.md) +2.3, [Dark Embrace](../cards/dark-embrace.md) +1.8, [Sword Boomerang](../cards/sword-boomerang.md) +1.6.
 
 ## HP going in
 
@@ -81,6 +82,37 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/lots-of-slimes-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Bludgeon](../cards/bludgeon.md) | +2.32 ±0.12 | +0.059 ±0.034 | 26k |
+| [Dark Embrace](../cards/dark-embrace.md) | +1.79 ±0.06 | +0.020 ±0.016 | 121k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +1.64 ±0.20 | +0.064 ±0.063 | 9,830 |
+| [Corruption](../cards/corruption.md) | +1.44 ±0.09 | (+0.014 ±0.024) | 45k |
+| [Rupture](../cards/rupture.md) | +1.38 ±0.25 | (+0.055 ±0.075) | 6,248 |
+| [Berserk](../cards/berserk.md) | +1.37 ±0.20 | +0.089 ±0.059 | 9,403 |
+| [Dual Wield](../cards/dual-wield.md) | +1.34 ±0.25 | (+0.066 ±0.078) | 6,139 |
+| [Juggernaut](../cards/juggernaut.md) | +1.28 ±0.15 | (+0.008 ±0.040) | 17k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Pain | +2.41 ±0.21 | +0.119 ±0.049 | 8,327 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/lots-of-slimes-card-saves.svg)
@@ -98,26 +130,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Cleave](../cards/cleave.md) | -1.81 ±0.12 | -0.041 ±0.037 | 27k |
 | [Power Through](../cards/power-through.md) | -1.41 ±0.06 | -0.022 ±0.016 | 126k |
 | [Battle Trance](../cards/battle-trance.md) | -1.38 ±0.05 | -0.026 ±0.014 | 169k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/lots-of-slimes-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Pain | +2.41 ±0.21 | +0.119 ±0.049 | 8,327 |
-| [Bludgeon](../cards/bludgeon.md) | +2.32 ±0.12 | +0.059 ±0.034 | 26k |
-| [Dark Embrace](../cards/dark-embrace.md) | +1.79 ±0.06 | +0.020 ±0.016 | 121k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +1.64 ±0.20 | +0.064 ±0.063 | 9,830 |
-| [Corruption](../cards/corruption.md) | +1.44 ±0.09 | (+0.014 ±0.024) | 45k |
-| [Rupture](../cards/rupture.md) | +1.38 ±0.25 | (+0.055 ±0.075) | 6,248 |
-| [Berserk](../cards/berserk.md) | +1.37 ±0.20 | +0.089 ±0.059 | 9,403 |
-| [Dual Wield](../cards/dual-wield.md) | +1.34 ±0.25 | (+0.066 ±0.078) | 6,139 |
 
 </details>
 

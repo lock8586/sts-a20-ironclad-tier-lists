@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bite, [Reaper](../cards/reaper.md), [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Pocketwatch](../relics/pocketwatch.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Dropkick](../cards/dropkick.md) +1.2, [Clash](../cards/clash.md) +1.1, [Disarm](../cards/disarm.md) +1.1.
 
 ## HP going in
 
@@ -82,6 +83,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/sentry-and-sphere-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Dropkick](../cards/dropkick.md) | +1.16 ±0.05 | +0.026 ±0.020 | 147k |
+| [Clash](../cards/clash.md) | +1.10 ±0.17 | +0.133 ±0.076 | 14k |
+| [Disarm](../cards/disarm.md) | +1.07 ±0.04 | +0.039 ±0.014 | 324k |
+| Trip | +1.06 ±0.28 | (+0.085 ±0.123) | 5,346 |
+| [Strike](../cards/strike.md) | +0.99 ±0.04 | (+0.011 ±0.015) | 967k |
+| [Defend](../cards/defend.md) | +0.94 ±0.06 | (+0.005 ±0.019) | 1.1M |
+| Blind | +0.91 ±0.21 | (+0.028 ±0.081) | 9,439 |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.81 ±0.13 | +0.083 ±0.055 | 25k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +4.23 ±0.21 | +0.614 ±0.114 | 10k |
+| Curse of the Bell | +2.36 ±0.13 | +0.178 ±0.056 | 25k |
+| Clumsy | (-0.16 ±0.22) | (+0.063 ±0.076) | 8,067 |
+| Necronomicurse | -2.17 ±0.16 | -0.151 ±0.075 | 18k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/sentry-and-sphere-card-saves.svg)
@@ -94,31 +129,11 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Bite | -4.22 ±0.18 | +0.109 ±0.059 | 11k |
 | [Reaper](../cards/reaper.md) | -2.37 ±0.04 | +0.064 ±0.013 | 344k |
 | [Feed](../cards/feed.md) | -2.25 ±0.04 | -0.058 ±0.013 | 425k |
-| Necronomicurse | -2.17 ±0.16 | -0.151 ±0.075 | 18k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -1.89 ±0.04 | -0.097 ±0.013 | 609k |
 | Bandage Up | -1.05 ±0.12 | (-0.035 ±0.040) | 28k |
 | [Battle Trance](../cards/battle-trance.md) | -0.95 ±0.04 | -0.058 ±0.012 | 491k |
 | Apotheosis | -0.76 ±0.07 | (-0.019 ±0.022) | 81k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/sentry-and-sphere-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +4.23 ±0.21 | +0.614 ±0.114 | 10k |
-| Curse of the Bell | +2.36 ±0.13 | +0.178 ±0.056 | 25k |
-| [Dropkick](../cards/dropkick.md) | +1.16 ±0.05 | +0.026 ±0.020 | 147k |
-| [Clash](../cards/clash.md) | +1.10 ±0.17 | +0.133 ±0.076 | 14k |
-| [Disarm](../cards/disarm.md) | +1.07 ±0.04 | +0.039 ±0.014 | 324k |
-| Trip | +1.06 ±0.28 | (+0.085 ±0.123) | 5,346 |
-| [Strike](../cards/strike.md) | +0.99 ±0.04 | (+0.011 ±0.015) | 967k |
-| [Defend](../cards/defend.md) | +0.94 ±0.06 | (+0.005 ±0.019) | 1.1M |
+| [Fiend Fire](../cards/fiend-fire.md) | -0.69 ±0.04 | -0.045 ±0.016 | 239k |
 
 </details>
 

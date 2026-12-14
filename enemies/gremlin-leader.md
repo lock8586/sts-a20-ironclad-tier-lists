@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., Bite.
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Runic Pyramid](../relics/runic-pyramid.md), [Brimstone](../relics/brimstone.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +1.6, [Defend](../cards/defend.md) +1.4, [Juggernaut](../cards/juggernaut.md) +1.3.
 
 ## HP going in
 
@@ -79,6 +80,44 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/gremlin-leader-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Magnetism | +1.62 ±0.31 | +0.419 ±0.127 | 8,381 |
+| [Defend](../cards/defend.md) | +1.45 ±0.05 | +0.101 ±0.020 | 2.9M |
+| [Juggernaut](../cards/juggernaut.md) | +1.29 ±0.06 | +0.060 ±0.024 | 214k |
+| [Evolve](../cards/evolve.md) | +1.26 ±0.03 | +0.111 ±0.014 | 882k |
+| [Metallicize](../cards/metallicize.md) | +1.22 ±0.04 | +0.104 ±0.016 | 631k |
+| [Clash](../cards/clash.md) | +1.17 ±0.16 | +0.265 ±0.070 | 34k |
+| Apparition | +1.16 ±0.14 | +1.092 ±0.052 | 38k |
+| Good Instincts | +1.15 ±0.26 | +0.193 ±0.113 | 11k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +5.02 ±0.19 | +1.064 ±0.097 | 25k |
+| Writhe | +3.58 ±0.25 | +0.625 ±0.107 | 13k |
+| Pain | +3.39 ±0.27 | +0.285 ±0.110 | 11k |
+| Curse of the Bell | +2.89 ±0.11 | +0.406 ±0.049 | 66k |
+| Shame | +2.69 ±0.31 | (+0.069 ±0.130) | 8,252 |
+| Parasite | +1.43 ±0.36 | +0.218 ±0.145 | 6,191 |
+| Clumsy | (+0.14 ±0.20) | (+0.030 ±0.080) | 19k |
+| Necronomicurse | -1.74 ±0.12 | -0.180 ±0.058 | 64k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/gremlin-leader-card-saves.svg)
@@ -91,31 +130,11 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Reaper](../cards/reaper.md) | -6.87 ±0.03 | (-0.013 ±0.013) | 890k |
 | J.A.X. | -5.31 ±0.38 | (-0.089 ±0.138) | 5,120 |
 | Bite | -2.26 ±0.15 | +0.635 ±0.058 | 32k |
-| Necronomicurse | -1.74 ±0.12 | -0.180 ±0.058 | 64k |
 | [Battle Trance](../cards/battle-trance.md) | -1.46 ±0.03 | -0.196 ±0.013 | 1.3M |
 | Dramatic Entrance | -1.39 ±0.09 | -0.134 ±0.037 | 112k |
 | [Spot Weakness](../cards/spot-weakness.md) | -1.22 ±0.04 | -0.093 ±0.015 | 793k |
 | [Corruption](../cards/corruption.md) | -1.22 ±0.04 | -0.096 ±0.015 | 812k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/gremlin-leader-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +5.02 ±0.19 | +1.064 ±0.097 | 25k |
-| Writhe | +3.58 ±0.25 | +0.625 ±0.107 | 13k |
-| Pain | +3.39 ±0.27 | +0.285 ±0.110 | 11k |
-| Curse of the Bell | +2.89 ±0.11 | +0.406 ±0.049 | 66k |
-| Shame | +2.69 ±0.31 | (+0.069 ±0.130) | 8,252 |
-| Magnetism | +1.62 ±0.31 | +0.419 ±0.127 | 8,381 |
-| [Defend](../cards/defend.md) | +1.45 ±0.05 | +0.101 ±0.020 | 2.9M |
-| Parasite | +1.43 ±0.36 | +0.218 ±0.145 | 6,191 |
+| [Inflame](../cards/inflame.md) | -1.21 ±0.04 | -0.070 ±0.016 | 668k |
 
 </details>
 

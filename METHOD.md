@@ -218,6 +218,7 @@ The pages in [enemies/](enemies/README.md) rate a fight by how often it kills.
 - **Cards, relics and potions** are compared by what the run held going in, against runs that did not, matched on HP,
   floor and deck size, using the HP still missing after the fight. This is correlation: the AI chose what it holds. For a
   fairer test of a card or relic against a boss, use the boss tables on its own page (offered against not offered).
+  Curses are left out of the card lists and shown in a table of their own on each page.
 
 <!-- upgrade-method -->
 ## Upgrades

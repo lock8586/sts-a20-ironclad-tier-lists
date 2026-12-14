@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Bite, [Feed](../cards/feed.md), [Reaper](../cards/reaper.md).
 - **Goes with less HP lost (relics):** [Runic Pyramid](../relics/runic-pyramid.md), [Pocketwatch](../relics/pocketwatch.md), [Enchiridion](../relics/enchiridion.md).
 - **Goes with less HP lost (potions):** [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md), [Smoke Bomb](../potions/smoke-bomb.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +1.8, [Clash](../cards/clash.md) +1.3, [Brutality](../cards/brutality.md) +1.0.
 
 ## HP going in
 
@@ -82,6 +83,40 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/chosen-and-byrds-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +1.83 ±0.15 | +0.699 ±0.048 | 16k |
+| [Clash](../cards/clash.md) | +1.32 ±0.17 | +0.150 ±0.081 | 13k |
+| [Brutality](../cards/brutality.md) | +0.98 ±0.06 | (+0.003 ±0.022) | 131k |
+| [Strike](../cards/strike.md) | +0.80 ±0.04 | (+0.004 ±0.016) | 910k |
+| [Defend](../cards/defend.md) | +0.78 ±0.06 | (+0.009 ±0.020) | 1.1M |
+| [Searing Blow](../cards/searing-blow.md) | +0.75 ±0.19 | +0.090 ±0.085 | 11k |
+| [Entrench](../cards/entrench.md) | +0.74 ±0.10 | +0.062 ±0.038 | 39k |
+| Finesse | +0.73 ±0.20 | (+0.034 ±0.090) | 9,620 |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.38 ±0.21 | +0.515 ±0.116 | 9,886 |
+| Curse of the Bell | +2.10 ±0.13 | +0.182 ±0.058 | 23k |
+| Clumsy | (-0.06 ±0.22) | (+0.048 ±0.088) | 7,539 |
+| Necronomicurse | -1.53 ±0.16 | -0.100 ±0.077 | 17k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/chosen-and-byrds-card-saves.svg)
@@ -95,30 +130,10 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Feed](../cards/feed.md) | -2.56 ±0.04 | -0.070 ±0.015 | 406k |
 | [Reaper](../cards/reaper.md) | -2.36 ±0.04 | +0.025 ±0.014 | 326k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -1.97 ±0.04 | -0.111 ±0.014 | 580k |
-| Necronomicurse | -1.53 ±0.16 | -0.100 ±0.077 | 17k |
 | [Evolve](../cards/evolve.md) | -1.37 ±0.04 | -0.065 ±0.016 | 320k |
 | Bandage Up | -1.30 ±0.12 | (+0.007 ±0.045) | 27k |
 | [Pummel](../cards/pummel.md) | -0.90 ±0.07 | -0.029 ±0.028 | 87k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/chosen-and-byrds-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.38 ±0.21 | +0.515 ±0.116 | 9,886 |
-| Curse of the Bell | +2.10 ±0.13 | +0.182 ±0.058 | 23k |
-| Apparition | +1.83 ±0.15 | +0.699 ±0.048 | 16k |
-| [Clash](../cards/clash.md) | +1.32 ±0.17 | +0.150 ±0.081 | 13k |
-| [Brutality](../cards/brutality.md) | +0.98 ±0.06 | (+0.003 ±0.022) | 131k |
-| [Strike](../cards/strike.md) | +0.80 ±0.04 | (+0.004 ±0.016) | 910k |
-| [Defend](../cards/defend.md) | +0.78 ±0.06 | (+0.009 ±0.020) | 1.1M |
-| [Searing Blow](../cards/searing-blow.md) | +0.75 ±0.19 | +0.090 ±0.085 | 11k |
+| [Shockwave](../cards/shockwave.md) | -0.88 ±0.04 | -0.075 ±0.014 | 482k |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **It takes 18.6% of max HP** on average, over 3.5 turns. The AI drinks 0.63 potions per fight (54% of fights use one or more).
 - **HP going in:** under 35% HP it kills 4.90 per 100; at 85%+ it kills 0.04.
 - **Goes with less HP lost (cards):** [Offering](../cards/offering.md), [Carnage](../cards/carnage.md), [Uppercut](../cards/uppercut.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Fire Breathing](../cards/fire-breathing.md) +3.2, [Intimidate](../cards/intimidate.md) +2.5, [Dark Embrace](../cards/dark-embrace.md) +2.5.
 
 ## HP going in
 
@@ -78,6 +79,26 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/gremlin-nob-event-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Fire Breathing](../cards/fire-breathing.md) | +3.16 ±0.43 | (+0.104 ±0.164) | 7,074 |
+| [Intimidate](../cards/intimidate.md) | +2.54 ±0.49 | +0.204 ±0.189 | 5,278 |
+| [Dark Embrace](../cards/dark-embrace.md) | +2.47 ±0.37 | (+0.033 ±0.141) | 9,696 |
+| [Evolve](../cards/evolve.md) | +2.42 ±0.40 | (+0.123 ±0.152) | 8,047 |
+| [Armaments](../cards/armaments.md) | +2.38 ±0.28 | (+0.053 ±0.107) | 22k |
+| [Disarm](../cards/disarm.md) | +2.11 ±0.42 | +0.200 ±0.165 | 7,251 |
+| [Metallicize](../cards/metallicize.md) | +1.88 ±0.37 | (-0.095 ±0.152) | 9,477 |
+| [Burning Pact](../cards/burning-pact.md) | +1.71 ±0.39 | (-0.037 ±0.153) | 8,458 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/gremlin-nob-event-card-saves.svg)
@@ -95,25 +116,5 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Headbutt](../cards/headbutt.md) | -1.76 ±0.27 | (-0.108 ±0.111) | 23k |
 | [Anger](../cards/anger.md) | -1.69 ±0.29 | (-0.110 ±0.117) | 19k |
 | [Inflame](../cards/inflame.md) | -1.11 ±0.38 | (+0.042 ±0.158) | 8,891 |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/gremlin-nob-event-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Fire Breathing](../cards/fire-breathing.md) | +3.16 ±0.43 | (+0.104 ±0.164) | 7,074 |
-| [Intimidate](../cards/intimidate.md) | +2.54 ±0.49 | +0.204 ±0.189 | 5,278 |
-| [Dark Embrace](../cards/dark-embrace.md) | +2.47 ±0.37 | (+0.033 ±0.141) | 9,696 |
-| [Evolve](../cards/evolve.md) | +2.42 ±0.40 | (+0.123 ±0.152) | 8,047 |
-| [Armaments](../cards/armaments.md) | +2.38 ±0.28 | (+0.053 ±0.107) | 22k |
-| [Disarm](../cards/disarm.md) | +2.11 ±0.42 | +0.200 ±0.165 | 7,251 |
-| [Metallicize](../cards/metallicize.md) | +1.88 ±0.37 | (-0.095 ±0.152) | 9,477 |
-| [Burning Pact](../cards/burning-pact.md) | +1.71 ±0.39 | (-0.037 ±0.153) | 8,458 |
 
 </details>

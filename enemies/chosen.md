@@ -11,9 +11,10 @@
 - **It kills 0.02 per 100 fights** at equal HP (0.01 as actually fought, 179 deaths in 2.0M fights).
 - **It takes 5.9% of max HP** on average, over 4.5 turns. The AI drinks 0.17 potions per fight (16% of fights use one or more).
 - **HP going in:** under 35% HP it kills 2.21 per 100; at 85%+ it kills <0.01.
-- **Goes with less HP lost (cards):** Necronomicurse, Bite, [Feed](../cards/feed.md).
+- **Goes with less HP lost (cards):** Bite, [Feed](../cards/feed.md), [Feel No Pain](../cards/feel-no-pain.md).
 - **Goes with less HP lost (relics):** [Necronomicon](../relics/necronomicon.md), [Nilry's Codex](../relics/nilry-s-codex.md), [Runic Pyramid](../relics/runic-pyramid.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Apparition +2.4, [Brutality](../cards/brutality.md) +0.8, [Offering](../cards/offering.md) +0.8.
 
 ## HP going in
 
@@ -81,6 +82,42 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/chosen-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Apparition | +2.39 ±0.19 | +0.146 ±0.035 | 7,414 |
+| [Brutality](../cards/brutality.md) | +0.78 ±0.04 | (+0.004 ±0.005) | 187k |
+| [Offering](../cards/offering.md) | +0.78 ±0.03 | -0.004 ±0.003 | 547k |
+| [Rupture](../cards/rupture.md) | +0.73 ±0.08 | (+0.001 ±0.010) | 49k |
+| [Combust](../cards/combust.md) | +0.72 ±0.06 | (+0.001 ±0.007) | 78k |
+| [Spot Weakness](../cards/spot-weakness.md) | +0.68 ±0.03 | (+0.002 ±0.004) | 344k |
+| [Defend](../cards/defend.md) | +0.66 ±0.04 | (0.000 ±0.004) | 1.7M |
+| Finesse | +0.64 ±0.14 | (-0.008 ±0.020) | 14k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Decay | +3.00 ±0.18 | +0.063 ±0.034 | 9,867 |
+| Curse of the Bell | +2.86 ±0.08 | +0.023 ±0.013 | 43k |
+| Pain | +1.89 ±0.14 | (+0.001 ±0.014) | 14k |
+| Doubt | +0.26 ±0.23 | (-0.011 ±0.028) | 5,276 |
+| Clumsy | (-0.03 ±0.15) | (+0.001 ±0.017) | 11k |
+| Necronomicurse | -4.08 ±0.22 | -0.104 ±0.070 | 9,000 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/chosen-card-saves.svg)
@@ -90,7 +127,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 | Card | HP lost | Deaths per 100 | n fights holding it |
 |---|---:|---:|---:|
-| Necronomicurse | -4.08 ±0.22 | -0.104 ±0.070 | 9,000 |
 | Bite | -2.72 ±0.22 | (-0.006 ±0.039) | 5,924 |
 | [Feed](../cards/feed.md) | -2.01 ±0.03 | (-0.002 ±0.003) | 489k |
 | [Feel No Pain](../cards/feel-no-pain.md) | -1.56 ±0.03 | -0.009 ±0.003 | 642k |
@@ -98,26 +134,7 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Reaper](../cards/reaper.md) | -1.34 ±0.03 | (0.000 ±0.003) | 459k |
 | [Evolve](../cards/evolve.md) | -1.11 ±0.03 | -0.004 ±0.004 | 371k |
 | [Fiend Fire](../cards/fiend-fire.md) | -0.82 ±0.03 | -0.003 ±0.003 | 352k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/chosen-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Decay | +3.00 ±0.18 | +0.063 ±0.034 | 9,867 |
-| Curse of the Bell | +2.86 ±0.08 | +0.023 ±0.013 | 43k |
-| Apparition | +2.39 ±0.19 | +0.146 ±0.035 | 7,414 |
-| Pain | +1.89 ±0.14 | (+0.001 ±0.014) | 14k |
-| [Brutality](../cards/brutality.md) | +0.78 ±0.04 | (+0.004 ±0.005) | 187k |
-| [Offering](../cards/offering.md) | +0.78 ±0.03 | -0.004 ±0.003 | 547k |
-| [Rupture](../cards/rupture.md) | +0.73 ±0.08 | (+0.001 ±0.010) | 49k |
-| [Combust](../cards/combust.md) | +0.72 ±0.06 | (+0.001 ±0.007) | 78k |
+| [Uppercut](../cards/uppercut.md) | -0.68 ±0.03 | (-0.004 ±0.004) | 370k |
 
 </details>
 

@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Disarm](../cards/disarm.md), Bite, [Feed](../cards/feed.md).
 - **Goes with less HP lost (relics):** [Magic Flower](../relics/magic-flower.md), [Pocketwatch](../relics/pocketwatch.md), [Enchiridion](../relics/enchiridion.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.4, Dramatic Entrance +1.3, Metamorphosis +0.8.
 
 ## HP going in
 
@@ -82,6 +83,45 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/snake-plant-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.42 ±0.10 | +0.067 ±0.041 | 37k |
+| Dramatic Entrance | +1.28 ±0.06 | +0.037 ±0.020 | 100k |
+| Metamorphosis | +0.77 ±0.23 | (+0.038 ±0.099) | 6,294 |
+| [Pummel](../cards/pummel.md) | +0.71 ±0.04 | +0.020 ±0.014 | 236k |
+| [Perfected Strike](../cards/perfected-strike.md) | +0.71 ±0.07 | +0.045 ±0.030 | 65k |
+| [Thunderclap](../cards/thunderclap.md) | +0.70 ±0.05 | +0.062 ±0.019 | 154k |
+| [Strike](../cards/strike.md) | +0.69 ±0.02 | -0.012 ±0.008 | 2.5M |
+| Finesse | +0.69 ±0.12 | (+0.033 ±0.047) | 26k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +4.54 ±0.23 | +0.206 ±0.085 | 6,391 |
+| Decay | +3.90 ±0.12 | +0.507 ±0.067 | 27k |
+| Writhe | +2.84 ±0.19 | +0.242 ±0.078 | 10k |
+| Pain | +2.22 ±0.17 | +0.106 ±0.066 | 12k |
+| Shame | +2.07 ±0.24 | (+0.066 ±0.093) | 6,239 |
+| Curse of the Bell | +1.82 ±0.08 | +0.064 ±0.032 | 64k |
+| Parasite | +1.05 ±0.24 | (+0.022 ±0.092) | 6,212 |
+| Clumsy | +0.16 ±0.13 | (-0.014 ±0.043) | 20k |
+| Necronomicurse | -0.78 ±0.09 | -0.052 ±0.043 | 45k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/snake-plant-card-saves.svg)
@@ -99,26 +139,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Dark Shackles | -1.26 ±0.06 | (-0.014 ±0.019) | 112k |
 | [Reaper](../cards/reaper.md) | -1.08 ±0.02 | +0.027 ±0.007 | 861k |
 | [Battle Trance](../cards/battle-trance.md) | -1.05 ±0.02 | -0.031 ±0.007 | 1.2M |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/snake-plant-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +4.54 ±0.23 | +0.206 ±0.085 | 6,391 |
-| Decay | +3.90 ±0.12 | +0.507 ±0.067 | 27k |
-| Writhe | +2.84 ±0.19 | +0.242 ±0.078 | 10k |
-| Pain | +2.22 ±0.17 | +0.106 ±0.066 | 12k |
-| Shame | +2.07 ±0.24 | (+0.066 ±0.093) | 6,239 |
-| Curse of the Bell | +1.82 ±0.08 | +0.064 ±0.032 | 64k |
-| [Clash](../cards/clash.md) | +1.42 ±0.10 | +0.067 ±0.041 | 37k |
-| Dramatic Entrance | +1.28 ±0.06 | +0.037 ±0.020 | 100k |
 
 </details>
 

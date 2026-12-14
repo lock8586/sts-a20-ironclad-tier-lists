@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), [Feel No Pain](../cards/feel-no-pain.md), [Immolate](../cards/immolate.md).
 - **Goes with less HP lost (relics):** [Pocketwatch](../relics/pocketwatch.md), [Dead Branch](../relics/dead-branch.md), [Charon's Ashes](../relics/charon-s-ashes.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Regen Potion](../potions/regen-potion.md), [Blood Potion](../potions/blood-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): Magnetism +6.2, Trip +4.3, [Rupture](../cards/rupture.md) +3.4.
 
 ## HP going in
 
@@ -79,6 +80,43 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/3-sentries-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Magnetism | +6.16 ±0.34 | +0.238 ±0.091 | 7,556 |
+| Trip | +4.32 ±0.24 | +0.076 ±0.065 | 15k |
+| [Rupture](../cards/rupture.md) | +3.39 ±0.19 | +0.165 ±0.053 | 25k |
+| [Berserk](../cards/berserk.md) | +3.38 ±0.15 | +0.221 ±0.041 | 40k |
+| Blind | +3.26 ±0.22 | +0.091 ±0.056 | 18k |
+| [Dropkick](../cards/dropkick.md) | +3.20 ±0.07 | +0.121 ±0.018 | 213k |
+| [Brutality](../cards/brutality.md) | +2.94 ±0.11 | +0.114 ±0.028 | 70k |
+| [Searing Blow](../cards/searing-blow.md) | +2.69 ±0.23 | +0.210 ±0.063 | 17k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Regret | +9.72 ±0.38 | +0.860 ±0.091 | 6,079 |
+| Decay | +6.58 ±0.29 | +0.401 ±0.071 | 10k |
+| Doubt | +4.20 ±0.25 | +0.398 ±0.061 | 14k |
+| Pain | +2.70 ±0.15 | +0.068 ±0.031 | 41k |
+| Parasite | +0.45 ±0.34 | +0.084 ±0.083 | 7,719 |
+| Injury | -0.58 ±0.37 | (+0.014 ±0.089) | 6,356 |
+| Clumsy | -1.14 ±0.20 | (-0.008 ±0.047) | 23k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/3-sentries-card-saves.svg)
@@ -96,26 +134,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Whirlwind](../cards/whirlwind.md) | -2.93 ±0.08 | -0.132 ±0.023 | 159k |
 | [Warcry](../cards/warcry.md) | -2.42 ±0.09 | -0.037 ±0.021 | 121k |
 | Dramatic Entrance | -2.23 ±0.09 | -0.072 ±0.021 | 124k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/3-sentries-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Regret | +9.72 ±0.38 | +0.860 ±0.091 | 6,079 |
-| Decay | +6.58 ±0.29 | +0.401 ±0.071 | 10k |
-| Magnetism | +6.16 ±0.34 | +0.238 ±0.091 | 7,556 |
-| Trip | +4.32 ±0.24 | +0.076 ±0.065 | 15k |
-| Doubt | +4.20 ±0.25 | +0.398 ±0.061 | 14k |
-| [Rupture](../cards/rupture.md) | +3.39 ±0.19 | +0.165 ±0.053 | 25k |
-| [Berserk](../cards/berserk.md) | +3.38 ±0.15 | +0.221 ±0.041 | 40k |
-| Blind | +3.26 ±0.22 | +0.091 ±0.056 | 18k |
 
 </details>
 

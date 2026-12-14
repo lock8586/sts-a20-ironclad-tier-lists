@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** [Reaper](../cards/reaper.md), J.A.X., Madness.
 - **Goes with less HP lost (relics):** [Gremlin Horn](../relics/gremlin-horn.md), [Dead Branch](../relics/dead-branch.md), [Charon's Ashes](../relics/charon-s-ashes.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Distilled Chaos](../potions/distilled-chaos.md), [Swift Potion](../potions/swift-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Clash](../cards/clash.md) +1.6, [Barricade](../cards/barricade.md) +1.4, Deep Breath +1.2.
 
 ## HP going in
 
@@ -79,6 +80,48 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/reptomancer-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Clash](../cards/clash.md) | +1.57 ±0.16 | +0.423 ±0.089 | 24k |
+| [Barricade](../cards/barricade.md) | +1.43 ±0.03 | +0.119 ±0.014 | 724k |
+| Deep Breath | +1.20 ±0.26 | +0.198 ±0.134 | 9,869 |
+| [Juggernaut](../cards/juggernaut.md) | +1.12 ±0.04 | +0.072 ±0.018 | 382k |
+| [Fiend Fire](../cards/fiend-fire.md) | +1.02 ±0.03 | +0.037 ±0.014 | 850k |
+| [Searing Blow](../cards/searing-blow.md) | +1.02 ±0.15 | +0.225 ±0.071 | 29k |
+| [Defend](../cards/defend.md) | +1.01 ±0.03 | +0.076 ±0.015 | 2.8M |
+| [Metallicize](../cards/metallicize.md) | +0.97 ±0.03 | +0.126 ±0.014 | 776k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Normality | +8.11 ±0.23 | +1.334 ±0.096 | 12k |
+| Writhe | +3.25 ±0.14 | +0.300 ±0.070 | 31k |
+| Regret | +2.23 ±0.18 | +0.262 ±0.077 | 18k |
+| Pain | +2.11 ±0.16 | (+0.064 ±0.071) | 22k |
+| Decay | +1.74 ±0.11 | +0.220 ±0.053 | 48k |
+| Parasite | +1.49 ±0.08 | +0.123 ±0.033 | 95k |
+| Shame | +1.37 ±0.17 | (+0.049 ±0.072) | 21k |
+| Doubt | +1.36 ±0.18 | +0.100 ±0.072 | 18k |
+| Curse of the Bell | +1.15 ±0.06 | +0.204 ±0.030 | 159k |
+| Injury | +0.93 ±0.17 | +0.080 ±0.066 | 21k |
+| Necronomicurse | +0.68 ±0.08 | +0.063 ±0.038 | 83k |
+| Clumsy | +0.47 ±0.12 | (-0.001 ±0.051) | 38k |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/reptomancer-card-saves.svg)
@@ -96,26 +139,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | Chrysalis | -1.49 ±0.16 | (+0.034 ±0.066) | 24k |
 | Secret Technique | -1.21 ±0.08 | -0.078 ±0.037 | 87k |
 | Bite | -1.08 ±0.12 | +0.643 ±0.048 | 42k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/reptomancer-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| Normality | +8.11 ±0.23 | +1.334 ±0.096 | 12k |
-| Writhe | +3.25 ±0.14 | +0.300 ±0.070 | 31k |
-| Regret | +2.23 ±0.18 | +0.262 ±0.077 | 18k |
-| Pain | +2.11 ±0.16 | (+0.064 ±0.071) | 22k |
-| Decay | +1.74 ±0.11 | +0.220 ±0.053 | 48k |
-| [Clash](../cards/clash.md) | +1.57 ±0.16 | +0.423 ±0.089 | 24k |
-| Parasite | +1.49 ±0.08 | +0.123 ±0.033 | 95k |
-| [Barricade](../cards/barricade.md) | +1.43 ±0.03 | +0.119 ±0.014 | 724k |
 
 </details>
 

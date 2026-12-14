@@ -14,6 +14,7 @@
 - **Goes with less HP lost (cards):** Dramatic Entrance, [Reaper](../cards/reaper.md), [Immolate](../cards/immolate.md).
 - **Goes with less HP lost (relics):** [Torii](../relics/torii.md), [Gremlin Horn](../relics/gremlin-horn.md), [Mercury Hourglass](../relics/mercury-hourglass.md).
 - **Goes with less HP lost (potions):** [Smoke Bomb](../potions/smoke-bomb.md), [Explosive Potion](../potions/explosive-potion.md), [Regen Potion](../potions/regen-potion.md).
+- **⚠️ Cards to watch out for** (extra HP lost with them, in points of max HP; curses aside): [Entrench](../cards/entrench.md) +3.1, [Juggernaut](../cards/juggernaut.md) +2.6, [Sword Boomerang](../cards/sword-boomerang.md) +2.5.
 
 ## HP going in
 
@@ -81,6 +82,38 @@ Fights where the run held the thing, against fights where it did not, matched on
 
 ### Cards
 
+**Cards to watch out for**
+
+![Cards to watch out for](charts/gremlin-gang-card-watch.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Card to watch out for | Extra HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| [Entrench](../cards/entrench.md) | +3.12 ±0.37 | +0.360 ±0.186 | 5,055 |
+| [Juggernaut](../cards/juggernaut.md) | +2.63 ±0.20 | +0.332 ±0.087 | 18k |
+| [Sword Boomerang](../cards/sword-boomerang.md) | +2.47 ±0.25 | +0.441 ±0.129 | 11k |
+| [Rupture](../cards/rupture.md) | +2.38 ±0.31 | +0.234 ±0.155 | 6,953 |
+| [Dark Embrace](../cards/dark-embrace.md) | +2.28 ±0.08 | +0.178 ±0.034 | 128k |
+| [Barricade](../cards/barricade.md) | +2.06 ±0.19 | +0.275 ±0.085 | 19k |
+| [Dual Wield](../cards/dual-wield.md) | +2.04 ±0.32 | +0.274 ±0.163 | 6,605 |
+| [True Grit](../cards/true-grit.md) | +2.00 ±0.14 | +0.231 ±0.064 | 35k |
+
+</details>
+
+**Curses are left out of the card lists here**: that they hurt is no surprise, and they would crowd out the rest. Their numbers against this fight are in the table below (in brackets: cannot be told from no effect).
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Curse | HP lost | Deaths per 100 | n fights holding it |
+|---|---:|---:|---:|
+| Pain | +2.44 ±0.27 | +0.115 ±0.107 | 9,488 |
+| Clumsy | (+0.31 ±0.37) | +0.170 ±0.146 | 5,265 |
+
+</details>
+
 **Less HP lost with it**
 
 ![Less HP lost with it](charts/gremlin-gang-card-saves.svg)
@@ -98,26 +131,6 @@ Fights where the run held the thing, against fights where it did not, matched on
 | [Battle Trance](../cards/battle-trance.md) | -1.91 ±0.07 | -0.169 ±0.030 | 180k |
 | [Anger](../cards/anger.md) | -1.56 ±0.06 | -0.180 ±0.029 | 239k |
 | [Shockwave](../cards/shockwave.md) | -1.37 ±0.07 | -0.172 ±0.030 | 179k |
-
-</details>
-
-**More HP lost with it**
-
-![More HP lost with it](charts/gremlin-gang-card-costs.svg)
-
-<details>
-<summary title="Show the table">▦ Table</summary>
-
-| Card | HP lost | Deaths per 100 | n fights holding it |
-|---|---:|---:|---:|
-| [Entrench](../cards/entrench.md) | +3.12 ±0.37 | +0.360 ±0.186 | 5,055 |
-| [Juggernaut](../cards/juggernaut.md) | +2.63 ±0.20 | +0.332 ±0.087 | 18k |
-| [Sword Boomerang](../cards/sword-boomerang.md) | +2.47 ±0.25 | +0.441 ±0.129 | 11k |
-| Pain | +2.44 ±0.27 | +0.115 ±0.107 | 9,488 |
-| [Rupture](../cards/rupture.md) | +2.38 ±0.31 | +0.234 ±0.155 | 6,953 |
-| [Dark Embrace](../cards/dark-embrace.md) | +2.28 ±0.08 | +0.178 ±0.034 | 128k |
-| [Barricade](../cards/barricade.md) | +2.06 ±0.19 | +0.275 ±0.085 | 19k |
-| [Dual Wield](../cards/dual-wield.md) | +2.04 ±0.32 | +0.274 ±0.163 | 6,605 |
 
 </details>
 
