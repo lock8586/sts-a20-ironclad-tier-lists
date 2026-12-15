@@ -14,6 +14,7 @@ How to value each card, from 5,000,000 games played by the Apotheosis AI (it win
 - **n** is the number of offers behind a number. ± = 2 standard errors, about a 95% range. (Brackets) = that range includes zero.
 - **Copies** = how many are worth seeking: the first ones that each still beat an average offer (+ = too few runs to say about more, 0 = not even the first). See each guide for the detail.
 - **Card it lifts most** = the card reward whose value rises the most once you hold this card. – = no card passes the bar used in the guides' synergy tables.
+- **Tested in each fight** (on every card page) = what one copy of the card does in each fight, from fights played with and without it: the fights where it places highest among all cards, and where it hurts.
 - **Tiers** (S to F) compare cards within one list, as in the [tier list images](../tier-lists/README.md).
 - Upgraded and plain copies count together unless a table says otherwise.
 - Which cards to upgrade first: the [upgrade tier list](../tier-lists/upgrades.md), and the Upgrade section of each guide.

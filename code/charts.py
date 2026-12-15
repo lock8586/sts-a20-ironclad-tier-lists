@@ -238,9 +238,11 @@ def stacked(names: list[str], rows: list[tuple]) -> str:
 
 def bosses(acts: list[tuple], columns: tuple = ("Boss", "HP saved in the fight", "Deaths avoided per 100"),
            title: str = "Against the bosses") -> str:
-    """Two bar columns side by side. acts: (heading or "", [(label, left or None, right or None, tooltip)])."""
+    """Two bar columns side by side. acts: (heading or "", [(label, left or None, right or None, tooltip[, href[, note]])])."""
     every = [b for _, rows in acts for b in rows]
-    xs = [axis(reach(b[i][0] for b in every if b[i]) or [0], left, right) for i, left, right in ((1, 190, 400), (2, 420, 632))]
+    names = max([190] + [int(24 + 7.6 * len(b[0])) for b in every])  # room for a long first column
+    names += 72 if any(len(b) > 5 for b in every) else 0  # and for the note at its right edge
+    xs = [axis(reach(b[i][0] for b in every if b[i]) or [0], left, right) for i, left, right in ((1, names, 400), (2, 420, 632))]
     body = header([(16, columns[0], "start"), (295, columns[1], "middle"), (526, columns[2], "middle")])
     y, marks, spans, unsure = 40, [], [], False
     for heading, rows in acts:
@@ -248,12 +250,14 @@ def bosses(acts: list[tuple], columns: tuple = ("Boss", "HP saved in the fight",
             marks.append(text(16, y + 22, heading, "head"))
         y += 30 if heading else 4
         first = y
-        for boss, hp, deaths, tip in rows:
-            inner = text(16, y + 20, boss)
+        for boss, hp, deaths, tip, *more in rows:
+            inner = text(16, y + 20, boss, "link" if more and more[0] else "")
+            if len(more) > 1:
+                inner += text(names - 6, y + 20, more[1], "dim num", "end")
             for x, value_ in zip(xs, (hp, deaths)):
                 inner += bar(x, y, *value_) if value_ else text(x(0) + 7, y + 20, "–", "dim")
                 unsure |= bool(value_) and not value_[1]
-            marks.append(row(y, tip, inner))
+            marks.append(row(y, tip, inner, *more[:1]))
             y += ROW
         spans.append((first, y))
     body += [zero(x, a, b) for x in xs for a, b in spans] + marks + footnote(y + 6, unsure)
@@ -455,7 +459,26 @@ def charts_for(head: list[str], rows: list[list[str]], href=None) -> list[tuple[
             found = [re.fullmatch(r"(\S+) \((.+)\)", plain(c)) for c in r[1:]]
             data.append((plain(r[0]), [(None if m[1] == "–" else float(m[1].strip("<>%")), m[1], m[2]) for m in found]))
         return [(slugify(head[0]), shaded(head[0], head[1:], data))] if data else []
-    if head[0] == "Enemy":  # the enemy lists stay as tables
+    if head[0].startswith("Fight it "):  # (card guides: STS-99)
+        data = []
+        for r in rows:
+            name = plain(r[0])
+            tip = (f"{name} ({plain(r[1])}): place {plain(r[2])} cards, HP saved {plain(r[3])}, deaths avoided per 100 "
+                   f"{plain(r[4])}, decks {plain(r[-1])}")
+            data.append((name, value(r[3]), value(r[4]), tip, target(r[0]), "#" + plain(r[2]).replace(" of ", "/")))
+        what = "tested-helps" if "helps" in head[0] else "tested-hurts"
+        return [(what, bosses([("", data)], ("Fight", "HP saved, % of max", "Deaths avoided per 100"),
+                              head[0].replace("Fight it", "Fights it")))]
+    if head[0] == "Boss tested":  # (card guides: STS-99; relic and potion pages keep "Boss", below)
+        acts: dict[str, list] = {}
+        for r in rows:
+            act, name = plain(r[0]).split(": ", 1)
+            tip = (f"{name}: place {plain(r[1])} cards, HP saved {plain(r[2])}, deaths avoided per 100 {plain(r[3])}, "
+                   f"decks {plain(r[-1])}")
+            acts.setdefault(act, []).append((name, value(r[2]), value(r[3]), tip, target(r[0].split(": ", 1)[1]),
+                                             "#" + plain(r[1]).replace(" of ", "/")))
+        return [("tested-bosses", bosses(list(acts.items()), ("Boss", "HP saved, % of max", "Deaths avoided per 100")))]
+    if head[0] in ("Enemy", "Every fight"):  # the enemy lists and the full fight list stay as tables
         return []
     if head == ["Wins per 100", "Taken", "n offered"]:  # one row, already said in the first line of the page
         return []

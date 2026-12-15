@@ -272,6 +272,14 @@ python long_act4_study.py rows --index index --plays work/plays --long 110 --out
 python long_act4_study.py build .. --sums work/long_act4.npz --cards work/long_act4_cards.npz
 ```
 
+## 11. Card pages: tested in each fight
+
+After `card_guides.py`, and before `charts.py`:
+
+```
+python card_fight_pages.py ..
+```
+
 ## Differences from the images in this repo
 
 None known: the card, shop card and potion images are drawn by `make_tiers.py`, with the margin of error from the formula in

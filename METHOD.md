@@ -112,10 +112,7 @@ The pages in [cards/](cards/README.md) use the same comparison, cut more ways.
   and without it can differ in other ways too. Y can also be a potion in a slot when the card was offered (read by replaying
   the games). Potions come and go, and which one a run still holds depends on how it has been played, so those rows are
   weaker evidence.
-- **Bosses:** HP lost in the fight (dying counts as all of it) and deaths, for runs offered X earlier in that act against
-  runs offered something else, divided by the take rate to give the value of one taken copy. That step assumes seeing a card
-  without taking it changes nothing. Which boss a run meets is random. Cards that raise max HP or heal make HP lost harder
-  to read; look at deaths too.
+- **Bosses:** tested, not compared between runs (see below).
 - **Events:** plain counts of the cards added, removed, transformed and upgraded on event floors. Not a comparison.
 
 ## Relic guides
@@ -206,6 +203,8 @@ and whether a potion slot was free. That gives 875k to 2.3M drops per potion, fa
   only with 1,000+ such fights, 5+ points more, 1.5 times the odds and 4.5 standard errors (about 1,800 pairs are tested).
   Whether it beats another potion there compares runs holding it with runs holding other potions, matched on HP, floor,
   deck size and the number of slots filled.
+
+**Tested in each fight** on a card page is not a comparison of runs: real decks fight each enemy with the card and with one copy of it removed (`code/card_fights.py`), and the page shows the difference in HP and deaths. It says nothing about what else could have been in that slot.
 
 ## Enemy guides
 

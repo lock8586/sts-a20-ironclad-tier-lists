@@ -234,4 +234,4 @@ These were not tested. Fights where the run held the thing, against fights where
 
 ## More on this boss
 
-Each [card](../cards/README.md), [relic](../relics/README.md) and [potion](../potions/README.md) page has a table against every boss. The card and relic tables there compare runs that were offered the item with runs that were not, which is a fairer test than the one above. See also [events with Time Eater on the map](../events/boss-time-eater.md).
+Each [card](../cards/README.md), [relic](../relics/README.md) and [potion](../potions/README.md) page has a table against every boss. Card pages use the same test as above. The relic tables compare runs that were offered the relic with runs that were not, which is a fairer test than the one for relics above. See also [events with Time Eater on the map](../events/boss-time-eater.md).

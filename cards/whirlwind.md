@@ -6,6 +6,7 @@
 
 **Tier D** card reward, ranked 56 of 72. Being offered it is worth -0.15 Heart wins per 100 runs (worse than an average offer). The AI takes it only 9% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
+- **Best against (tested):** [Gremlin Gang](../enemies/gremlin-gang.md) (#4 of 96 cards), [Lots of Slimes](../enemies/lots-of-slimes.md) (#4 of 96 cards), [3 Louse](../enemies/3-louse.md) (#5 of 96 cards), [3 Byrds](../enemies/3-byrds.md) (#6 of 99 cards). Clearly helps in 18 of 57 tested fights, costs HP in 15 (see Tested in each fight).
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer, and the AI takes it only 9% of the time.
 - **Upgrade:** tier A (rank 5 of 75), picked 36% of the times it could be at a campfire. Damage 5 → 8. [Details](#upgrade).
 
@@ -237,32 +238,147 @@ No card, relic or potion passes the bar.
 
 Potions are not covered: the tables these guides are built from do not record which potions a run was holding.
 
-## Against the bosses
+## Tested in each fight
 
-What one taken copy is worth in that fight: runs offered the card earlier (in that act; any act for Act 4) against runs offered something else. Which boss a run meets is random too. Positive is good. ± = 2 standard errors. (Brackets) = cannot be told from zero. – = taken under 5% of the time.
+Real decks from the published games fought each enemy twice: as they were, and with one copy of this card taken out, played by the same AI (1,000 decks for most fights). **HP saved** is how much less HP the fight cost with the card, in points of max HP: above zero it helped, below zero it cost HP. **Deaths avoided** is per 100 fights.
 
-![Against the bosses](charts/whirlwind-bosses.svg)
+**Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
+
+Out of 57 fights it clearly helps in 18 and clearly costs HP in 15. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+
+### Best against
+
+![Best against](charts/whirlwind-tested-helps.svg)
 
 <details>
 <summary title="Show the table">▦ Table</summary>
 
-| Boss | HP saved | Deaths avoided per 100 | Taken | n offered |
-|---|---:|---:|---:|---:|
-| Act 1: Slime Boss | -0.3 ±0.2 | -0.14 ±0.11 | 26% | 375k |
-| Act 1: The Guardian | -2.6 ±0.3 | -0.20 ±0.15 | 17% | 349k |
-| Act 1: Hexaghost | -5.0 ±0.5 | -1.81 ±0.39 | 10% | 351k |
-| Act 2: Bronze Automaton | -3.3 ±0.9 | -0.57 ±0.56 | 6% | 252k |
-| Act 2: The Champ | -3.7 ±0.9 | (-0.28 ±0.55) | 5% | 244k |
-| Act 2: The Collector | -1.3 ±0.9 | (-0.46 ±0.57) | 7% | 250k |
-| Act 3: Awakened One | – | – | 0% | 551k |
-| Act 3: Time Eater | – | – | 0% | 549k |
-| Act 3: Donu and Deca | – | – | 0% | 549k |
-| Act 4: Shield and Spear | -0.4 ±0.2 | (+0.02 ±0.04) | 9% | 2.6M |
-| Act 4: The Heart | -1.5 ±0.3 | -0.42 ±0.15 | 9% | 2.6M |
+| Fight it helps most in | Where | Place among cards | HP saved | Deaths avoided per 100 | Decks tested |
+|---|---:|---:|---:|---:|---:|
+| [Gremlin Gang](../enemies/gremlin-gang.md) | Act 1 hallway | 4 of 96 | +6.20 ±0.97 | +0.90 ±0.77 | 1,000 |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) | Act 1 hallway | 4 of 96 | +6.04 ±0.64 | 0 | 1,000 |
+| [3 Louse](../enemies/3-louse.md) | Act 1 hallway | 5 of 96 | +2.81 ±0.49 | 0 | 1,000 |
+| [3 Byrds](../enemies/3-byrds.md) | Act 2 hallway | 6 of 99 | +3.20 ±0.82 | (0.00 ±0.28) | 1,000 |
+| [3 Sentries](../enemies/3-sentries.md) | Act 1 elite | 7 of 96 | +8.53 ±1.09 | +1.10 ±0.66 | 1,000 |
+| [2 Fungi Beasts](../enemies/2-fungi-beasts.md) | Act 1 hallway | 7 of 96 | +1.23 ±0.36 | 0 | 1,000 |
+| [Gremlin Leader](../enemies/gremlin-leader.md) | Act 2 elite | 9 of 102 | +2.96 ±1.09 | (+0.40 ±0.57) | 1,000 |
+| [3 Cultists](../enemies/3-cultists.md) | Act 2 hallway | 13 of 105 | +1.81 ±0.65 | (+0.10 ±0.20) | 1,000 |
 
 </details>
 
-This assumes that seeing the card without taking it changes nothing. It only counts runs that reached the fight.
+### Where it hurts
+
+![Where it hurts](charts/whirlwind-tested-hurts.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Fight it hurts most in | Where | Place among cards | HP saved | Deaths avoided per 100 | Decks tested |
+|---|---:|---:|---:|---:|---:|
+| [Time Eater](../enemies/time-eater.md) | Act 3 boss | 106 of 107 | -1.45 ±0.98 | (0.00 ±0.56) | 507 |
+| [Maw](../enemies/maw.md) | Act 3 hallway | 109 of 111 | -0.58 ±0.32 | (0.00 ±0.28) | 1,000 |
+| [Nemesis](../enemies/nemesis.md) | Act 3 elite | 107 of 109 | -1.06 ±0.65 | (+0.10 ±0.35) | 1,000 |
+| [Transient](../enemies/transient.md) | Act 3 hallway | 107 of 111 | -0.62 ±0.52 | (-0.30 ±0.35) | 1,000 |
+| [4 Shapes](../enemies/4-shapes.md) | Act 3 hallway | 107 of 111 | -0.49 ±0.36 | (-0.10 ±0.20) | 1,000 |
+| [Writhing Mass](../enemies/writhing-mass.md) | Act 3 hallway | 105 of 111 | -0.46 ±0.33 | (-0.20 ±0.28) | 1,000 |
+| [Awakened One](../enemies/awakened-one.md) | Act 3 boss | 101 of 107 | -1.50 ±1.17 | (-0.20 ±0.68) | 507 |
+| [Shell Parasite](../enemies/shell-parasite.md) | Act 2 hallway | 91 of 99 | -1.30 ±0.64 | (+0.10 ±0.20) | 1,000 |
+
+</details>
+
+### Every fight
+
+Best place first. (Brackets) = cannot be told from zero.
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Every fight | Where | Place among cards | HP saved | Deaths avoided per 100 | Decks tested |
+|---|---:|---:|---:|---:|---:|
+| [Gremlin Gang](../enemies/gremlin-gang.md) | Act 1 hallway | 4 of 96 | +6.20 ±0.97 | +0.90 ±0.77 | 1,000 |
+| [Lots of Slimes](../enemies/lots-of-slimes.md) | Act 1 hallway | 4 of 96 | +6.04 ±0.64 | 0 | 1,000 |
+| [3 Louse](../enemies/3-louse.md) | Act 1 hallway | 5 of 96 | +2.81 ±0.49 | 0 | 1,000 |
+| [3 Byrds](../enemies/3-byrds.md) | Act 2 hallway | 6 of 99 | +3.20 ±0.82 | (0.00 ±0.28) | 1,000 |
+| [3 Sentries](../enemies/3-sentries.md) | Act 1 elite | 7 of 96 | +8.53 ±1.09 | +1.10 ±0.66 | 1,000 |
+| [2 Fungi Beasts](../enemies/2-fungi-beasts.md) | Act 1 hallway | 7 of 96 | +1.23 ±0.36 | 0 | 1,000 |
+| [Gremlin Leader](../enemies/gremlin-leader.md) | Act 2 elite | 9 of 102 | +2.96 ±1.09 | (+0.40 ±0.57) | 1,000 |
+| [3 Cultists](../enemies/3-cultists.md) | Act 2 hallway | 13 of 105 | +1.81 ±0.65 | (+0.10 ±0.20) | 1,000 |
+| [Exordium Thugs](../enemies/exordium-thugs.md) | Act 1 hallway | 14 of 96 | +2.87 ±0.72 | (+0.20 ±0.28) | 1,000 |
+| [Exordium Wildlife](../enemies/exordium-wildlife.md) | Act 1 hallway | 15 of 96 | +1.97 ±0.56 | 0 | 1,000 |
+| [Gremlin Nob](../enemies/gremlin-nob.md) | Act 1 elite | 16 of 96 | +6.51 ±1.25 | (+0.30 ±0.66) | 1,000 |
+| [Large Slime](../enemies/large-slime.md) | Act 1 hallway | 16 of 96 | +2.30 ±0.64 | 0 | 1,000 |
+| [Slime Boss](../enemies/slime-boss.md) | Act 1 boss | 21 of 96 | +6.61 ±1.41 | +5.60 ±1.71 | 1,000 |
+| [Chosen and Byrds](../enemies/chosen-and-byrds.md) | Act 2 hallway | 24 of 105 | +1.04 ±0.67 | (+0.30 ±0.35) | 1,000 |
+| [Slavers](../enemies/slavers.md) | Act 2 elite | 24 of 102 | +2.57 ±1.24 | (+0.80 ±0.89) | 1,000 |
+| [2 Louse](../enemies/2-louse.md) | Act 1 hallway | 24 of 96 | +0.87 ±0.30 | 0 | 1,000 |
+| [Reptomancer](../enemies/reptomancer.md) | Act 3 elite | 39 of 109 | (+0.42 ±0.87) | (+0.30 ±0.45) | 1,000 |
+| [Cultist and Chosen](../enemies/cultist-and-chosen.md) | Act 2 hallway | 38 of 105 | (+0.38 ±0.69) | (+0.30 ±0.35) | 1,000 |
+| [Chosen](../enemies/chosen.md) | Act 2 hallway | 47 of 99 | (+0.23 ±0.57) | 0 | 1,000 |
+| [3 Darklings](../enemies/3-darklings.md) | Act 3 hallway | 54 of 108 | (+0.11 ±0.44) | 0 | 1,000 |
+| [Sentry and Sphere](../enemies/sentry-and-sphere.md) | Act 2 hallway | 53 of 105 | (+0.36 ±0.66) | (-0.10 ±0.20) | 1,000 |
+| [Looter](../enemies/looter.md) | Act 1 hallway | 49 of 96 | (-0.05 ±0.34) | 0 | 1,000 |
+| [Small Slimes](../enemies/small-slimes.md) | Act 1 hallway | 52 of 96 | +0.37 ±0.35 | 0 | 1,000 |
+| [Jaw Worm Horde](../enemies/jaw-worm-horde.md) | Act 3 hallway | 65 of 111 | (-0.14 ±0.45) | (-0.10 ±0.20) | 1,000 |
+| [Lagavulin](../enemies/lagavulin.md) | Act 1 elite | 58 of 96 | +2.23 ±0.96 | +0.80 ±0.69 | 1,000 |
+| [Blue Slaver](../enemies/blue-slaver.md) | Act 1 hallway | 60 of 96 | (-0.32 ±0.40) | 0 | 1,000 |
+| [3 Shapes](../enemies/3-shapes.md) | Act 3 hallway | 68 of 108 | (-0.11 ±0.30) | 0 | 1,000 |
+| [Cultist](../enemies/cultist.md) | Act 1 hallway | 61 of 96 | (+0.32 ±0.33) | 0 | 1,000 |
+| [2 Thieves](../enemies/2-thieves.md) | Act 2 hallway | 63 of 99 | (-0.22 ±0.65) | (+0.10 ±0.20) | 1,000 |
+| [Snecko](../enemies/snecko.md) | Act 2 hallway | 71 of 105 | (-0.12 ±0.59) | (+0.10 ±0.20) | 1,000 |
+| [Red Slaver](../enemies/red-slaver.md) | Act 1 hallway | 69 of 96 | (-0.04 ±0.52) | 0 | 1,000 |
+| [The Guardian](../enemies/the-guardian.md) | Act 1 boss | 70 of 96 | (+0.77 ±1.10) | (+0.70 ±1.04) | 1,000 |
+| [The Collector](../enemies/the-collector.md) | Act 2 boss | 79 of 102 | (-0.18 ±1.26) | (+0.90 ±1.08) | 1,000 |
+| [Spheric Guardian](../enemies/spheric-guardian.md) | Act 2 hallway | 77 of 99 | (-0.21 ±0.59) | 0 | 1,000 |
+| [Jaw Worm](../enemies/jaw-worm.md) | Act 1 hallway | 75 of 96 | -0.59 ±0.50 | 0 | 1,000 |
+| [Shield and Spear](../enemies/shield-and-spear.md) | Act 4 | 86 of 108 | (-0.84 ±0.87) | (-0.20 ±0.40) | 1,000 |
+| [Hexaghost](../enemies/hexaghost.md) | Act 1 boss | 78 of 96 | (+0.94 ±1.33) | +4.20 ±2.08 | 1,000 |
+| [Centurion and Healer](../enemies/centurion-and-healer.md) | Act 2 hallway | 86 of 105 | (-0.33 ±0.45) | 0 | 1,000 |
+| [Sphere and 2 Shapes](../enemies/sphere-and-2-shapes.md) | Act 3 hallway | 92 of 111 | (-0.21 ±0.30) | (-0.10 ±0.20) | 1,000 |
+| [Bronze Automaton](../enemies/bronze-automaton.md) | Act 2 boss | 86 of 102 | (-0.24 ±1.07) | (-0.10 ±0.72) | 1,000 |
+| [Snake Plant](../enemies/snake-plant.md) | Act 2 hallway | 89 of 105 | -0.78 ±0.60 | (0.00 ±0.28) | 1,000 |
+| [The Heart](../enemies/the-heart.md) | Act 4 | 92 of 108 | (-1.22 ±1.29) | (-0.50 ±1.00) | 1,000 |
+| [Book of Stabbing](../enemies/book-of-stabbing.md) | Act 2 elite | 89 of 102 | -0.97 ±0.91 | (+0.10 ±0.45) | 1,000 |
+| [Shelled Parasite and Fungi](../enemies/shelled-parasite-and-fungi.md) | Act 2 hallway | 93 of 105 | -1.08 ±0.69 | (-0.20 ±0.28) | 1,000 |
+| [The Champ](../enemies/the-champ.md) | Act 2 boss | 91 of 102 | -0.93 ±0.81 | (0.00 ±0.57) | 1,000 |
+| [Orb Walker](../enemies/orb-walker.md) | Act 3 hallway | 98 of 108 | -0.36 ±0.31 | 0 | 1,000 |
+| [Spire Growth](../enemies/spire-growth.md) | Act 3 hallway | 101 of 111 | -0.59 ±0.37 | (0.00 ±0.28) | 1,000 |
+| [Shell Parasite](../enemies/shell-parasite.md) | Act 2 hallway | 91 of 99 | -1.30 ±0.64 | (+0.10 ±0.20) | 1,000 |
+| [Giant Head](../enemies/giant-head.md) | Act 3 elite | 101 of 109 | (-0.28 ±0.39) | (+0.10 ±0.20) | 1,000 |
+| [Awakened One](../enemies/awakened-one.md) | Act 3 boss | 101 of 107 | -1.50 ±1.17 | (-0.20 ±0.68) | 507 |
+| [Writhing Mass](../enemies/writhing-mass.md) | Act 3 hallway | 105 of 111 | -0.46 ±0.33 | (-0.20 ±0.28) | 1,000 |
+| [Donu and Deca](../enemies/donu-and-deca.md) | Act 3 boss | 102 of 107 | (-0.82 ±0.84) | (+0.20 ±0.39) | 507 |
+| [4 Shapes](../enemies/4-shapes.md) | Act 3 hallway | 107 of 111 | -0.49 ±0.36 | (-0.10 ±0.20) | 1,000 |
+| [Transient](../enemies/transient.md) | Act 3 hallway | 107 of 111 | -0.62 ±0.52 | (-0.30 ±0.35) | 1,000 |
+| [Nemesis](../enemies/nemesis.md) | Act 3 elite | 107 of 109 | -1.06 ±0.65 | (+0.10 ±0.35) | 1,000 |
+| [Maw](../enemies/maw.md) | Act 3 hallway | 109 of 111 | -0.58 ±0.32 | (0.00 ±0.28) | 1,000 |
+| [Time Eater](../enemies/time-eater.md) | Act 3 boss | 106 of 107 | -1.45 ±0.98 | (0.00 ±0.56) | 507 |
+
+</details>
+
+## Against the bosses
+
+The same test for every boss and Act 4 fight, whether the card does well there or not. Act 3 has two boss fights in a row: only the first is tested, and on fewer decks. (Brackets) = cannot be told from zero.
+
+![Against the bosses](charts/whirlwind-tested-bosses.svg)
+
+<details>
+<summary title="Show the table">▦ Table</summary>
+
+| Boss tested | Place among cards | HP saved | Deaths avoided per 100 | Decks tested |
+|---|---:|---:|---:|---:|
+| Act 1: [Slime Boss](../enemies/slime-boss.md) | 21 of 96 | +6.61 ±1.41 | +5.60 ±1.71 | 1,000 |
+| Act 1: [The Guardian](../enemies/the-guardian.md) | 70 of 96 | (+0.77 ±1.10) | (+0.70 ±1.04) | 1,000 |
+| Act 1: [Hexaghost](../enemies/hexaghost.md) | 78 of 96 | (+0.94 ±1.33) | +4.20 ±2.08 | 1,000 |
+| Act 2: [Bronze Automaton](../enemies/bronze-automaton.md) | 86 of 102 | (-0.24 ±1.07) | (-0.10 ±0.72) | 1,000 |
+| Act 2: [The Champ](../enemies/the-champ.md) | 91 of 102 | -0.93 ±0.81 | (0.00 ±0.57) | 1,000 |
+| Act 2: [The Collector](../enemies/the-collector.md) | 79 of 102 | (-0.18 ±1.26) | (+0.90 ±1.08) | 1,000 |
+| Act 3: [Awakened One](../enemies/awakened-one.md) | 101 of 107 | -1.50 ±1.17 | (-0.20 ±0.68) | 507 |
+| Act 3: [Time Eater](../enemies/time-eater.md) | 106 of 107 | -1.45 ±0.98 | (0.00 ±0.56) | 507 |
+| Act 3: [Donu and Deca](../enemies/donu-and-deca.md) | 102 of 107 | (-0.82 ±0.84) | (+0.20 ±0.39) | 507 |
+| Act 4: [Shield and Spear](../enemies/shield-and-spear.md) | 86 of 108 | (-0.84 ±0.87) | (-0.20 ±0.40) | 1,000 |
+| Act 4: [The Heart](../enemies/the-heart.md) | 92 of 108 | (-1.22 ±1.29) | (-0.50 ±1.00) | 1,000 |
+
+</details>
 
 ## Events
 
