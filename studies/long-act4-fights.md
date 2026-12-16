@@ -1,5 +1,7 @@
 # Which combos make the Act 4 fights long?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 Which two cards, two relics, or card and relic go with the longest Act 4 fights? Length is counted two ways: **cards played** and **turns**, over Spire Shield and Spear plus the Corrupt Heart. From 4.8M games of the Apotheosis AI that reached these fights. This is what goes together, not proof that the pair is the cause.

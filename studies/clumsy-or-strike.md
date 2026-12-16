@@ -1,5 +1,7 @@
 # Clumsy or a Strike: which should you remove?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 Your deck holds the curse Clumsy and a [Strike](../cards/strike.md), and you get to remove a card. These are one AI's results, from 5,000,000 games, not a human's.

@@ -1,5 +1,7 @@
 # Upgrade tier list: A20 Ironclad
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All tier lists](README.md) · played by an AI, not a human
 
 Which cards are the premium upgrades: what the AI upgrades first when it can choose, at a campfire.

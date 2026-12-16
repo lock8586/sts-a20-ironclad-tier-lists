@@ -1,5 +1,7 @@
 # Which Ironclad card from Neow?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 One tier list of all the Ironclad cards Neow can give on floor 1, one entry per card, from 5.0M games by the Apotheosis AI (it wins 93.7% of them). These are that AI's results, not a human's.

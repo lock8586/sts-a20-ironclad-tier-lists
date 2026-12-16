@@ -1,5 +1,7 @@
 # How these tier lists are made
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 ## The question
 
 "I am offered X. Should I care?" Measured as: **how many more Heart kills per 100 runs does being offered X bring, compared

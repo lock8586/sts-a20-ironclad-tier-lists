@@ -1,5 +1,7 @@
 # Reproducing the tier lists
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://docs.astral.sh/uv/) and `git`.
 
 | File | What it does |

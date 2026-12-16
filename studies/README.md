@@ -1,5 +1,7 @@
 # Ad-hoc studies: A20 Ironclad
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [Main page](../README.md)
 
 One-off questions, answered from the same 5,000,000 games. These are an AI's results, not a human's.

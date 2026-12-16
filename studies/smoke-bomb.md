@@ -1,5 +1,7 @@
 # Does the AI really throw Smoke Bomb at once?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 [Smoke Bomb](../potions/smoke-bomb.md) escapes a fight that is not a boss fight, and gives up its card, gold and other rewards. You might expect it to be kept for a fight that looks deadly.

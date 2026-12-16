@@ -1,5 +1,7 @@
 # Is Ritual Dagger worth it?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 Ritual Dagger is an attack that starts at 15 damage and grows for the rest of the run every time it lands the killing blow (+3, or +5 upgraded; minions do not count). It Exhausts, so it can be fed at most once per fight unless something brings it back. There is one way to get it: **The Nest**, an Act 2 event, where you pay 6 HP ("Stay in Line") instead of taking 50 gold ("Smash and Grab").

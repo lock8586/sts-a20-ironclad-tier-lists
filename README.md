@@ -5,6 +5,8 @@ For **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 gam
 
 > **These are an AI's results, not a human's.** Every game was played by the Apotheosis network (no search), which wins
 > 93.7% of these runs. "Good" below means good for how that AI plays.
+>
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
 
 ## [Tier Lists](tier-lists/README.md)
 

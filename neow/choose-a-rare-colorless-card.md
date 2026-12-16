@@ -1,5 +1,7 @@
 # Neow: Choose a rare colorless card
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All Neow guides](README.md) · A20 Ironclad · played by an AI, not a human
 
 **[Interactive version of this page](https://lock8586.github.io/sts-a20-ironclad-tier-lists/neow/choose-a-rare-colorless-card.html)** · hover for exact numbers, sortable tables

@@ -1,5 +1,7 @@
 # Snecko Eye: the draw or the random costs?
 
+> *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
+
 [All ad-hoc studies](README.md) · [Main page](../README.md) · A20 Ironclad · played by an AI, not a human
 
 Snecko Eye does two things: you draw 2 more cards each turn, and every card you draw gets a random cost from 0 to 3. To see which half matters, a copy of the game engine hands them out one at a time.
