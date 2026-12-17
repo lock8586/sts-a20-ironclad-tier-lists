@@ -37,6 +37,10 @@ it does against each boss.
 A tier list of how deadly every fight is, and one page per enemy: how often it kills and how much HP it takes, how that
 depends on the HP you go in with, which cards help or hurt when tested in that fight, and which relics and potions go with doing better or worse.
 
+## [Pathing Guide](pathing/README.md)
+
+How the AI picks its route: elites, campfires, shops and ? rooms, how far ahead it looks, and a points system you can use.
+
 ## [Ad-hoc Studies](studies/README.md)
 
 One-off questions answered from the same games:

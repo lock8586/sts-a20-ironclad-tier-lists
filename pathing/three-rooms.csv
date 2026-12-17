@@ -1,0 +1,604 @@
+act,rooms,score,forks
+1,Campfire → Burning elite → Campfire,95,2368
+1,Campfire → Elite → Campfire,95,16338
+1,Campfire → Elite → Shop,94,1230
+1,Burning elite → Shop → Campfire,93,590
+1,Elite → Campfire → Burning elite,93,912
+1,Elite → Shop → Campfire,92,3821
+1,Elite → Campfire → Elite,92,8004
+1,Burning elite → Hallway → Campfire,91,8256
+1,Campfire → Elite → Hallway,90,15786
+1,Treasure → Campfire → Elite,89,2805
+1,Shop → Burning elite → Campfire,89,1018
+1,Treasure → Hallway → Burning elite,88,363
+1,Shop → Campfire → Elite,88,4447
+1,Burning elite → ? → Campfire,88,2522
+1,Elite → Hallway → Campfire,88,48463
+1,Campfire → Shop → Elite,88,517
+1,Shop → Campfire → Burning elite,87,510
+1,Shop → Elite → Campfire,87,7550
+1,Campfire → Elite → ?,87,7189
+1,Campfire → Burning elite → Hallway,86,1855
+1,Treasure → Elite → Campfire,86,2977
+1,Elite → Campfire → Shop,86,1201
+1,Campfire → Hallway → Burning elite,85,652
+1,Campfire → Hallway → Elite,85,7306
+1,Burning elite → Campfire → Elite,85,1028
+1,Hallway → Campfire → Elite,84,14835
+1,Elite → Shop → Elite,83,417
+1,Elite → ? → Campfire,82,16393
+1,Hallway → Burning elite → Campfire,82,4292
+1,Campfire → Burning elite → ?,82,749
+1,Hallway → Campfire → Burning elite,81,1629
+1,Treasure → Elite → Shop,81,1118
+1,Campfire → ? → Elite,80,3584
+1,Elite → Campfire → Hallway,80,13552
+1,Elite → Hallway → Shop,80,1377
+1,Hallway → Elite → Campfire,78,28980
+1,Elite → Shop → Hallway,78,1940
+1,Treasure → Shop → Elite,77,575
+1,Burning elite → Campfire → Hallway,76,1667
+1,Hallway → Campfire → Shop,76,1405
+1,Elite → Hallway → Burning elite,75,738
+1,Elite → ? → Elite,75,2963
+1,Elite → Campfire → ?,75,6495
+1,Elite → Campfire,75,87465
+1,Treasure → Burning elite → Hallway,75,1182
+1,Treasure → Elite → Hallway,75,7381
+1,Campfire → Treasure → Burning elite,74,932
+1,? → Burning elite → Campfire,74,3307
+1,Elite → Hallway → Elite,74,6581
+1,Elite → ? → Shop,74,587
+1,? → Campfire → Elite,73,11917
+1,Burning elite → Campfire,73,16016
+1,Hallway → Elite → Shop,73,1163
+1,Shop → Campfire → Hallway,72,5379
+1,Campfire → Elite → Treasure,72,20183
+1,Campfire → Shop → Campfire,71,3182
+1,Treasure → Burning elite → ?,70,666
+1,Burning elite → Hallway → Elite,70,784
+1,Elite → Shop → ?,70,612
+1,Treasure → Elite → ?,69,4696
+1,Campfire → Treasure → Elite,68,7451
+1,Shop → Elite → Hallway,68,5054
+1,Campfire → Hallway → Campfire,68,36148
+1,? → Elite → Campfire,68,21904
+1,Elite → Hallway → Hallway,68,17664
+1,Shop → Campfire → ?,68,2020
+1,Treasure → Campfire → Shop,68,969
+1,Elite → Treasure → Campfire,67,6023
+1,Burning elite → Campfire → ?,67,564
+1,Burning elite → Hallway → Hallway,67,2343
+1,Burning elite → ? → Hallway,67,1119
+1,Treasure → Hallway → Elite,67,4082
+1,? → Campfire → Shop,66,1026
+1,Campfire → Burning elite → Treasure,66,2834
+1,Campfire → Hallway → Shop,66,1539
+1,Elite → Campfire → Treasure,66,29326
+1,? → Campfire → Burning elite,66,1446
+1,Burning elite → Hallway → ?,66,745
+1,Treasure → Shop → Campfire,65,534
+1,Shop → Burning elite → Hallway,65,452
+1,Shop → Hallway → Campfire,64,25351
+1,Elite → Hallway → ?,63,7690
+1,Elite → ? → Hallway,63,9194
+1,Shop → Elite → ?,62,1843
+1,Elite → Treasure → Shop,62,1020
+1,Hallway → Shop → Campfire,62,8564
+1,Treasure → Campfire → Hallway,62,7052
+1,? → Elite → Shop,61,961
+1,Campfire → ? → Shop,61,453
+1,Campfire → ? → Campfire,60,13535
+1,Elite → Treasure → Burning elite,60,934
+1,Treasure → Hallway → Campfire,60,4278
+1,Elite → Treasure → Elite,60,6053
+1,Shop → ? → Campfire,59,9095
+1,Elite → ? → ?,59,3487
+1,Hallway → Campfire → Hallway,59,19036
+1,Hallway → Burning elite → Hallway,58,2241
+1,Campfire → Shop → Hallway,58,2018
+1,Campfire → Shop → ?,56,595
+1,Treasure → ? → Elite,56,2602
+1,Treasure → Campfire → ?,56,4130
+1,Hallway → Elite → Hallway,56,18345
+1,Burning elite → Treasure → Campfire,54,785
+1,Shop → Hallway → Elite,54,6391
+1,? → Shop → Campfire,53,6511
+1,Hallway → Shop → Elite,52,1691
+1,Hallway → Campfire → ?,51,7893
+1,Campfire → Hallway → Hallway,51,17284
+1,Hallway → Elite → ?,50,7102
+1,Treasure → Shop → Hallway,50,1491
+1,Campfire → Treasure → Shop,49,1140
+1,? → Campfire → Hallway,49,14388
+1,Shop → ? → Elite,48,2826
+1,Burning elite → Campfire → Treasure,48,4337
+1,Elite → Shop → Treasure,48,2115
+1,Elite → Treasure → Hallway,48,9622
+1,Treasure → ? → Campfire,48,2581
+1,Treasure → Hallway → Shop,47,1450
+1,Burning elite → Treasure → Elite,47,997
+1,? → Burning elite → Hallway,47,1718
+1,Shop → Treasure → Elite,47,1179
+1,Hallway → Burning elite → ?,46,402
+1,Campfire → Hallway → ?,46,7193
+1,Campfire → Treasure → Campfire,46,6244
+1,Elite → Treasure → ?,46,4866
+1,Shop → Hallway → Burning elite,46,733
+1,Treasure → Shop → ?,45,845
+1,? → Campfire → ?,45,6030
+1,Campfire → Shop → Treasure,45,1079
+1,Hallway → Hallway → Campfire,44,94332
+1,Campfire → ? → Hallway,44,8760
+1,Campfire → Hallway → Treasure,43,10979
+1,? → Elite → Hallway,43,13855
+1,Hallway → Hallway → Shop,42,77173
+1,Campfire → Treasure → Hallway,42,10908
+1,Shop → Hallway → Hallway,41,21608
+1,Treasure → ? → Shop,41,689
+1,Campfire → ? → ?,41,3310
+1,? → Shop → Elite,41,1323
+1,Shop → Elite → Treasure,41,4024
+1,? → Burning elite → ?,40,406
+1,? → Elite → ?,39,5328
+1,Treasure → Hallway → Hallway,39,9303
+1,Elite → Hallway → Treasure,39,18817
+1,Shop → Burning elite → Treasure,39,511
+1,Campfire → Treasure → ?,39,5683
+1,Shop → Campfire → Treasure,38,4423
+1,Burning elite → Treasure → Hallway,38,1381
+1,Burning elite → Treasure → ?,37,574
+1,Hallway → Hallway → Elite,37,17839
+1,Hallway → Treasure → Elite,37,7060
+1,Hallway → ? → Campfire,37,32440
+1,Hallway → Treasure → Burning elite,37,798
+1,Elite → ? → Treasure,35,9567
+1,Shop → Hallway → ?,35,10505
+1,? → Shop → Hallway,35,6367
+1,Campfire → ? → Treasure,35,5432
+1,? → Hallway → Shop,35,5569
+1,Shop → Treasure → Campfire,35,1125
+1,Hallway → Shop → Hallway,34,82472
+1,Shop → ? → Hallway,33,10455
+1,Treasure → Hallway → ?,33,5683
+1,? → Hallway → Campfire,33,66914
+1,Hallway → Campfire → Treasure,31,25643
+1,Hallway → ? → Elite,31,7407
+1,Hallway → Hallway → Burning elite,31,1944
+1,Hallway → Elite → Treasure,31,23509
+1,Hallway → Treasure → Campfire,31,6941
+1,Treasure → ? → Hallway,31,5880
+1,Shop → Campfire,30,36318
+1,Hallway → ? → Shop,28,48237
+1,Hallway → Burning elite → Treasure,28,3341
+1,Treasure → ? → ?,27,3189
+1,? → Treasure → Elite,27,4455
+1,? → ? → Campfire,27,26344
+1,Hallway → Treasure → Shop,27,1332
+1,Hallway → Shop → ?,26,50220
+1,? → Hallway → Elite,26,12673
+1,Shop → Hallway → Shop,26,1489
+1,Shop → ? → ?,26,4191
+1,? → Shop → ?,26,2597
+1,Burning elite → Hallway → Treasure,25,2682
+1,Shop → Treasure → Hallway,25,2264
+1,Burning elite → ? → Treasure,23,1196
+1,? → ? → Shop,23,2600
+1,Hallway → Hallway → ?,23,253451
+1,? → Campfire → Treasure,23,16365
+1,Hallway → ? → Burning elite,23,566
+1,Shop → Hallway → Treasure,22,3806
+1,? → Elite → Treasure,22,14685
+1,Hallway → Shop → Treasure,22,1990
+1,? → Treasure → Campfire,21,4312
+1,? → ? → Elite,21,6416
+1,? → Treasure → Burning elite,20,400
+1,Hallway → Hallway → Hallway,20,363579
+1,Shop → ? → Treasure,20,1785
+1,Shop → ? → Shop,19,599
+1,Hallway → ? → Hallway,19,259399
+1,Shop → Treasure → ?,19,1136
+1,? → Burning elite → Treasure,19,2056
+1,? → Treasure → Shop,19,899
+1,Hallway → Treasure → Hallway,19,14244
+1,? → Hallway → Hallway,19,43150
+1,? → Hallway → Burning elite,18,1327
+1,? → Shop → Treasure,18,1310
+1,? → Hallway → ?,17,20621
+1,Hallway → Treasure → ?,16,6506
+1,Hallway → Campfire,16,170076
+1,? → ? → Hallway,15,23573
+1,Hallway → Hallway → Treasure,14,19672
+1,Hallway → ? → ?,14,161905
+1,? → ? → Burning elite,13,416
+1,? → Treasure → Hallway,13,8526
+1,Hallway → ? → Treasure,12,9226
+1,? → Treasure → ?,12,4557
+1,? → ? → ?,11,9109
+1,? → Hallway → Treasure,10,12102
+1,? → Campfire,10,120729
+1,? → ? → Treasure,9,6253
+2,Treasure → Campfire → Elite,81,2757
+2,Campfire → Treasure → Burning elite,78,618
+2,Shop → Burning elite → Campfire,78,688
+2,Treasure → Elite → Shop,78,1046
+2,Shop → Campfire → Elite,77,4758
+2,Treasure → Shop → Elite,77,741
+2,Treasure → Shop → Campfire,77,645
+2,Shop → Campfire → Burning elite,76,304
+2,Burning elite → Shop → Campfire,75,373
+2,Treasure → Campfire → Shop,74,1122
+2,Treasure → Burning elite → ?,74,471
+2,Campfire → Burning elite → Campfire,73,1477
+2,Campfire → Elite → Shop,73,1484
+2,Treasure → Burning elite → Hallway,73,925
+2,Treasure → Elite → Campfire,72,2994
+2,Treasure → Shop → ?,71,1201
+2,Burning elite → Hallway → Campfire,71,5920
+2,Treasure → Shop → Hallway,71,2015
+2,Shop → Elite → Campfire,70,8170
+2,Burning elite → ? → Campfire,70,1933
+2,Elite → Treasure → Burning elite,69,577
+2,Treasure → ? → Shop,69,1142
+2,Shop → ? → Shop,69,984
+2,Campfire → Shop → Elite,68,710
+2,Treasure → Elite → ?,67,5183
+2,Elite → Shop → Campfire,67,4202
+2,Shop → Hallway → Shop,67,1877
+2,Treasure → Hallway → Shop,66,1744
+2,Treasure → Elite → Hallway,66,8366
+2,Treasure → Campfire → ?,66,4817
+2,Treasure → Campfire → Hallway,66,7460
+2,Shop → ? → ?,65,6506
+2,Treasure → ? → Campfire,65,3031
+2,Campfire → Elite → Campfire,65,15642
+2,Shop → Campfire → ?,65,2445
+2,? → Campfire → Shop,65,1291
+2,Treasure → ? → Elite,64,2914
+2,Shop → Campfire → Hallway,64,6042
+2,Burning elite → Campfire,64,10987
+2,Hallway → Campfire → Shop,62,1535
+2,? → ? → Shop,62,4008
+2,Treasure → Hallway → Campfire,61,4847
+2,Shop → Hallway → ?,61,12863
+2,Campfire → Treasure → Shop,61,1551
+2,Treasure → Hallway → Elite,61,4538
+2,? → Burning elite → Campfire,61,2378
+2,Elite → Campfire → Elite,60,7875
+2,Campfire → Treasure → Elite,60,7827
+2,? → Shop → ?,60,4142
+2,? → Campfire → Burning elite,59,917
+2,Shop → Treasure → Elite,59,1339
+2,Hallway → Treasure → Burning elite,59,598
+2,Campfire → Elite → ?,59,8236
+2,Shop → ? → Hallway,59,13307
+2,Campfire → Burning elite → ?,59,437
+2,Campfire → Burning elite → Hallway,58,1327
+2,Burning elite → Treasure → Campfire,58,663
+2,Elite → Campfire → Shop,58,1488
+2,Treasure → ? → ?,58,4396
+2,Hallway → ? → Shop,57,50321
+2,Hallway → Shop → ?,57,53982
+2,Elite → Shop → Elite,57,643
+2,Shop → Elite → ?,57,2228
+2,Campfire → ? → Shop,57,733
+2,Elite → Campfire,57,88379
+2,Elite → Campfire → Burning elite,57,521
+2,Shop → Treasure → Campfire,57,1270
+2,Elite → ? → Shop,57,878
+2,Burning elite → Campfire → Elite,57,604
+2,? → Campfire → Elite,57,12364
+2,Shop → ? → Campfire,56,10757
+2,Hallway → Burning elite → Campfire,56,3231
+2,Campfire → Hallway → Shop,56,1535
+2,Campfire → Elite → Hallway,56,16802
+2,Elite → Treasure → Elite,56,7196
+2,Shop → Elite → Hallway,56,5853
+2,Elite → Treasure → Shop,55,1383
+2,Campfire → Shop → ?,55,922
+2,Elite → Hallway → Campfire,55,50137
+2,Shop → Hallway → Hallway,55,23461
+2,Elite → ? → Campfire,55,16968
+2,Elite → Hallway → Shop,55,1750
+2,? → Hallway → Shop,54,7010
+2,Burning elite → Treasure → Elite,54,736
+2,Treasure → ? → Hallway,54,7214
+2,Elite → Treasure → Campfire,54,7117
+2,Shop → ? → Elite,54,3666
+2,Campfire → Burning elite → Treasure,54,2253
+2,Elite → Shop → ?,53,1080
+2,Treasure → Hallway → ?,53,7377
+2,Elite → Shop → Hallway,53,2477
+2,Campfire → Treasure → Campfire,53,6795
+2,Campfire → ? → Elite,53,3698
+2,Shop → Hallway → Campfire,53,27778
+2,Hallway → Elite → Shop,52,1420
+2,? → Shop → Hallway,52,8044
+2,Treasure → Hallway → Hallway,52,11281
+2,Shop → Treasure → ?,52,1580
+2,Shop → Hallway → Elite,51,7283
+2,Shop → Treasure → Hallway,51,3085
+2,Campfire → Treasure → ?,51,7406
+2,Campfire → Treasure → Hallway,51,13832
+2,Campfire → Shop → Campfire,51,3381
+2,Hallway → Shop → Hallway,51,83989
+2,Hallway → Campfire → Burning elite,51,1175
+2,Campfire → Hallway → Elite,51,7634
+2,? → Elite → Shop,51,1107
+2,? → Shop → Campfire,50,7442
+2,Shop → Burning elite → Treasure,50,370
+2,Hallway → Campfire → Elite,50,15507
+2,Burning elite → Campfire → ?,49,432
+2,Campfire → Elite → Treasure,49,22281
+2,Hallway → Hallway → Shop,49,77396
+2,Burning elite → Campfire → Hallway,49,1317
+2,Campfire → Shop → Hallway,49,2443
+2,Burning elite → Treasure → ?,49,538
+2,Campfire → Shop → Treasure,49,1878
+2,Elite → ? → Elite,48,3546
+2,? → Elite → Campfire,48,23613
+2,Burning elite → ? → Hallway,48,870
+2,Shop → Campfire → Treasure,48,4725
+2,Shop → Elite → Treasure,47,4675
+2,Hallway → Shop → Campfire,47,9442
+2,? → Campfire → ?,47,7617
+2,Elite → Hallway → Elite,47,7336
+2,Hallway → Treasure → Shop,47,1796
+2,Burning elite → Treasure → Hallway,47,1228
+2,Burning elite → Hallway → Hallway,46,1827
+2,? → Treasure → Shop,45,1248
+2,Burning elite → Hallway → Elite,45,388
+2,Elite → Treasure → ?,45,7012
+2,? → Campfire → Hallway,45,17026
+2,Campfire → Hallway → Burning elite,45,362
+2,Burning elite → Hallway → ?,44,575
+2,Hallway → Elite → Campfire,44,31227
+2,Shop → Hallway → Burning elite,44,612
+2,Elite → Treasure → Hallway,44,13093
+2,Elite → Campfire → ?,44,7358
+2,Elite → Campfire → Hallway,43,15101
+2,Elite → Hallway → Burning elite,43,413
+2,? → Treasure → Campfire,43,4994
+2,Hallway → Treasure → Campfire,43,7761
+2,Elite → Shop → Treasure,42,2809
+2,Elite → Campfire → Treasure,42,30167
+2,Shop → ? → Treasure,41,2192
+2,? → Shop → Elite,41,1981
+2,Elite → ? → ?,41,4223
+2,Campfire → ? → ?,40,4148
+2,Hallway → Campfire → ?,40,9541
+2,Burning elite → Campfire → Treasure,40,3277
+2,Hallway → Treasure → Elite,40,7945
+2,Hallway → Shop → Elite,39,2185
+2,Shop → Hallway → Treasure,39,4497
+2,? → Treasure → Elite,39,4978
+2,Hallway → Campfire → Hallway,39,21181
+2,Elite → ? → Hallway,39,10925
+2,Hallway → Burning elite → Hallway,38,1625
+2,Campfire → ? → Campfire,38,14230
+2,Elite → Hallway → ?,38,9236
+2,Campfire → ? → Treasure,38,8418
+2,? → Burning elite → Hallway,38,1432
+2,Shop → Campfire,38,39471
+2,Campfire → Hallway → ?,38,8949
+2,Campfire → Hallway → Treasure,37,16077
+2,Elite → Hallway → Hallway,37,19468
+2,? → Treasure → ?,36,6194
+2,Campfire → ? → Hallway,36,10467
+2,Hallway → Shop → Treasure,36,2577
+2,Campfire → Hallway → Campfire,35,36736
+2,? → Shop → Treasure,35,1672
+2,? → ? → ?,35,13215
+2,? → Burning elite → ?,35,314
+2,? → Treasure → Hallway,35,11463
+2,Hallway → Treasure → ?,35,9011
+2,? → ? → Campfire,35,30483
+2,? → Elite → ?,35,6459
+2,Hallway → Burning elite → ?,34,444
+2,Campfire → Hallway → Hallway,34,19308
+2,Hallway → Treasure → Hallway,34,17955
+2,? → Campfire → Treasure,34,17590
+2,Hallway → Elite → Hallway,33,21571
+2,Hallway → Campfire → Treasure,33,26434
+2,Hallway → Elite → ?,33,9115
+2,? → Elite → Hallway,32,15827
+2,Elite → ? → Treasure,32,12391
+2,Burning elite → ? → Treasure,32,1090
+2,? → Hallway → Campfire,31,72664
+2,Elite → Hallway → Treasure,30,22979
+2,Burning elite → Hallway → Treasure,28,2333
+2,Hallway → ? → ?,28,167679
+2,Hallway → Burning elite → Treasure,28,2581
+2,? → Hallway → ?,28,24061
+2,Hallway → ? → Campfire,28,37146
+2,? → ? → Hallway,28,27629
+2,? → ? → Burning elite,27,484
+2,? → Burning elite → Treasure,26,1624
+2,Hallway → Hallway → Campfire,26,100320
+2,? → ? → Elite,26,8195
+2,? → ? → Treasure,26,8018
+2,? → Elite → Treasure,25,16583
+2,Hallway → Elite → Treasure,25,25585
+2,? → Hallway → Treasure,25,15372
+2,Hallway → ? → Treasure,24,11382
+2,Hallway → Hallway → Treasure,24,24030
+2,? → Hallway → Elite,23,15117
+2,? → Campfire,22,125945
+2,? → Hallway → Hallway,22,44299
+2,Hallway → ? → Elite,22,10029
+2,Hallway → Hallway → Elite,21,21526
+2,Hallway → ? → Hallway,21,256408
+2,? → Hallway → Burning elite,20,1137
+2,Hallway → ? → Burning elite,19,569
+2,Hallway → Hallway → ?,19,249832
+2,Hallway → Hallway → Burning elite,17,1761
+2,Hallway → Campfire,17,175638
+2,Hallway → Hallway → Hallway,12,350633
+3,Shop → Campfire → Elite,74,4055
+3,Campfire → Elite → Shop,72,1359
+3,Shop → Elite → Campfire,72,7546
+3,Shop → Hallway → Shop,71,1748
+3,Shop → ? → ?,71,5974
+3,Elite → Shop → Elite,70,567
+3,Shop → Elite → ?,70,2275
+3,Elite → ? → Elite,69,3887
+3,Shop → Elite → Hallway,69,5391
+3,Shop → ? → Shop,68,929
+3,Shop → Hallway → ?,67,11690
+3,Elite → Hallway → Elite,67,7405
+3,Shop → Hallway → Elite,67,7324
+3,Shop → ? → Elite,66,3798
+3,Elite → Campfire → Elite,66,7950
+3,Shop → ? → Hallway,66,11666
+3,? → Shop → ?,66,3553
+3,Shop → Campfire → ?,66,2097
+3,Campfire → Elite → ?,64,7680
+3,? → ? → Shop,64,3566
+3,Campfire → Elite → Hallway,63,15297
+3,Campfire → Shop → Elite,63,511
+3,Campfire → Elite → Campfire,63,13828
+3,Shop → Hallway → Hallway,63,20717
+3,Hallway → Shop → ?,63,49853
+3,Shop → Campfire → Hallway,63,4791
+3,Hallway → Elite → Shop,62,1754
+3,Elite → Treasure → Elite,62,7874
+3,? → Elite → Shop,62,1291
+3,Hallway → ? → Shop,61,46954
+3,? → Campfire → Shop,61,996
+3,? → Campfire → Elite,60,11150
+3,? → Shop → Hallway,59,7263
+3,? → Hallway → Shop,59,6385
+3,Shop → Elite → Treasure,59,4856
+3,Hallway → Campfire → Shop,58,1252
+3,Elite → Campfire,58,78188
+3,? → Shop → Elite,58,2082
+3,Hallway → Shop → Hallway,57,77958
+3,Treasure → Elite → Shop,57,1267
+3,Campfire → ? → Shop,57,488
+3,Hallway → Elite → Campfire,56,29713
+3,Campfire → Hallway → Shop,56,1399
+3,Shop → ? → Campfire,56,8876
+3,? → Elite → Campfire,56,22975
+3,Campfire → ? → Elite,56,3520
+3,Elite → Shop → Campfire,56,3517
+3,? → Elite → ?,56,7064
+3,Elite → Hallway → Campfire,56,44996
+3,Shop → Treasure → Elite,55,1288
+3,Treasure → Shop → Elite,55,745
+3,Elite → ? → Shop,55,770
+3,Campfire → Hallway → Elite,55,7161
+3,Campfire → Shop → ?,55,726
+3,Hallway → Shop → Elite,55,2526
+3,Campfire → Elite → Treasure,55,29096
+3,Shop → Hallway → Campfire,54,22193
+3,Campfire → Shop → Hallway,54,1803
+3,Treasure → Campfire → Elite,54,2845
+3,Hallway → Hallway → Shop,54,72636
+3,Treasure → Shop → ?,54,1124
+3,Hallway → Campfire → Elite,54,14099
+3,Shop → Treasure → ?,54,1486
+3,Elite → Shop → Hallway,54,2320
+3,? → Elite → Hallway,53,15975
+3,Campfire → Treasure → Elite,53,7237
+3,? → Campfire → ?,52,6145
+3,Hallway → Elite → Hallway,52,21265
+3,Elite → ? → Campfire,52,15530
+3,Elite → Hallway → Shop,52,1550
+3,Campfire → Treasure → Shop,52,1220
+3,Hallway → Elite → ?,52,9690
+3,Treasure → Shop → Campfire,52,673
+3,Shop → ? → Treasure,52,2089
+3,Elite → Shop → ?,51,757
+3,Shop → Hallway → Treasure,51,4181
+3,? → Shop → Campfire,51,6178
+3,Shop → Campfire → Treasure,51,3928
+3,Treasure → Shop → Hallway,51,1852
+3,? → Campfire → Hallway,51,13963
+3,Shop → Treasure → Hallway,50,2811
+3,Treasure → Elite → ?,50,5353
+3,Treasure → Campfire → Shop,50,990
+3,Hallway → Shop → Campfire,50,7618
+3,Shop → Treasure → Campfire,50,1194
+3,Campfire → Shop → Campfire,50,2597
+3,Campfire → Shop → Treasure,49,2413
+3,Treasure → ? → Shop,49,1085
+3,? → ? → ?,49,12880
+3,Campfire → ? → ?,49,3914
+3,Elite → Treasure → Shop,49,1422
+3,Campfire → Treasure → ?,48,6425
+3,Elite → ? → ?,48,4203
+3,Elite → ? → Hallway,48,10605
+3,? → Treasure → Shop,48,1141
+3,? → Shop → Treasure,47,1571
+3,Treasure → Elite → Hallway,47,8344
+3,Elite → Campfire → Shop,47,1135
+3,Campfire → Hallway → ?,47,7796
+3,Treasure → Hallway → Shop,47,1764
+3,Hallway → Campfire → ?,46,8501
+3,Campfire → ? → Hallway,46,8716
+3,Treasure → Campfire → ?,46,4527
+3,Elite → Hallway → Hallway,46,18509
+3,? → Elite → Treasure,46,17907
+3,Campfire → Treasure → Hallway,46,11482
+3,Treasure → ? → Campfire,46,2869
+3,Elite → Hallway → ?,46,8971
+3,Campfire → Treasure → Campfire,45,5607
+3,Campfire → Hallway → Campfire,45,31041
+3,Campfire → ? → Treasure,45,10146
+3,Hallway → Shop → Treasure,45,2619
+3,Hallway → Campfire → Hallway,45,17920
+3,Elite → Shop → Treasure,45,2560
+3,Elite → Campfire → ?,44,6759
+3,Hallway → Treasure → Shop,44,1716
+3,? → ? → Elite,44,9577
+3,? → ? → Campfire,44,25670
+3,? → Treasure → Campfire,44,4656
+3,Shop → Campfire,44,32235
+3,Campfire → Hallway → Hallway,44,16379
+3,Treasure → ? → ?,44,4202
+3,Treasure → ? → Elite,44,3050
+3,? → Campfire → Treasure,43,14679
+3,? → Treasure → ?,43,5779
+3,Elite → Campfire → Hallway,43,13527
+3,? → Treasure → Elite,43,5218
+3,Hallway → Elite → Treasure,43,27442
+3,Treasure → Campfire → Hallway,43,7178
+3,Elite → Treasure → ?,43,7294
+3,Campfire → ? → Campfire,43,11807
+3,Treasure → Elite → Campfire,43,3050
+3,? → ? → Hallway,42,27215
+3,Elite → Treasure → Campfire,42,6992
+3,? → ? → Treasure,42,7689
+3,? → Hallway → Elite,42,17481
+3,Campfire → Hallway → Treasure,42,19353
+3,? → Hallway → ?,42,24250
+3,Elite → Treasure → Hallway,42,13031
+3,Elite → ? → Treasure,41,11198
+3,Hallway → ? → ?,41,164871
+3,? → Treasure → Hallway,41,10295
+3,Hallway → Treasure → Elite,41,7890
+3,Treasure → Hallway → Elite,39,5150
+3,? → Hallway → Treasure,39,14139
+3,Hallway → Campfire → Treasure,39,22536
+3,Treasure → Hallway → Campfire,39,4674
+3,Hallway → ? → Elite,39,11261
+3,Hallway → Treasure → Campfire,38,6945
+3,Elite → Hallway → Treasure,38,20757
+3,Elite → Campfire → Treasure,38,23408
+3,? → Hallway → Campfire,38,61866
+3,Hallway → Hallway → Elite,38,23918
+3,Treasure → ? → Hallway,38,7308
+3,Hallway → ? → Campfire,38,31725
+3,Treasure → Hallway → ?,37,7261
+3,? → Campfire,37,108489
+3,Hallway → Campfire,37,148096
+3,Hallway → Treasure → ?,37,8367
+3,Hallway → ? → Treasure,36,11348
+3,Hallway → Treasure → Hallway,36,16345
+3,? → Hallway → Hallway,35,44251
+3,Hallway → Hallway → Treasure,34,22401
+3,Hallway → Hallway → Campfire,34,86036
+3,Hallway → ? → Hallway,33,251804
+3,Treasure → Hallway → Hallway,32,11281
+3,Hallway → Hallway → ?,31,246314
+3,Hallway → Hallway → Hallway,23,346628
