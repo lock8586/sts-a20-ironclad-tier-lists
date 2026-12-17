@@ -35,7 +35,7 @@ it does against each boss.
 ## [Enemy Guides](enemies/README.md)
 
 A tier list of how deadly every fight is, and one page per enemy: how often it kills and how much HP it takes, how that
-depends on the HP you go in with, and which cards help or hurt when tested in that fight, and which relics and potions go with doing better or worse.
+depends on the HP you go in with, which cards help or hurt when tested in that fight, and which relics and potions go with doing better or worse.
 
 ## [Ad-hoc Studies](studies/README.md)
 
