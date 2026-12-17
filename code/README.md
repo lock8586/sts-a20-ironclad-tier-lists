@@ -26,6 +26,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `colorless_study.py` | study: Neow's colorless cards |
 | `removal_curses.py`, `removal_games.py`, `removal_study.py` | study: Clumsy or a Strike |
 | `patch_snecko_study.py`, `snecko_games.py`, `snecko_data.py`, `snecko_study.py` | study: Snecko Eye |
+| `necro_offers.py`, `necro_analyze.py` | study: Necronomicon (run from the folder holding `data/` and `index/`: offers first, then analyze) |
 | `neow_cards_study.py` | study: Neow's Ironclad cards |
 | `dagger_extract.py`, `dagger_stats.py`, `dagger_study.py` | study: Ritual Dagger |
 | `encounter_extract.py`, `encounter_guides.py` | the enemy guides in `enemies/` |

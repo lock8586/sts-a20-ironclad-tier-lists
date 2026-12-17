@@ -13,3 +13,4 @@ One-off questions, answered from the same 5,000,000 games. These are an AI's res
 - **[Is Ritual Dagger worth it?](ritual-dagger.md)**: when the AI takes the dagger from The Nest, how big it grows it, and what feeding it costs.
 - **[Which combos make the Act 4 fights long?](long-act4-fights.md)**: which card and relic pairs go with the longest Spire Shield and Spear and Heart fights, in cards played and turns.
 - **[Does the AI really throw Smoke Bomb at once?](smoke-bomb.md)**: how soon the AI escapes a fight with it, against which enemies, and at what HP.
+- **[Necronomicon: who takes it, and what changes](necronomicon.md)**: against the other two Cursed Tome books: why the AI often skips it, which relics and cards suit it, and what it drafts afterwards.

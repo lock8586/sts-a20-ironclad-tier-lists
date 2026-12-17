@@ -42,6 +42,7 @@ depends on the HP you go in with, which cards help or hurt when tested in that f
 One-off questions answered from the same games:
 
 - [Which colorless card from Neow?](studies/neow-colorless.md)
+- [Necronomicon: who takes it, and what changes](studies/necronomicon.md)
 - [Clumsy or a Strike: which should you remove?](studies/clumsy-or-strike.md)
 - [Snecko Eye: the draw or the random costs?](studies/snecko-eye.md)
 - [Which Ironclad card from Neow?](studies/neow-ironclad.md)
