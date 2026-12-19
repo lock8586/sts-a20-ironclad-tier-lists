@@ -15,3 +15,4 @@ One-off questions, answered from the same 5,000,000 games. These are an AI's res
 - **[Does the AI really throw Smoke Bomb at once?](smoke-bomb.md)**: how soon the AI escapes a fight with it, against which enemies, and at what HP.
 - **[Necronomicon: who takes it, and what changes](necronomicon.md)**: against the other two Cursed Tome books: why the AI often skips it, which relics and cards suit it, and what it drafts afterwards.
 - [How does the AI pick its path?](../pathing/README.md)
+- **[How does the AI think about deck size?](deck-size.md)**: whether it minds a big deck, and which relics, cards and events change how big its deck ends up.
