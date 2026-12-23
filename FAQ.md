@@ -6,7 +6,7 @@ Questions that viewers ask often while the AI plays on stream. In chat, `!faq 2`
 
 ## 1. What is this AI, and is it an LLM?
 
-It's Apotheosis, a Slay the Spire AI made by SnakeLemma (not by the streamer). It is not a chatbot or LLM: it is a neural network of about 14 million parameters that learned the game by reinforcement learning, playing against itself. https://sts-apotheosis.github.io/
+It's Apotheosis, a Slay the Spire AI made by SnakeLemma (https://github.com/legendre6891), not by the streamer. It is not a chatbot or LLM: it is a neural network of about 14 million parameters that learned the game by reinforcement learning, playing against itself. https://sts-apotheosis.github.io/
 
 ## 2. What is "search"?
 
