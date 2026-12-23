@@ -8,6 +8,10 @@ For **Ascension 20 Ironclad, through the Heart**, counted from the 5,000,000 gam
 >
 > *The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.*
 
+## [Stream FAQ](FAQ.md)
+
+Common viewer questions: what the AI is, what search is, why it skips cards and relics, and more.
+
 ## [Tier Lists](tier-lists/README.md)
 
 Card, upgrade, relic, potion and event tier lists, by act: card rewards, upgrades, relics, shops, colorless cards, copies, and pairs (card + card, card + relic, relic + relic).
