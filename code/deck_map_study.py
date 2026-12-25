@@ -87,7 +87,7 @@ def build(clone: Path) -> None:
 
     def href(target: str) -> str:
         if target.startswith("http"):
-            return target.replace("studies/deck-map-explorer.html", "deck-map-explorer.html") if "lock8586.github.io" in target else target
+            return target.rsplit("/", 1)[1] if "lock8586.github.io" in target else target  # the explorer sits beside this page
         return "README.html" if target == "README.md" else charts.REPO + (target[3:] if target.startswith("../") else "studies/" + target)
 
     charts.write(clone / "docs" / "studies" / f"{NAME}.html", charts.to_html(lines, href, TITLE))

@@ -62,6 +62,7 @@ One-off questions answered from the same games:
 - [Is Ritual Dagger worth it?](studies/ritual-dagger.md)
 - [Which combos make the Act 4 fights long?](studies/long-act4-fights.md)
 - [What build themes does the AI win with?](studies/deck-map.md)
+- [What build themes does the AI win with?](studies/deck-map.md)
 - [How does the AI think about deck size?](studies/deck-size.md)
 - [Does the AI really throw Smoke Bomb at once?](studies/smoke-bomb.md)
 - [How does the AI pick its path?](pathing/README.md)
