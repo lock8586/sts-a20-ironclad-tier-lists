@@ -249,6 +249,32 @@ The [upgrade tier list](tier-lists/upgrades.md) and the Upgrade section of each 
 
 <!-- /upgrade-method -->
 
+## Curse guides
+
+The pages in [curses/](curses/README.md) cannot use the offered-vs-not comparison: a curse is rarely offered by chance and then
+declined. Most arrive through a choice the AI made (an event, a Neow option), so the guides compare in three ways, and say which
+is which.
+
+- **Against runs with no curse, in the same spot.** For each curse, the runs that got it (first copy only) are compared with runs
+  that never got any curse, in the same cell: floor, HP quarter, deck size (bands of 5) and gold (bands of 100) on the floor
+  before. The number is Heart kills per 100 runs, weighted and with a standard error as in [the calculation](#the-calculation).
+  Ascender's Bane is in every run and is not rated. The **tier list uses Act 2 arrivals**: every curse can arrive in Act 2, so it is
+  the one like-for-like act. Tiers are cut in standard deviations of the list **around the average curse** (zero here means "no
+  curse", so every curse is below it). Decay is placed in S by hand: it misses the cut by 0.02 standard deviations and its range overlaps Normality's.
+- **Took it vs declined it, per event.** For events that give a curse, runs that took it against runs that visited the same event
+  and did not, matched on act, HP, deck size and gold. That is the curse **and** the reward together; the choice is the AI's.
+- **Neow's random draw.** When Neow's drawback is "a curse", which curse comes is random, so curses are compared with each other
+  within the same Neow option. This is the cleanest comparison, and it only covers curses Neow can give.
+- **Removal, relics and bosses are descriptive.** Who removes a curse, who holds Omamori or Blue Candle, and which boss a curse
+  holder meets are not random, so those tables are labelled as leads. Runs that never remove a curse include the runs that
+  died first.
+- **What it works with and against:** among runs that held the curse, how much better runs holding an item (card, relic, potion)
+  did than runs without it, **minus** the same gap in no-curse runs at one floor per act (8, 25, 42). Only items at least 4
+  standard errors from zero are shown; holding an item is the AI's choice.
+
+Code: `curse_extract.py` (sums, one pickle per part), `curse_stats.py`, `curse_event_pay.py`, `curse_guides.py`; the sums behind the
+pages are in `code/curse_results.json` and `code/curse_pay.json`.
+
 ## Checks
 
 - **Balance** (1M games): on the floor before a card or relic offer, runs offered X and runs not offered it have HP within

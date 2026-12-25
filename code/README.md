@@ -31,6 +31,7 @@ The method is in [METHOD.md](../METHOD.md). You need Python 3.11+, [uv](https://
 | `dagger_extract.py`, `dagger_stats.py`, `dagger_study.py` | study: Ritual Dagger |
 | `encounter_extract.py`, `encounter_guides.py` | the enemy guides in `enemies/` |
 | `card_fights.py`, `elite_pilot_patch.py`, `card_fights.json` | the tested card results in the enemy guides |
+| `curse_extract.py`, `curse_stats.py`, `curse_event_pay.py`, `curse_guides.py` | the curse guides in `curses/` and their tier image |
 | `tierdraw.py` | draws the images |
 
 ## 1. Get the replay reader
@@ -281,6 +282,17 @@ After `card_guides.py`, and before `charts.py`:
 
 ```
 python card_fight_pages.py ..
+```
+
+## 12. Curse guides
+
+Needs `index` (step 3). `curse_extract.py` takes a few minutes with 2 workers:
+
+```
+python curse_extract.py --index index --out work/curses --parts 0 500 --workers 2
+python curse_stats.py work/curses curse_results.json
+python curse_event_pay.py index curse_pay.json 100
+python curse_guides.py --results curse_results.json --pay curse_pay.json --out built --events ../events
 ```
 
 ## Differences from the images in this repo

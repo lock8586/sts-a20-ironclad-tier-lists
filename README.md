@@ -36,6 +36,11 @@ with and against, and how it does against each boss.
 One page per Neow bonus and drawback with its tier, how it depends on the drawback and the other options on screen, and how
 it does against each boss.
 
+## [Curse Guides](curses/README.md)
+
+A curse tier list, and one page per curse: how much it costs when it arrives, where it comes from, whether the event that
+gave it was worth it, how it gets removed, and what goes with it or against it.
+
 ## [Enemy Guides](enemies/README.md)
 
 A tier list of how deadly every fight is, and one page per enemy: how often it kills and how much HP it takes, how that

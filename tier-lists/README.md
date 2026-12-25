@@ -23,6 +23,7 @@
 - [Relic + relic pairs](#relic--relic-pairs)
 - [Events](#events)
 - [Neow](#neow)
+- [Curses](#curses)
 - [How to read these lists](#read-this-before-arguing-with-a-placement)
 - [How the numbers are made](#how-the-numbers-are-made)
 
@@ -340,6 +341,12 @@ How good it is to run into each ? room event. [One page per event](../events/REA
 The starting bonus. [One page per bonus](../neow/README.md).
 
 ![Neow: every bonus and drawback pair](../images/neow-pair.jpg)
+
+## Curses
+
+How bad each curse is to end up with (Ascender's Bane is in every run and is not ranked). [One page per curse](../curses/README.md).
+
+![Curses tier list](../images/curses-tiers.jpg)
 
 ## How the numbers are made
 

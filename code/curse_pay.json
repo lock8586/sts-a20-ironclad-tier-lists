@@ -1,0 +1,218 @@
+[
+ {
+  "event": "The Ssssserpent",
+  "curse": "Doubt",
+  "n": 37513,
+  "gold": 150.10724282248822,
+  "hp": 0.06925599125636446,
+  "max_hp": 0.06925599125636446
+ },
+ {
+  "event": "Ominous Forge",
+  "curse": "Pain",
+  "n": 31058,
+  "gold": 0.2929679953635134,
+  "hp": 0.25558632236460815,
+  "max_hp": 0.25558632236460815
+ },
+ {
+  "event": "Golden Shrine",
+  "curse": "Regret",
+  "n": 29319,
+  "gold": 274.3290698864218,
+  "hp": 0.3843923735461646,
+  "max_hp": 0.38371022204031513
+ },
+ {
+  "event": "Cursed Tome",
+  "curse": "Necronomicurse",
+  "n": 20907,
+  "gold": 0.0,
+  "hp": -20.873869995695223,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Sensory Stone",
+  "curse": "Parasite",
+  "n": 659,
+  "gold": 0.0,
+  "hp": -9.769347496206374,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Forgotten Altar",
+  "curse": "Decay",
+  "n": 10950,
+  "gold": 0.7602739726027398,
+  "hp": 0.6471232876712328,
+  "max_hp": 0.6471232876712328
+ },
+ {
+  "event": "The Mausoleum",
+  "curse": "Writhe",
+  "n": 7360,
+  "gold": 2.303804347826087,
+  "hp": 3.259782608695652,
+  "max_hp": 3.259375
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Shame",
+  "n": 391,
+  "gold": 0.5754475703324808,
+  "hp": 0.16879795396419436,
+  "max_hp": 0.16879795396419436
+ },
+ {
+  "event": "Falling",
+  "curse": "Parasite",
+  "n": 558,
+  "gold": 0.0,
+  "hp": 0.0,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Regret",
+  "n": 407,
+  "gold": 0.597051597051597,
+  "hp": 0.10319410319410319,
+  "max_hp": 0.10319410319410319
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Doubt",
+  "n": 451,
+  "gold": 0.6385809312638581,
+  "hp": 0.18625277161862527,
+  "max_hp": 0.18625277161862527
+ },
+ {
+  "event": "Mind Bloom",
+  "curse": "Parasite",
+  "n": 511,
+  "gold": 17.59491193737769,
+  "hp": 0.5792563600782779,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Tomb of Lord Red Mask",
+  "curse": "Parasite",
+  "n": 559,
+  "gold": 25.271914132379248,
+  "hp": 0.0,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Mind Bloom",
+  "curse": "Normality",
+  "n": 1014,
+  "gold": 995.1656804733727,
+  "hp": 1.9289940828402368,
+  "max_hp": 1.9289940828402368
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Clumsy",
+  "n": 406,
+  "gold": 0.6206896551724138,
+  "hp": 0.23645320197044334,
+  "max_hp": 0.23645320197044334
+ },
+ {
+  "event": "Wheel of Change",
+  "curse": "Decay",
+  "n": 16263,
+  "gold": 0.5915882678472607,
+  "hp": 0.1962122609604624,
+  "max_hp": 0.19590481460985057
+ },
+ {
+  "event": "Pleading Vagrant",
+  "curse": "Shame",
+  "n": 3578,
+  "gold": 2.3996646171045275,
+  "hp": 4.437674678591391,
+  "max_hp": 4.437674678591391
+ },
+ {
+  "event": "Winding Halls",
+  "curse": "Writhe",
+  "n": 3590,
+  "gold": 1.1256267409470753,
+  "hp": 17.177715877437326,
+  "max_hp": 3.1086350974930363
+ },
+ {
+  "event": "Mushrooms",
+  "curse": "Parasite",
+  "n": 699,
+  "gold": 0.45064377682403434,
+  "hp": 18.555078683834047,
+  "max_hp": 0.26609442060085836
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Decay",
+  "n": 392,
+  "gold": 0.7346938775510204,
+  "hp": 0.1683673469387755,
+  "max_hp": 0.1683673469387755
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Writhe",
+  "n": 419,
+  "gold": 0.8806682577565632,
+  "hp": 0.2863961813842482,
+  "max_hp": 0.2863961813842482
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Parasite",
+  "n": 528,
+  "gold": 0.5795454545454546,
+  "hp": 0.13636363636363635,
+  "max_hp": 0.13636363636363635
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Normality",
+  "n": 369,
+  "gold": 0.6829268292682927,
+  "hp": 0.2764227642276423,
+  "max_hp": 0.2764227642276423
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Injury",
+  "n": 398,
+  "gold": 0.8366834170854272,
+  "hp": 0.21105527638190955,
+  "max_hp": 0.21105527638190955
+ },
+ {
+  "event": "Winding Halls",
+  "curse": "Parasite",
+  "n": 642,
+  "gold": 0.9112149532710281,
+  "hp": -7.929906542056075,
+  "max_hp": -3.0186915887850465
+ },
+ {
+  "event": "Mysterious Sphere",
+  "curse": "Parasite",
+  "n": 647,
+  "gold": 0.0,
+  "hp": 0.05409582689335394,
+  "max_hp": 0.0
+ },
+ {
+  "event": "Match and Keep!",
+  "curse": "Pain",
+  "n": 420,
+  "gold": 1.05,
+  "hp": 0.2571428571428571,
+  "max_hp": 0.2571428571428571
+ }
+]
