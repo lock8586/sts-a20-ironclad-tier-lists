@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Ironclad winning decks: theme map</title>
+<style>
+body{margin:0;font:14px system-ui,sans-serif;display:flex;height:100vh;background:#fff;color:#222}
+#side{width:310px;padding:14px;overflow:auto;border-right:1px solid #ddd;box-sizing:border-box}
+#wrap{flex:1;position:relative}canvas{width:100%;height:100%;display:block;cursor:crosshair}
+h1{font-size:16px;margin:0 0 6px}.sub{color:#666;font-size:12px;margin-bottom:12px;line-height:1.4}
+.t{display:flex;gap:8px;padding:6px;border-radius:6px;cursor:pointer;margin-bottom:2px}.t:hover{background:#f3f3f3}
+.sw{width:14px;height:14px;border-radius:3px;margin-top:2px;flex:none}.t b{display:block}.t small{color:#666;font-size:11.5px;line-height:1.3;display:block}
+.off{opacity:.35}.ctl{margin:12px 0 4px;font-size:13px}input[type=range]{width:100%}
+#tip{position:absolute;pointer-events:none;background:#fff;border:1px solid #888;border-radius:6px;padding:8px 10px;font-size:12px;max-width:330px;box-shadow:0 2px 8px #0003;display:none;line-height:1.35;z-index:4}
+#tip b{font-size:13px}#tip b.h{font-size:13px}
+#tabs{position:absolute;top:8px;right:10px;z-index:3;display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
+#tabs button{border:1px solid #aaa;background:#fff;border-radius:6px;padding:5px 12px;font-size:13px;cursor:pointer}#tabs button.on{background:#222;color:#fff;border-color:#222}
+.pill{font-size:13px;background:#fffc;padding:3px 6px;border-radius:6px}.pill select{font-size:13px}
+.ax{position:absolute;font-size:12px;color:#555;background:#fffc;padding:1px 4px;max-width:46%;line-height:1.3}
+#note summary{cursor:pointer;list-style-position:inside}#about{font-size:12px;line-height:1.45;color:#333;margin-bottom:10px}#about .disc{margin-top:6px;padding:6px 8px;background:#fff6e0;border-left:3px solid #e0a800;border-radius:3px;color:#5a4500}.tw{margin-bottom:2px}.tw .t{margin-bottom:0}
+details.ing{margin:0 0 8px 28px;font-size:12px}details.ing>summary{cursor:pointer;color:#0b57d0;padding:2px 0;font-size:12px}
+.ing h4{margin:9px 0 3px;font-size:12px}.ing .st{color:#444;line-height:1.4}.ing .fn{color:#777;font-size:11px;margin-top:8px;line-height:1.35}
+.bar{display:flex;align-items:center;gap:6px;margin:2px 0}.bar .nm{width:104px;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar.wide{flex-wrap:wrap;margin:4px 0}.bar.wide .nm{width:100%;white-space:normal}.bar.wide .tr{flex:1}.bar .tr{position:relative;flex:1;height:8px;background:#eee;border-radius:3px}.bar .fl{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.bar .tk{position:absolute;top:-2px;bottom:-2px;width:2px;background:#222}.bar .v{width:74px;flex:none;font-size:11px;color:#555;text-align:right}
+#note{background:#f6f6f6;border-radius:6px;padding:8px;font-size:12px;line-height:1.4;margin-bottom:10px;display:none}
+</style></head><body>
+<div id="side"><h1>Winning Ironclad decks (A20)</h1>
+<div id="about"><b>Why this page.</b> We wanted to see which common build themes ("motifs") the A20 Ironclad bot actually goes for. Rather than pick the themes first, we took the final decks of winning runs, grouped similar ones, and only then named the groups. Each dot is one winning deck; close dots are similar decks. The picture is a continuum with soft edges, not a set of separate archetypes.
+<div class="disc"><b>Disclaimer:</b> all text on this page, including the group names and descriptions, was written by Claude Code (an AI) with human guidance and has not been checked by a human expert. Data: 5,000,000 games played by the <a href="https://github.com/StS-Apotheosis/Apotheosis" target="_blank" rel="noopener">StS-Apotheosis</a> AI (<a href="https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001" target="_blank" rel="noopener">dataset</a>, CC-BY-4.0).</div></div>
+<div class="sub" id="sub"></div>
+<div id="note"></div>
+<div id="legend"></div>
+<div class="ctl">Hide loosely-fitting decks: show only fit to group &ge; <b id="lv">0</b>%<input type="range" id="lean" min="0" max="100" value="0"></div>
+<div class="sub">Dot colour = group; pale = the deck only loosely fits it, vivid = it is that group's archetype. Click a group to show or hide it. Scroll to zoom, drag to pan (2D) or rotate (3D), double-click to reset. Neighbours on a map are similar decks, but a flat view of this many card choices hides a lot: far-apart dots can still share cards.</div></div>
+<div id="wrap"><div id="tabs">
+ <span class="pill" id="axsel" style="display:none">X <select id="sx"></select> Y <select id="sy"></select> <span id="zsel">Z <select id="sz"></select></span></span>
+ <button id="u3">UMAP 3D</button><button id="u2">UMAP 2D</button><span style="color:#aaa">|</span><button id="b2">PCA-axes 2D</button><button id="b3">PCA-axes 3D</button><button id="p2">PCA groups 2D</button><button id="p3">PCA groups 3D</button></div>
+<canvas id="c"></canvas><div id="tip"></div>
+<div class="ax" id="axb" style="left:8px;bottom:6px"></div><div class="ax" id="axt" style="left:8px;top:6px"></div></div>
+<script>/*DATA*/
+const THK=DATA.themes.map(t=>({...t,on:true})), THP=DATA.pca.groups.map(g=>({...g,on:true}));
+const SETS={k:{th:THK,lo:DATA.lo,hi:DATA.hi,decks:DATA.decks.map(d=>({deck:d.deck,c:d.c,l:d.l,v:[d.x,d.y,d.z]}))},
+ p:{th:THP,lo:DATA.pca.lean_lo_hi[0],hi:DATA.pca.lean_lo_hi[1],decks:DATA.decks.map((d,i)=>({deck:d.deck,c:DATA.pca.c[i],l:DATA.pca.l[i],v:DATA.pca.pc[i]}))}};
+const KAX=[['small block decks: Body Slam / Offering','Corruption / strength / Feel No Pain'],['Reaper / strength / Bloodletting','Warcry / Havoc / True Grit'],['Shrug It Off / Dark Embrace / Impervious','Feel No Pain / Burning Pact / Reckless Charge']];
+SETS.u2={th:THK,lo:DATA.lo,hi:DATA.hi,decks:DATA.decks.map((d,i)=>({deck:d.deck,c:d.c,l:d.l,v:[DATA.umap.u2[i][0],DATA.umap.u2[i][1],0]}))};
+SETS.u3={th:THK,lo:DATA.lo,hi:DATA.hi,decks:DATA.decks.map((d,i)=>({deck:d.deck,c:d.c,l:d.l,v:DATA.umap.u3[i]}))};
+let set='k',dim=2,sel=[0,1,2];
+const cv=document.getElementById('c'),ctx=cv.getContext('2d'),tip=document.getElementById('tip');
+let W,H,sc=1,panX=0,panY=0,yaw=-0.6,pitch=0.35,zoom3=1;const dpr=window.devicePixelRatio||1;
+const cur=()=>SETS[set], T=id=>cur().by[id];
+for(const s of Object.values(SETS)){s.by={};s.th.forEach(x=>s.by[x.id]=x)}   // look themes up by id, not by list position
+const axIdx=a=>set==='p'?sel[a]:a, isU=()=>set[0]==='u';
+function ranges(){return[0,1,2].map(a=>{const i=axIdx(a);let lo=1e9,hi=-1e9;for(const d of cur().decks){const v=d.v[i];if(v<lo)lo=v;if(v>hi)hi=v}return[lo,hi]})}
+let R=ranges();
+const axlab=a=>{const i=axIdx(a);if(set==='k')return KAX[a];if(isU())return['',''];const L=DATA.pca.loadings[i];return[L.neg.slice(0,4).join(' / '),L.pos.slice(0,4).join(' / ')]};
+const ingOpen={};
+function bars(list,color,wide){return list.map(r=>{const sh=r[1],al=r[2],lift=al>0?sh/al:0,cp=r[3]?` &middot; avg ${r[3]} copies when held`:'';
+ return `<div class="bar${wide?' wide':''}" title="${r[0]}: in ${(100*sh).toFixed(0)}% of this group's decks vs ${(100*al).toFixed(0)}% of all winning decks${cp}"><span class="nm">${r[0]}</span><span class="tr"><span class="fl" style="width:${Math.min(100,100*sh)}%;background:${color}"></span><span class="tk" style="left:${Math.min(99,100*al)}%"></span></span><span class="v">${(100*sh).toFixed(0)}% (&times;${lift>=10?lift.toFixed(0):lift.toFixed(1)})</span></div>`}).join('')}
+function detailEl(t){const g=DATA.ing[set==='p'?'p':'k'][t.id],key=(set==='p'?'p':'k')+t.id,el=document.createElement('details');el.className='ing';el.open=!!ingOpen[key];
+ el.ontoggle=()=>{ingOpen[key]=el.open};
+ const sec=(h,list,wide)=>list.length?`<h4>${h}</h4>${bars(list,t.color,wide)}`:'';
+ el.innerHTML=`<summary>Explore the ingredients</summary><div class="st">${g.n.toLocaleString()} winning decks (${g.pct}% of all). Typical deck ${g.size[0]} cards (middle 80%: ${g.size[1]}\u2013${g.size[2]}; all winners average ${g.size_all}). Starter Strikes kept: ${g.strikes}, Defends: ${g.defends}.</div>`
+  +sec('Signature cards',g.signature)+sec('Staples (about as common in every group)',g.staples)+sec('Mostly avoids',g.avoids)+sec('Relics that go with it',g.relics,true)+sec('Common Neow choices',g.neow,true)
+  +`<div class="fn">Coloured bar = share of this group's decks; black tick = share of all winning decks; &times; = how many times more common than usual. Relics are what the run held at the end: they go with the group, they do not prove they caused it. Hover a bar for copies.</div>`;
+ return el}
+let noteOpen=false;
+function setNote(title,body){const n=document.getElementById('note');n.innerHTML=`<details${noteOpen?' open':''}><summary><b>${title}</b></summary><div style="margin-top:6px">${body}</div></details>`;n.querySelector('details').ontoggle=e=>{noteOpen=e.target.open}}
+function legend(){const leg=document.getElementById('legend');leg.innerHTML='';
+ cur().th.forEach(t=>{const d=document.createElement('div');d.className='t'+(t.on?'':' off');d.innerHTML=`<div class="sw" style="background:${t.color}"></div><div><b>${t.name} <span style="font-weight:400;color:#666">${t.pct}%</span></b><small>${t.cards}</small></div>`;
+  d.onclick=()=>{t.on=!t.on;d.classList.toggle('off',!t.on);draw()};const w=document.createElement('div');w.className='tw';w.appendChild(d);w.appendChild(detailEl(t));leg.appendChild(w)});
+ document.getElementById('sub').textContent=DATA.decks.length.toLocaleString()+' decks shown (a random sample of '+DATA.total.toLocaleString()+' of 234,234 winning runs). One dot per deck.';
+ const n=document.getElementById('note');n.style.display=(set==='p'||isU())?'block':'none';
+ if(isU()){setNote('UMAP: a non-linear map.','It pulls decks that share cards close together and does not try to keep far distances right, so it can show clumps that a straight-line (PCA) map flattens. Axes have no meaning: only closeness counts. Colours are the same five groups as the PCA-axes tabs. Measured on 30,000 decks, UMAP does not group these decks better than PCA does (about 51% vs 50% of a deck\'s 15 nearest neighbours share its group in 2D; 59% vs 66% in 3D), which fits decks being a continuum.');return}
+ const v=DATA.pca.var;setNote('PCA first, then groups.',`PCA finds the directions in which decks differ most. The first 8 components hold only ${Math.round(100*v.reduce((a,b)=>a+b,0))}% of all variation (PC1 ${(100*v[0]).toFixed(1)}%, then about 3% each), so there is no one dominant axis. The 6 groups are k-means on those 8 scores. Pick which components go on the axes above; each axis is labelled with the cards that push a deck toward each end.`)}
+function base(){const pad=60,sx=(W-2*pad)/(R[0][1]-R[0][0]),sy=(H-2*pad)/(R[1][1]-R[1][0]);const s=Math.min(sx,sy);return{s,cx:W/2-s*(R[0][0]+R[0][1])/2,cy:H/2+s*(R[1][0]+R[1][1])/2}}
+function P(d){const b=base(),i=axIdx(0),j=axIdx(1);return[(b.cx+b.s*d.v[i])*sc+panX,(b.cy-b.s*d.v[j])*sc+panY]}
+function proj3(v){const c=R.map(r=>(r[0]+r[1])/2),U=1/Math.max(...R.map(r=>r[1]-r[0]));
+ let a=(v[0]-c[0])*U*2,b=(v[1]-c[1])*U*2,cc=(v[2]-c[2])*U*2;
+ let x1=a*Math.cos(yaw)+cc*Math.sin(yaw),z1=-a*Math.sin(yaw)+cc*Math.cos(yaw);
+ let y2=b*Math.cos(pitch)-z1*Math.sin(pitch),z2=b*Math.sin(pitch)+z1*Math.cos(pitch);
+ const Dd=3.4,f=Dd/(Dd-z2),S=Math.min(W,H)*0.40*zoom3;return[W/2+x1*f*S,H/2-y2*f*S,z2,f]}
+function mix(hex,t){const h=parseInt(hex.slice(1),16),r=h>>16,g=h>>8&255,b=h&255,gr=225;return`rgb(${gr+(r-gr)*t|0},${gr+(g-gr)*t|0},${gr+(b-gr)*t|0})`}
+const minLean=()=>+document.getElementById('lean').value/100;
+const lt=d=>Math.max(0,Math.min(1,(d.l-cur().lo)/(cur().hi-cur().lo)));
+function axes(){if(isU()){document.getElementById('axb').innerHTML=dim===2?'UMAP axes have no meaning: only closeness counts (similar decks sit close).':'Drag to rotate, scroll to zoom. UMAP axes have no meaning: only closeness counts.';document.getElementById('axt').innerHTML='';return}
+ const A=[0,1,2].map(axlab);
+ if(dim===2){document.getElementById('axb').innerHTML=`<b>X${set==='p'?' (PC'+(sel[0]+1)+')':''}:</b> &larr; ${A[0][0]} &nbsp;|&nbsp; ${A[0][1]} &rarr;`;document.getElementById('axt').innerHTML=`<b>Y${set==='p'?' (PC'+(sel[1]+1)+')':''}:</b> &uarr; ${A[1][1]} &nbsp;|&nbsp; &darr; ${A[1][0]}`}
+ else{document.getElementById('axb').innerHTML='Drag to rotate, scroll to zoom. Each axis line is labelled at both ends with the cards that pull a deck that way.';document.getElementById('axt').innerHTML=''}}
+function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);const ml=minLean();
+ const vis=cur().decks.filter(d=>T(d.c).on&&lt(d)>=ml);
+ if(dim===2){vis.sort((a,b)=>lt(a)-lt(b));
+  for(const d of vis){const[x,y]=P(d);d._sx=x;d._sy=y;ctx.fillStyle=mix(T(d.c).color,0.15+0.85*lt(d));ctx.beginPath();ctx.arc(x,y,3.2*Math.sqrt(sc),0,6.3);ctx.fill()}}
+ else{const c=R.map(r=>(r[0]+r[1])/2),h=R.map(r=>(r[1]-r[0])/2);ctx.lineWidth=1;ctx.font='12px system-ui';
+  if(!isU())[0,1,2].forEach(k=>{const lo=c.slice(),hi=c.slice();lo[k]-=h[k];hi[k]+=h[k];const p0=proj3(lo),p1=proj3(hi),A=axlab(k),tag=set==='p'?'PC'+(sel[k]+1)+' ':'';
+   ctx.strokeStyle='#bbb';ctx.beginPath();ctx.moveTo(p0[0],p0[1]);ctx.lineTo(p1[0],p1[1]);ctx.stroke();ctx.fillStyle='#555';
+   ctx.textAlign=p1[0]<W/2?'right':'left';ctx.fillText(tag+A[1]+' \u2192',p1[0]+(p1[0]<W/2?-4:4),p1[1]);
+   ctx.textAlign=p0[0]<W/2?'right':'left';ctx.fillText('\u2190 '+tag+A[0],p0[0]+(p0[0]<W/2?-4:4),p0[1])});
+  for(const d of vis){const q=proj3([d.v[axIdx(0)],d.v[axIdx(1)],d.v[axIdx(2)]]);d._sx=q[0];d._sy=q[1];d._d=q[2];d._f=q[3]}
+  vis.sort((a,b)=>a._d-b._d);
+  for(const d of vis){ctx.globalAlpha=Math.max(.35,Math.min(1,.7+d._d*.35));ctx.fillStyle=mix(T(d.c).color,0.15+0.85*lt(d));ctx.beginPath();ctx.arc(d._sx,d._sy,2.4*d._f*Math.sqrt(zoom3),0,6.3);ctx.fill()}
+  ctx.globalAlpha=1}
+ window._vis=vis}
+function refresh(){R=ranges();axes();draw()}
+function resize(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;draw()}
+window.onresize=resize;
+document.getElementById('lean').oninput=e=>{document.getElementById('lv').textContent=e.target.value;draw()};
+const sels=['sx','sy','sz'].map(id=>document.getElementById(id));
+sels.forEach((s,a)=>{for(let i=0;i<6;i++){const o=document.createElement('option');o.value=i;o.textContent='PC'+(i+1)+' ('+(100*DATA.pca.var[i]).toFixed(1)+'%)';s.appendChild(o)}
+ s.value=a;s.onchange=()=>{sel[a]=+s.value;refresh()}});
+function setView(s,dm){set=s==='u'?'u'+dm:s;dim=dm;
+ ['b2','b3','p2','p3','u2','u3'].forEach(id=>document.getElementById(id).classList.toggle('on',id===(s==='k'?'b':s==='p'?'p':'u')+dm));
+ document.getElementById('axsel').style.display=s==='p'?'':'none';document.getElementById('zsel').style.display=dm===3?'':'none';
+
+ tip.style.display='none';legend();refresh()}
+document.getElementById('b2').onclick=()=>setView('k',2);document.getElementById('b3').onclick=()=>setView('k',3);
+document.getElementById('u2').onclick=()=>setView('u',2);document.getElementById('u3').onclick=()=>setView('u',3);document.getElementById('p2').onclick=()=>setView('p',2);document.getElementById('p3').onclick=()=>setView('p',3);
+const STARTER=new Set(['Strike','Defend','Bash']);
+cv.onmousemove=e=>{if(drag){if(dim===2){panX+=e.movementX;panY+=e.movementY}else{yaw+=e.movementX*0.008;pitch=Math.max(-1.5,Math.min(1.5,pitch+e.movementY*0.008))}draw();return}
+ const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;let best=null,bd=100;
+ for(const d of window._vis||[]){const dd=(d._sx-mx)**2+(d._sy-my)**2;if(dd<bd){bd=dd;best=d}}
+ if(!best){tip.style.display='none';return}
+ const t=T(best.c),size=best.deck.reduce((s,c)=>s+c[1],0),st=best.deck.filter(c=>STARTER.has(c[0])).map(c=>c[0]+' '+c[1]).join(', ');
+ const bold=new Set(t.bold||t.top.map(x=>x[0]));
+ const cards=best.deck.filter(c=>!STARTER.has(c[0])).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(c=>{const s=c[1]>1?c[0]+' x'+c[1]:c[0];return bold.has(c[0])?'<b>'+s+'</b>':s}).join(', ');
+ tip.innerHTML=`<b class="h" style="color:${t.color}">${t.name}</b> &middot; fit to group ${Math.round(lt(best)*100)}% &middot; ${size} cards<br>${cards}<br><span style="color:#777">bold = this group's defining cards &middot; starters left: ${st||'none'}</span>`;
+ tip.style.display='block';tip.style.left=Math.min(mx+14,W-350)+'px';tip.style.top=Math.min(my+14,H-tip.offsetHeight-8)+'px'};
+cv.onmouseleave=()=>tip.style.display='none';
+let drag=false;cv.onmousedown=()=>{drag=true;tip.style.display='none'};window.onmouseup=()=>drag=false;
+cv.onwheel=e=>{e.preventDefault();const f=e.deltaY<0?1.2:1/1.2;if(dim===2){const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;panX=mx-(mx-panX)*f;panY=my-(my-panY)*f;sc*=f}else zoom3=Math.max(.4,Math.min(6,zoom3*f));draw()};
+cv.ondblclick=()=>{sc=1;panX=panY=0;zoom3=1;yaw=-0.6;pitch=0.35;draw()};
+resize();setView('u',3);
+</script></body></html>

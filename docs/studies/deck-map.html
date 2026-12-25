@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What build themes does the AI win with?</title><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#191919;--ink2:#666;--line:#e4e4e4;--link:#1b64be}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--link:#6aabf1}}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:20px}
+a{color:var(--link)}h1{margin-bottom:4px}h2{border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+svg,img{display:block;width:100%;max-width:648px;height:auto;margin:14px 0 6px}
+details{margin:0 0 14px}summary{cursor:pointer;color:var(--ink2);font-size:15px;line-height:1.3;padding:4px 0;list-style:none;width:max-content;opacity:.75}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{opacity:1;color:var(--link)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#tip{position:fixed;display:none;pointer-events:none;max-width:280px;background:var(--bg);border:1px solid var(--ink2);border-radius:6px;padding:6px 9px;font-size:13px;box-shadow:0 2px 10px #0004}
+th,td{border:1px solid var(--line);padding:4px 9px;text-align:right;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{cursor:pointer}
+</style></head><body>
+<h1>What build themes does the AI win with?</h1>
+<p class="ai-note" style="border-left:3px solid var(--line);padding:2px 0 2px 10px;color:var(--ink2);font-size:14px"><em>The text on these pages was written by Claude Code (an AI) with human guidance. The numbers come from the 5,000,000 published games; the explanations are the AI's own.</em></p>
+<p><a href="README.html">All studies</a> · <a href="https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/README.md">Main page</a></p>
+<p>For the Ascension 20 Ironclad AI, from its 5,000,000 published games. <strong>This is a first look at the winning decks only.</strong> It says which themes the winners ended up with. It does not yet say which themes win more often, or what leads the AI to each one.</p>
+<p><strong><a href="https://lock8586.github.io/sts-a20-ironclad-tier-lists/deck-map-explorer.html">Open the interactive deck map</a></strong>: one dot per winning deck, rotate it, click a group to hide it, hover a dot for its cards, and open "Explore the ingredients" under a group.</p>
+<h2>Short answer</h2>
+<ul><li><strong>There are no sharp archetypes.</strong> Winning decks form one continuous cloud. Groups are readable regions of it, not islands, and a deck near a border looks like both neighbours.</li><li><strong>Five groups describe it well enough to name.</strong> Feel No Pain and Body Slam block is the biggest (30%), then Corruption, Reaper and strength, Small deck block and Exhaust and draw (16-20% each).</li><li><strong>Feel No Pain is the split between the two kinds of block deck.</strong> It is in every deck of the big block group and in 0.2% of the small-deck block group, against about 75% of all winners.</li><li><strong>Some well-known themes barely win.</strong> Perfected Strike is in about 1% of winning decks and Searing Blow in under 0.5%.</li><li><strong>Winners cut their Strikes.</strong> Only a third of winning decks keep a starter Strike.</li><li><strong>Relics and Neow choices say little about the group.</strong> Most link at 1.0 to 1.3 times the usual rate. The clear ones are Snecko Eye with Corruption (2.6 times) and Toxic Egg and Dead Branch with Exhaust and draw (1.7 times).</li></ul>
+<h2>The five groups</h2>
+<p>Share of winning decks, typical deck size (cards, without the Ascender's Bane curse) and the cards that most mark the group. "Times" is how much more common the card is in the group than in all winners.</p>
+<div class="scroll"><table><thead><tr><th>Group</th><th>Share</th><th>Deck size</th><th>Marked by</th></tr></thead><tbody><tr><td>Feel No Pain and Body Slam block</td><td>30.4%</td><td>28.3</td><td>Feel No Pain (100%), Second Wind (84%), Body Slam (82%), Power Through (57%), Barricade, Juggernaut</td></tr><tr><td>Corruption</td><td>19.6%</td><td>33.6</td><td>Corruption (97%, 2.5 times), Flame Barrier (2.2 times), Spot Weakness, Sentinel, Iron Wave</td></tr><tr><td>Small deck block (Body Slam)</td><td>17.4%</td><td>26.9</td><td>Second Wind, Power Through, Rage, Body Slam, Evolve, Fire Breathing; almost never Feel No Pain</td></tr><tr><td>Reaper and strength</td><td>16.5%</td><td>30.7</td><td>Reaper (92%, 2.0 times), Inflame, Spot Weakness, Limit Break (2.2 times), Rupture</td></tr><tr><td>Exhaust and draw</td><td>16.0%</td><td>33.0</td><td>Havoc (2.5 times), True Grit (2.0 times), Warcry, Intimidate, Sever Soul</td></tr></tbody></table></div>
+<h2>How it was done</h2>
+<ul><li><strong>Decks:</strong> the final deck of every winning run (Heart killed) in 25 of the 500 parts of the published data, evenly spaced: 234,234 decks. A deck is the cards it ended with, upgrades counted as the base card.</li><li><strong>Features:</strong> Ironclad cards only. The starting Strike, Defend and Bash, curses, and colorless cards are left out, so a one-off Neow card cannot form a group.</li><li><strong>Groups:</strong> k-means on all the cards at once, then the two block groups merged (they matched on almost every card). The names are the AI's reading of each group's most typical cards.</li><li><strong>Map:</strong> UMAP, a non-linear way to flatten the cards onto a picture, in 2D and 3D. It is for looking only. The PCA tabs use a straight-line method instead, with their own six groups.</li><li><strong>Ingredients:</strong> computed over all 234,234 decks of the group, not only the dots shown. The page draws 10,000 of them.</li></ul>
+<h2>What to be careful about</h2>
+<ul><li><strong>Winners only.</strong> Decks that died are not in this, so nothing here says a group wins more often. That needs losing decks and a comparison against similar decks.</li><li><strong>The groups are soft.</strong> Starting the grouping again from a different random seed re-finds only 25-82% of each group's decks. The map is no sharper: 8 straight-line dimensions keep only 26% of how decks differ, and on both maps only half to two-thirds of a deck's 15 nearest neighbours share its group (21% by chance).</li><li><strong>Relics are what the run held at the end.</strong> They go with a group; that does not show they caused it.</li><li><strong>Sample:</strong> 234,234 winning decks, from 25 of the 500 parts of the data. I have not yet checked that the groups come out the same on the other parts.</li></ul>
+<h2>Data and code</h2>
+<p>5,000,000 games published by <a href="https://sts-apotheosis.github.io/">StS-Apotheosis</a> (<a href="https://huggingface.co/datasets/StS-Apotheosis/Greedy5M-001">dataset</a>, CC-BY-4.0). Code: <a href="https://github.com/lock8586/sts-a20-ironclad-tier-lists/blob/main/code/deck-map/">code/deck-map</a>. Run `extract.py` first, with `STS_INDEX` set to the folder of tables, then `cluster.py`, `merge_groups.py`, `points.py`, `ingredients.py` and `build_html.py`.</p>
+<div id="tip"></div>
+<script>
+// instant tooltip on hover or tap (the built-in <title> one is slow and missing on phones)
+const tip = document.getElementById('tip');
+document.querySelectorAll('svg g.mark').forEach(g => {
+  const t = g.querySelector('title'), text = t.textContent;
+  t.remove();
+  g.setAttribute('aria-label', text);
+  const show = e => {
+    tip.textContent = text;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 6) + 'px';
+    tip.style.top = Math.max(6, e.clientY - tip.offsetHeight - 10) + 'px';
+  };
+  g.addEventListener('pointermove', show);
+  g.addEventListener('pointerdown', show);
+  g.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tip.style.display = 'none'; });
+});
+document.addEventListener('pointerdown', e => { if (!e.target.closest('g.mark')) tip.style.display = 'none'; });
+addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
+// click a column header to sort
+document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
+  const body = th.closest('table').tBodies[0], i = th.cellIndex, dir = th.dataset.dir === '1' ? -1 : 1;
+  th.dataset.dir = dir;
+  const key = tr => tr.cells[i].textContent.replace(/[(),%+<]/g, '');
+  const num = s => parseFloat(s) * (/k$/.test(s) ? 1e3 : /M$/.test(s) ? 1e6 : 1);
+  [...body.rows].sort((a, b) => {
+    const x = key(a), y = key(b), p = num(x), q = num(y);
+    return dir * (isNaN(p) || isNaN(q) ? x.localeCompare(y) : p - q);
+  }).forEach(r => body.appendChild(r));
+}));
+</script></body></html>
