@@ -8,7 +8,7 @@
 
 **Tier D** card reward, ranked 43 of 72. Being offered it is worth -0.12 Heart wins per 100 runs (worse than an average offer). The AI takes it only 0% of the time, so this mostly reflects a wasted offer slot, not how bad taking it is.
 
-- **Best against (tested):** [Cultist](../enemies/cultist.md) (#51 of 96 cards). Clearly helps in 1 of 57 tested fights, costs HP in 45 (see Tested in each fight).
+- **Best against (tested):** [Cultist](../enemies/cultist.md) (#51 of 96 cards). Clearly helps in 1 of 57 tested fights, costs HP in 45 (see Tested in each fight). These compare having the card with not having it, not with another card you could have picked.
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer, and the AI takes it less than 1% of the time.
 - **Pairs well with:** [Meal Ticket](../relics/meal-ticket.md), [Coffee Dripper](../relics/coffee-dripper.md), [Armaments](armaments.md), [Burning Pact](burning-pact.md).
 - **Upgrade:** tier F (rank 69 of 75), picked 0.2% of the times it could be at a campfire. Damage 12 → 16. [Details](#upgrade).
@@ -31,7 +31,7 @@
 
 </details>
 
-Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier. An act row is when the card was offered; its number is still whether the whole run killed the Heart, not how the card does in that act's fights.
 
 ## When to take it
 
@@ -251,7 +251,7 @@ Real decks from the published games fought each enemy twice: as they were, and w
 
 **Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
 
-Out of 57 fights it clearly helps in 1 and clearly costs HP in 45. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+Out of 57 fights it clearly helps in 1 and clearly costs HP in 45. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. The tier at the top asks something else: when this card is offered instead of another one, does the run kill the Heart more often? So a card can place first in a fight and still have a low tier.
 
 ### Best against
 

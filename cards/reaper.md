@@ -8,7 +8,7 @@
 
 **Tier S** card reward, ranked 5 of 72. Being offered it is worth +0.68 Heart wins per 100 runs (better than an average offer). The AI takes it 70% of the time.
 
-- **Best against (tested):** [Reptomancer](../enemies/reptomancer.md) (#1 of 109 cards), [The Heart](../enemies/the-heart.md) (#1 of 108 cards), [3 Darklings](../enemies/3-darklings.md) (#1 of 108 cards), [Awakened One](../enemies/awakened-one.md) (#1 of 107 cards). Clearly helps in 56 of 57 tested fights, costs HP in 0 (see Tested in each fight).
+- **Best against (tested):** [Reptomancer](../enemies/reptomancer.md) (#1 of 109 cards), [The Heart](../enemies/the-heart.md) (#1 of 108 cards), [3 Darklings](../enemies/3-darklings.md) (#1 of 108 cards), [Awakened One](../enemies/awakened-one.md) (#1 of 107 cards). Clearly helps in 56 of 57 tested fights, costs HP in 0 (see Tested in each fight). These compare having the card with not having it, not with another card you could have picked.
 - **How many to take:** **one is worth seeking.** A second copy is worse than an average offer. From the second copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Demon Form](demon-form.md), [Necronomicon](../relics/necronomicon.md), [Spot Weakness](spot-weakness.md), [Limit Break](limit-break.md).
 - **Loses value with:** [Ectoplasm](../relics/ectoplasm.md), [Philosopher's Stone](../relics/philosopher-s-stone.md), [Barricade](barricade.md), [Body Slam](body-slam.md).
@@ -32,7 +32,7 @@
 
 </details>
 
-Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier. An act row is when the card was offered; its number is still whether the whole run killed the Heart, not how the card does in that act's fights.
 
 ## When to take it
 
@@ -269,7 +269,7 @@ Real decks from the published games fought each enemy twice: as they were, and w
 
 **Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
 
-Out of 57 fights it clearly helps in 56 and clearly costs HP in 0. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+Out of 57 fights it clearly helps in 56 and clearly costs HP in 0. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. The tier at the top asks something else: when this card is offered instead of another one, does the run kill the Heart more often? So a card can place first in a fight and still have a low tier.
 
 ### Best against
 

@@ -8,7 +8,7 @@
 
 **Tier C** card reward, ranked 33 of 72. Being offered it is worth -0.07 Heart wins per 100 runs (worse than an average offer). The AI takes it 50% of the time.
 
-- **Best against (tested):** [Writhing Mass](../enemies/writhing-mass.md) (#20 of 111 cards), [Book of Stabbing](../enemies/book-of-stabbing.md) (#26 of 102 cards), [Slavers](../enemies/slavers.md) (#30 of 102 cards), [Gremlin Leader](../enemies/gremlin-leader.md) (#33 of 102 cards). Clearly helps in 20 of 57 tested fights, costs HP in 0 (see Tested in each fight).
+- **Best against (tested):** [Writhing Mass](../enemies/writhing-mass.md) (#20 of 111 cards), [Book of Stabbing](../enemies/book-of-stabbing.md) (#26 of 102 cards), [Slavers](../enemies/slavers.md) (#30 of 102 cards), [Gremlin Leader](../enemies/gremlin-leader.md) (#33 of 102 cards). Clearly helps in 20 of 57 tested fights, costs HP in 0 (see Tested in each fight). These compare having the card with not having it, not with another card you could have picked.
 - **Timing:** picked most in Act 2 (58%), least in Act 1 (39%).
 - **How many to take:** **do not go looking for it.** Even the first copy is worse than an average offer. From the third copy on, taking one also does clearly worse against passing than taking the first did, a sign that extra copies start to hurt.
 - **Pairs well with:** [Havoc](havoc.md), [Headbutt](headbutt.md), [Corruption](corruption.md).
@@ -32,7 +32,7 @@
 
 </details>
 
-Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier. An act row is when the card was offered; its number is still whether the whole run killed the Heart, not how the card does in that act's fights.
 
 ## When to take it
 
@@ -263,7 +263,7 @@ Real decks from the published games fought each enemy twice: as they were, and w
 
 **Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
 
-Out of 57 fights it clearly helps in 20 and clearly costs HP in 0. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+Out of 57 fights it clearly helps in 20 and clearly costs HP in 0. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. The tier at the top asks something else: when this card is offered instead of another one, does the run kill the Heart more often? So a card can place first in a fight and still have a low tier.
 
 ### Best against
 

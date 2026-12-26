@@ -18,6 +18,11 @@ from guidelib import signed, slug, table
 HEADING = "## Tested in each fight"
 BULLET = "- **Best against (tested):**"
 BEST = 8
+# STS-158: a card can be #1 in a fight and still have a low tier; the two compare it with different things
+BASELINE = ("This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. "
+            "The tier at the top asks something else: when this card is offered instead of another one, does the run kill the "
+            "Heart more often? So a card can place first in a fight and still have a low tier.")
+SHORT = "These compare having the card with not having it, not with another card you could have picked."
 BOSS_HEADING = "## Against the bosses"
 BOSSES = {1: ("Slime Boss", "The Guardian", "Hexaghost"), 2: ("Bronze Automaton", "The Champ", "The Collector"),
           3: ("Awakened One", "Time Eater", "Donu and Deca"), 4: ("Shield and Spear", "The Heart")}
@@ -80,8 +85,7 @@ def section(rows: list[dict]) -> list[str]:
            "dangerous fights first for nearly every card, because they have the most HP to save.", "",
            f"Out of {len(rows)} fights it clearly helps in {len(helps)} and clearly costs HP in {len(hurts)}. \"Clearly\" = at "
            "least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP "
-           "saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth "
-           "taking (the tier and wins per 100 at the top are for that).", ""]
+           "saved can swap places. " + BASELINE, ""]
     out += ["### Best against", ""]
     if helps:
         out += [fight_table(helps[:BEST], "Fight it helps most in"), ""]
@@ -98,7 +102,7 @@ def bullet(rows: list[dict]) -> str:
     helps, hurts = split(rows)
     best = ", ".join(f"{link(r['enc'])} (#{r['place']} of {r['of']} cards)" for r in helps[:4]) if helps else "no fight"
     return (f"{BULLET} {best}. Clearly helps in {len(helps)} of {len(rows)} tested fights, costs HP in {len(hurts)} "
-            "(see Tested in each fight).")
+            f"(see Tested in each fight). {SHORT}")
 
 
 def boss_section(rows: list[dict]) -> list[str]:

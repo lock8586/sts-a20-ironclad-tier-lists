@@ -8,7 +8,7 @@
 
 **Tier B** card reward, ranked 15 of 72. Being offered it is worth +0.14 Heart wins per 100 runs (better than an average offer). The AI takes it 53% of the time.
 
-- **Best against (tested):** [The Champ](../enemies/the-champ.md) (#7 of 102 cards), [Hexaghost](../enemies/hexaghost.md) (#7 of 96 cards), [Transient](../enemies/transient.md) (#19 of 111 cards), [The Guardian](../enemies/the-guardian.md) (#18 of 96 cards). Clearly helps in 24 of 57 tested fights, costs HP in 2 (see Tested in each fight).
+- **Best against (tested):** [The Champ](../enemies/the-champ.md) (#7 of 102 cards), [Hexaghost](../enemies/hexaghost.md) (#7 of 96 cards), [Transient](../enemies/transient.md) (#19 of 111 cards), [The Guardian](../enemies/the-guardian.md) (#18 of 96 cards). Clearly helps in 24 of 57 tested fights, costs HP in 2 (see Tested in each fight). These compare having the card with not having it, not with another card you could have picked.
 - **How many to take:** **one is worth seeking.** A second copy is about an average offer: it stops helping.
 - **Pairs well with:** [Reaper](reaper.md), [Corruption](corruption.md).
 - **Loses value with:** [Fire Breathing](fire-breathing.md), [Inflame](inflame.md).
@@ -32,7 +32,7 @@
 
 </details>
 
-Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier.
+Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys it under 10% of the time, so it gets no tier. An act row is when the card was offered; its number is still whether the whole run killed the Heart, not how the card does in that act's fights.
 
 ## When to take it
 
@@ -272,7 +272,7 @@ Real decks from the published games fought each enemy twice: as they were, and w
 
 **Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
 
-Out of 57 fights it clearly helps in 24 and clearly costs HP in 2. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+Out of 57 fights it clearly helps in 24 and clearly costs HP in 2. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. The tier at the top asks something else: when this card is offered instead of another one, does the run kill the Heart more often? So a card can place first in a fight and still have a low tier.
 
 ### Best against
 

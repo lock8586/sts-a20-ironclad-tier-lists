@@ -354,7 +354,8 @@ def timing_sections(D: Data, card: str) -> list[str]:
         rows.append(["Shop (all acts)", s["tier"], signed(s["extra"], s["se"]), f"{100 * s['take']:.0f}% bought", num(s["offered"])])
     out += [table(["Offered in", "Tier", "Wins per 100", "Taken", "n offered"], rows), "",
             "Tier letters rank cards within one row's list only; compare the numbers across rows. Skip (shop row) = the AI buys "
-            "it under 10% of the time, so it gets no tier.", "",
+            "it under 10% of the time, so it gets no tier. An act row is when the card was offered; its number is still whether the "
+            "whole run killed the Heart, not how the card does in that act's fights.", "",
             "## When to take it", ""]
     for group, cells in D.situ.items():
         rows = [[lab, signed(l[card]["extra"], l[card]["se"]), f"{100 * l[card]['take']:.0f}%", num(l[card]["offered"])]

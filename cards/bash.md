@@ -8,7 +8,7 @@
 
 A starting card. It is never offered as a reward, so it has no tier, pick rate, synergy or boss numbers. What matters is when to upgrade or get rid of it.
 
-- **Best against (tested):** [Cultist](../enemies/cultist.md) (#2 of 96 cards), [Gremlin Nob](../enemies/gremlin-nob.md) (#21 of 96 cards), [Jaw Worm](../enemies/jaw-worm.md) (#47 of 96 cards), [Lagavulin](../enemies/lagavulin.md) (#48 of 96 cards). Clearly helps in 6 of 57 tested fights, costs HP in 24 (see Tested in each fight).
+- **Best against (tested):** [Cultist](../enemies/cultist.md) (#2 of 96 cards), [Gremlin Nob](../enemies/gremlin-nob.md) (#21 of 96 cards), [Jaw Worm](../enemies/jaw-worm.md) (#47 of 96 cards), [Lagavulin](../enemies/lagavulin.md) (#48 of 96 cards). Clearly helps in 6 of 57 tested fights, costs HP in 24 (see Tested in each fight). These compare having the card with not having it, not with another card you could have picked.
 
 ## Upgrade
 
@@ -106,7 +106,7 @@ Real decks from the published games fought each enemy twice: as they were, and w
 
 **Place among cards** is what the fights are ranked by: every card was tested the same way, and this is where this one comes on HP saved in that fight (1 = saves the most). Ranking by HP saved alone would put the long, dangerous fights first for nearly every card, because they have the most HP to save.
 
-Out of 57 fights it clearly helps in 6 and clearly costs HP in 24. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This measures one copy, in one fight, as this AI plays it: not whether the card is worth taking (the tier and wins per 100 at the top are for that).
+Out of 57 fights it clearly helps in 6 and clearly costs HP in 24. "Clearly" = at least two standard errors from zero; with this many tests, a few will still be chance, and cards close in HP saved can swap places. This compares a deck with one copy of the card to the same deck without it, in one fight, as this AI plays it. The tier at the top asks something else: when this card is offered instead of another one, does the run kill the Heart more often? So a card can place first in a fight and still have a low tier.
 
 ### Best against
 
